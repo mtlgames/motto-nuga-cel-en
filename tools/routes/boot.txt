@@ -1,0 +1,4 @@
+# boot -> logos -> skip the opening movie -> title menu (cursor on Continue; a second Start there opens Load)
+1500 -
+6 start
+300 -
