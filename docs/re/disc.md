@@ -1,14 +1,17 @@
-# Disc layout and first look at the data (phase 0 notes)
+# Disc layout
 
 | File (under /PSP_GAME) | Finding | State |
 |---|---|---|
-| SYSDIR/BOOT.BIN | All zeros at the start and no Shift-JIS runs: no plain ELF there, decrypt EBOOT.BIN | verified for the header (hex dump); the rest a guess |
-| USRDIR/Data/05_Event.uni | Event dialogue in plain Shift-JIS, `#n` = line break; ~4,500 runs, ~119k characters by regex | verified by decoding; `#Kn[1,9999]` and other `#` codes not worked out |
-| USRDIR/Data/02_SD.uni | Plain Shift-JIS, ~2,000 runs (item, skill and debug names among them) | verified by decoding |
-| USRDIR/Data/01_Minku_gz.uni | 118 gzip members, Shift-JIS text inside, incl. debug-menu-like strings (イベント立ちえチェック "event portrait check") | text verified; reachable debug menu is a guess |
-| USRDIR/Data/*_gz.uni | Header table of u16 pairs, first gzip member at 0xA000, aligned members. Payload magics `ART2` (images?), `CLC2` (models/palettes?), `CO2R` | offsets verified; meanings a guess |
-| USRDIR/Data/Movie/*.pmf | 5 movies; the opening (skippable with Start) shows Japanese song credits | verified on screen |
-| SYSDIR/UPDATE/ | Firmware updater, not game text | guess |
+| SYSDIR/EBOOT.BIN | `~PSP` encrypted; `pyeboot.decrypt` gives a static ELF (text.md) | verified |
+| SYSDIR/BOOT.BIN | zero filled, unused | verified (header), unused is a guess |
+| USRDIR/Data/*.uni | archives (uni.md); text and textures | verified |
+| USRDIR/Data/Movie/0001-0005.pmf | logo, opening, prologue, two staff rolls (graphics.md) | verified by decoding frames |
+| USRDIR/Data/sound.bin | audio (voices) | guess |
+| PARAM.SFO | TITLE `もっとＮＵＧＡ-ＣＥＬ!` (`tools/sfo.py`) | verified |
+| ICON0.PNG, PIC1.PNG | XMB art; PIC1 carries a Japanese blurb | verified |
+| SYSDIR/UPDATE/ | firmware updater, not game text | guess |
 
-Screens seen (boot route): fiction disclaimer (Japanese), title with logo and three graphic buttons, Load screen with
-text box and graphic button labels.
+No earlier fan patch and no official English release found (web search, 2026-12-27). Official Latin spellings
+seen on the disc: `NUGA-CEL`, `Nurture Garment Celebration` (logo), `ON THE WAY` (opening theme).
+
+Screens seen (boot route): fiction disclaimer, title with logo and three graphic buttons, Load screen.

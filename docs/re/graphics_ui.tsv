@@ -1,0 +1,199 @@
+01_Minku_gz	cdb5f6b07a	ヲァィゥェォャュョッーアイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワン	half-width katakana font charset (with digits, Latin, punctuation)
+01_Minku_gz	962d3b7d49	戦闘編成	screen header watermark
+01_Minku_gz	0d4ec44292	このゲームはフィクションです。実在する地名、人物、団体名等とは関係ありません。	fiction disclaimer screen
+01_Minku_gz	f07292deed	近 中 遠 特	range and attribute icons
+01_Minku_gz	40b9d4c2bc	支配者 支配力 戦利品 収入 建物 迷宮 経験値 ボーナス 強さ	stat labels (also LV)
+01_Minku_gz	841dddfbb0	近 中 遠 特	icon atlas
+01_Minku_gz	13558d7c15	これでOK!	confirm button, among gauge parts
+01_Minku_gz	e361efaf31	月 火 水 木 金 土 日 スカ	digit fonts, weekdays, "スカ" (miss)
+01_Minku_gz	21586d7bc8	決定 戻る 終了 再生 拡大 メニュー ランダム 編成終了 ページ送り ページ戻し 脱げる 攻撃 スキル説明 キャラ詳細 一文字消去 アイテム説明 ヘルプを消す キャラ表示 ソート 着る 復帰	button-help labels
+01_Minku_gz	d8ec99566d	月 日 開始！ 終了！	large digits and date/start/end text
+01_Minku_gz	4040ed284b	アイテム合成 服の合成 試着して買う 服を繕う 買う 売る ステータス	shop menu title labels
+01_Minku_gz	f05cb2ac10	試着 体力 キャラ 疲労 体力/疲労	tab labels
+01_Minku_gz	24f41c295a	試着	side tab
+01_Minku_gz	5624bb6ef6	体力 疲労 武器 装備 攻 防 魔 魔防 速	character status panel
+01_Minku_gz	03a41cb03e	自動スキル 戦闘スキル 服スキル 固有スキル	skill panel
+01_Minku_gz	507d5a246d	自動スキル 戦闘スキル 服スキル 固有スキル 必殺技	skill panel
+01_Minku_gz	dd6620364e	コスチュームステータス 攻 防 魔 魔防 速	costume status panel
+01_Minku_gz	93e12ccde9	コスチュームステータス 攻 防 魔 魔防 速	costume status comparison panel
+01_Minku_gz	440f40876c	自動スキル 戦闘スキル	skill tabs
+01_Minku_gz	c022f74bf0	自動スキル 戦闘スキル	skill tabs
+01_Minku_gz	d36a04ad08	自動スキル 戦闘スキル	skill tabs
+01_Minku_gz	701c6ce3a7	自動スキル 戦闘スキル	skill tabs
+01_Minku_gz	b95d4e2948	装備を整える 武器 装備 キャラ	equip window
+01_Minku_gz	3534f269a9	ふつう 攻撃力 防御力 魔法攻撃力 魔法防御力 速さ	stat-type labels
+01_Minku_gz	49dcd94627	装備を整える 武器 装備 コスチューム 武器	equip window, costume tab
+01_Minku_gz	4310752061	装備を整える 武器 装備 コスチューム 武器	equip window, weapon tab
+01_Minku_gz	ece2334e31	コスチューム アイテム 資金	list window, costume tab
+01_Minku_gz	e315bd40f9	コスチューム アイテム 資金	list window, item tab
+01_Minku_gz	6492c5d22f	探索！ 侵攻！ 防衛！ 決戦！	action banners
+01_Minku_gz	3fbf732b24	体 攻 魔 防 魔防 速	mini status panel
+01_Minku_gz	c1ae17726c	体力 疲労 資金 体力	HP recovery window
+01_Minku_gz	b5e74e2791	体力 疲労 資金 疲労	fatigue recovery window
+01_Minku_gz	ead3fef411	必要資金 資金	cost window
+01_Minku_gz	74e270661e	どんな見出しで募集しますか？	recruit prompt
+01_Minku_gz	f1b7561ec2	月 日	chalkboard art with "○月×日" and doodles
+01_Minku_gz	012482a594	週6出れる方募集！！ 体力自慢募集！！ 未経験者募集！！	recruit headline choices
+01_Minku_gz	be422b9817	応募者がやってきました！ 応募者 資金	applicant window
+01_Minku_gz	604b0f679b	体力 疲労 武器 攻 防 魔 魔防 速	status panel
+01_Minku_gz	b979fa4f28	誰と別れますか？ キャラ	dismiss window
+01_Minku_gz	49c4f6648d	服を繕う 装備してる人 コスチューム 資金	mending window
+01_Minku_gz	3a9c167b91	レシピ合成 手動合成	synthesis tabs
+01_Minku_gz	3879a90c34	レシピ合成 手動合成	synthesis tabs
+01_Minku_gz	1858433a28	素材	materials tab
+01_Minku_gz	a4a6fe5e83	合成結果	synthesis result panel
+01_Minku_gz	83f61a988f	服の合成 コスチューム 装備してる人	clothing synthesis window
+01_Minku_gz	48eccac820	素材 合成結果	synthesis panel
+01_Minku_gz	fd58b55c05	コスチューム	category header
+01_Minku_gz	6f1bc8064a	服の合成 合成確認 これでOK!	synthesis confirm window
+01_Minku_gz	f61507f963	スタート！！ ストップ！！ 攻 防 魔 魔防 速 ステータス	roulette parts ("UPステータス")
+01_Minku_gz	444d0cd86c	攻 防 魔 魔防 速 が	stat-up font with digits and UP
+01_Minku_gz	873c86fd43	誰に会いに行きますか？ キャラ 体力 疲労	visit window and HP bar
+01_Minku_gz	2aa593b611	コスチュームステータス 攻 防 魔 魔防 速	costume status
+01_Minku_gz	860d9c411d	年 月 日	date HUD parts
+01_Minku_gz	3a70695890	移動 お店 仲間 情報 終了 もどる セーブ ロード システム オプション ステータス 仲間を回復 仲間を集める 仲間と別れる 装備を整える	menu item labels
+01_Minku_gz	dd14fd4a5c	メインメニュー 移動 建築 建物の破壊 投資 支配力の回復 防衛 システム お店 合成場 仲間 仲間を回復 仲間を集める 情報	menu header bars
+01_Minku_gz	5e6c3cb074	長谷見沙貴	title background copyright line
+01_Minku_gz	13dfa84d24	はじめから つづきから ぎゃらりー	title menu buttons
+01_Minku_gz	c0eb5fbc6d	もっと	title logo (もっと NUGA-CEL!)
+01_Minku_gz	c51ddcdad2	おぷしょん 文字速度	options chalkboard
+01_Minku_gz	11f618ff47	小 大 初期化 決定 おそい ふつう はやい	options sliders and buttons
+01_Minku_gz	865facf300	コスチューム 一枚絵 エンディング 外伝	gallery category buttons
+01_Minku_gz	9f04771aeb	達成率！！	completion-rate digits
+01_Minku_gz	b080553528	ぎゃらりー	gallery header watermark
+01_Minku_gz	aa476eded7	handwritten notes, illegible at this resolution (one may read ゼロ)	gallery thumbnails of character design sheets
+01_Minku_gz	3f4b4e24d2	handwritten notes, illegible at this resolution	gallery thumbnails of costume design sheets
+01_Minku_gz	8fc4fb2bcb	handwritten notes, illegible at this resolution	gallery thumbnails, two design sheets with small labels
+01_Minku_gz	95e74b7666	何を使いますか？ アイテム	use-item window
+01_Minku_gz	dd2944086e	体力 疲労	HP/fatigue strip
+01_Minku_gz	c6baac2c2c	試着して買う 武器 装備 キャラ	try-and-buy window
+01_Minku_gz	961f2d82c4	試着して買う 装備中 コスチューム 資金	try-and-buy window
+01_Minku_gz	b3e3b6f67d	コスチューム アイテム 個数 資金	sell/buy window
+01_Minku_gz	870ea282a5	金融 保険 人生	map background building signs (other tiny signs illegible)
+01_Minku_gz	7f62df443f	PC社	map background signs (vertical banners and other signs illegible)
+01_Minku_gz	0ec03a6bca	太陽CITY 太陽水族館 5F 海と魚の楽園へ	map background signs and banner (small flag text partly illegible)
+01_Minku_gz	fc7e0b8671	small flag and sign text, illegible	map background, "催事場"-like flags (uncertain)
+01_Minku_gz	e997d534ff	シンジュク駅 ハツダイ サンチョウメ ヨヨギ 連絡 改札	station map signs (several tiny boards partly illegible)
+01_Minku_gz	1a7f63bd15	ササヅカ 東口 サイキョー	station map signs (tiny boards partly illegible)
+01_Minku_gz	5de1d247f9	ミナト	ward name plate
+01_Minku_gz	6858c96430	シブヤ	ward name plate
+01_Minku_gz	4cf0040bcb	トシマ	ward name plate
+01_Minku_gz	f84e3ce3be	オオタ	ward name plate
+01_Minku_gz	4c022894a5	チヨダ	ward name plate
+01_Minku_gz	312ec5f8e8	チュウオウ	ward name plate
+01_Minku_gz	24b406ed38	シンジュク	ward name plate
+01_Minku_gz	21386e8bed	セタガヤ	ward name plate
+01_Minku_gz	f98752dcb0	スギナミ	ward name plate
+01_Minku_gz	6afa8cf45b	ネリマ	ward name plate
+01_Minku_gz	f8156dced5	イタバシ	ward name plate
+01_Minku_gz	7771d9aa2b	アダチ	ward name plate
+01_Minku_gz	23f0ddad2a	キタ	ward name plate
+01_Minku_gz	1c9a5f2d2f	カツシカ	ward name plate
+01_Minku_gz	73db434161	エドガワ	ward name plate
+01_Minku_gz	89fe65a787	コウトウ	ward name plate
+01_Minku_gz	c27aa7f8ec	スミダ	ward name plate
+01_Minku_gz	ef673ec3d6	アラカワ	ward name plate
+01_Minku_gz	4a6b7321c7	タイトウ	ward name plate
+01_Minku_gz	e5e6a121fc	ブンキョウ	ward name plate
+01_Minku_gz	66a90154b4	ナカノ	ward name plate
+01_Minku_gz	45d3c571d3	メグロ	ward name plate
+01_Minku_gz	61c8da29c8	シナガワ	ward name plate
+01_Minku_gz	62de9cd4b8	ロストヴィレッジ	dungeon name plate
+01_Minku_gz	58a655ff56	ミナトタワー物置	dungeon name plate
+01_Minku_gz	44c0e514ed	セントラル街	dungeon name plate
+01_Minku_gz	b42b044c87	太陽ビル地下街	dungeon name plate
+01_Minku_gz	cab5eba02e	大風車地下壕	dungeon name plate
+01_Minku_gz	0499703f99	王族用シェルター	dungeon name plate
+01_Minku_gz	3879fcdaee	大いなる金座	dungeon name plate
+01_Minku_gz	cacdfae9ea	シンジュク駅	dungeon name plate
+01_Minku_gz	5a764d8735	太古の迷宮	dungeon name plate
+06_Taka_gz	35685b9ec3	命中	battle HUD parts with digits and %
+06_Taka_gz	0ac75910a8	レベルアップ	battle UI atlas
+06_Taka_gz	12a04e9988	レッドランス ホワイトテール グリーンシーズ ブルーセイル オレンジネイル パープルメイス ザンビ軍	faction names
+06_Taka_gz	21968566fd	ミナト シブヤ トシマ オオタ チヨダ チュウオウ シンジュク ザンビ セタガヤ スギナミ ネリマ イタバシ アダチ キタ カツシカ エドガワ コウトウ スミダ アラカワ タイトウ ブンキョウ ナカノ メグロ シナガワ	ward name labels
+06_Taka_gz	2c3d4dbf8a	圧勝	battle result
+06_Taka_gz	00cbcc6422	勝利	battle result
+06_Taka_gz	a0c0ddc794	引き分け	battle result
+06_Taka_gz	f06605e0a4	敗北	battle result
+06_Taka_gz	d0c2c17efd	惨敗	battle result
+07_Fuzzy_gz	a051c3dd5c	年 月 日	date HUD parts
+07_Fuzzy_gz	e2fe33979e	移動 お店 仲間 情報 終了 もどる セーブ ロード システム オプション ステータス 仲間を回復 仲間を集める 仲間と別れる 装備を整える	menu item labels
+07_Fuzzy_gz	6364c7ced0	メインメニュー 移動 建築 建物の破壊 投資 支配力の回復 防衛 システム お店 合成場 仲間 仲間を回復 仲間を集める 情報	menu header bars
+07_Fuzzy_gz	261d3afab9	ホワイテールズ グリーンシーズ ブルーセイル オレンジネイル ブラックロック パープルメイス ザンビ軍	faction name list
+07_Fuzzy_gz	79eb6e0140	経過日数 日 エース 占領した区 区 収入	summary panel
+07_Fuzzy_gz	2e93a3f1bd	主人公の名前を決めて下さい 姓 名	protagonist name entry
+07_Fuzzy_gz	862923ca11	レッドランス 月 日	battle chalkboard with VS
+07_Fuzzy_gz	c2e1b79a00	キャラの名前を決めて下さい 名	character name entry
+07_Fuzzy_gz	f50792ff3c	ザンビ軍	faction banner
+07_Fuzzy_gz	e9c1e99b95	ホワイトテール	faction banner
+07_Fuzzy_gz	06f7edb5ea	グリーンシーズ	faction banner
+07_Fuzzy_gz	2ac91f3f71	ブルーセイル	faction banner
+07_Fuzzy_gz	7ec1ae1449	オレンジネイル	faction banner
+07_Fuzzy_gz	19fd10369b	ブラックロック	faction banner
+07_Fuzzy_gz	4fb0f9aad9	パープルメイス	faction banner
+07_Fuzzy_gz	d19766ba44	ザンビ軍	faction banner
+07_Fuzzy_gz	f526b07d1c	セタガヤ軍	army banner
+07_Fuzzy_gz	9c625e8620	メグロ軍	army banner
+07_Fuzzy_gz	b6ea5fb95c	シナガワ軍	army banner
+07_Fuzzy_gz	9f42b8784e	イエローフラウ	faction banner
+07_Fuzzy_gz	57241dc1d1	ネリマ軍	army banner
+07_Fuzzy_gz	9263e51885	ナカノ軍	army banner
+07_Fuzzy_gz	68b371c2c8	イタバシ軍	army banner
+07_Fuzzy_gz	346326acf1	イエローフラウ	faction banner
+07_Fuzzy_gz	fab87e4785	アダチ軍	army banner
+07_Fuzzy_gz	c0422b7ec5	イエローフラウ	faction banner
+07_Fuzzy_gz	4cbc879737	イエローフラウ	faction banner
+07_Fuzzy_gz	1ca181e15b	カツシカ軍	army banner
+07_Fuzzy_gz	e2d40383af	エドガワ軍	army banner
+07_Fuzzy_gz	b3d2e5b14f	コウトウ軍	army banner
+07_Fuzzy_gz	605380a665	スミダ軍	army banner
+07_Fuzzy_gz	6c1ea312ea	ブラックロック	faction banner
+07_Fuzzy_gz	d5d087175d	ブンキョウ軍	army banner
+13_memory_gz	92e930f104	セーブ ロード	save/load screen atlas
+11_Effect_gz	1d966141ce	ドス (uncertain)	stylised sound effect
+11_Effect_gz	0139a0b343	ザク (uncertain)	stylised sound effect
+11_Effect_gz	8e86ca07d5	ザシュ (uncertain)	stylised sound effect
+11_Effect_gz	df6b4ff5cf	ダ (uncertain)	single sound-effect kana
+11_Effect_gz	141affbbc1	ダ (uncertain)	single sound-effect kana
+11_Effect_gz	7594f50290	ギ (uncertain)	single sound-effect kana
+11_Effect_gz	85627a3056	ざわ (uncertain)	thin handwritten sound effect
+11_Effect_gz	7b2344255b	ざわ (uncertain)	thin handwritten sound effect, variant
+11_Effect_gz	5c5cc9f8a2	ビ	single sound-effect kana
+11_Effect_gz	2037b11073	ゴ	single sound-effect kana
+11_Effect_gz	e4dae78c0b	ゴゴ (uncertain)	sound-effect kana
+11_Effect_gz	2ca61303be	ボッ (uncertain)	flame sound effect
+11_Effect_gz	2469a7f6da	ボッ (uncertain)	flame sound effect
+11_Effect_gz	d748778814	ボッ (uncertain)	flame sound effect
+11_Effect_gz	88a68ddabe	ボゥォ	flame sound effect
+11_Effect_gz	a1e0302786	ボキッ (uncertain)	sound effect
+11_Effect_gz	4a2234ecd4	ボキッ (uncertain)	sound effect
+11_Effect_gz	234dfd293d	ドシュ (uncertain)	stylised sound effect
+11_Effect_gz	79f2a2b764	ガ	single sound-effect kana
+11_Effect_gz	86375b6186	ズ	single sound-effect kana
+11_Effect_gz	5c87de88e2	ド	single sound-effect kana
+11_Effect_gz	e8ac6de978	バ	single sound-effect kana
+11_Effect_gz	a5ac3c8985	ズ	single sound-effect kana
+11_Effect_gz	927633698e	バ	single sound-effect kana
+11_Effect_gz	2f24d02e34	ズバ	sound effect
+11_Effect_gz	a48739b450	ザシュ (uncertain)	stylised sound effect
+11_Effect_gz	8f98d32a32	ズ (uncertain)	textured sound-effect kana
+11_Effect_gz	a407ca31f5	fragment of a kana, unreadable	textured sound-effect piece
+11_Effect_gz	a9576ca743	fragment of a kana, unreadable	textured sound-effect piece
+11_Effect_gz	4440e62807	グサッ	stab sound effect
+11_Effect_gz	a6a6df7546	グサッ	stab sound effect
+11_Effect_gz	7d1483936d	ビリ (uncertain)	lightning sound effect
+11_Effect_gz	bfa773de91	ビリ (uncertain)	lightning sound effect, small
+11_Effect_gz	fa8103d2ec	バリ (uncertain)	lightning sound effect
+11_Effect_gz	41d358d160	バリ (uncertain)	lightning/wind sound effect
+11_Effect_gz	dc1647bb6b	ピシャ (uncertain)	water sound effect
+11_Effect_gz	82e18b9050	バシャ (uncertain)	water sound effect
+11_Effect_gz	2b6c939cd6	ドバァ	water sound effect
+11_Effect_gz	a8b41b2a17	斬	large kanji effect
+11_Effect_gz	add53bbc1a	水	large kanji effect
+11_Effect_gz	1323326790	火	large kanji effect
+11_Effect_gz	c7ca12c74b	脱	large kanji effect
+11_Effect_gz	4688c6c532	unidentified kana (uncertain)	small white glyph
+11_Effect_gz	e8cf07a5b5	unidentified kana (uncertain)	small white glyph
+11_Effect_gz	858e9de908	ドス (uncertain)	stylised sound effect
+11_Effect_gz	53ae7e131f	ザク (uncertain)	stylised sound effect
+11_Effect_gz	b8b0ff17ad	ザシュ (uncertain)	stylised sound effect

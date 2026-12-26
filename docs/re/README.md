@@ -12,4 +12,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| [disc.md](disc.md) | Disc files, where the text sits, archive first look | partly verified |
+| [disc.md](disc.md) | Disc files, prior work | verified unless marked |
+| [uni.md](uni.md) | `.uni` archives, `CLC2`, `ART2`, inventory | verified unless marked |
+| [text.md](text.md) | Encoding, tags, every text source, pointer formats | verified unless marked |
+| [graphics.md](graphics.md) | Every Japanese element drawn as graphics | survey |
