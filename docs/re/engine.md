@@ -71,7 +71,9 @@ kanji, 2 Latin, 3 digits), joined name at 0x99A3EA0. Writer 0x882D3AC, inline de
 cell, last cell). The patch puts one-byte letters into half cells (6 letters a name), deletes one letter at a time,
 opens and stays on the Latin page. `#Swap[0]` is cells 0-2, which now hold the given name (D17). The ward panel's ruler
 format is at file offset 0x393DD0; byte 3 before its two names (`engine.FIT`) becomes `#Width[f]`, 1.00 or less, so
-that any typed pair fits the 103 px line (verified: `@@@@@@ MMMMMM` and six Ws twice). A character's experience is at work + 0x154 + 0x124 x n (work = `*0x999EF3C`).
+that any typed pair fits the 103 px line (verified: `@@@@@@ MMMMMM` and six Ws twice). The ace on the information panel (0x883D998)
+starts at 394 - 14 x letters in the original; it now starts at 380 - 12 x letters at scale 0.8, which keeps every ally's
+name and six Ms between the label and the screen's edge. A character's experience is at work + 0x154 + 0x124 x n (work = `*0x999EF3C`).
 
 A sideways name whose line heights pass `SPINE_ROOM` gets `#Scale` and the small `#LineH` table (`EXPAND`).
 

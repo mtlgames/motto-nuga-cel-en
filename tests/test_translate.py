@@ -125,3 +125,16 @@ def test_a_redraw_changes_nothing_outside_its_boxes():
     for _, (x, y, w, h), *_ in labels:
         outside[y:y + h, x:x + w] = False
     assert (before[outside] == after[outside]).all() and (before != after).any()
+
+
+@pytest.mark.skipif(not build.ROM.is_file(), reason="needs the dump in rom/")
+@pytest.mark.parametrize("key, full", [("7d305d1638", 255), ("a8b41b2a17", 255), ("dd14fd4a5c", 128)])
+def test_lettering_is_as_opaque_as_the_picture(key, full):
+    """An opaque tutorial picture holds alpha 255: lettering stored with 128 let the picture under it show through."""
+    raw = gfx.raw_of(key)
+    new, _ = gfx.redraw(raw, gfx.rows()[key])
+    alpha = np.asarray(gfx.art2.decode(new))[..., 3]
+    assert gfx.opaque(raw) == full
+    if key == "7d305d1638":
+        assert (alpha == 255).all()
+    assert (alpha[(gfx.load(new) != gfx.load(raw)).any(axis=2)] == full).any()

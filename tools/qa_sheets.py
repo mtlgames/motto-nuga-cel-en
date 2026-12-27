@@ -1,5 +1,5 @@
 """Contact sheets for the visual review (qa_gate.py, vqa.py), every tile with its id above it.
-usage: python -X utf8 tools/qa_sheets.py [GROUP..]     into work/qa/sheets/GROUP/
+usage: python -X utf8 tools/qa_sheets.py [GROUP..] [--iso ISO]     into work/qa/sheets/GROUP/
 
 dialogue   the text box of every line of the event tour (work/qa/tour), 2x, one or more sheets per event; whole frames
            for the tutorials' lessons
@@ -8,12 +8,16 @@ menu       every other scene of regen.py (work/qa/scenes), 2x: English left, the
 table      every string of the menu tables in the game's own window (work/qa/swap), 2x
 story      the pages of the gallery's side stories (work/qa/stories), 2x
 label      every redrawn graphics label where the game draws it, 3x (work/qa/pictures, debug/pictures.py)
-A sheet is written again only when its picture changed, so that qa_gate.py keeps the verdicts of the others."""
+A sheet is written again only when its picture changed, so that qa_gate.py keeps the verdicts of the others. With --iso
+it also gets a new time, which tells `qa_gate.py init` that it shows that image; exit 1 where that is not so: an event
+the tour has not played on it, or a shot that is older than it."""
+import argparse
 import io
+import subprocess
 import sys
 from pathlib import Path
 
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageStat
 
 HERE = Path(__file__).resolve().parent
 sys.path += [str(HERE), str(HERE / "debug")]
@@ -26,6 +30,8 @@ SHEETS = QA / "sheets"
 TEXT_BOX = (0, 164, 480, 108)          # name plate and balloon of the event screen: x, y, w, h
 SIDE = 1960                            # readers shrink a larger picture
 CAPTION, GAP, DARK = 12, 4, (48, 0, 64)
+NOT_PLAYED = {"tutorial"}              # the sample script 599: only the warp opens it (docs/re/text.md, "Not extracted")
+IMAGE = {"built": 0.0, "old": []}      # --iso: when the image was built, and the shots that are older
 
 
 def crop(image, box=None, zoom=1):
@@ -36,6 +42,8 @@ def crop(image, box=None, zoom=1):
 
 
 def shot(path):
+    if path.stat().st_mtime < IMAGE["built"] and not path.is_relative_to(QA / "tour") and not path.is_relative_to(QA / "jp"):
+        IMAGE["old"].append(path)
     with Image.open(path) as image:
         return image.convert("RGB")
 
@@ -67,6 +75,8 @@ def write(group, name, tiles):
         path.parent.mkdir(parents=True, exist_ok=True)
         if not path.is_file() or path.read_bytes() != data.getvalue():
             path.write_bytes(data.getvalue())
+        elif IMAGE["built"]:
+            path.touch()
         names.append(path.name)
     return names
 
@@ -104,7 +114,7 @@ def pair(left, right):
 
 def menu():
     rows = (HERE / "debug" / "scenes.tsv").read_text(encoding="utf-8").splitlines()
-    names, tiles = sorted({row.split("\t")[0] for row in rows if row and row[0] not in "#@"}), []
+    names, tiles = sorted({row.split("\t")[0] for row in rows if row and row[0] not in "#@"} - NOT_PLAYED), []
     for path in (QA / "scenes" / f"{name}.png" for name in names):
         if path.is_file():
             twin = QA / "jp" / "scenes" / path.name
@@ -133,6 +143,23 @@ def story():
                                       for p in sorted(folder.glob("[0-9]*.png"))]
 
 
+def small():
+    """The signs and the lettering of the design sheets, 8x, each from the frame where it stands out most."""
+    best = {}
+    for log in sorted((QA / "pictures").glob("*/seen.tsv")):
+        for row in log.read_text(encoding="utf-8").splitlines():
+            texture, where, text, frame, box = row.split("\t")
+            x, y, w, h = map(int, box.split(","))
+            if not where.startswith(("signs.tsv", "sheets.tsv")) or h > 26 or w > 110 or len(text) == 1:
+                continue            # single letters are parts of a curved banner
+            left, top = max(0, x - 6), max(0, y - 6)
+            tile = crop(shot(log.parent / frame), (left, top, min(480, x + w + 6) - left, min(272, y + h + 6) - top), 8)
+            contrast = ImageStat.Stat(tile.convert("L")).stddev[0]
+            if contrast > best.get((texture, where), (0,))[0]:
+                best[texture, where] = contrast, f"{texture} {log.parent.name} {frame[:-4]}", tile
+    return [(caption, tile) for _, caption, tile in best.values()]
+
+
 def label():
     """One tile for each redrawn texture on each frame that pictures.py kept: the part of the screen its labels are in."""
     for log in sorted((QA / "pictures").glob("*/seen.tsv")):
@@ -152,6 +179,7 @@ def label():
         yield log.parent.name, [(f"{' '.join(textures)} {frame[:-4]}",
                                  crop(shot(log.parent / frame), box, 3 if box[2] < 320 else 2))
                                 for (frame, box), textures in parts.items()]
+    yield "small", small()
     yield "events", [(f"{texture} ev{int(frame.parent.name)}:{int(frame.stem)}", crop(shot(frame), None, 2))
                      for texture, frame in pictures.in_events(gfx.rows()).items()]
 
@@ -160,13 +188,28 @@ GROUPS = {"dialogue": dialogue, "choice": choice, "menu": menu, "table": table, 
 
 
 def main():
-    for group in sys.argv[1:] or GROUPS:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("groups", nargs="*")
+    ap.add_argument("--iso", help="the image the shots were made on")
+    args = ap.parse_args()
+    if unknown := set(args.groups) - set(GROUPS):
+        ap.error(f"no group {sorted(unknown)}")
+    if args.iso:
+        IMAGE["built"] = Path(args.iso).stat().st_mtime
+        from_tour = {"dialogue", "choice"} & set(args.groups or GROUPS)
+        if from_tour and subprocess.run([sys.executable, "-X", "utf8", str(HERE / "tour.py"), "--check", "--iso", args.iso],
+                                        stdin=subprocess.DEVNULL).returncode:
+            return 1
+    for group in args.groups or GROUPS:
         made = [name for sheet, tiles in GROUPS[group]() if tiles for name in write(group, sheet, tiles)]
         for old in (SHEETS / group).glob("*.png"):
             if old.name not in made:
                 old.unlink()
         print(f"{group}: {len(made)} sheets")
+    if IMAGE["old"]:
+        print(f"{len(IMAGE['old'])} shots are older than {args.iso}:", *sorted({str(p.parent) for p in IMAGE["old"]}), sep="\n  ")
+    return 1 if IMAGE["old"] else 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

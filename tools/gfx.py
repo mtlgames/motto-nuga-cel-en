@@ -76,10 +76,17 @@ def ident(raw):
     return hashlib.md5(raw).hexdigest()[:10]
 
 
+def opaque(raw):
+    """The alpha that is opaque in this file: 0x80 in most (a few palette entries go over it), 255 in the pictures of
+    the tutorials, the options board and four battle effects. There 0x80 is half transparent in the game."""
+    alpha = np.asarray(art2.decode(raw))[..., 3]
+    return 255 if (alpha > 128).sum() > (alpha == 128).sum() else 128
+
+
 def load(raw):
-    """RGBA array with alpha 0-255. In the file 0x80 is opaque, and a few palette entries go over it."""
-    out = np.array(art2.decode(raw)).astype(np.uint16)
-    out[..., 3] = np.minimum(255, (out[..., 3] * 255 + 64) // 128)
+    """RGBA array with alpha 0-255."""
+    out, full = np.array(art2.decode(raw)).astype(np.uint16), opaque(raw)
+    out[..., 3] = np.minimum(255, (out[..., 3] * 255 + full // 2) // full)
     return out.astype(np.uint8)
 
 
@@ -90,8 +97,8 @@ def store(raw, new):
     changed = (old != new).any(axis=2) & ((old[..., 3] > 0) | (new[..., 3] > 0))    # clear stays clear
     if not changed.any():
         return raw
-    want = new.astype(np.uint16)
-    want[..., 3] = (want[..., 3] * 128 + 127) // 255
+    want, full = new.astype(np.uint16), opaque(raw)
+    want[..., 3] = (want[..., 3] * full + 127) // 255
     want = want.astype(np.uint8)
     size = w * h * bpp // 8
     head, tail = raw[:32], raw[length(raw):]
@@ -114,9 +121,9 @@ def store(raw, new):
         if (colours[:, 3] == 0).any() and not (len(have) and (have[:, 3] == 0).any()):
             free, have = free[1:], np.concatenate([have, np.zeros((1, 4), np.uint8)])    # one exactly clear entry
         if len(free):
-            extra = pick(colours, counts, len(free), have)
+            extra = pick(colours, counts, len(free), have, full)
             palette[free[:len(extra)]] = extra
-    nearest = distance(colours, palette).argmin(axis=1)
+    nearest = distance(colours, palette, full).argmin(axis=1)
     index[changed] = nearest[inverse.reshape(-1)]
     if bpp == 4:
         flat = index.reshape(-1, 2)
@@ -126,33 +133,33 @@ def store(raw, new):
     return head + pixels.tobytes() + art2.ordered(palette).tobytes() + tail
 
 
-def weigh(colours):
+def weigh(colours, full):
     """Colour as it shows: RGB counts for nothing where it is transparent."""
     c = colours.astype(np.float64)
-    alpha = np.minimum(c[:, 3:], 128) / 128
+    alpha = np.minimum(c[:, 3:], full) / full
     return np.concatenate([c[:, :3] * alpha, alpha * 255 * 1.5], axis=1)
 
 
-def distance(a, b):
-    a, b = weigh(a), weigh(b)
+def distance(a, b, full):
+    a, b = weigh(a, full), weigh(b, full)
     return ((a[:, None, :] - b[None, :, :]) ** 2).sum(axis=2)
 
 
-def pick(colours, counts, room, have):
+def pick(colours, counts, room, have, full):
     """At most `room` colours that serve `colours` best beside the palette entries `have` already there."""
     if len(have):
-        off = distance(colours, have).min(axis=1)
+        off = distance(colours, have, full).min(axis=1)
         colours, counts = colours[off > 12], counts[off > 12]
     if len(colours) <= room:
         return colours
     centres = [int(np.argmax(counts))]              # farthest-point start, then k-means
-    gap = distance(colours, colours[centres])[:, 0]
+    gap = distance(colours, colours[centres], full)[:, 0]
     while len(centres) < room:
         centres.append(int(np.argmax(gap * np.sqrt(counts))))
-        gap = np.minimum(gap, distance(colours, colours[centres[-1:]])[:, 0])
+        gap = np.minimum(gap, distance(colours, colours[centres[-1:]], full)[:, 0])
     means = colours[centres].astype(np.float64)
     for _ in range(12):
-        label = distance(colours, means).argmin(axis=1)
+        label = distance(colours, means, full).argmin(axis=1)
         for k in range(room):
             if (m := label == k).any():
                 means[k] = np.average(colours[m], axis=0, weights=counts[m])

@@ -37,7 +37,7 @@ images in their data blocks); the `.ar2` files are `ART2`.
 ## `ART2` textures (verified: all 6,400+ references decode, `tools/art2.py`)
 
 `"ART2", u32 bits (4/8/32), u32 width, u32 height, char name[16]`, pixels (not swizzled), then the RGBA palette.
-Alpha 0x80 is opaque. A 256-colour palette is in the PS2's order: entries 8-15 and 16-23 of every 32 are swapped
+Alpha 0x80 is opaque in most textures; in 15 redrawn ones (tutorial pictures, options board, the effects 斬 水 火 脱) it is 255, and 0x80 is half transparent there in the game (`gfx.opaque`, seen in event 205). A 256-colour palette is in the PS2's order: entries 8-15 and 16-23 of every 32 are swapped
 (verified: the options board decodes as the game shows it only this way; of the 332 surveyed ones none reads better in
 plain order). Until 2026-12-27 `art2.py` read it plain, so older sheets in `work/art/` have wrong colours at the edges.
 

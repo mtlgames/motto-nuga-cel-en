@@ -23,17 +23,18 @@ e9c1e99b95	8,58,2,10	fill:#868787			align=c
 2ac91f3f71	0,54,8,26	clear			align=c
 2ac91f3f71	8,58,2,10	fill:#253251			align=c
 7ec1ae1449	0,0,180,54	clear	Orange Nail	banner	at=6,6,174,60 valign=b size=38 minx=0.6 fill=#481800 stroke=#fce4c0:4.5,#3c2008:1.5 shadow=2,3,#00000060
-7ec1ae1449	8,54,172,26	col:185			align=c
+7ec1ae1449	8,54,176,26	col:185			align=c
 7ec1ae1449	0,54,8,26	clear			align=c
+7ec1ae1449	180,28,5,26	clear			align=c
 7ec1ae1449	8,58,2,10	fill:#5c3f28			align=c
 19fd10369b,6c1ea312ea	0,0,184,54	clear	Black Rock	banner	at=6,6,178,60 valign=b size=38 minx=0.6 fill=#000000 stroke=#e4e4e4:4.5,#101010:1.5 shadow=2,3,#00000060
 19fd10369b,6c1ea312ea	8,54,176,26	col:188			align=c
 19fd10369b,6c1ea312ea	0,54,8,26	clear			align=c
 19fd10369b,6c1ea312ea	8,58,2,10	fill:#0a0a0a			align=c
 4fb0f9aad9	0,0,170,54	clear	Purple Mace	banner	at=6,6,164,60 valign=b size=38 minx=0.6 fill=#200034 stroke=#e8dcf6:4.5,#602078:1.5 shadow=2,3,#00000060
-4fb0f9aad9	8,54,170,26	col:181			align=c
+4fb0f9aad9	8,54,173,26	col:181			align=c
 4fb0f9aad9	0,54,8,26	clear			align=c
-4fb0f9aad9	168,34,12,20	clear			align=c
+4fb0f9aad9	168,28,12,26	clear			align=c
 4fb0f9aad9	8,58,2,10	fill:#723588			align=c
 9f42b8784e	0,0,176,54	clear	Yellow Frau	banner	at=6,6,170,60 valign=b size=38 minx=0.6 fill=#101060 stroke=#d4e4fc:4.5,#14148c:1.5 shadow=2,3,#00000060
 9f42b8784e	8,54,168,26	col:179			align=c

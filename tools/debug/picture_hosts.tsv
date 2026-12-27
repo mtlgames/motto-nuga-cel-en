@@ -22,10 +22,15 @@ sprite	visit	6 circle;600 -;(look,6 circle,120 -)*8	8	\d+	2793
 level_up	battle_formation	poke *999ef3c+154=63;poke *999ef3c+278=63;poke *999ef3c+39c=63;6 start;60 -;6 left;30 -;6 circle;600 -;(6 circle,50 -)*101;6 circle;30 -;look;30 -;look			
 showdown	defend_formation	poke 99aa010=3;30 -;look			
 ranges	shop_try_who	(6 down,40 -,look)*4			
-wheel_stop	craft_wheel	look;[2-c:reload,6 circle,~0 -,6 circle,60 -,look,60 -,look]			
+wheel_stop	craft_wheel	look;[2-9:reload,6 circle,~0 -,6 circle,60 -,look,60 -,look];[0-9:reload,6 circle,1~0 -,6 circle,60 -,look,60 -,look];[0-9:reload,6 circle,3~ -,6 circle,60 -,look,60 -,look];[0-9:reload,6 circle,4~ -,6 circle,60 -,look,60 -,look]			
 clinic	ally	poke *999ef3c+12c=5;poke *999ef3c+134=1;6 down;20 -;6 down;20 -;6 circle;200 -;look;6 circle;200 -;look;6 cross;90 -;6 down;30 -;6 circle;120 -;look;6 cross;90 -;6 down;30 -;6 circle;120 -;look;6 cross;90 -;6 down;30 -;6 circle;120 -;look			
 try_on	shop_try_who	6 circle;120 -;look;6 start;90 -;look;6 square;90 -;look;6 circle;120 -;look;6 circle;120 -;look			
 mend	shop_repair	look;6 cross;90 -;look;6 cross;90 -;look;6 circle;120 -;look			
 craft_who	craft_menu	poke *999ef3c+54=1869f;poke *999ef3c+12bf8=4b,4b,65,65;poke *999ef3c+13b94=4;look;6 circle;200 -;look;6 circle;200 -;look;6 circle;200 -;look			
 station	dungeon_formation	[2-9:reload,poke *999ef3c+16a6c=7,6 start,60 -,6 left,~7 -,6 circle,600 -,6 circle,300 -,look,6 square,90 -,look,6 square,90 -,look]			
 sunshine	dungeon_formation	[2-9:reload,poke *999ef3c+16a6c=3,6 start,60 -,6 left,~7 -,6 circle,600 -,6 circle,300 -,look,6 square,90 -,look,6 square,90 -,look]			
+staff_turn	battle_staff	(6 circle,50 -,look)*40			
+help_bar	ally_status	poke 8b995f4=20,20,20,10;12 -;look;poke 8b995f4=13,60,3b,10;12 -;look;poke 8b995f4=6b,20,4d,10;12 -;look;poke 8b995f4=63,40,5b,10;12 -;look;poke 8b995f4=7b,60,2a,10;12 -;look;poke 8b995f4=1b,a0,2a,f;12 -;look;poke 8b995f4=22,b0,1b,f;12 -;look;poke 8b995f4=81,a1,1b,f;12 -;look;poke 8b995f4=81,b1,1d,f;12 -;look			
+sunshine_walk	dungeon_formation	reload;poke *999ef3c+16a6c=3;6 start;60 -;6 left;30 -;6 circle;600 -;6 circle;300 -;poke *99a4ec8+cd8=1,1;poke 99a4ed0=c,1e;20 right;look			
+station_walk	dungeon_formation	reload;poke *999ef3c+16a6c=7;6 start;60 -;6 left;30 -;6 circle;600 -;6 circle;300 -;poke *99a4ec8+1c4=1,1;poke 99a4ed0=5,4;20 right;look;reload;poke *999ef3c+16a6c=7;6 start;60 -;6 left;30 -;6 circle;600 -;6 circle;300 -;poke *99a4ec8+2ac=1,1;poke 99a4ed0=9,6;20 right;look;reload;poke *999ef3c+16a6c=7;6 start;60 -;6 left;30 -;6 circle;600 -;6 circle;300 -;poke *99a4ec8+2cc=1,1;poke 99a4ed0=11,6;20 right;look;reload;poke *999ef3c+16a6c=7;6 start;60 -;6 left;30 -;6 circle;600 -;6 circle;300 -;poke *99a4ec8+200=1,1;poke 99a4ed0=14,4;20 right;look			
+g_punch	battle_formation	poke *999ef3c+15c=c,c;poke *999ef3c+280=c,c;poke *999ef3c+3a4=c,c;6 start;60 -;6 left;30 -;6 circle;600 -;6 down;30 -;(6 circle,60 -)*3;(6 circle,14 -)*25;(2 -,look)*240			

@@ -29,11 +29,23 @@ Engine and layout work to finish before phase 8 reviews final text. Tick a line 
 - [x] Redrawn textures looked at in the game: menus, shop, workshop and its tutorial, battle, victory, defeat, miss,
       level-up, game over, save, load, options, gallery pages.
 
-## For phase 8 (not reached yet; seen on the render sheets only)
+## Phase 8 (2026-12-28; the looks are in `tools/debug/picture_hosts.tsv` and `pictures.py --report` keeps the count)
 
-Phase 8 has to see every graphics row in the game. These need a route the scene list does not have:
-
-- Battle effects: are the mirrored ones the right way round, and does anything miss the two cleared strokes
-  `a407ca31f5`, `a9576ca743`? (The headless runs of a skill showed no effect animation.)
-- Roulette, story cut-ins.
-- Stat-up lettering `444d0cd86c` (が is cleared, so it should read "ATK UP 5").
+- [x] Battle effects: the mirrored ones read the right way round, and nothing misses the two strokes that were cleared
+      (`a407ca31f5`, `a9576ca743`): "SLAM", "STAB", "CRACK" and the others seen whole in host `effect`.
+- [x] Roulette: "Start!!", "Stop!!", every stat and "1UP" to "3UP" (hosts `wheel`, `wheel_stop`).
+- [x] Stat-up lettering `444d0cd86c`: all five stats stopped on, "MAG 1UP" (host `wheel_stop`).
+- [x] Story cut-ins and pictures that events load: seen in the tour of all 239 events.
+- [x] Button help: "Undress", "Attack", "Dress" and "Restore" lost the edge of their last letter, since the game cuts out
+      less than the lettering's box. They fit now (`tests/test_help_bar.py`, host `help_bar`).
+- [x] Information panel: the ace's name ran off the screen (six wide letters) or onto "Ace" (13 letters). It starts
+      further right and is a little smaller (`name_entry.py`, scenes `stress_info`, `stress_ace`).
+- [x] Battle item window: "Healing" stood 6 px right of centre between L and R (`tools/centred.py`).
+- [x] Side stories: overfull pages lost their last row and left an empty page; they are broken between paragraphs now
+      (`text.lay_pages`, every page of both stories read in the game).
+- [x] Tutorial pictures, options board and four battle effects: new colours were half transparent, so letters looked
+      muddy (`gfx.opaque`). Tabs, stat names and remains of kanji on them redrawn.
+- [x] Name entry, numeral page: four keys showed 〓; they are ! ? & + now.
+- [x] "Fatigue" clear of its gauge, gallery headings centred, "Battle Skill" inside its tab, army names without remains.
+- [x] Design sheets: five titles (Nurse, Military, Bondage, Dress Shirt, Animal Suit) were a blur in their tiny frames;
+      they stand larger without them now, and the "Wait" sign is bolder (`label/small_*` sheets show every small sign at 8x).

@@ -2109,20 +2109,20 @@ b3e3b6f67d	32,324,64,31	copy:127,324	Quantity	menu	at=33,324,90,30 xscale=0.8 al
 
 # Status panel
 604b0f679b	9,41,42,24	col:52	HP	menu	at=11,39,44,30 align=l size=17 fill=#000000 stroke=#ffffff:2.5 shadow=1,1,#00000060
-604b0f679b	166,42,44,22	fill:#101010	Fatigue	menu	at=167,39,42,28 size=15 fill=#ffffff stroke=#101010:0 minx=0.6
+604b0f679b	166,42,44,22	fill:#101010	Fatigue	menu	at=167,39,39,28 size=15 fill=#ffffff stroke=#101010:0 minx=0.55
 604b0f679b	11,73,40,23	col:56	Weapon	title_bar	at=11,70,56,30 minx=0.6 align=l size=17 fill=#283c78
-604b0f679b	34,104,29,24	fill:#e2e0dc	ATK	menu	at=25,102,38,28 align=r size=15 fill=#000000 stroke=#ffffff:2.5 shadow=1,1,#00000060
-604b0f679b	126,104,29,24	fill:#e2e0dc	DEF	menu	at=119,102,34,28 align=r size=15 fill=#000000 stroke=#ffffff:2.5 shadow=1,1,#00000060
-604b0f679b	218,104,29,24	fill:#e2e0dc	MAG	menu	at=211,102,34,28 align=r size=15 fill=#000000 stroke=#ffffff:2.5 shadow=1,1,#00000060
-604b0f679b	16,131,48,23	fill:#e2e0dc	RES	menu	at=28,128,34,28 align=r size=15 fill=#000000 stroke=#ffffff:2.5 shadow=1,1,#00000060
-604b0f679b	126,131,29,23	fill:#e2e0dc	SPD	menu	at=119,128,34,28 align=r size=15 fill=#000000 stroke=#ffffff:2.5 shadow=1,1,#00000060
+604b0f679b	34,104,29,24	fill:#e2e0dc	Attack	menu	at=10,102,55,28 align=r size=15 fill=#000000 stroke=#ffffff:2.5 shadow=1,1,#00000060 minx=0.55 xscale=0.85
+604b0f679b	126,104,29,24	fill:#e2e0dc	Defense	menu	at=108,102,46,28 align=r size=15 fill=#000000 stroke=#ffffff:2.5 shadow=1,1,#00000060 minx=0.55 xscale=0.85
+604b0f679b	218,104,29,24	fill:#e2e0dc	Magic	menu	at=200,102,46,28 align=r size=15 fill=#000000 stroke=#ffffff:2.5 shadow=1,1,#00000060 minx=0.55 xscale=0.85
+604b0f679b	16,131,48,23	fill:#e2e0dc	Resist	menu	at=10,128,55,28 align=r size=15 fill=#000000 stroke=#ffffff:2.5 shadow=1,1,#00000060 minx=0.55 xscale=0.85
+604b0f679b	126,131,29,23	fill:#e2e0dc	Speed	menu	at=108,128,46,28 align=r size=15 fill=#000000 stroke=#ffffff:2.5 shadow=1,1,#00000060 minx=0.55 xscale=0.85
 
 # HP / fatigue strips
 dd2944086e	6,36,37,23	col:50	HP	menu	at=8,35,40,27 align=l size=17 fill=#a86010 stroke=#fff4d8:2.5
-dd2944086e	151,38,44,21	fill:#101010	Fatigue	menu	at=152,35,42,27 size=15 fill=#fff4d8 stroke=#101010:0
+dd2944086e	151,38,44,21	fill:#101010	Fatigue	menu	at=152,35,39,27 size=15 fill=#fff4d8 stroke=#101010:0 minx=0.55
 873c86fd43	60,390,39,23	copy:110,390	HP	menu	at=63,387,44,29 align=l size=17 fill=#781848 stroke=#ffffff:2.5
 873c86fd43	99,390,4,23	copy:199,390
-873c86fd43	211,392,43,21	fill:#0d0d0d	Fatigue	menu	at=212,389,42,27 size=15 fill=#ffffff stroke=#0d0d0d:0
+873c86fd43	211,392,43,21	fill:#0d0d0d	Fatigue	menu	at=212,389,39,27 size=15 fill=#ffffff stroke=#0d0d0d:0 minx=0.55
 
 # Try and Buy: the two tilted plates
 c6baac2c2c	19,57,44,22	none	Weapon	tag	at=14,52,56,31 rotate=-8 size=15 fill=#fff4c4 stroke=#0c4820:2 minx=0.65
@@ -2137,11 +2137,11 @@ fd58b55c05	2,72,84,8	clear
 
 # Costume status
 2aa593b611	52,5,208,30	col:50	Costume Status	menu	at=52,5,208,30 size=21 fill=#ffffff stroke=#401c20:2.5
-2aa593b611	19,35,27,29	col:116	ATK	menu	at=10,39,37,28 size=14 fill=#b01010 stroke=#ffffff:2.5 shadow=1,1,#00000080
-2aa593b611	19,64,27,26	col:116	DEF	menu	at=10,65,37,28 size=14 fill=#684800 stroke=#ffffff:2.5 shadow=1,1,#00000080
-2aa593b611	19,90,27,26	col:116	MAG	menu	at=9,91,40,28 size=14 fill=#801890 stroke=#ffffff:2.5 shadow=1,1,#00000080
-2aa593b611	7,115,49,28	col:116	RES	menu	at=10,116,42,28 size=14 fill=#086828 stroke=#ffffff:2.5 shadow=1,1,#00000080
-2aa593b611	19,142,27,28	col:116	SPD	menu	at=10,143,37,28 size=14 fill=#486870 stroke=#ffffff:2.5 shadow=1,1,#00000080
+2aa593b611	19,35,27,29	col:116	Attack	menu	at=5,39,52,28 size=14 fill=#b01010 stroke=#ffffff:2.5 shadow=1,1,#00000080 minx=0.55
+2aa593b611	19,64,27,26	col:116	Defense	menu	at=5,65,52,28 size=14 fill=#684800 stroke=#ffffff:2.5 shadow=1,1,#00000080 minx=0.55
+2aa593b611	19,90,27,26	col:116	Magic	menu	at=5,91,52,28 size=14 fill=#801890 stroke=#ffffff:2.5 shadow=1,1,#00000080 minx=0.55
+2aa593b611	7,115,49,28	col:116	Resist	menu	at=5,116,52,28 size=14 fill=#086828 stroke=#ffffff:2.5 shadow=1,1,#00000080 minx=0.55
+2aa593b611	19,142,27,28	col:116	Speed	menu	at=5,143,52,28 size=14 fill=#486870 stroke=#ffffff:2.5 shadow=1,1,#00000080 minx=0.55
 
 # Roulette parts
 f61507f963	146,86,108,21	clear	Start!!	menu	at=146,83,108,27 size=18 fill=#000000 stroke=#000000:0

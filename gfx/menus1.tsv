@@ -833,7 +833,7 @@ b95d4e2948	57,154,60,12	copy:4310752061@121,211	Character	tag	at=54,143,69,25 si
 3a70695890	0,24,128,24	clear	Shop	menu	size=18 dy=-2
 3a70695890	0,48,128,24	clear	Party	menu	size=18 dy=-2
 3a70695890	0,72,128,24	clear	Information	menu	size=18 dy=-2
-3a70695890	0,96,128,24	clear	Quit	menu	size=18 dy=-2
+3a70695890	0,96,128,24	clear	End Day	menu	size=18 dy=-2
 3a70695890	0,120,128,24	clear	Back	menu	size=18 dy=-2
 3a70695890	0,144,128,24	clear	Save	menu	size=18 dy=-2
 3a70695890	0,168,128,24	clear	Load	menu	size=18 dy=-2
@@ -848,7 +848,7 @@ e2fe33979e	0,0,128,24	clear	Move	menu	size=18 dy=-2 stroke= fill=#080808
 e2fe33979e	0,24,128,24	clear	Shop	menu	size=18 dy=-2 stroke= fill=#080808
 e2fe33979e	0,48,128,24	clear	Party	menu	size=18 dy=-2 stroke= fill=#080808
 e2fe33979e	0,72,128,24	clear	Information	menu	size=18 dy=-2 stroke= fill=#080808
-e2fe33979e	0,96,128,24	clear	Quit	menu	size=18 dy=-2 stroke= fill=#080808
+e2fe33979e	0,96,128,24	clear	End Day	menu	size=18 dy=-2 stroke= fill=#080808
 e2fe33979e	0,120,128,24	clear	Back	menu	size=18 dy=-2 stroke= fill=#080808
 e2fe33979e	0,144,128,24	clear	Save	menu	size=18 dy=-2 stroke= fill=#080808
 e2fe33979e	0,168,128,24	clear	Load	menu	size=18 dy=-2 stroke= fill=#080808
@@ -878,8 +878,8 @@ e2fe33979e	128,96,128,24	clear	Change Equipment	menu	size=18 dy=-2 stroke= fill=
 21586d7bc8	0,112,96,16	clear	End Setup	help	at=18,112,60,16 minx=0.55
 21586d7bc8	0,128,96,16	clear	Next Page	help	at=18,128,73,16 minx=0.55
 21586d7bc8	0,144,96,16	clear	Previous Page	help	minx=0.55 at=20,144,70,16
-21586d7bc8	0,160,96,16	clear	Undress	help	at=25,160,46,16 minx=0.55
-21586d7bc8	0,176,96,16	clear	Attack	help	at=32,176,31,16 minx=0.55
+21586d7bc8	0,160,96,16	clear	Undress	help	at=27,160,42,16 minx=0.55
+21586d7bc8	0,176,96,16	clear	Attack	help	at=34,176,27,16 minx=0.55
 21586d7bc8	97,0,95,16	clear	Skill Details	help	at=107,0,75,16 minx=0.55
 21586d7bc8	97,16,95,16	clear	Character Details	help	at=107,16,74,16 minx=0.55
 21586d7bc8	97,32,95,16	clear	Delete	help	at=107,32,76,16 minx=0.55
@@ -887,8 +887,8 @@ e2fe33979e	128,96,128,24	clear	Change Equipment	menu	size=18 dy=-2 stroke= fill=
 21586d7bc8	97,64,95,16	clear	Hide Help	help	at=99,64,91,16 minx=0.55
 21586d7bc8	97,80,95,16	clear	Show Character	help	minx=0.55 at=109,80,71,16
 21586d7bc8	97,96,95,16	clear	Sort	help	at=121,96,44,16 minx=0.55
-21586d7bc8	97,160,95,16	clear	Dress	help	at=128,160,30,16 minx=0.55
-21586d7bc8	97,176,95,16	clear	Restore	help	at=128,176,31,16 minx=0.55
+21586d7bc8	97,160,95,16	clear	Dress	help	at=129,160,27,16 minx=0.55
+21586d7bc8	97,176,95,16	clear	Restore	help	at=129,176,29,16 minx=0.55
 # Stat-type labels, inside the ink box each one had
 3534f269a9	0,0,54,20	clear	Normal	menu	size=13 dy=-1 align=l fill=#000000 stroke=#ffffff:2 minx=0.6
 3534f269a9	0,20,54,20	clear	Attack	menu	size=13 dy=-1 align=l fill=#b01010 stroke=#ffffff:2 minx=0.6
@@ -1116,7 +1116,7 @@ d8ec99566d	106,162,140,56	clear	Finish!	banner	size=46 stroke= fill=#0a0a0a
 03a41cb03e	274,13,3,11	fill:#999999		tag
 03a41cb03e	280,10,6,36	clear		tag
 03a41cb03e	277,10,3,36	fill:#3f3d3b		tag
-03a41cb03e	180,20,104,28	none	Battle Skill	tag	size=19 fill=#2c2a28 stroke=#999999:1.6,#2c2a28:1.2
+03a41cb03e	180,20,101,28	none	Battle Skill	tag	size=19 fill=#2c2a28 stroke=#999999:1.6,#2c2a28:1.2
 507d5a246d	8,20,100,21	col:104		tag
 507d5a246d	8,3,4,3	clear		tag
 507d5a246d	8,6,4,2	fill:#413419		tag
@@ -1270,7 +1270,7 @@ d8ec99566d	106,162,140,56	clear	Finish!	banner	size=46 stroke= fill=#0a0a0a
 507d5a246d	274,8,3,11	fill:#ff9422		tag
 507d5a246d	280,5,6,36	clear		tag
 507d5a246d	277,5,3,36	fill:#3d3014		tag
-507d5a246d	180,15,104,28	none	Battle Skill	tag	size=19 fill=#382c18 stroke=#fff6e0:2,#382c18:1.8
+507d5a246d	180,15,101,28	none	Battle Skill	tag	size=19 fill=#382c18 stroke=#fff6e0:2,#382c18:1.8
 440f40876c	8,20,100,21	col:104		tag
 440f40876c	8,3,4,3	clear		tag
 440f40876c	8,6,4,2	fill:#4a3a19		tag
@@ -1424,7 +1424,7 @@ d8ec99566d	106,162,140,56	clear	Finish!	banner	size=46 stroke= fill=#0a0a0a
 440f40876c	274,8,3,11	fill:#999999		tag
 440f40876c	280,5,6,36	clear		tag
 440f40876c	277,5,3,36	fill:#51452a		tag
-440f40876c	180,15,104,28	none	Battle Skill	tag	size=19 fill=#2c2a28 stroke=#999999:1.6,#2c2a28:1.2
+440f40876c	180,15,101,28	none	Battle Skill	tag	size=19 fill=#2c2a28 stroke=#999999:1.6,#2c2a28:1.2
 c022f74bf0	8,20,100,21	col:104		tag
 c022f74bf0	8,3,4,3	clear		tag
 c022f74bf0	8,6,4,2	fill:#3e3b39		tag
@@ -1578,7 +1578,7 @@ c022f74bf0	274,6,3,2	fill:#4b3b19		tag
 c022f74bf0	274,8,3,11	fill:#ff9422		tag
 c022f74bf0	280,5,6,36	clear		tag
 c022f74bf0	277,5,3,36	fill:#4b3b19		tag
-c022f74bf0	180,15,104,28	none	Battle Skill	tag	size=19 fill=#382c18 stroke=#fff6e0:2,#382c18:1.8
+c022f74bf0	180,15,101,28	none	Battle Skill	tag	size=19 fill=#382c18 stroke=#fff6e0:2,#382c18:1.8
 d36a04ad08	8,20,100,21	col:104		tag
 d36a04ad08	8,3,4,3	clear		tag
 d36a04ad08	8,6,4,2	fill:#4e3d1d		tag
@@ -1732,7 +1732,7 @@ d36a04ad08	274,6,3,2	fill:#423e3c		tag
 d36a04ad08	274,8,3,11	fill:#999999		tag
 d36a04ad08	280,5,6,36	clear		tag
 d36a04ad08	277,5,3,36	fill:#423e3c		tag
-d36a04ad08	180,15,104,28	none	Battle Skill	tag	size=19 fill=#2c2a28 stroke=#999999:1.6,#2c2a28:1.2
+d36a04ad08	180,15,101,28	none	Battle Skill	tag	size=19 fill=#2c2a28 stroke=#999999:1.6,#2c2a28:1.2
 701c6ce3a7	8,20,100,21	col:104		tag
 701c6ce3a7	8,3,4,3	clear		tag
 701c6ce3a7	8,6,4,2	fill:#413e3c		tag
@@ -1886,7 +1886,7 @@ d36a04ad08	180,15,104,28	none	Battle Skill	tag	size=19 fill=#2c2a28 stroke=#9999
 701c6ce3a7	274,8,3,11	fill:#ff9422		tag
 701c6ce3a7	280,5,6,36	clear		tag
 701c6ce3a7	277,5,3,36	fill:#4e3d1d		tag
-701c6ce3a7	180,15,104,28	none	Battle Skill	tag	size=19 fill=#382c18 stroke=#fff6e0:2,#382c18:1.8
+701c6ce3a7	180,15,101,28	none	Battle Skill	tag	size=19 fill=#382c18 stroke=#fff6e0:2,#382c18:1.8
 # Costume Skill / Unique Skill / Special Move watermarks
 03a41cb03e	7,51,90,23	col:100		tag
 03a41cb03e	8,51,70,23	none	Costume Skill	tag	fill=#7890d8 stroke= size=17 align=l minx=0.55
@@ -2125,7 +2125,7 @@ dd6620364e	48,165,5,2	fill:#9b6c30		tag
 # Character status panel (green checker: period 20)
 5624bb6ef6	10,63,39,23	copy:110,63	HP	menu	at=8,62,44,25 size=17 fill=#080808 stroke=#ffffff:2.5,#383c48:1
 5624bb6ef6	10,93,39,25	copy:110,93	Weapon	menu	at=6,93,49,24 size=13 minx=0.6 fill=#080808 stroke=#ffffff:2.5,#383c48:1
-5624bb6ef6	164,62,44,21	fill:#080808	Fatigue	menu	size=14 fill=#ffffff stroke=
+5624bb6ef6	164,62,44,21	fill:#080808	Fatigue	menu	at=165,60,39,25 size=14 minx=0.55 fill=#ffffff stroke=
 5624bb6ef6	13,121,39,20	col:62	Costume	menu	at=10,121,50,20 size=13 minx=0.6 fill=#284088 stroke=
 # Stat labels: bare green and rail from the empty rows below, the left end of the bar from its far side
 5624bb6ef6	9,153,32,23	copy:9,293		menu

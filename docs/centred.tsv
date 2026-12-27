@@ -1,0 +1,9 @@
+# Boxes whose text the game centres (tools/centred.py measures them): scene, x,y,w,h inside the box, text colour, most difference between left and right, what it is
+# 6 = 3 px off centre: texts at a fixed place, which the original has 2 px off too. 12: a line of 33 letters; the engine centres a long line of letters up to 6 px too far left
+battle_item	186,146,110,11	49,28,24	6	title of the item window
+battle_item	204,160,72,13	49,28,24	6	kind of item between L and R
+ally_dismiss	0,126,480,18	49,28,24	12	message bar
+recruit_result	130,165,82,13	49,28,24	6	second answer on its highlight
+part_ways_ask	40,59,150,13	49,28,24	6	name on its highlight
+shop_buy_ask	130,239,82,13	49,28,24	6	second answer on its highlight
+new_difficulty	100,123,280,11	49,28,24	6	question over the two levels

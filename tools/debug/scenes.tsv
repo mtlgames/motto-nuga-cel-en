@@ -118,3 +118,21 @@ part_ways	recruited	-	$R;$C;$D;$R;$C;$C	-
 part_ways_ask	part_ways	-	$C	-
 formation_pick	battle_formation	-	6 circle;90 -;6 circle;90 -;(6 down,40 -)*3	-
 battle_staff	formation_pick	-	6 circle;90 -;6 circle;120 -;6 start;60 -;6 left;30 -;6 circle;600 -	btl_unit
+# Stress cases: the widest name the name entry allows for the heroine, the highest numbers, a full bag
+@MAX	poke *999ef3c+54=98967f;poke *999ef3c+12c=3e7,3e7,1,9,3e7,3e7,3e7,3e7,3e7,63;poke *999ef3c+250=3e7,3e7,1,9,3e7,3e7,3e7,3e7,3e7,63;poke *999ef3c+374=3e7,3e7,1,9,3e7,3e7,3e7,3e7,3e7,63;poke *999ef3c+6c=4d4d4d4d,4d4d,0
+@FULL	poke *999ef3c+12bf8=1,2,3,4,5,6,7,8,9,a,b,c,d,e,f,10,11,12,13,14,15,16,17,18,19,1a,1b,1c,1d,1e,1f,20,21,22,23,24,25,26,27,28;poke *999ef3c+13b94=28
+stress_menu	menu_main	-	$MAX;60 -;$U;$U	menu_main_thread
+stress_list	ally	-	$MAX;$C	-
+stress_status	stress_list	-	$C	MkCharacterStatusWin
+stress_equip	ally	-	$MAX;$R;$C;$C	MkCostumeStatusList
+stress_info	menu_main	-	$MAX;$U;$C	menu_state_window
+stress_sell	shop	-	$MAX;$FULL;$D;$D;$C;$C	MkCostumeStatusList
+stress_sell_items	stress_sell	-	8 rtrigger;100 -	-
+stress_sell_end	stress_sell_items	-	(6 down,20 -)*39;60 -	-
+stress_save	sys_save	-	$MAX;6 circle;120 -;8 left;60 -;6 circle;600 -	menu_main_thread
+stress_formation	battle_formation	-	$MAX;6 circle;90 -	-
+stress_battle	battle_formation	-	$MAX;$FULL;6 start;60 -;6 left;30 -;6 circle;600 -	btl_unit
+stress_detail	stress_battle	-	6 square;100 -	btl_unit
+stress_bag	stress_battle	-	(6 down,20 -)*4;6 circle;100 -	btl_unit
+stress_bag_end	stress_bag	-	(6 down,20 -)*39;60 -	btl_unit
+stress_ace	menu_main	-	poke *999ef3c+6c=6e756854,20726564,72696146,79;$U;$C	menu_state_window

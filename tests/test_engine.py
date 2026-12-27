@@ -21,9 +21,10 @@ needs_dump = pytest.mark.skipif(not build.ROM.is_file(), reason="needs the dump 
 # file ranges install() may write: font records, freed bitmaps, the HalfFont table, the places in the code (the text
 # engine's five, then name entry's) and name entry's data
 CODE = ((0x889B4E8, 2), (0x88A1B5C, 1), (0x88A285C, 1), (0x88A28D0, 7), (0x88A2A68, 2),
-        (0x882D3BC, 2), (0x882D41C, 2), (0x882D548, 2), (0x882E14C, 2), (0x882E258, 2), (0x882E648, 2))
-DATA = ((name_entry.PAGE_LATIN, 2 * 60), (name_entry.PAGE_KANA, name_entry.PAGE_LATIN - 4 - name_entry.PAGE_KANA),
-        (engine.offset(name_entry.KEYS + 32 * name_entry.LEVEL2), 32), (name_entry.RULER, 36))
+        (0x882D3BC, 2), (0x882D41C, 2), (0x882D548, 2), (0x882E14C, 2), (0x882E258, 2), (0x882E648, 2),
+        (0x883D9E4, 2), (0x883D9F0, 2))
+DATA = ((name_entry.ACE, 36),(name_entry.PAGE_LATIN, 2 * 60), (name_entry.PAGE_KANA, name_entry.PAGE_LATIN - 4 - name_entry.PAGE_KANA),
+        (engine.offset(name_entry.KEYS + 32 * name_entry.LEVEL2), 32), (name_entry.RULER, 36), (name_entry.FORMAL, 28))
 
 
 @pytest.fixture(scope="module")
@@ -164,6 +165,17 @@ def test_japanese_that_stays_keeps_its_glyphs(elf):
         assert new[at:at + 8] == elf[at:at + 8]
         size, off = struct.unpack_from("<HI", elf, at + 2)
         assert new[engine.BITMAPS + off:][:size] == elf[engine.BITMAPS + off:][:size]
+
+
+@needs_dump
+def test_every_key_of_the_name_entry_has_a_glyph(elf):
+    """A key whose kanji the engine freed would show 〓."""
+    new, _, _ = install(elf)
+    geta = new[engine.RECORDS + 8 * engine.glyph_index(elf, engine.GETA):][:8]
+    for page, keys in ((name_entry.PAGE_KANA, 50), (name_entry.PAGE_LATIN, 56), (name_entry.FORMAL - 60, 44)):
+        codes = struct.unpack_from(f">{keys}H", new, page)
+        assert 0 not in codes
+        assert [c for c in codes if new[engine.RECORDS + 8 * engine.glyph_index(elf, c):][:8] == geta] == []
 
 
 def test_tokens_leave_conversions_outside():

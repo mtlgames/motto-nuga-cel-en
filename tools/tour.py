@@ -40,7 +40,7 @@ TAGS = re.compile(rb"#(?:Kn|Scale|Speed|Pos|Color|Style|X|Y|LineH|Width|Effect)\
 IDLE_AT_START, IDLE, IDLE_AT_END = 4200, 1200, 240
 STALE = 12                  # known lines in a row: a lesson that waits for a move this tour does not make (event 2)
 ART = {1: "01_Minku_gz.uni", 3: "03_cg_gz.uni", 6: "06_Taka_gz.uni", 7: "07_Fuzzy_gz.uni", 8: "08_cg_stand_gz.uni"}
-VERSION = b"3"                # change it when walk() changes what a shot shows: every event is played again
+VERSION = b"4"                # change it when walk() changes what a shot shows, or start() what is logged: all are played again
 FLOW_FIRST = 500            # members of 01_Minku from here on are flow scripts; the lower ones are resources
 
 
@@ -87,7 +87,6 @@ class Tour(warp.Warp):
         def request(game):
             r = game.regs()
             cat, num = r["a0"], r["a1"]
-            game.loads.append((cat, num))
             if not game.swapped:
                 if (cat, num) == (warp.EVENT, 1):
                     game.set_reg("a1", event)
@@ -95,7 +94,13 @@ class Tour(warp.Warp):
             elif cat == warp.EVENT or cat == warp.FLOW and num >= FLOW_FIRST:
                 game.next_flow = cat, num
 
+        def loaded(game):       # LOAD ends here too, but the lessons ask for their pictures here directly
+            r = game.regs()
+            if r["a1"]:         # (0, 0) is asked for every frame while nothing loads
+                game.loads.append((r["a1"], r["a2"]))
+
         self.breakpoint(warp.LOAD, request)
+        self.breakpoint(warp.LOADER, loaded)
         self.log = textlog.Log(self)
         self.play(warp.NEW_GAME.split(";")[-1])
         for _ in range(warp.WARP_LIMIT):

@@ -44,6 +44,11 @@ parameter is a window slot, the dialogue's first parameter says which slot speak
 CRLF text, paragraphs open with `　「『（`; blank lines, `#CG[n]`, `#END` and `#PAGE` are kept in place (`#PAGE` can
 have text after it on the same line). 101 and 102 are NUL padded to sectors.
 
+What draws them (0x0884E374) shows 15 rows of a page and counts the row behind `#CG[n]`; what turns the page
+(0x0884EC90) doesn't count it. So a page of 15 rows lost its last one, and a page the game broke itself had no picture.
+English is longer: `text.lay_pages` breaks an overfull page between two paragraphs, 13 rows each, and gives every
+part its `#CG[n]` (`tests/test_text.py`; played with `tools/debug/stories.py`).
+
 ### Not extracted, on purpose
 
 - `01_Minku` members 13-18, 44k characters of story drafts: the one place that draws story text (`SyusetuTxtWin`,

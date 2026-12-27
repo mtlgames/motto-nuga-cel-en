@@ -91,7 +91,7 @@ a051c3dd5c	211,42,21,20	clear
 
 # Name entry (07_Fuzzy): surname first, as the fields are
 2e93a3f1bd	134,20,262,34	fill:#e5e1df	Name your main character	tag	at=134,21,262,34 size=19 fill=#e8e4e0 stroke=#101010:2.5,#ffffff:2
-2e93a3f1bd	93,63,29,29	fill:#e5e1df	First	tag	at=91,66,32,25 size=14 fill=#e8e4e0 stroke=#101010:2.5,#ffffff:2
+2e93a3f1bd	93,63,29,29	fill:#e5e1df	First	tag	at=88,66,29,25 size=13 minx=0.55 fill=#e8e4e0 stroke=#101010:2.5,#ffffff:2
 2e93a3f1bd	264,63,32,29	fill:#e5e1df	Last	tag	at=262,66,35,25 size=14 fill=#e8e4e0 stroke=#101010:2.5,#ffffff:2
 c2e1b79a00	134,20,262,34	fill:#e5e1df	Name your character	tag	at=134,21,262,34 size=19 fill=#e8e4e0 stroke=#101010:2.5,#ffffff:2
 c2e1b79a00	119,63,32,29	fill:#e5e1df	Name	tag	at=108,66,44,25 size=14 fill=#e8e4e0 stroke=#101010:2.5,#ffffff:2

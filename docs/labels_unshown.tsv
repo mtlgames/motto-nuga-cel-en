@@ -11,3 +11,9 @@ c3d7ecd731	Super Labyrinth	dungeon 9 to 15: the number comes from the ward table
 4040ed284b	Try and Buy	the sheet is in the status, sell, buy and two crafting members only (103, 109, 120, 122, 137), each with its own title; this screen has a title texture of its own
 4040ed284b	Mend Costumes	the sheet is in the status, sell, buy and two crafting members only (103, 109, 120, 122, 137), each with its own title; this screen has a title texture of its own
 12a04e9988	Zanbi Army	the card screen (0x088631C4) turns army 8 and up into army 6, which has no name plate
+f05cb2ac10	Try On	the texture is fetched by its name "tag" in three functions only (0x088659C0, 0x0886BDEC, 0x0887081C), which cut out (0,44) Character, (96,0) HP, (96,42) Fatigue and (0,84) HP / Fatigue; no call cuts out (0,0)
+f07292deed	SP	the badge in the menus is the range of the weapon, and OriginWeapon has 1 to 3 (C, M, L) for all 40 weapons; the battle screen draws its SP from another texture (841dddfbb0), which was seen
+f61507f963	Start!!	the wheel prints this word as text in its bar (window MW_RouletteMessage); no frame before, during or after a spin cuts it out of the sheet, whose other pieces were all seen
+f61507f963	Stop!!	the wheel prints this word as text in its bar (window MW_RouletteMessage); no frame before, during or after a spin cuts it out of the sheet, whose other pieces were all seen
+79f2a2b764	*	only in effect 12 (skill 12, G Punch); the effect was played whole, a look every 4 frames (host g_punch): it draws SLAM and BANG of its four words
+5c87de88e2	*	only in effect 12 (skill 12, G Punch); the effect was played whole, a look every 4 frames (host g_punch): it draws SLAM and BANG of its four words

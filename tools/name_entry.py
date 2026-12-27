@@ -156,9 +156,11 @@ end:
 """
 
 PAGE_LATIN, PAGE_KANA = 0x3930EC, 0x393084      # file offsets of two key pages, two bytes a key
-KEYS = 0x8B969F0                                # the 50 keys of the first page, 32 bytes each
+FORMAL = 0x393160 + 2 * 30                      # file offset of the formal numerals on the numeral page
+KEYS = 0x8B969F0                               # the 50 keys of the first page, 32 bytes each
 RULER = 0x393DD0                                # file offset of the ward panel's ruler format
-TO_LATIN, LEVEL2 = 38, 49                       # the keys 英 and 難
+ACE = 0x393E5C                                  # file offset of the format of the ace's name on the information panel
+TO_LATIN, LEVEL2 = 38, 49                      # the keys 英 and 難
 
 
 def record(key):
@@ -197,9 +199,17 @@ def install(image, stub):
     kana = image.original[PAGE_KANA:PAGE_LATIN - 4]
     for old, new in (("英", "Ａ"), ("数", "１"), ("記", "☆"), ("難", "　")):
         image.put(PAGE_KANA + kana.index(old.encode("cp932")), new.encode("cp932"), by)
+    # the last two rows of the numeral page: 肆佰阡萬 are level-2 kanji too and would show 〓
+    image.put(FORMAL, "壱弐参伍陸漆捌玖拾零！？＆＋".encode("cp932"), by, "壱弐参肆伍陸漆捌玖拾佰阡萬零".encode("cp932"))
     # the ruler of a ward the hero holds: the two names, which the Japanese joins with nothing between
     # Byte 3 (engine.FIT) before them narrows the pair to the panel when it is wider.
     old = b"#Speed[0]#Scale[0.9]#Style[1]%s%s"
     image.put(RULER, old.replace(b"%s%s", b"\x03%s %s") + b"\0", by, old + b"\0\0\0")
+    # the ace on the information panel, a hero or any ally: x = 394 - 14 * letters fits the original's half-width
+    # letters only. Now 380 - 12 * letters (sll 1, addu, li, sll 2) at scale 0.8
+    image.code(0x883D9E4, [0x000510C0, 0x00451023], bytes.fromhex("40100500") + bytes.fromhex("21104500"))
+    image.code(0x883D9F0, [0x2403018A, 0x00021040], bytes.fromhex("7c010324") + bytes.fromhex("80100200"))
+    old = b"#Speed[0]#Scale[1.0]#Pos[%d,242]%s"
+    image.put(ACE, old.replace(b"1.0", b"0.8"), by, old)
     # the key's record with the English label text.py gave it, so text.py leaves the label it replaces alone
     image.put(record(LEVEL2), bytes(image.data[record(TO_LATIN):record(TO_LATIN) + 32]), by)

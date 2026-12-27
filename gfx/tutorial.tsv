@@ -7,17 +7,17 @@
 7ad3a91bbe	218,213,31,9	col:214	Hit	help	at=219,210,30,17 size=12 fill=#ffffff stroke=#040404:2
 # stat labels of the two cards
 7ad3a91bbe	81,185,16,12	col:79	HP	help	at=80,182,19,19 size=12 align=l xscale=0.9 fill=#101010 stroke=#ffffff:1
-7ad3a91bbe	81,198,30,12	col:120	ATK	help	at=81,195,34,19 size=12 align=l xscale=0.9 fill=#101010 stroke=#ffffff:1
-7ad3a91bbe	81,211,30,12	col:120	MAG	help	at=81,208,34,19 size=12 align=l xscale=0.9 fill=#101010 stroke=#ffffff:1
-7ad3a91bbe	81,224,30,12	col:120	DEF	help	at=81,221,34,19 size=12 align=l xscale=0.9 fill=#101010 stroke=#ffffff:1
-7ad3a91bbe,edf08e994f	81,238,30,12	col:120	RES	help	at=81,235,34,19 size=12 align=l xscale=0.9 fill=#101010 stroke=#ffffff:1
-7ad3a91bbe,edf08e994f	81,251,30,12	col:120	SPD	help	at=81,248,34,19 size=12 align=l xscale=0.9 fill=#101010 stroke=#ffffff:1
+7ad3a91bbe	81,198,30,12	col:120	Attack	help	at=81,195,46,19 size=12 align=l xscale=0.9 minx=0.6 fill=#101010 stroke=#ffffff:1
+7ad3a91bbe	81,211,30,12	col:120	Magic	help	at=81,208,46,19 size=12 align=l xscale=0.9 minx=0.6 fill=#101010 stroke=#ffffff:1
+7ad3a91bbe	81,224,30,12	col:120	Defense	help	at=81,221,46,19 size=12 align=l xscale=0.9 minx=0.6 fill=#101010 stroke=#ffffff:1
+7ad3a91bbe,edf08e994f	81,238,30,12	col:120	Resist	help	at=81,235,46,19 size=12 align=l xscale=0.9 minx=0.6 fill=#101010 stroke=#ffffff:1
+7ad3a91bbe,edf08e994f	81,251,30,12	col:120	Speed	help	at=81,248,46,19 size=12 align=l xscale=0.9 minx=0.6 fill=#101010 stroke=#ffffff:1
 7ad3a91bbe	348,185,18,12	fill:#e5e2e0	HP	help	at=348,182,20,19 size=12 align=l xscale=0.9 fill=#101010 stroke=#ffffff:1
-7ad3a91bbe	348,198,31,12	col:390	ATK	help	at=348,195,34,19 size=12 align=l xscale=0.9 fill=#101010 stroke=#ffffff:1
-7ad3a91bbe	348,211,31,12	col:390	MAG	help	at=348,208,34,19 size=12 align=l xscale=0.9 fill=#101010 stroke=#ffffff:1
-7ad3a91bbe	348,224,31,12	col:390	DEF	help	at=348,221,34,19 size=12 align=l xscale=0.9 fill=#101010 stroke=#ffffff:1
-7ad3a91bbe,edf08e994f	348,238,31,12	col:390	RES	help	at=348,235,34,19 size=12 align=l xscale=0.9 fill=#101010 stroke=#ffffff:1
-7ad3a91bbe,edf08e994f	348,251,31,12	col:390	SPD	help	at=348,248,34,19 size=12 align=l xscale=0.9 fill=#101010 stroke=#ffffff:1
+7ad3a91bbe	348,198,31,12	col:390	Attack	help	at=348,195,46,19 size=12 align=l xscale=0.9 minx=0.6 fill=#101010 stroke=#ffffff:1
+7ad3a91bbe	348,211,31,12	col:390	Magic	help	at=348,208,46,19 size=12 align=l xscale=0.9 minx=0.6 fill=#101010 stroke=#ffffff:1
+7ad3a91bbe	348,224,31,12	col:390	Defense	help	at=348,221,46,19 size=12 align=l xscale=0.9 minx=0.6 fill=#101010 stroke=#ffffff:1
+7ad3a91bbe,edf08e994f	348,238,31,12	col:390	Resist	help	at=348,235,46,19 size=12 align=l xscale=0.9 minx=0.6 fill=#101010 stroke=#ffffff:1
+7ad3a91bbe,edf08e994f	348,251,31,12	col:390	Speed	help	at=348,248,46,19 size=12 align=l xscale=0.9 minx=0.6 fill=#101010 stroke=#ffffff:1
 # names down the side of the cards
 7ad3a91bbe	62,142,11,40	col:73	Crett	help	rotate=90 at=60,142,18,42 size=11 fill=#101010
 7ad3a91bbe	440,142,11,30	col:451	Maya	help	rotate=90 at=437,142,18,40 size=11 fill=#101010
@@ -45,7 +45,7 @@ edf08e994f	434,188,56,24	inpaint	Crushing Defeat	result	at=412,187,99,28 size=16
 2daa4d3a1f	43,129,66,15	col:125	System	help	at=43,127,66,21 size=14 fill=#101010 stroke=#ffffff:1.5
 2daa4d3a1f	187,99,37,15	col:175	Party	help	at=180,97,52,21 size=14 fill=#101010 stroke=#ffffff:1.5
 2daa4d3a1f	187,114,37,14	col:175	Information	help	at=180,112,52,21 size=13 fill=#101010 stroke=#ffffff:1.5
-2daa4d3a1f	187,129,37,15	col:175	Quit	help	at=180,127,52,21 size=14 fill=#101010 stroke=#ffffff:1.5
+2daa4d3a1f	187,129,37,15	col:175	End Day	help	at=180,127,52,21 size=14 fill=#101010 stroke=#ffffff:1.5
 
 # --- District menus (0bc432daf9 Minato, 56f35a251c Shibuya) ---
 0bc432daf9	116,13,92,28	col:108	Minato	menu	at=106,11,116,35 size=25 fill=#282860 stroke=#ffffff:2.5,#181838:1
@@ -94,8 +94,20 @@ d4cfabc94e,833a89a3de	47,56,74,8	quad:#e5e3e1/47,56/121,56/121,62.8/47,56.9
 d4cfabc94e,833a89a3de	47,56,74,9	quad:#372214/47,56.9/121,62.8/121,64/47,58.1
 d4cfabc94e,833a89a3de	168,61,67,15	col:167	Manual	tag	at=168,58,66,21 size=15 fill=#c8c0c0 stroke=#383028:2
 d4cfabc94e,833a89a3de	277,61,35,15	col:313	Materials	tag	at=269,58,56,21 size=13 fill=#fffce8 stroke=#481838:2
-7d305d1638,16bd5fb5c6,5b512b7dde	43,61,63,15	col:40	Recipe	tag	at=40,58,68,23 size=15 fill=#c8c0c0 stroke=#383028:2
-7d305d1638,16bd5fb5c6,5b512b7dde	171,61,65,15	col:170	Manual	tag	at=170,58,68,21 size=15 fill=#fffce8 stroke=#402818:2
+7d305d1638,16bd5fb5c6,5b512b7dde	43,61,61,15	col:40	Recipe	tag	at=40,58,68,23 size=15 fill=#c8c0c0 stroke=#383028:2
+7d305d1638,16bd5fb5c6,5b512b7dde	170,61,66,16	col:168	Manual	tag	at=170,58,68,21 size=15 fill=#fffce8 stroke=#402818:2
+# behind Manual: the grey tab, ground above its slanted top edge, then the edge itself
+d4cfabc94e,833a89a3de	168,60,67,4	quad:#9b9797/168,61/235,61/235,64/168,64
+d4cfabc94e,833a89a3de	168,56,47,7	quad:#efeeec/168,56/215,56/215,57.8/168,61.3
+d4cfabc94e,833a89a3de	168,56,47,7	quad:#363238/168,61.3/215,57.8/215,59/168,62.5
+# behind Recipe: the end of the grey tab over the orange one, ground above the slanted edge, then the edge itself
+7d305d1638,16bd5fb5c6,5b512b7dde	96,60,26,7	quad:#9e9a97/96,60/122,60/122,65.6/104,67/96,67
+7d305d1638,16bd5fb5c6,5b512b7dde	58,56,64,8	quad:#eeedec/58,56/122,56/122,62.5/58,57.9
+7d305d1638,16bd5fb5c6,5b512b7dde	58,56,64,8	quad:#322e34/58,57.9/122,62.5/122,63.7/58,59.1
+# behind Manual: the same for the orange tab, whose edge slants the other way
+7d305d1638,16bd5fb5c6,5b512b7dde	170,61,66,4	quad:#ffe060/170,63/206,61/236,61/236,65/170,65
+7d305d1638,16bd5fb5c6,5b512b7dde	170,57,47,7	quad:#f1eeec/170,57/217,57/217,58.2/170,62.5
+7d305d1638,16bd5fb5c6,5b512b7dde	170,57,47,7	quad:#382112/170,62.5/217,58.2/217,59.5/170,63.8
 16bd5fb5c6,5b512b7dde	387,62,67,15	col:385	Result	tag	at=388,59,72,21 size=15 fill=#fffce8 stroke=#481838:2
 # the slanted top edge of the pink tab, which the kana covered: ground above it, then the edge itself
 16bd5fb5c6,5b512b7dde	387,57,68,10	quad:#e5e2e0/387,57/455,57/455,65.9/387,58.3
@@ -134,13 +146,31 @@ e0aa25caad,16879b52c7	226,21,88,14	inpaint:0	Costume Crafting	window_title	at=20
 87a4724da8	168,234,32,15	inpaint	Maya	help	at=155,232,58,19 size=14 fill=#101010
 # costume status panel (87a4724da8, 34eeb2a57d)
 87a4724da8,34eeb2a57d	298,9,162,17	col:296	Costume Status	menu	at=299,8,159,22 size=14 fill=#ffffff stroke=#401c20:2
-87a4724da8,34eeb2a57d	270,31,20,17	inpaint	ATK	menu	at=264,30,32,22 size=12 fill=#b01010 stroke=#ffffff:2 shadow=1,1,#00000080
-87a4724da8,34eeb2a57d	272,50,16,14	inpaint	DEF	menu	at=264,46,32,22 size=12 fill=#684800 stroke=#ffffff:2 shadow=1,1,#00000080
-87a4724da8,34eeb2a57d	272,65,16,14	inpaint	MAG	menu	at=263,61,34,22 size=12 fill=#801890 stroke=#ffffff:2 shadow=1,1,#00000080
-87a4724da8,34eeb2a57d	261,79,39,16	inpaint	RES	menu	at=264,76,32,22 size=12 fill=#086828 stroke=#ffffff:2 shadow=1,1,#00000080
-87a4724da8,34eeb2a57d	272,95,16,14	inpaint	SPD	menu	at=264,91,32,22 size=12 fill=#285898 stroke=#ffffff:2 shadow=1,1,#00000080
-87a4724da8,34eeb2a57d	265,122,83,13	col:350	Auto Skill	tag	at=269,117,74,21 size=13 fill=#c8c0c0 stroke=#383028:2
-87a4724da8,34eeb2a57d	414,120,77,15	col:492	Battle Skill	tag	at=413,117,80,21 size=13 fill=#fffce8 stroke=#402818:2
+# the stat names of the status page: ground up to the coloured band, then the word
+87a4724da8,34eeb2a57d	260,29,31,15	fill:#e7e4e2	Attack	menu	at=257,26,40,22 size=12 minx=0.55 fill=#b01010 stroke=#ffffff:2
+87a4724da8,34eeb2a57d	260,46,31,14	fill:#e7e4e2	Defense	menu	at=257,42,40,22 size=12 minx=0.55 fill=#684800 stroke=#ffffff:2
+87a4724da8,34eeb2a57d	260,62,31,14	fill:#e7e4e2	Magic	menu	at=257,58,40,22 size=12 minx=0.55 fill=#801890 stroke=#ffffff:2
+87a4724da8,34eeb2a57d	260,78,39,14	fill:#e7e4e2	Resist	menu	at=257,74,40,22 size=12 minx=0.55 fill=#086828 stroke=#ffffff:2
+87a4724da8,34eeb2a57d	260,94,31,14	fill:#e7e4e2	Speed	menu	at=257,90,40,22 size=12 minx=0.55 fill=#285898 stroke=#ffffff:2
+# the grey tab: its face, ground above the slanted edge, the edge itself
+87a4724da8,34eeb2a57d	268,44,24,2	copy:300,44			
+87a4724da8,34eeb2a57d	268,60,24,2	copy:300,60			
+87a4724da8,34eeb2a57d	268,76,24,2	copy:300,76			
+87a4724da8,34eeb2a57d	260,92,8,2	fill:#e7e4e2			
+87a4724da8,34eeb2a57d	268,92,32,2	copy:300,92			
+87a4724da8,34eeb2a57d	268,108,24,2	copy:300,108			
+87a4724da8,34eeb2a57d	269,113,82,22	quad:#9b9b9a/269,114/351,121/351,135/269,135
+87a4724da8,34eeb2a57d	310,113,41,9	quad:#ece9e7/310,113/351,113/351,121/310,117.5
+87a4724da8,34eeb2a57d	269,113,82,10	quad:#342b2e/269,114/351,121/351,122.2/269,115.2
+87a4724da8,34eeb2a57d	269,118,79,16	none	Auto Skill	tag	at=271,116,74,21 size=13 fill=#c8c0c0 stroke=#383028:2
+# the orange tab: the same, and its right edge, which the kana ran over
+87a4724da8,34eeb2a57d	411,122,75,13	col:406
+87a4724da8,34eeb2a57d	411,113,75,11	quad:#ffd84f/411,122.2/486,114/486,124/411,124
+87a4724da8,34eeb2a57d	413,112,73,10	quad:#e9e6e4/413,112/486,112/486,113.6/413,120.8
+87a4724da8,34eeb2a57d	411,112,75,11	quad:#412616/411,121/486,113.6/486,114.8/411,122.2
+87a4724da8,34eeb2a57d	487,122,7,12	fill:#e6e3e1
+87a4724da8,34eeb2a57d	485,113,5,22	quad:#412616/485,113.6/487,113.6/489,135/487,135
+87a4724da8,34eeb2a57d	414,119,71,16	none	Battle Skill	tag	at=413,117,73,21 size=13 fill=#fffce8 stroke=#402818:2
 87a4724da8	355,138,40,13	col:450	Rock Solid	help	at=325,136,100,18 size=13 fill=#101010
 87a4724da8	341,248,25,12	fill:#ebe8e7	OK	help	at=342,245,28,19 align=l size=12 fill=#101010
 87a4724da8	389,248,26,12	fill:#ebe8e7	Back	help	at=388,245,26,19 align=l size=11 xscale=0.92 fill=#101010
@@ -167,6 +197,6 @@ e0aa25caad,16879b52c7	396,42,68,16	col:394	Result	tag	at=396,40,70,21 size=14 fi
 e0aa25caad,16879b52c7	396,37,68,10	quad:#e2dfdc/396,37/464,37/464,46.2/396,38.4
 e0aa25caad,16879b52c7	396,38,68,10	quad:#7c3150/396,38.4/464,46.2/464,47.8/396,40
 e0aa25caad,16879b52c7	199,62,66,13	col:290	Patch Red	help	at=200,60,90,17 align=l size=13 fill=#101010
-e0aa25caad,16879b52c7	393,62,48,14	col:455	ATK+1	help	at=380,60,74,18 size=13 fill=#101010
+e0aa25caad,16879b52c7	393,62,48,14	col:455	Attack +1	help	at=380,60,74,18 size=13 fill=#101010
 e0aa25caad,16879b52c7	18,101,136,23	inpaint	Costume	menu	at=12,94,148,36 size=30 fill=#ffffff stroke=#201810:3
 e0aa25caad,16879b52c7	21,125,67,16	col:110	Blazer	help	at=24,123,100,19 align=l size=14 fill=#2020b0

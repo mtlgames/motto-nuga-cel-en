@@ -191,23 +191,46 @@ def story_write(leaf, texts):
     return body + bytes(max(0, len(leaf) - len(body))) if pad else body
 
 
-def drop_empty_pages(member):
-    """The story without each #PAGE that would turn a page with nothing on it. The game itself turns the page after 15
-    lines (0x0884EC90), so English that fills a page to the last line before a #PAGE left the reader an empty one."""
-    out, lines, seen = b"", 0, False
-    for part in re.split(rb"(\r\n|#PAGE|#CG\[\d+\])", member):
-        if part == b"#PAGE":
-            if not seen:
-                continue
-            lines, seen = 0, False
-        elif part == b"\r\n":
-            lines += 1
-            if lines == 15:
-                lines, seen = 0, False
-        elif not part.startswith(b"#CG") and part.strip(b" \0"):
-            seen = True
-        out += part
-    return out.ljust(len(member), b"\0")
+PAGE_ROWS = 13                         # rows of text on a page that is laid out here, under one empty row
+
+
+def lay_pages(member):
+    """The story with each page that English made too long broken into pages of its own, between two paragraphs.
+
+    The game would turn such a page itself after 15 line breaks (0x0884EC90), but it does not count the one behind
+    `#CG[n]`, and what draws a page (0x0884E374) does: the last row was never drawn. The rest also had no #CG, which
+    every page needs for its picture, and a page filled to the brim left an empty one before its #PAGE."""
+    text, end, rest = member.partition(b"#END")
+    pages = [new for page in text.split(b"#PAGE") for new in _break_page(page)]
+    return (b"#PAGE".join(pages) + end + rest.rstrip(b"\0")).ljust(len(member), b"\0")
+
+
+def _break_page(page):
+    rows = page.split(b"\r\n")
+    marks = [row for row in rows if row.startswith(b"#CG[")]
+    if len(rows) - 1 - len(marks) < 15 and not any(row.strip() for row in rows[15:] if row not in marks):
+        return [page]
+    blocks = []                        # paragraphs, each with the empty rows behind it
+    for row in b"\r\n".join(b"" if row in marks else row for row in rows).strip(b"\r\n").split(b"\r\n"):
+        if not blocks or row.startswith((b"  ", b'"')):
+            blocks.append([])
+        blocks[-1].append(row)
+    count = sum(map(len, blocks))
+    parts = -(-count // PAGE_ROWS)
+    while True:
+        pages, share = [[]], count / parts
+        for block in blocks:
+            full = len(pages[-1]) + len(block) > PAGE_ROWS
+            if pages[-1] and (full or len(pages[-1]) + len(block) / 2 > share):
+                pages.append([])
+            pages[-1] += block
+        if len(pages) <= parts or parts > count:
+            break
+        parts += 1
+    mark = marks[-1] + b"\r\n" if marks else b""
+    first = b"" if rows[0].strip() else b"\r\n"
+    return [(b"\r\n" if n else first) + b"\r\n".join(lines).rstrip(b"\r\n") + b"\r\n" + mark
+            for n, lines in enumerate(pages)]
 
 
 # ---- where the strings are ----
@@ -384,7 +407,7 @@ def apply(texts, cat=None, english=False):
             table = sdl_records(leaf)[0]
             raw = {k: tokens.fit(r, SDL_FIELDS[table][k[1]] - 1) for k, r in raw.items()}
         new = WRITERS[which](leaf, raw)
-        return drop_empty_pages(new) if which == "story" and english else new
+        return lay_pages(new) if which == "story" and english else new
 
     def patch_elf(image):
         slots = {off: (size, raw) for off, size, raw in eboot_text.slots(image.original)}

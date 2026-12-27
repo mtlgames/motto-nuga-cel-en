@@ -190,9 +190,28 @@ def test_codes_roundtrip():
     assert text.story_write(pages, {i: s.encode("cp932") for i, s in enumerate(text.story_strings(pages))}) == pages
 
 
-def test_no_empty_story_page():
-    full = b"line\r\n" * 15
-    assert text.drop_empty_pages(full + b"#PAGE\r\nnext\r\n#END\r\n") == (full + b"\r\nnext\r\n#END\r\n").ljust(len(full) + 19, b"\0")
-    assert text.drop_empty_pages(full + b"#CG[3]\r\n#PAGEnext\r\n").rstrip(b"\0") == full + b"#CG[3]\r\nnext\r\n"
-    for kept in (full[6:] + b"#PAGE\r\nnext\r\n", full + b"one\r\n#PAGE\r\nnext\r\n"):
-        assert text.drop_empty_pages(kept) == kept
+def test_a_long_story_page_is_broken_between_paragraphs():
+    long = b"".join(b"  paragraph %d\r\nits second row\r\n" % n for n in range(8))
+    story = b"\r\n" + long + b"#CG[3]\r\n#PAGE\r\n  next\r\n#CG[4]\r\n#END\r\n"
+    pages = text.lay_pages(story + bytes(8)).rstrip(b"\0").split(b"#PAGE")
+    assert len(pages) == 3 and pages[2] == b"\r\n  next\r\n#CG[4]\r\n#END\r\n"
+    assert all(page.startswith(b"\r\n  paragraph") and page.endswith(b"\r\n#CG[3]\r\n") for page in pages[:2])
+    assert b"".join(page[2:-8] for page in pages[:2]) == long
+    short = b"title\r\n#CG[3]\r\n" + b"  line\r\n" * 13 + b"#PAGE\r\n  next\r\n#CG[3]\r\n#END\r\n"
+    assert text.lay_pages(short) == short
+
+
+def test_every_story_page_is_drawn_whole():
+    """Fifteen rows are drawn, the page turns by #PAGE alone, and each page names its picture and opens with an empty row."""
+    wanted = {e["id"]: e["en"] for path in (text.ROOT / "script/story").glob("*.json")
+              for e in json.loads(path.read_text(encoding="utf-8"))["entries"]}
+    for name, path, which, leaf in text.sources():
+        if which != "story":
+            continue
+        texts = {i: text.encode(wanted[f"story{path[0]}:{i}"]) for i in range(len(text.story_strings(leaf)))}
+        body = text.lay_pages(text.story_write(leaf, texts)).split(b"#END")[0]
+        for n, page in enumerate(body.split(b"#PAGE")):
+            rows = page.split(b"\r\n")
+            text_rows = [r for r, row in enumerate(rows) if row.strip() and not row.startswith(b"#CG[")]
+            assert page.count(b"#CG[") == 1 and text_rows and text_rows[-1] < 15, (path, n)
+            assert len(rows) - 2 < 15 and (n == 0 or page.startswith(b"\r\n")), (path, n)

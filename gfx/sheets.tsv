@@ -143,50 +143,9 @@ ce1f479da9	123,29,5,1	fill:#ffffff		hand
 ce1f479da9	124,30,1,1	fill:#ffffff		hand	
 ce1f479da9	118,5,37,30	none	Yukata	hand	size=14 fill=#180810 stroke=#180810:0.25 minx=0.6 rotate=-18 dy=-2
 5e7d8d368b	104,2,56,38	fill:#ffffff	School\nSwimsuit	hand	size=14 fill=#180810 stroke=#180810:0.25 minx=0.8 gap=13
-a275327557	147,14,4,7	fill:#ffffff		hand	
-a275327557	144,11,3,1	fill:#ffffff		hand	
-a275327557	141,12,6,1	fill:#ffffff		hand	
-a275327557	138,13,10,1	fill:#ffffff		hand	
-a275327557	135,14,13,1	fill:#ffffff		hand	
-a275327557	133,15,15,1	fill:#ffffff		hand	
-a275327557	130,16,19,1	fill:#ffffff		hand	
-a275327557	127,17,22,1	fill:#ffffff		hand	
-a275327557	124,18,25,1	fill:#ffffff		hand	
-a275327557	122,19,28,1	fill:#ffffff		hand	
-a275327557	119,20,31,1	fill:#ffffff		hand	
-a275327557	116,21,34,1	fill:#ffffff		hand	
-a275327557	117,22,34,1	fill:#ffffff		hand	
-a275327557	117,23,34,1	fill:#ffffff		hand	
-a275327557	118,24,34,1	fill:#ffffff		hand	
-a275327557	118,25,31,1	fill:#ffffff		hand	
-a275327557	118,26,28,1	fill:#ffffff		hand	
-a275327557	119,27,25,1	fill:#ffffff		hand	
-a275327557	119,28,22,1	fill:#ffffff		hand	
-a275327557	119,29,19,1	fill:#ffffff		hand	
-a275327557	120,30,15,1	fill:#ffffff		hand	
-a275327557	120,31,13,1	fill:#ffffff		hand	
-a275327557	120,32,10,1	fill:#ffffff		hand	
-a275327557	121,33,6,1	fill:#ffffff		hand	
-a275327557	121,34,3,1	fill:#ffffff		hand	
-a275327557	114,6,40,35	none	Dress\nShirt	hand	size=11 fill=#180810 stroke=#180810:0.25 minx=0.6 rotate=-20 gap=9
+a275327557	108,0,58,48	fill:#ffffff	Dress\nShirt	hand	size=14 fill=#180810 stroke=#180810:0.25 minx=0.8 gap=13
 7556c01082	102,3,50,56	fill:#ffffff	Sailor\nUniform	hand	size=14 fill=#180810 stroke=#180810:0.25 minx=0.8 gap=13
-42f5d689cd	151,11,3,1	fill:#fffaef		hand	
-42f5d689cd	147,12,7,1	fill:#fffaef		hand	
-42f5d689cd	143,13,11,1	fill:#fffaef		hand	
-42f5d689cd	140,14,15,1	fill:#fffaef		hand	
-42f5d689cd	136,15,19,1	fill:#fffaef		hand	
-42f5d689cd	132,16,23,1	fill:#fffaef		hand	
-42f5d689cd	132,17,24,1	fill:#fffaef		hand	
-42f5d689cd	132,18,24,1	fill:#fffaef		hand	
-42f5d689cd	132,19,24,1	fill:#fffaef		hand	
-42f5d689cd	132,20,24,1	fill:#fffaef		hand	
-42f5d689cd	133,21,23,1	fill:#fffaef		hand	
-42f5d689cd	133,22,19,1	fill:#fffaef		hand	
-42f5d689cd	133,23,15,1	fill:#fffaef		hand	
-42f5d689cd	134,24,11,1	fill:#fffaef		hand	
-42f5d689cd	134,25,7,1	fill:#fffaef		hand	
-42f5d689cd	134,26,3,1	fill:#fffaef		hand	
-42f5d689cd	133,10,23,17	none	Nurse	hand	size=9 fill=#484048 minx=0.6 rotate=-15 xscale=0.8 dx=1
+42f5d689cd	126,2,32,29	fill:#fffaef	Nurse	hand	at=100,5,58,24 size=17 fill=#484048 stroke=#484048:0.25
 88fb9d3f63	136,8,4,1	fill:#ffffff		hand	
 88fb9d3f63	132,9,8,1	fill:#ffffff		hand	
 88fb9d3f63	128,10,12,1	fill:#ffffff		hand	
@@ -206,38 +165,8 @@ a275327557	114,6,40,35	none	Dress\nShirt	hand	size=11 fill=#180810 stroke=#18081
 88fb9d3f63	114,24,8,1	fill:#ffffff		hand	
 88fb9d3f63	114,25,4,1	fill:#ffffff		hand	
 88fb9d3f63	109,2,36,30	none	Maid	hand	size=15 fill=#100808 stroke=#100808:0.25 minx=0.6 rotate=-15
-e08f53831d	151,7,4,1	fill:#ffffff		hand	
-e08f53831d	146,8,9,1	fill:#ffffff		hand	
-e08f53831d	141,9,15,1	fill:#ffffff		hand	
-e08f53831d	137,10,19,1	fill:#ffffff		hand	
-e08f53831d	132,11,24,1	fill:#ffffff		hand	
-e08f53831d	127,12,29,1	fill:#ffffff		hand	
-e08f53831d	127,13,30,1	fill:#ffffff		hand	
-e08f53831d	127,14,30,1	fill:#ffffff		hand	
-e08f53831d	127,15,30,1	fill:#ffffff		hand	
-e08f53831d	127,16,30,1	fill:#ffffff		hand	
-e08f53831d	128,17,29,1	fill:#ffffff		hand	
-e08f53831d	128,18,24,1	fill:#ffffff		hand	
-e08f53831d	128,19,19,1	fill:#ffffff		hand	
-e08f53831d	128,20,15,1	fill:#ffffff		hand	
-e08f53831d	129,21,9,1	fill:#ffffff		hand	
-e08f53831d	129,22,4,1	fill:#ffffff		hand	
-e08f53831d	124,2,35,25	none	Military	hand	size=10 fill=#180810 stroke=#180810:0.25 minx=0.6 rotate=-12 xscale=0.82 dx=1
-520d53c0f3	250,10,5,1	fill:#ffffff		hand	
-520d53c0f3	244,11,11,1	fill:#ffffff		hand	
-520d53c0f3	239,12,16,1	fill:#ffffff		hand	
-520d53c0f3	233,13,22,1	fill:#ffffff		hand	
-520d53c0f3	227,14,28,1	fill:#ffffff		hand	
-520d53c0f3	222,15,33,1	fill:#ffffff		hand	
-520d53c0f3	222,16,34,1	fill:#ffffff		hand	
-520d53c0f3	222,17,34,1	fill:#ffffff		hand	
-520d53c0f3	223,18,33,1	fill:#ffffff		hand	
-520d53c0f3	223,19,28,1	fill:#ffffff		hand	
-520d53c0f3	223,20,22,1	fill:#ffffff		hand	
-520d53c0f3	223,21,16,1	fill:#ffffff		hand	
-520d53c0f3	223,22,11,1	fill:#ffffff		hand	
-520d53c0f3	223,23,5,1	fill:#ffffff		hand	
-520d53c0f3	220,4,38,25	none	Bondage	hand	size=12 fill=#180810 stroke=#180810:0.25 minx=0.6 rotate=-10  xscale=0.9
+e08f53831d	122,1,45,25	fill:#ffffff	Military	hand	at=96,3,70,24 size=17 fill=#180810 stroke=#180810:0.25
+520d53c0f3	213,3,60,24	fill:#ffffff	Bondage	hand	size=14 fill=#180810 stroke=#180810:0.25 minx=0.8
 432a6df9f8	118,8,11,3	fill:#ffffff		hand	
 432a6df9f8	144,7,4,1	fill:#ffffff		hand	
 432a6df9f8	138,8,10,1	fill:#ffffff		hand	
@@ -300,46 +229,26 @@ e08f53831d	124,2,35,25	none	Military	hand	size=10 fill=#180810 stroke=#180810:0.
 9eb0d2b7c5	217,25,9,1	fill:#ffffff		hand	
 9eb0d2b7c5	217,26,3,1	fill:#ffffff		hand	
 9eb0d2b7c5	214,4,41,28	none	Hero	hand	size=15 fill=#181008 stroke=#181008:0.25 minx=0.6 rotate=-10
-8cdb877d43	261,18,3,1	fill:#ffffff		hand	
-8cdb877d43	251,19,13,1	fill:#ffffff		hand	
-8cdb877d43	242,20,22,1	fill:#ffffff		hand	
-8cdb877d43	232,21,33,1	fill:#ffffff		hand	
-8cdb877d43	228,22,37,1	fill:#ffffff		hand	
-8cdb877d43	228,23,37,1	fill:#ffffff		hand	
-8cdb877d43	228,24,37,1	fill:#ffffff		hand	
-8cdb877d43	228,25,37,1	fill:#ffffff		hand	
-8cdb877d43	228,26,37,1	fill:#ffffff		hand	
-8cdb877d43	228,27,37,1	fill:#ffffff		hand	
-8cdb877d43	228,28,37,1	fill:#ffffff		hand	
-8cdb877d43	228,29,37,1	fill:#ffffff		hand	
-8cdb877d43	228,30,38,1	fill:#ffffff		hand	
-8cdb877d43	228,31,38,1	fill:#ffffff		hand	
-8cdb877d43	229,32,37,1	fill:#ffffff		hand	
-8cdb877d43	229,33,37,1	fill:#ffffff		hand	
-8cdb877d43	229,34,37,1	fill:#ffffff		hand	
-8cdb877d43	229,35,37,1	fill:#ffffff		hand	
-8cdb877d43	229,36,37,1	fill:#ffffff		hand	
-8cdb877d43	229,37,37,1	fill:#ffffff		hand	
-8cdb877d43	229,38,37,1	fill:#ffffff		hand	
-8cdb877d43	229,39,37,1	fill:#ffffff		hand	
-8cdb877d43	229,40,33,1	fill:#ffffff		hand	
-8cdb877d43	230,41,22,1	fill:#ffffff		hand	
-8cdb877d43	230,42,13,1	fill:#ffffff		hand	
-8cdb877d43	230,43,3,1	fill:#ffffff		hand	
-8cdb877d43	225,16,44,29	none	Animal Suit\nMaya ver.	hand	size=11 fill=#181018 stroke=#181018:0.25 minx=0.6 rotate=-6 gap=9 xscale=0.76
+8cdb877d43	215,6,63,47	fill:#ffffff	Animal Suit\nMaya ver.	hand	size=14 fill=#181018 stroke=#181018:0.25 minx=0.7 gap=13
+18330323bf	172,257,28,15	fill:#ffffff		hand	
 18330323bf	168,257,36,15	none	Front	hand	size=13 fill=#180810 stroke=#180810:0.25
+18330323bf	306,257,35,15	fill:#ffffff		hand	
 18330323bf	306,257,36,15	none	Back	hand	size=13 fill=#180810 stroke=#180810:0.25
 ce1f479da9	182,259,21,11	fill:#ffffff		hand	
 ce1f479da9	174,257,36,15	none	Front	hand	size=13 fill=#180810 stroke=#180810:0.25
 ce1f479da9	308,259,28,11	fill:#ffffff		hand	
 ce1f479da9	304,257,36,15	none	Back	hand	size=13 fill=#180810 stroke=#180810:0.25
+5e7d8d368b	176,256,27,16	fill:#ffffff		hand	
 5e7d8d368b	172,257,36,15	none	Front	hand	size=13 fill=#180810 stroke=#180810:0.25
+5e7d8d368b	311,260,30,12	fill:#ffffff		hand	
 5e7d8d368b	308,258,36,14	none	Back	hand	size=13 fill=#180810 stroke=#180810:0.25
 a275327557	174,261,24,11	fill:#ffffff		hand	
 a275327557	168,258,36,14	none	Front	hand	size=13 fill=#180810 stroke=#180810:0.25
 a275327557	292,260,32,12	fill:#ffffff		hand	
 a275327557	290,258,36,14	none	Back	hand	size=13 fill=#180810 stroke=#180810:0.25
+7556c01082	160,258,24,11	fill:#ffffff		hand	
 7556c01082	154,257,36,15	none	Front	hand	size=13 fill=#180810 stroke=#180810:0.25
+7556c01082	274,255,30,14	fill:#ffffff		hand	
 7556c01082	271,255,36,15	none	Back	hand	size=13 fill=#180810 stroke=#180810:0.25
 42f5d689cd	135,260,23,11	fill:#fffaef		hand	
 42f5d689cd	126,258,36,14	none	Front	hand	size=13 fill=#281018 stroke=#281018:0.25
@@ -427,44 +336,11 @@ ce1f479da9	131,27,3,1	copy:ce1f479da9@131,27		hand	align=c
 ce1f479da9	128,28,3,1	copy:ce1f479da9@128,28		hand	align=c
 ce1f479da9	125,29,3,1	copy:ce1f479da9@125,29		hand	align=c
 ce1f479da9	124,30,1,1	copy:ce1f479da9@124,30		hand	align=c
-42f5d689cd	152,11,2,3	copy:42f5d689cd@152,11		hand	align=c
-42f5d689cd	136,15,2,1	copy:42f5d689cd@136,15		hand	align=c
-42f5d689cd	132,16,4,1	copy:42f5d689cd@132,16		hand	align=c
-42f5d689cd	137,17,2,1	copy:42f5d689cd@137,17		hand	align=c
-42f5d689cd	153,14,2,4	copy:42f5d689cd@153,14		hand	align=c
-42f5d689cd	138,18,2,1	copy:42f5d689cd@138,18		hand	align=c
-42f5d689cd	154,18,1,1	copy:42f5d689cd@154,18		hand	align=c
-42f5d689cd	132,17,2,3	copy:42f5d689cd@132,17		hand	align=c
-42f5d689cd	137,19,4,1	copy:42f5d689cd@137,19		hand	align=c
-42f5d689cd	141,20,3,2	copy:42f5d689cd@141,20		hand	align=c
-42f5d689cd	154,19,2,3	copy:42f5d689cd@154,19		hand	align=c
-42f5d689cd	133,20,2,4	copy:42f5d689cd@133,20		hand	align=c
-42f5d689cd	134,24,1,3	copy:42f5d689cd@134,24		hand	align=c
 88fb9d3f63	139,19,2,1	copy:88fb9d3f63@139,19		hand	align=c
 88fb9d3f63	136,20,1,1	copy:88fb9d3f63@136,20		hand	align=c
 88fb9d3f63	132,21,1,1	copy:88fb9d3f63@132,21		hand	align=c
 88fb9d3f63	129,22,1,1	copy:88fb9d3f63@129,22		hand	align=c
 88fb9d3f63	125,23,1,1	copy:88fb9d3f63@125,23		hand	align=c
-e08f53831d	127,12,1,2	copy:e08f53831d@127,12		hand	align=c
-e08f53831d	127,14,2,3	copy:e08f53831d@127,14		hand	align=c
-e08f53831d	154,17,3,1	copy:e08f53831d@154,17		hand	align=c
-e08f53831d	149,18,3,1	copy:e08f53831d@149,18		hand	align=c
-e08f53831d	128,17,2,3	copy:e08f53831d@128,17		hand	align=c
-e08f53831d	145,19,2,1	copy:e08f53831d@145,19		hand	align=c
-e08f53831d	128,20,3,1	copy:e08f53831d@128,20		hand	align=c
-e08f53831d	140,20,3,1	copy:e08f53831d@140,20		hand	align=c
-e08f53831d	129,21,2,1	copy:e08f53831d@129,21		hand	align=c
-e08f53831d	135,21,3,1	copy:e08f53831d@135,21		hand	align=c
-e08f53831d	129,22,4,1	copy:e08f53831d@129,22		hand	align=c
-520d53c0f3	222,16,1,2	copy:520d53c0f3@222,16		hand	align=c
-520d53c0f3	253,17,3,1	copy:520d53c0f3@253,17		hand	align=c
-520d53c0f3	248,18,8,1	copy:520d53c0f3@248,18		hand	align=c
-520d53c0f3	242,19,9,1	copy:520d53c0f3@242,19		hand	align=c
-520d53c0f3	237,20,8,1	copy:520d53c0f3@237,20		hand	align=c
-520d53c0f3	231,21,8,1	copy:520d53c0f3@231,21		hand	align=c
-520d53c0f3	223,20,1,3	copy:520d53c0f3@223,20		hand	align=c
-520d53c0f3	226,22,8,1	copy:520d53c0f3@226,22		hand	align=c
-520d53c0f3	223,23,5,1	copy:520d53c0f3@223,23		hand	align=c
 432a6df9f8	118,8,10,1	copy:432a6df9f8@118,8		hand	align=c
 432a6df9f8	116,15,1,2	copy:432a6df9f8@116,15		hand	align=c
 432a6df9f8	117,18,1,3	copy:432a6df9f8@117,18		hand	align=c
@@ -475,7 +351,7 @@ e08f53831d	129,22,4,1	copy:e08f53831d@129,22		hand	align=c
 265ceaee2f	124,26,2,1	copy:265ceaee2f@124,26		hand	align=c
 265ceaee2f	120,27,1,1	copy:265ceaee2f@120,27		hand	align=c
 265ceaee2f	116,28,1,1	copy:265ceaee2f@116,28		hand	align=c
-8cdb877d43	261,18,3,1	copy:8cdb877d43@261,18		hand	align=c
-8cdb877d43	251,19,13,1	copy:8cdb877d43@251,19		hand	align=c
-8cdb877d43	242,20,6,1	copy:8cdb877d43@242,20		hand	align=c
-8cdb877d43	259,40,3,1	copy:8cdb877d43@259,40		hand	align=c
+# Rio: the kana crossed the lower line of the frame; the line is drawn again there
+b701ebf1a9	91,228,6,4	fill:#ffffff			
+b701ebf1a9	84,238,40,25	quad:#ffffff/84,254/124,241/124,263/84,263			
+b701ebf1a9	84,238,40,25	quad:#1c1a1a/84,257.4/124,245/124,247.3/84,259.7			

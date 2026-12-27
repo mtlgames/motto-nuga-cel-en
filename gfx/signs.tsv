@@ -169,7 +169,8 @@ ac45984fdd	128,20,92,11	none	Red Lance Tower	sign	size=11 fill=#10040c stroke=#1
 907c314748	500,82,4,3	fill:#094cb9		sign
 907c314748	504,81,4,3	fill:#094cb9		sign
 907c314748	508,79,4,4	fill:#094cb9		sign
-907c314748	482,74,30,32	none	Wait	sign	size=12 xscale=0.75 minx=0.6 fill=#e8f4fc rotate=-17 dx=3
+907c314748	493,85,4,3	fill:#0a4bbd			
+907c314748	482,74,30,32	none	Wait	sign	size=12.3 xscale=0.75 minx=0.6 fill=#ffffff stroke=#ffffff:0.08 rotate=-17 dx=3
 0cdb9a26ac	490,88,2,3	fill:#3c1c08		sign	
 0cdb9a26ac	492,87,2,6	fill:#3c1c08		sign	
 0cdb9a26ac	494,87,2,9	fill:#3c1c08		sign	
@@ -185,7 +186,8 @@ ac45984fdd	128,20,92,11	none	Red Lance Tower	sign	size=11 fill=#10040c stroke=#1
 0cdb9a26ac	500,82,4,3	fill:#3c1c08		sign
 0cdb9a26ac	504,81,4,3	fill:#3c1c08		sign
 0cdb9a26ac	508,79,4,4	fill:#3c1c08		sign
-0cdb9a26ac	482,74,30,32	none	Wait	sign	size=12 xscale=0.75 minx=0.6 fill=#f0b88c rotate=-17 dx=3
+0cdb9a26ac	493,85,4,3	fill:#3e1e0a			
+0cdb9a26ac	482,74,30,32	none	Wait	sign	size=12.3 xscale=0.75 minx=0.6 fill=#ffe8d0 stroke=#ffe8d0:0.08 rotate=-17 dx=3
 59a23565e4	460,131,3,6	fill:#0c3ea8		sign	
 59a23565e4	463,128,3,12	fill:#0c3ea8		sign	
 59a23565e4	466,126,3,16	fill:#0c3ea8		sign	

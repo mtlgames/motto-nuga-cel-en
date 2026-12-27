@@ -35,6 +35,42 @@ also needs story flag 100 + [+0x68] (flags are bits from +0x17A54). The manual m
 item only when the bag completes an open recipe with it: with 101, 75 and 98 in the bag, 101 + 75 is open and 101 + 98
 still locked.
 
+More of the same data (offsets from `*0x999EF3C`, all hex; each poke seen in the game):
+
+| Offset | What | Used for |
+|---|---|---|
+| 5C, 60 | month, day; the night visit comes when the script's calendar check says so (day 6 does) | scene `visit` |
+| 68 + 124 x n | characters. In a record: +4 name, +C4/+C8 HP and most, +CC/+D0 fatigue left and most, +EC experience (63 = one short of a level) | hosts `clinic`, `level_up` |
+| 13B98 + 68 x n | costumes: +0 name, +20 costume number. Another number while one is made starts the prize wheel | scene `craft_wheel` |
+| 16560 + 18 x n | enemy armies: +0 flags (10 = attacks now), +8 and +C target ward, +10 and +14 attacker | scene `defend` |
+| 16A40 | owner of ward 24; 2 makes its battle a White Tail story battle | scene `battle_army` |
+| 16A6C | ward of the running battle or dungeon, 1 to 18; its dungeon is +48 of the ward table's record (`0x08845C70`) | hosts `ward_tag`, `dungeon_place` |
+| 16B20 | enemy army on the card screen, 1 to 7; 6 has no name plate and 8 up becomes 6 (`0x088631C4`) | host `army_tag` |
+
+`0x099AA010` is the formation screen's title: 0 Explore, 1 Invade, 2 Defend, 3 Showdown.
+
+The bar of button help is drawn by `0x088549F8` from the count at `0x099A9D54`, button numbers at `0x099A9D98` and
+label numbers at `0x099A9DD8` (words, one per entry, written anew by the screen each frame; label n is row n of the ELF's
+table of u, v, w, h at file offset 0x3955C8, in RAM at `0x08B99574`). Host `help_bar` puts the rows of nine labels no scene
+shows in the place of "Skill Details" (row 8).
+
+In a character's record +F0 is the special move, +F4 and +F8 the battle skills, +104 the costume's skill. Skill n plays
+member n of `11_Effect` (host `g_punch`: skill 12).
+
+A dungeon's map is a grid of 27 words a row at `*0x99A4EC8` (0 = no way), the hero stands at column `0x99A4ED0`, row
+`0x99A4ED4`; a cell is 37 x 30 px of the map. The camera follows a step only: hosts `sunshine_walk` and `station_walk` write
+a way, put the hero on it and take the step.
+
+## Phase 8 runs
+
+All of these take `--iso`; give them the same image. Order: `regen.py --log` (states and strings), then side by side
+`tour.py` (events), `swap.py` (tables), `stories.py`, `pictures.py` and `pictures.py --scenes` (labels). Then
+`qa_sheets.py --iso ISO`, which refuses shots older than the image, `qa_gate.py init`, `todo`, `vqa.py`, and
+`check_phase8.py`. The originals beside the menu sheets: `regen.py --work work/qa/jp --iso "rom/Motto Nuga Cel.iso"`.
+
+A savestate keeps the textures and code of the image it was made on: after a build that changes a picture, run
+`regen.py` before `pictures.py`, or the redrawn labels count as not seen.
+
 ## Developer menu
 
 Member 1 of `01_Minku_gz.uni` (battle select, world map jump, portrait check). Swapping it in for member 501 loads

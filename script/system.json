@@ -1137,7 +1137,7 @@
   {
    "id": "elf:39581c",
    "jp": "ゲーム難易度を選択してください",
-   "en": "Choose a difficulty level",
+   "en": "  Choose a difficulty level",
    "box": "system",
    "max": 31
   },
@@ -1438,14 +1438,14 @@
   {
    "id": "elf:3973ac",
    "jp": "全部",
-   "en": "All",
+   "en": "  All",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:397400",
    "jp": "#Speed[0]#Pos[%d,%d]#Scale[0.8]アイテム#Pos[%d,%d]%s",
-   "en": "#Speed[0]#Pos[%d,%d]#Scale[0.8]     Item#Pos[%d,%d]%s",
+   "en": "#Speed[0]#Pos[%d,%d]#Scale[0.8]     Item#Pos[%d,%d]#Width[0.85]%s",
    "box": "system",
    "max": 55
   },
@@ -1648,7 +1648,7 @@
   {
    "id": "elf:479d98",
    "jp": "スキル",
-   "en": "   Skill",
+   "en": "     Skill",
    "box": "system",
    "max": 7
   },
@@ -1697,7 +1697,7 @@
   {
    "id": "elf:479ecc",
    "jp": "魔力順",
-   "en": "  Magic",
+   "en": "    Magic",
    "box": "system",
    "max": 7
   },
@@ -1711,14 +1711,14 @@
   {
    "id": "elf:479ee0",
    "jp": "速度順",
-   "en": "  Speed",
+   "en": "    Speed",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:479f28",
    "jp": "着替え",
-   "en": "Costume",
+   "en": " Costume",
    "box": "system",
    "max": 7
   },
@@ -1795,7 +1795,7 @@
   {
    "id": "elf:47a1ec",
    "jp": "#Speed[0]#Color[7]逃げる",
-   "en": "#Speed[0]#Color[7]    Run",
+   "en": "#Speed[0]#Color[7]     Run",
    "box": "system",
    "max": 27
   },
