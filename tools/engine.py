@@ -17,6 +17,7 @@ import keystone
 from PIL import Image
 
 import eboot_text
+import name_entry
 
 ROOT = Path(__file__).resolve().parents[1]
 FONTS = ROOT / "fonts"
@@ -29,6 +30,7 @@ GETA = 0x81AC                    # 〓: what a freed kanji shows
 HALF_TABLE = 0x8B9DC8C           # byte -> HalfFont cell, 0xFF = draw nothing
 SPINE_CODE = 0x9980              # freed kanji codes that show the sideways letters, from space on
 SPINE_SCALE = 0.68               # the cards draw names at 0.62 or 0.7, and a line height is not scaled
+SPINE_ROOM, SPINE_SMALL = 80, 0.70 # line heights that fit above the card's gauge; longer names shrink by this
 
 TOKEN, DIGIT, DIGITS = 1, ord("0"), 75
 EXPANDED = 0x1000                # bytes of the expansion buffer; a string must fit in it
@@ -56,7 +58,9 @@ def hi_lo(addr):
 
 
 # TextSet calls this in place of 0x88A41EC(a0): a1 is the string, s0 must be too when it returns. Byte 2 + a letter
-# (made by SPINE) becomes that letter's sideways glyph, its height as the line height, and a line break.
+# (made by SPINE) becomes that letter's sideways glyph, its height as the line height, and a line break. The heights
+# (the two digits of each #LineH) are summed first: over {limit}, #Scale goes before the first letter and the small
+# table is used.
 EXPAND = """
     move $t0, $a1
 scan:
@@ -69,6 +73,43 @@ scan:
     lui $t3, {buffer_hi}
     addiu $t3, $t3, {buffer_lo}
     addiu $t7, $t3, {room}
+    move $t9, $zero
+    move $t0, $a1
+measure:
+    lbu $t1, 0($t0)
+    beqz $t1, measured
+    addiu $t0, $t0, 1
+    addiu $at, $zero, 2
+    bne $t1, $at, measure
+    nop
+    lbu $t4, 0($t0)
+    addiu $t0, $t0, 1
+    addiu $t4, $t4, -32
+    sll $t4, $t4, 4
+    lui $t5, {spine_hi}
+    addu $t4, $t4, $t5
+    addiu $t4, $t4, {spine_lo}
+    lbu $t5, 9($t4)
+    lbu $t6, 10($t4)
+    addiu $t5, $t5, -48
+    addiu $t6, $t6, -48
+    sll $t8, $t5, 3
+    addu $t9, $t9, $t8
+    sll $t8, $t5, 1
+    addu $t9, $t9, $t8
+    b measure
+    addu $t9, $t9, $t6
+measured:
+    slti $v0, $t9, {limit}
+    xori $v0, $v0, 1
+    lui $v1, {spine_hi}
+    addiu $v1, $v1, {spine_lo}
+    move $t9, $v0
+    beqz $v0, start
+    nop
+    lui $v1, {small_hi}
+    addiu $v1, $v1, {small_lo}
+start:
     move $t0, $a1
     move $a1, $t3
     move $s0, $t3
@@ -86,14 +127,20 @@ copy:
     b copy
     addiu $t3, $t3, 1
 sideways:
+    beqz $t9, letter
+    nop
+    move $t9, $zero
+    addiu $t0, $t0, -1
+    lui $t4, {shrink_hi}
+    b string
+    addiu $t4, $t4, {shrink_lo}
+letter:
     lbu $t4, 0($t0)
     addiu $t0, $t0, 1
     addiu $t4, $t4, -32
     sll $t4, $t4, 4
-    lui $t5, {spine_hi}
-    addu $t4, $t4, $t5
     b string
-    addiu $t4, $t4, {spine_lo}
+    addu $t4, $t4, $v1
 token:
     lbu $t4, 0($t0)
     lbu $t5, 1($t0)
@@ -294,15 +341,16 @@ def install_font(image, pool):
 
 def install_spine(image, pool):
     """The sideways glyphs of the battle cards, and the text each letter expands to: 16 bytes per letter from space."""
-    data, text = image.data, bytearray()
+    data, text, small = image.data, bytearray(), bytearray()
     for code, _, advance, rows in latin("spine"):
         bitmap = b"".join(int("".join("01"[bit] for bit in row[:32]), 2).to_bytes(4, "big") for row in rows)
         kanji = SPINE_CODE + code - 0x20
         struct.pack_into("<BBHI", data, RECORDS + 8 * glyph_index(data, kanji), 30, 30, len(bitmap),
                          pool.add(bitmap) - BITMAPS)
         height = round(advance * SPINE_SCALE)
-        text += (kanji.to_bytes(2, "big") + b"#LineH[%02d]#n" % height).ljust(16, b"\0")
-    return pool.add(bytes(text), 16)
+        for table, h in ((text, height), (small, round(advance * SPINE_SCALE * SPINE_SMALL))):
+            table += (kanji.to_bytes(2, "big") + b"#LineH[%02d]#n" % h).ljust(16, b"\0")
+    return pool.add(bytes(text), 16), pool.add(bytes(small), 16)
 
 
 def token(index):
@@ -327,12 +375,13 @@ def install(elf, strings=(), moved=None):
     for code, advance in advances().items():
         if code < 0x100:
             table[code] = advance
-    at["spine"] = install_spine(image, pool)
+    at["spine"], at["small"] = install_spine(image, pool)
+    at["shrink"] = pool.add(b"#Scale[0.44]\0", 16)
     at["advance"] = pool.add(bytes(table), 16)
     at["buffer"] = pool.add(bytes(EXPANDED + 16), 64)
     addresses = [pool.add(raw + b"\0") + BASE for raw in strings]
     at["table"] = pool.add(struct.pack(f"<{len(addresses)}I", *addresses), 16)
-    names = {"room": EXPANDED - 1}
+    names = {"room": EXPANDED - 1, "limit": SPINE_ROOM + 1}
     for name, off in at.items():
         names[name + "_hi"], names[name + "_lo"] = hi_lo(off + BASE)
 
@@ -344,7 +393,8 @@ def install(elf, strings=(), moved=None):
         return addr
 
     expand, advance, spine = stub(EXPAND), stub(ADVANCE), stub(SPINE)
-    image.code(0x889B4E8, [0xA08F0000, 0x24840001], assemble(f"j {spine}\nnop", 0x889B4E8))
+    name_entry.install(image, stub, offset)
+    image.code(0x889B4E8,[0xA08F0000, 0x24840001], assemble(f"j {spine}\nnop", 0x889B4E8))
     image.code(0x88A1B5C, [0x0E22907B], assemble(f"jal {expand}", 0x88A1B5C))
     image.code(0x88A285C, [0x14800041], b"\0\0\0\0")   # one-byte letters no longer branch to the HalfFont path
     image.code(0x88A28D0, [0x906A0000, 0x90690001, 0x000A1A00, 0xA5037A20, 0x94E37A20, 0x00691821, 0xA4837A20],

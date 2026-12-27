@@ -3,9 +3,13 @@
 What became of the reviewers' Minor notes that are not in the script word for word (phase 6: 27 line reviews, the story
 pass of all 18 chapters as they read now). The notes with their suggested English are in `work/review/r*.md` and
 `work/qa/story/reports/*.md` (this machine only). A change to a line means a new story review of its chapter
-(`tools/review.py story`), so the open ones are for one round in phase 7.
+(`tools/review.py story`), so they were gathered for one round in phase 7.
 
-## Open: apply in the phase 7 polish round
+## Applied in the phase 7 polish round
+Every row below is in the script (in the note's words or close to them) and its chapter was story-reviewed again, except
+ev106:77, ev204:128, ev208:78 and ev210:141: the report that held their wording is gone, so they stay as they were. The
+new reports' own Minor notes are taste and were not applied.
+
 | id | note |
 |---|---|
 | tll:62 | "he..." reads as a pronoun: cut the cough in "costu..." instead |

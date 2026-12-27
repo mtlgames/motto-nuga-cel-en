@@ -64,6 +64,16 @@ objects are). `tools/recon/textwin.py` lists the windows from the code.
    longer than its slot, the code that loads its address (`lui`/`addiu` of `eboot_text.MOVED`) is pointed at a copy in
    the freed bitmaps, at most 63 bytes. One so far: 0x392768.
 
+## Name entry (`tools/name_entry.py`)
+
+Six two-byte cells at 0x99A3E90, three per name, cursor halfword at 0x99A3E88, page halfword at 0x99A3EBC (0 kana, 1
+kanji, 2 Latin, 3 digits), joined name at 0x99A3EA0. Writer 0x882D3AC, inline delete 0x882D548, joiner 0x882E14C(first
+cell, last cell). The patch puts one-byte letters into half cells (6 letters a name), deletes one letter at a time,
+opens and stays on the Latin page. `#Swap[0]` is cells 0-2, which now hold the given name (D17). The ward panel's ruler
+format is at file offset 0x393DD0. A character's experience is at work + 0x154 + 0x124 x n (work = `*0x999EF3C`).
+
+A sideways name whose line heights pass `SPINE_ROOM` gets `#Scale` and the small `#LineH` table (`EXPAND`).
+
 ## Scripts
 
 Opcodes go through a table of handlers in RAM (0x099A40BC, filled by 193 calls of 0x08842134). An opcode without a

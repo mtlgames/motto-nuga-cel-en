@@ -577,7 +577,7 @@
   {
    "id": "elf:393320",
    "jp": "１文字消去",
-   "en": "Delete 1",
+   "en": "Backspace",
    "box": "system",
    "max": 11
   },
@@ -731,14 +731,14 @@
   {
    "id": "elf:393758",
    "jp": "体力　全員回復",
-   "en": "HP: treat everyone",
+   "en": "Restore all HP",
    "box": "system",
    "max": 15
   },
   {
    "id": "elf:393768",
    "jp": "疲労　全員回復",
-   "en": "Fatigue: treat everyone",
+   "en": "Reduce all fatigue",
    "box": "system",
    "max": 15
   },
@@ -983,7 +983,7 @@
   {
    "id": "elf:39520c",
    "jp": "%sの%s　",
-   "en": "%s: %s",
+   "en": "%s: %s ",
    "box": "system",
    "max": 11
   },
@@ -1228,7 +1228,7 @@
   {
    "id": "elf:395ac8",
    "jp": "施設収支　%sＧ#n",
-   "en": "Building balance: %s G#n",
+   "en": "Net building income: %s G#n",
    "box": "system",
    "max": 19
   },

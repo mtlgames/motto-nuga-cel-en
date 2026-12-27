@@ -51,7 +51,7 @@ load_screen	boot	save_done	1500 -;6 start;300 -;8 circle;300 -	-
 load_done	load_screen	save_done	6 circle;200 -;8 left;60 -;6 circle;300 -;6 circle;400 -	menu_main_thread
 staff_roll	warp 5 63	-	(55 -,6 circle)*80	-
 clear_prompt	warp 5 63	-	(55 -,6 circle)*300;60 -	-
-clear_save	clear_prompt	-	6 circle;150 -;8 left;60 -;6 circle;400 -;6 circle;400 -	-
+clear_save	clear_prompt	-	8 left;60 -;6 circle;400 -;6 circle;400 -	-
 gallery	boot	clear_save	1500 -;6 start;300 -;8 right;60 -;8 circle;600 -;6 circle;400 -	-
 gallery_costume	gallery	clear_save	6 circle;300 -	-
 gallery_cg	gallery	clear_save	6 down;30 -;6 circle;300 -	-

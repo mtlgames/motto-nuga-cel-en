@@ -93,7 +93,7 @@
   {
    "id": "ev204:105",
    "jp": "#X[-20]…申し訳ないのですがマスター。#n#X[-20]マヤたちの服では勝てないかもしれませんので、#n#X[-20]出来れば新しい服を買ってあげてください。",
-   "en": "#X[-20]...I hate to ask, Master, but you may not be able to win with the clothes#n#X[-20]Maya and the others have. Please buy them new ones if you can.",
+   "en": "#X[-20]...I hate to ask, Master, but you may not win with Maya and the#n#X[-20]others' current costumes. Please buy them new ones if you can.",
    "box": "tutorial"
   },
   {
@@ -207,7 +207,7 @@
   {
    "id": "ev204:136",
    "jp": "#X[-20]投資！　支配した区の収入をＵＰ出来ます。#n#X[-20]地味ですが、ここにお金をかけておかないと#n#X[-20]後々困りますよ！",
-   "en": "#X[-20]Investing! It raises the income of wards you control. It's not#n#X[-20]flashy, but if you don't put money into it, you'll be in trouble later!",
+   "en": "#X[-20]Invest! It raises the income of wards you control. It's not flashy,#n#X[-20]but if you don't put money into it, you'll be in trouble later!",
    "box": "tutorial"
   },
   {

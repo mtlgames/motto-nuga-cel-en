@@ -75,7 +75,7 @@
   {
    "id": "ev205:136",
    "jp": "#X[-20]あとは合成したいアイテムを選んで決定するだけです。#n#X[-20]あと、右側が？？？で表示されているアイテムは#n#X[-20]一度も作ったことがないアイテムという事です。",
-   "en": "#X[-20]Then just pick the item you want to combine and confirm. If it#n#X[-20]says ??? on the right, that's an item you have never made before.",
+   "en": "#X[-20]Then pick the item to combine and confirm. If you see ???#n#X[-20]on the right, you've never made the resulting item before.",
    "box": "tutorial"
   },
   {

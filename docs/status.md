@@ -2,8 +2,13 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check is next (phases 0-6 done 2026-12-27). Last build: all text and all graphics in
-  English; the movies still show Japanese.
+- **Phase:** 8. QA in the emulator is next (phases 0-7 done 2026-12-27). Last build: all text, graphics and movie text
+  in English.
+- **Done (phase 7):** `docs/polish.md` is ticked. Name entry types Latin letters, two to a cell (`tools/name_entry.py`);
+  long names on battle cards are drawn smaller; `tools/movies.py` re-encodes movies 0002-0005 with the English of
+  `movies/`; the wording notes are applied; square brackets are linted. `tools/check_phase7.py` runs `check.py`, the
+  build, `romdiff.py` against the dump, the movie check and the polish ticks. 297 scenes reached on the build. The debug
+  scene `clear_save` never saved (its route answered No), so the gallery had not been seen until now.
 - **Done (phase 6):** all 9,024 strings are in English, reviewed by codex batch by batch and then twice chapter by
   chapter (18 chapters, reports and verdicts in `work/qa/story/`, this machine only). 344 of the 424 textures of the
   survey are redrawn from `gfx/*.tsv`; 80 keep their Japanese with a reason (`gfx/kept.tsv`, D15). `PIC1.PNG` is redrawn
@@ -37,10 +42,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Identity build: `tools/build.py` takes every archive apart (`containers.py`: gzip, CLC2, CL3L; `stcm2l.py`),
   writes it back and keeps the EBOOT's member table in step (`eboot.py`); `--identity` gives the dump back. A probe
   with a re-signed EBOOT, moved and recompressed members and a grown event ran in PPSSPP.
-- **Next (phase 7):** work through `docs/polish.md`: Latin keys and name order in name entry, the movies' video
-  re-encoded with the English of `movies/`, long names on battle cards, then the redrawn textures and menus looked at
-  in the game. Replace the placeholder `check` of phase 7 in `status.json`, and add a `romdiff.py` pass for writes
-  outside the allowed ranges. After a text change run `batches.py fix`, `lint`, and re-review the chapter it touched
+- **Next (phase 8):** visual QA over tours of the scenes (`qa_gate.py`), and the looks `docs/polish.md` lists as "For
+  phase 8": battle effects, roulette, story cut-ins, stat-up lettering. Set phase 8's `check` to the repo's manifest.
+  After a text change run `batches.py fix`, `lint`, and re-review the chapter it touched
   (`batches.py chapters`, then `review.py story`, which writes the verdict itself), or `check_phase6.py` fails.
 - **Open bugs:** none. (`check.py` and `check_phase6.py` crashed when started without a usable stdin; fixed 2026-12-27.)
 - **Debug tool limits:** scenes with no heap name in `scenes.tsv` are proven by a non-blank shot only; no save

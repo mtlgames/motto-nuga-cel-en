@@ -265,6 +265,9 @@ def problems(entry, en, terms):
         return ["empty English"] if TOKEN.sub("", jp).strip(BLANK) else []  # blank padding stays blank
     out = []
     plain = TOKEN.sub("", en)
+    # the game draws nothing for a square bracket outside a code; one the Japanese has too is the original's own
+    if any(plain.count(c) > TOKEN.sub("", jp).count(c) for c in "[]"):
+        out.append("square bracket outside a control code (draws nothing)")
     if JAPANESE.search(plain):
         out.append("Japanese left in the English")
     if bad := sorted({c for c in plain if not encodable(c) and c != "\n" and not JAPANESE.match(c)}):

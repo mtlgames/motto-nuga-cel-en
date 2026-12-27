@@ -369,7 +369,7 @@
   {
    "id": "tll:62",
    "jp": "#Scale[1.0]#Speed[5.0]着替えることが#nでき…#Speed[2.0]ゴホゴホッ",
-   "en": "#Scale[1.0]#Speed[5.0]We can change costumes#nhe... #Speed[2.0]*cough cough*",
+   "en": "#Scale[1.0]#Speed[5.0]We can change#ncostu... #Speed[2.0]*cough cough*",
    "box": "tll"
   },
   {
@@ -1743,7 +1743,7 @@
   {
    "id": "tll:345",
    "jp": "#Scale[0.75]#Speed[0]この区にお金で色々して#n収入を増やせるわ#n一日毎の収入が増える#nってことね",
-   "en": "#Scale[0.75]#Speed[0]We do this and that with#nmoney in this ward to raise#nits income. That means more#nevery single day, see?",
+   "en": "#Scale[0.75]#Speed[0]Invest in this ward to raise#nits income. That's more#nmoney every day, see?",
    "box": "tll"
   },
   {

@@ -1886,7 +1886,7 @@ d36a04ad08	180,15,104,28	none	Battle Skill	tag	size=19 fill=#2c2a28 stroke=#9999
 701c6ce3a7	180,15,104,28	none	Battle Skill	tag	size=19 fill=#382c18 stroke=#fff6e0:2,#382c18:1.8
 # Costume Skill / Unique Skill / Special Move watermarks
 03a41cb03e	7,51,90,23	col:100		tag
-03a41cb03e	8,51,100,23	none	Costume Skill	tag	fill=#7890d8 stroke= size=17 align=l
+03a41cb03e	8,51,70,23	none	Costume Skill	tag	fill=#7890d8 stroke= size=17 align=l minx=0.55
 03a41cb03e	8,80,18,1	fill:#feefbe		tag
 03a41cb03e	8,81,19,1	fill:#feefbe		tag
 03a41cb03e	7,82,22,1	fill:#feefbe		tag
@@ -1957,7 +1957,7 @@ d36a04ad08	180,15,104,28	none	Battle Skill	tag	size=19 fill=#2c2a28 stroke=#9999
 03a41cb03e	60,131,25,1	fill:#ffeebe		tag
 03a41cb03e	2,72,88,70	none	Unique Skill	tag	fill=#d4bc78 stroke= size=17 rotate=32
 507d5a246d	9,46,90,18	col:100		tag
-507d5a246d	11,44,100,22	none	Costume Skill	tag	fill=#7890d8 stroke= size=17 align=l
+507d5a246d	11,44,70,22	none	Costume Skill	tag	fill=#7890d8 stroke= size=17 align=l minx=0.55
 507d5a246d	11,67,16,1	fill:#ffefc0		tag
 507d5a246d	10,68,19,1	fill:#ffefc0		tag
 507d5a246d	9,69,21,1	fill:#ffefc0		tag

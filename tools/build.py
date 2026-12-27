@@ -68,11 +68,12 @@ def replacements(edit=None, patch_elf=None, patch_sfo=None, patch_pic=None):
     return out
 
 
-def build(out=OUT, edit=None, patch_elf=None, patch_sfo=None, patch_pic=None):
+def build(out=OUT, edit=None, patch_elf=None, patch_sfo=None, patch_pic=None, files=None):
+    """`files` {path on disc: bytes}: whole files that change beside the archives (the movies)."""
     check_rom.check()
     out = Path(out)
     out.parent.mkdir(parents=True, exist_ok=True)
-    iso9660.patch(str(ROM), str(out), replacements(edit, patch_elf, patch_sfo, patch_pic))
+    iso9660.patch(str(ROM), str(out), replacements(edit, patch_elf, patch_sfo, patch_pic) | (files or {}))
     return out
 
 
@@ -107,10 +108,11 @@ if __name__ == "__main__":
     else:
         english = text.english()
     import gfx
+    import movies
     import pic1
     edit,patch_elf, patch_sfo = text.apply(english, english=True)
     draw, todo, done = gfx.editor()
-    path = build(args.out or OUT, both(edit, draw), patch_elf, patch_sfo, pic1.redraw)
+    path = build(args.out or OUT, both(edit, draw), patch_elf, patch_sfo, pic1.redraw, movies.patches())
     if left := sorted(set(todo) - set(done)):
         sys.exit(f"graphics in gfx/ that are in no archive: {left}")
     print(f"built {path} ({path.stat().st_size} bytes, {len(english)} strings and {len(done)} textures in English)")

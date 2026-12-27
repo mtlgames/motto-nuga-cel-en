@@ -64,5 +64,9 @@
   effect, lying on its side in two textures; the texture names in the archive (`su_moji`, `ka_moji`) said so.
 - `references/graphics.md`: an accepted-edges list can hide real leftovers. Look at the waived crops zoomed, original
   beside redraw, before a phase ends.
+- `references/platform-psp.md`: a caption's end time read at 2 frames a second can be half a second short; frame-check
+  each end against the original before calling a re-encoded movie done.
+- `references/emulator-qa.md` §Debug tool: a scene proven by a non-blank shot can silently miss (a save route that
+  answered No left every gallery scene on "no save data"). Look at the shots.
 - `references/translation.md` §Review: `qa_gate.py init` drops the verdict of a changed chapter, so run it before
   `review.py story`, or a fresh verdict is thrown away.

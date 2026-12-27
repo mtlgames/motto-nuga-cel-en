@@ -1,4 +1,6 @@
-# Prologue, voiced, 480x272, 29.97 fps, 52 s. start<TAB>end (seconds, to about 0.5 s)<TAB>place<TAB>Japanese<TAB>English
+# Speakers: every caption is the narrator (the last one, "Waah! Who are you!?", too); the speech bubbles and the burst
+# are the heckler who cuts in.
+# Prologue, voiced,480x272, 29.97 fps, 52 s. start<TAB>end (seconds, to about 0.5 s)<TAB>place<TAB>Japanese<TAB>English
 3	7	caption	ここは『トーキョー23』と呼ばれる大陸。	This is the continent known as 'Tokyo 23'.
 8	12.5	caption	23の地区に分断されたこの大陸は…	Split into 23 wards, this continent...
 14	19.5	caption	世界統一の為、各地域の代表が我こそはと戦っている。	Each ward's leader fights to be the one who unites the world.
@@ -8,6 +10,6 @@
 36	38	speech bubble	おい、ナレーション…	Hey, narrator...
 39	40.8	caption	やがて崩壊した秩序は	Once all order falls...
 41	42	speech bubble	おい…	Hey...
-42	46	caption	惨劇はまた繰り返されるのであろうかッ!!	will the tragedy be repeated once more!?
+42	46.95	caption	惨劇はまた繰り返されるのであろうかッ!!	will the tragedy be repeated once more!?
 46	47.7	pink burst bubble	ナレーション!!	NARRATOR!!
 48	51.5	caption	うわあ！なんですかあなたは！	Waah! Who are you!?

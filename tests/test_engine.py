@@ -13,11 +13,16 @@ import engine
 import fit
 import iso9660
 import marker
+import name_entry
 import text
 
 needs_dump = pytest.mark.skipif(not build.ROM.is_file(), reason="needs the dump in rom/")
-# file ranges install() may write: font records, freed bitmaps, the HalfFont table, five places in the code
-CODE = ((0x889B4E8, 2), (0x88A1B5C, 1), (0x88A285C, 1), (0x88A28D0, 7), (0x88A2A68, 2))
+# file ranges install() may write: font records, freed bitmaps, the HalfFont table, the places in the code (the text
+# engine's five, then name entry's) and name entry's data
+CODE = ((0x889B4E8, 2), (0x88A1B5C, 1), (0x88A285C, 1), (0x88A28D0, 7), (0x88A2A68, 2),
+        (0x882D3BC, 2), (0x882D41C, 2), (0x882D548, 2), (0x882E14C, 2), (0x882E258, 2), (0x882E648, 2))
+DATA = ((name_entry.PAGE_LATIN, 2 * 60), (name_entry.PAGE_KANA, name_entry.PAGE_LATIN - 4 - name_entry.PAGE_KANA),
+        (engine.offset(name_entry.KEYS + 32 * name_entry.LEVEL2), 32), (name_entry.RULER, 36))
 
 
 @pytest.fixture(scope="module")
@@ -35,7 +40,8 @@ def test_install_writes_only_where_it_may(elf):
     pool = engine.Pool(bytearray(elf))
     allowed = [(engine.RECORDS, engine.RECORDS + 8 * engine.GLYPHS), (pool.at, pool.end),
                (engine.offset(engine.HALF_TABLE), engine.offset(engine.HALF_TABLE) + 256),
-               *((engine.offset(a), engine.offset(a) + 4 * n) for a, n in CODE)]
+               *((engine.offset(a), engine.offset(a) + 4 * n) for a, n in CODE),
+               *((a, a + n) for a, n in DATA)]
     masked_old, masked_new = bytearray(elf), bytearray(new)
     for a, b in allowed:
         assert masked_new[a:b] != masked_old[a:b]
