@@ -1,0 +1,11 @@
+# Hosts of tools/debug/pictures.py (format there): host, scene, route, archive, members it loads, members to show instead
+ward	move	(6 right,90 -,look)*2;(6 up,90 -,look)*3;(6 left,90 -,look)*3;(6 down,90 -,look)*3	3	36\d\d	36([01]\d|2[0-4])
+sign_shop	menu_main	6 up;20 -;6 left;20 -;6 circle;160 -;look;(6 down,30 -,look)*4;6 cross;100 -;6 right;30 -;look
+plate	menu_main	6 up;20 -;6 up;20 -;6 left;20 -;6 circle;120 -;6 down;60 -;6 circle;90 -;6 down;30 -;6 down;30 -;6 circle;100 -;6 up;30 -;6 circle;200 -	1	2[5-9]\d	2[5-9]\d
+effect	battle	(6 circle,60 -)*8;(look,6 circle,look,8 -)*80	11	\d+	.*
+army	battle_formation	6 start;60 -;6 left;30 -;6 circle;60 -;(look,30 -)*18	7	2\d\d	2\d\d
+result	battle	6 up;30 -;6 circle;100 -;6 circle;30 -;(look,40 -)*8	6	2[0-4]	2[0-4]
+soldier	battle_formation	6 start;60 -;6 left;30 -;6 circle;600 -;look;6 circle;60 -;(look,6 down,40 -)*3	3	[45]\d\d	[3-9]\d\d
+soldier_status	ally	6 circle;120 -;6 circle;120 -	3	2\d\d\d	2\d\d\d
+sheet	gallery_cg	6 down;30 -;6 down;30 -;6 circle;200 -	3	\d\d\d\d	(33|39|40)\d\d
+soldier_small	battle_formation	6 start;60 -;6 left;30 -;6 circle;600 -;look	3	1[45]\d\d	1\d\d\d

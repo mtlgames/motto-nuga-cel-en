@@ -5,7 +5,8 @@
    "jp": "#Kn[0,0]にゃ！　にゃにごと！",
    "en": "#Kn[0,0]Mrow! Meow-what's going on!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev25:80",
@@ -17,9 +18,10 @@
   {
    "id": "ev25:84",
    "jp": "#Kn[0,0]た、大変です！　#nパープルメイス本部・トチョウ#nからの砲撃です！",
-   "en": "#Kn[0,0]I-It's terrible! We're being shelled from#nTocho, the Purple Mace headquarters!",
+   "en": "#Kn[0,0]I-It's terrible! We're being#nshelled from Tocho, the#nPurple Mace headquarters!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev25:86",
@@ -33,7 +35,8 @@
    "jp": "ますます邪法っぽくなくなって#nきましたわね…",
    "en": "This looks less and less#nlike evil arts, I must say...",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev25:92",
@@ -47,21 +50,24 @@
    "jp": "砲撃はミナトタワー支柱に#n命中した為市街への被害は#nありませんが",
    "en": "The shells hit Minato Tower's#nsupport column, so there's#nno damage to the city, but...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev25:96",
    "jp": "市民の動揺が見られます。#nこのままではタワーも#nいつまで持つか…",
    "en": "The citizens are shaken. And#nat this rate, I don't know how#nlong the tower will hold...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev25:99",
    "jp": "こ、これはマズイわね！　早く#nパープルメイスを倒さないと#n家が無くなるわ！",
    "en": "Th-This is bad! If we don't#nbeat Purple Mace soon,#nwe won't have a home left!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev25:101",
@@ -75,7 +81,8 @@
    "jp": "わ、私たちのミナトタワーを#n守りましょう！！",
    "en": "L-Let's protect our Minato Tower!!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev25:108",

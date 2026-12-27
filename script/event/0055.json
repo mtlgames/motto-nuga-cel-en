@@ -12,7 +12,8 @@
    "jp": "#Kn[1,9999]どうやら本気で私達を潰しに#nかかってきたようですね…",
    "en": "#Kn[1,9999]It appears they have come#nto crush us in earnest...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev55:81",
@@ -26,7 +27,8 @@
    "jp": "敵も息切れしてきた#nようですね…",
    "en": "It appears the enemy is tiring, too...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev55:132",
@@ -40,7 +42,8 @@
    "jp": "はっ…はっ…",
    "en": "Hah... Hah...",
    "box": "dialogue",
-   "speaker": "アン"
+   "speaker": "アン",
+   "balloon": "right"
   },
   {
    "id": "ev55:139",
@@ -54,7 +57,8 @@
    "jp": "#Kn[1,9999]そんな事はいい！　#nマスターは！？",
    "en": "#Kn[1,9999]Never mind that!#nWhere is the Master!?",
    "box": "dialogue",
-   "speaker": "アン"
+   "speaker": "アン",
+   "balloon": "right"
   },
   {
    "id": "ev55:143",
@@ -68,7 +72,8 @@
    "jp": "クレットは！？",
    "en": "And Crett!?",
    "box": "dialogue",
-   "speaker": "アン"
+   "speaker": "アン",
+   "balloon": "right"
   },
   {
    "id": "ev55:147",
@@ -82,7 +87,8 @@
    "jp": "しまった！　マスターと#nクレットを会わせては#nいけない！",
    "en": "Damn it! We can't let the#nMaster and Crett meet!",
    "box": "dialogue",
-   "speaker": "アン"
+   "speaker": "アン",
+   "balloon": "right"
   },
   {
    "id": "ev55:151",
@@ -96,7 +102,8 @@
    "jp": "クレットの正体は…",
    "en": "Crett's true identity is...",
    "box": "dialogue",
-   "speaker": "アン"
+   "speaker": "アン",
+   "balloon": "right"
   },
   {
    "id": "ev55:156",
@@ -110,7 +117,8 @@
    "jp": "なに？",
    "en": "What is it?",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev55:160",
@@ -131,7 +139,8 @@
    "jp": "#Kn[0,0]ロストヴィレッジ…そうか…#nあそこが封印の地だったのか！",
    "en": "#Kn[0,0]The Lost Village... Of course! So#nthat was the place of the seal!",
    "box": "dialogue",
-   "speaker": "アン"
+   "speaker": "アン",
+   "balloon": "right"
   },
   {
    "id": "ev55:167",
@@ -145,7 +154,8 @@
    "jp": "説明は後だ！　#nとにかくそこへ行く！",
    "en": "I'll explain later! We#nhave to get there now!",
    "box": "dialogue",
-   "speaker": "アン"
+   "speaker": "アン",
+   "balloon": "right"
   },
   {
    "id": "ev55:170",

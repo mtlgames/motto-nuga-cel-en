@@ -5,7 +5,8 @@
    "jp": "#Kn[0,0]も、もうダメ！　崩れる！！",
    "en": "#Kn[0,0]I-It's no good! It's coming down!!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev27:80",

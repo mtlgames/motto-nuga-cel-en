@@ -12,7 +12,8 @@
    "jp": "#Kn[1,9999]負けてしまいましたねぇ",
    "en": "#Kn[1,9999]We lost, didn't we...?",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev230:81",
@@ -26,7 +27,8 @@
    "jp": "おしまいだわ……",
    "en": "It's all over...",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev230:85",
@@ -38,9 +40,10 @@
   {
    "id": "ev230:87",
    "jp": "#Kn[0,08]もうお終いよぉあぁあお#nお～～～～～～～ッ！！！！",
-   "en": "#Kn[0,08]It's all over#nnowwwaaaAAAaaaOOOooohhh!!!!",
+   "en": "#Kn[0,08]It's all over#nnowwwaaaAAaaaOOOooohhh!!!!",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev230:89",
@@ -54,7 +57,8 @@
    "jp": "あ、壊れた",
    "en": "Oh, she broke.",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev230:93",
@@ -68,7 +72,8 @@
    "jp": "#Kn[0,06]る、ルカ姉……？",
    "en": "#Kn[0,06]L-Luka-nee...?",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "balloon": "right"
   },
   {
    "id": "ev230:97",
@@ -80,9 +85,10 @@
   {
    "id": "ev230:99",
    "jp": "#Kn[0,10]な、何いきなり元に戻ってる#nんだよ！おい！しっかり#nしろ！",
-   "en": "#Kn[0,10]Wh-Why're you suddenly back to#nnormal!? Hey! Pull yourself together!",
+   "en": "#Kn[0,10]Wh-Why're you suddenly#nback to normal!? Hey!#nPull yourself together!",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "balloon": "right"
   },
   {
    "id": "ev230:101",
@@ -96,7 +102,8 @@
    "jp": "#Kn[0,00]てい",
    "en": "#Kn[0,00]Hyah.",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "balloon": "right"
   },
   {
    "id": "ev230:105",
@@ -117,7 +124,8 @@
    "jp": "#Kn[1,9999]でしょうねぇ#nこれからどうしましょうか？",
    "en": "#Kn[1,9999]So it would seem...#nWhat shall we do now?",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev230:113",
@@ -131,7 +139,8 @@
    "jp": "目が覚めた時にミナトの施設#nに居たらルカ姉さん、どう#nなるか解りませんね",
    "en": "If Luka-neesan woke up and found#nherself in some Minato building,#nthere's no telling what she'd do.",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev230:117",
@@ -145,7 +154,8 @@
    "jp": "じゃあ、ルカ姉が正気に戻る#nまでしばらくはどこかに身を#n隠すか",
    "en": "Then we'll lie low somewhere#nfor a while, till Luka-nee#ncomes back to her senses.",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "balloon": "right"
   },
   {
    "id": "ev230:121",
@@ -159,7 +169,8 @@
    "jp": "#Kn[1,9999]んふふ～レナ姉？",
    "en": "#Kn[1,9999]Hmhmhmmm. Hey, Rena-nee?",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev230:125",
@@ -173,7 +184,8 @@
    "jp": "#Kn[0,02]ミナトのマスターに会いに#n行けなくて残念だったねぇ？",
    "en": "#Kn[0,02]Too bad you didn't get to go see#nthe Master of Minato, huuuh?",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev230:129",
@@ -187,7 +199,8 @@
    "jp": "待たないよ～～だ！#nレナ姉の色ボケ～～！",
    "en": "Nope, not waiting! Rena-nee's#ngot looove on the brain!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev230:133",
@@ -201,7 +214,8 @@
    "jp": "ひゃあ！レナ姉！？#nマジ得物はシャレに……#nうおわぁっ！",
    "en": "Eek! Rena-nee!? A real#nweapon is NOT funn-- Uwaaah!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev230:138",
@@ -215,7 +229,8 @@
    "jp": "#Kn[1,9999]止まる訳ないだろ～！",
    "en": "#Kn[1,9999]Like I'm gonna stop for thaaat!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev230:145",

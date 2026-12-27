@@ -5,7 +5,8 @@
    "jp": "私達の軍が負ける？　#nそんな…",
    "en": "My army, defeated? It cannot be...",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev6:77",
@@ -26,14 +27,16 @@
    "jp": "#Kn[0,0]お黙りなさい！　#nそう簡単に敗北を認める訳には#nいきませんわ！",
    "en": "#Kn[0,0]Hold your tongue! I cannot#nadmit defeat as easily as that!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev6:83",
    "jp": "#Kn[0,9999]シブヤが占領されても我が軍の#n兵士はまだ残っています！　#n私は絶対にあきらめませんわ！",
    "en": "#Kn[0,9999]Even with Shibuya occupied,#nmy army still has soldiers#nleft! I shall never give up!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev6:86",
@@ -47,14 +50,16 @@
    "jp": "#Kn[0,0]ピヨ！？",
    "en": "#Kn[0,0]Piyo!?",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev6:90",
    "jp": "#Kn[0,9999]なにしにきたの！！　#n私を笑いにきたとでも言うの！",
    "en": "#Kn[0,9999]What are you doing here!! Have#nyou come to laugh at me!?",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev6:94",
@@ -68,7 +73,8 @@
    "jp": "え？",
    "en": "Huh?",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev6:99",
@@ -82,7 +88,8 @@
    "jp": "ピヨ、あなた何を…？",
    "en": "Piyo, what are you...?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev6:105",
@@ -96,7 +103,8 @@
    "jp": "う…はい",
    "en": "Uh... Okay.",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev6:110",
@@ -110,7 +118,8 @@
    "jp": "え…",
    "en": "What...?",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev6:112",
@@ -159,7 +168,8 @@
    "jp": "…うぅ…",
    "en": "...*sniff*...",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev6:123",
@@ -173,7 +183,8 @@
    "jp": "#Kn[0,0]な！　何を言うんですか！　#n我が軍だってそれほど#n裕福ではないんですよ！",
    "en": "#Kn[0,0]Wha--! What are you saying!? Our own#narmy isn't all that wealthy, either!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev6:127",
@@ -194,7 +205,8 @@
    "jp": "それはそうだけど…",
    "en": "Well, that's true, but...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev6:135",
@@ -208,7 +220,8 @@
    "jp": "…仲間が増えた…。#nそういうことですね！！",
    "en": "...We've made more friends...#nThat's what this means, isn't it!!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev6:141",
@@ -255,7 +268,8 @@
    "jp": "#Kn[1,9999]ピヨ…。でも…私は…",
    "en": "#Kn[1,9999]Piyo... But... I...",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev6:159",
@@ -269,7 +283,8 @@
    "jp": "#Kn[1,9999]え…",
    "en": "#Kn[1,9999]Huh...?",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev6:161",
@@ -283,7 +298,8 @@
    "jp": "#Kn[1,9999]うぐ…ピヨ…",
    "en": "#Kn[1,9999]*Sniff*... Piyo...",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev6:163",
@@ -297,21 +313,24 @@
    "jp": "#Kn[1,9999]うん！",
    "en": "#Kn[1,9999]Yeah!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev6:168",
    "jp": "これでシブヤ区は我が軍の#n同盟となりましたねマスター！",
    "en": "And with that, Shibuya Ward#nis now our army's ally, Master!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev6:169",
    "jp": "この調子でどんどん制圧…#nいや、#n同盟を結んでいきましょう！",
    "en": "Let's keep this up and#nconquer... I mean, make#nalliances, one after another!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev6:170",
@@ -346,14 +365,16 @@
    "jp": "しかし…我が軍も裕福では#nない！　なんて、どの口が#n言うのかしら？",
    "en": "Still... 'Our army isn't wealthy, either!'#nHow very rich, coming from you.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev6:200",
    "jp": "ねぇ？　マヤ？",
    "en": "Don't you agree, Maya?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev6:202",
@@ -374,14 +395,16 @@
    "jp": "ウニャーー！　#n昔の事を蒸し返さないで！",
    "en": "Mrooow! Don't go digging up the past!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev6:211",
    "jp": "#Kn[0,4]あはははは！",
    "en": "#Kn[0,4]Ah ha ha ha ha!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev6:213",
@@ -395,7 +418,8 @@
    "jp": "ふふふっ",
    "en": "Hee hee hee!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev6:219",
@@ -409,14 +433,16 @@
    "jp": "ふふ…",
    "en": "Heh heh...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev6:232",
    "jp": "……",
    "en": "...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev6:238",
@@ -430,7 +456,8 @@
    "jp": "何者です？",
    "en": "Who are you?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev6:240",
@@ -444,7 +471,8 @@
    "jp": "…相談？",
    "en": "...A matter to discuss?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev6:242",

@@ -33,7 +33,8 @@
    "jp": "通せ…",
    "en": "Let her in...",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev8:84",
@@ -61,7 +62,8 @@
    "jp": "すこぶる良い調子だ…。#n役に立つ…",
    "en": "It's working extremely#nwell... It's useful...",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev8:90",
@@ -82,7 +84,8 @@
    "jp": "見え透いた世辞はやめろ。#n何のようだ？",
    "en": "Spare me the transparent#nflattery. What do you want?",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev8:93",
@@ -96,14 +99,16 @@
    "jp": "私はお前達と違って#n暇ではない",
    "en": "Unlike you people, I'm not idle.",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev8:95",
    "jp": "つまらない用事なら帰れ。#n実験のジャマだ",
-   "en": "If it's something trivial, go home.#nYou're interrupting my experiment.",
+   "en": "If it's something trivial, go#nhome. You're interrupting#nmy experiment.",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev8:96",
@@ -117,7 +122,8 @@
    "jp": "#Kn[0,0]！",
    "en": "#Kn[0,0]!",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev8:98",
@@ -131,7 +137,8 @@
    "jp": "#Kn[0,14]言われなくとも！　#n平和のために、私は戦う！",
    "en": "#Kn[0,14]I don't need to be told! I#nfight for the sake of peace!",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev8:101",
@@ -145,7 +152,8 @@
    "jp": "#Kn[1,9999]パレット…#n私がお前達の命令を聞く理由…#nわかっているな？",
    "en": "#Kn[1,9999]Palette... You do understand#nwhy I take orders from#nyou people, don't you?",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev8:103",
@@ -159,7 +167,8 @@
    "jp": "#Kn[1,9999]ならいい…",
    "en": "#Kn[1,9999]Then fine...",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev8:105",
@@ -173,7 +182,8 @@
    "jp": "#Kn[1,9999]…",
    "en": "#Kn[1,9999]...",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev8:107",
@@ -187,21 +197,24 @@
    "jp": "#Kn[0,14]悪の根源どもが！",
    "en": "#Kn[0,14]The root of all evil, the lot of you!",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev8:112",
    "jp": "#Kn[0,9999]お前達のその技術を#n盗み終えた時が#nお前達の最後だ…",
    "en": "#Kn[0,9999]The moment I finish stealing your#ntechnique will be your last...",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev8:113",
    "jp": "そしてあの書物の#n謎を解いたとき…",
    "en": "And when I've solved#nthe riddle of that book...",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev8:115",
@@ -215,7 +228,8 @@
    "jp": "#Kn[1,9999]誰だ！　貴様！？",
    "en": "#Kn[1,9999]You there! Who are you!?",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev8:120",
@@ -236,7 +250,8 @@
    "jp": "いきなり現われて敵じゃないと#n言われても…信用するのは#n無理だと思うが…",
    "en": "You appear out of nowhere#nand say you're no enemy... You#ncan't expect me to trust that.",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev8:124",
@@ -250,14 +265,16 @@
    "jp": "だが、わざわざココまで来た#nというのは余程重要な用が#nあるのだろう",
    "en": "Still, if you came all the way#nhere, you must have some#nvery important business.",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev8:126",
    "jp": "話は聞いてやる。#n無論内容によってはそれなりの#n対応を取らせてもらうが…",
    "en": "I'll hear you out. Of course,#ndepending on what you say,#nI'll respond accordingly...",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev8:127",
@@ -271,7 +288,8 @@
    "jp": "#Kn[0,14]…",
    "en": "#Kn[0,14]...",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev8:130",
@@ -285,7 +303,8 @@
    "jp": "#Kn[0,0]！！",
    "en": "#Kn[0,0]!!",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev8:134",
@@ -299,7 +318,8 @@
    "jp": "聞かせてもらおうか…",
    "en": "Let's hear it...",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   }
  ]
 }

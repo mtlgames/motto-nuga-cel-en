@@ -885,7 +885,7 @@ e2fe33979e	128,96,128,24	clear	Change Equipment	menu	size=18 dy=-2 stroke= fill=
 21586d7bc8	97,32,95,16	clear	Delete	help	at=107,32,76,16 minx=0.55
 21586d7bc8	97,48,95,16	clear	Item Details	help	at=102,48,87,16 minx=0.55
 21586d7bc8	97,64,95,16	clear	Hide Help	help	at=99,64,91,16 minx=0.55
-21586d7bc8	97,80,95,16	clear	Show Character	help	at=107,80,75,16 minx=0.55
+21586d7bc8	97,80,95,16	clear	Show Character	help	at=111,80,79,16 minx=0.55
 21586d7bc8	97,96,95,16	clear	Sort	help	at=121,96,44,16 minx=0.55
 21586d7bc8	97,160,95,16	clear	Dress	help	at=128,160,30,16 minx=0.55
 21586d7bc8	97,176,95,16	clear	Restore	help	at=128,176,31,16 minx=0.55
@@ -957,8 +957,11 @@ d8ec99566d	106,162,140,56	clear	Finish!	banner	size=46 stroke= fill=#0a0a0a
 3fbf732b24	122,99,51,21	fill:#e5e1df	Attack	help	align=l size=13 minx=0.6 xscale=0.9 fill=#0a0a0a
 3fbf732b24	122,120,51,21	fill:#e5e1df	Magic	help	align=l size=13 minx=0.6 xscale=0.9 fill=#0a0a0a
 3fbf732b24	122,141,51,21	fill:#e5e1df	Defense	help	align=l size=13 minx=0.6 xscale=0.9 fill=#0a0a0a
-3fbf732b24	122,162,51,21	fill:#e5e1df	Resist	help	align=l size=13 minx=0.6 xscale=0.9 fill=#0a0a0a
-3fbf732b24	124,183,30,17	copy:203,183	Speed	help	align=l size=13 minx=0.6 xscale=0.9 fill=#0a0a0a at=122,183,40,17
+3fbf732b24	122,162,51,11	fill:#e5e1df		help	align=l
+3fbf732b24	149,173,24,10	fill:#e5e1df		help	align=l
+3fbf732b24	123,173,26,28	copy:203,173		help	align=l
+3fbf732b24	122,162,51,21	none	Resist	help	align=l size=13 minx=0.6 xscale=0.9 fill=#0a0a0a
+3fbf732b24	122,183,51,17	none	Speed	help	align=l size=13 minx=0.6 xscale=0.9 fill=#0a0a0a
 # Skill panels: tabs repainted, then lettered
 03a41cb03e	8,25,100,21	col:104		tag
 03a41cb03e	8,8,4,3	clear		tag
@@ -2060,7 +2063,7 @@ d36a04ad08	180,15,104,28	none	Battle Skill	tag	size=19 fill=#2c2a28 stroke=#9999
 507d5a246d	8,141,16,1	fill:#f99088		tag
 507d5a246d	8,142,14,1	fill:#f99088		tag
 507d5a246d	8,143,13,1	fill:#f99088		tag
-507d5a246d	11,125,116,21	none	Special Move	tag	fill=#a84850 stroke= size=17 align=l
+507d5a246d	11,125,62,21	none	Special Move	tag	fill=#a84850 stroke= size=14 align=l minx=0.6
 # Costume status panels: bare dots of the same phase (282 px lower) under title and labels
 dd6620364e	55,7,203,23	copy:55,286	Costume Status	window_title	size=20 at=55,5,203,29 fill=#4a2423 stroke=#ffffff:2,#4a2423:2
 # the spool's thread runs on to the title

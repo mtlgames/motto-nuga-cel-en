@@ -26,7 +26,8 @@
    "jp": "#Kn[0,14]なんであたくしがこそこそと#n逃げなければならないの！？",
    "en": "#Kn[0,14]Why must I go sneaking#naway like this!?",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev237:86",
@@ -40,7 +41,8 @@
    "jp": "う、うぐぐ………",
    "en": "Ngh, grrrgh...",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev237:90",
@@ -52,9 +54,10 @@
   {
    "id": "ev237:92",
    "jp": "そ、そう、そんなにミナトが#n好きならあなたはミナトに#n行けばいいじゃない！",
-   "en": "F-Fine! If you like Minato so much,#nthen why don't you just go to Minato!",
+   "en": "F-Fine! If you like Minato so#nmuch, then why don't#nyou just go to Minato!",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev237:94",
@@ -68,14 +71,16 @@
    "jp": "#Kn[1,9999]あたくしは暫くアリの巣に#n湯を注ぐ作業に集中すると#nしますわ！",
    "en": "#Kn[1,9999]I shall be devoting myself to#nthe task of pouring hot water#ninto ant nests for a while!",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev237:98",
    "jp": "では、ごきげんよう！",
    "en": "Good day to you!",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev237:101",

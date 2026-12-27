@@ -5,14 +5,16 @@
    "jp": "ここにいては危険にゃ！　#nたしかこの森の奥には、#nロストヴィレッジがあったはず",
    "en": "Mrow! It's dangerous to stay here!#nI'm sure the Lost Village was#nsomewhere deep in this forest.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev49:77",
    "jp": "ひとまずそこで姿を隠すにゃ！",
    "en": "Let's go into hiding there for meow!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev49:79",
@@ -26,14 +28,16 @@
    "jp": "大昔に滅んじゃって#nそのままになっている村よ！",
    "en": "It's the village that died out ages#nago and was left just as it was!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev49:81",
    "jp": "人からも魔族からも#n見向きもされてないから#n隠れるのに都合が良いわ！",
    "en": "Neither humans nor demons#ngive it a second look, so it's#nthe perfect place to hide!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev49:82",
@@ -47,14 +51,16 @@
    "jp": "！？　#nセレナ…この気配！？",
    "en": "!? Serena... Do you feel that!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev49:88",
    "jp": "せれなぁ……",
    "en": "Serenaaa......",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev49:90",
@@ -68,7 +74,8 @@
    "jp": "せれなぁ…！",
    "en": "Serenaaa...!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev49:93",
@@ -82,7 +89,8 @@
    "jp": "おまえの匂いがしたんだ…#nふふ、姉妹だものねぇ？　#nそれぐらい解るさぁ",
    "en": "I caught your scent... Heh#nheh, we're sisters, ain't#nwe? 'Course I can teeell...",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev49:97",
@@ -108,9 +116,10 @@
   {
    "id": "ev49:103",
    "jp": "セレナァ！　おまえ！　#n心配するのワ私の役メだろお！　#nああああ！　腹立つねぇ！",
-   "en": "Serenaaa! You... I'm the one who's#nsupposed to worry! Aaaagh! Damn it!",
+   "en": "Serenaaa! You... I'm the#none who's supposed to#nworry! Aaaagh! Damn it!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev49:104",
@@ -124,7 +133,8 @@
    "jp": "あああ！　お前がセレナだから#nこんなことになるんだよぉ。#nお前も私になるんだぁ！",
    "en": "Aaaah! It's all 'cause you're#nSerena! That's why it's like#nthiiis! You'll turn into me, tooo!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev49:108",
@@ -138,7 +148,8 @@
    "jp": "せぇぇれぇなああああ！",
    "en": "Seeeereeeenaaaaa!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev49:112",
@@ -152,7 +163,8 @@
    "jp": "がッ！！　#nぐぅうぅぅ…！",
    "en": "Gah!! Grrr... Gaaah...!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev49:204",
@@ -166,7 +178,8 @@
    "jp": "待ちな…！　#nそれ以上寄るんじゃないよ！",
    "en": "Hold it...! Don't you come any closer!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev49:208",
@@ -180,7 +193,8 @@
    "jp": "はっ…もうどこからが正気で#nそうじゃなかったか#n判らなくなっちまったよ…",
    "en": "Hah... I can't even tell anymore when#nI was sane and when I wasn't...",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev49:212",
@@ -194,7 +208,8 @@
    "jp": "だから近寄るんじゃないって#n言ってんだろッ！！　#n何度も言わせんじゃないよ！",
    "en": "I said stay away from me, damn#nit!! Don't make me keep saying it!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev49:216",
@@ -208,7 +223,8 @@
    "jp": "あんたが…大嫌いだからさ",
    "en": "'Cause I... hate you.",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev49:222",
@@ -222,7 +238,8 @@
    "jp": "じゃあね…セレナ…",
    "en": "So long... Serena...",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev49:228",
@@ -236,14 +253,16 @@
    "jp": "どこへ行こうと#n私の勝手だ！",
    "en": "Where I go is my own damn business!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev49:231",
    "jp": "おまえは自分の道を#n行くんだろ！　#n道草食ってんじゃないよ！",
    "en": "You're gonna walk your own#nroad, ain't you!? Then don't#ngo dawdling along the way!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev49:233",
@@ -257,7 +276,8 @@
    "jp": "ふん……",
    "en": "Hmph......",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev49:239",
@@ -271,14 +291,16 @@
    "jp": "セレナ、マスター#n急ぎましょう！",
    "en": "Serena, Master, let's hurry!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev49:242",
    "jp": "ザンビ軍に騒ぎを聞きつけ#nられてるかもしれないわ！",
    "en": "The Zanbi Army might#nhave heard all that noise!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev49:244",
@@ -327,14 +349,16 @@
    "jp": "ふふっこれはこれは…、#n偉大なるザンビ様の#n下僕どもじゃないか…",
    "en": "Heh heh. Well, well... If it ain't the#nlackeys of the great Lord Zanbi...",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev49:263",
    "jp": "急いでるようだけど、#n悪いねぇ…#nここは通行止めだよ！",
    "en": "You look like you're in a hurry,#nbut sorry, sweethearts...#nThis road's closed!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev49:265",
@@ -348,14 +372,16 @@
    "jp": "はッ、この程度の人数で#nこの私とやろうってのかい？　#n笑わせんじゃないよッ！！",
    "en": "Hah! You think you can#ntake me on with this puny#nbunch? Don't make me laugh!!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev49:270",
    "jp": "はあああああああッ！！！",
    "en": "Haaaaaaaaah!!!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev49:280",
@@ -369,7 +395,8 @@
    "jp": "この声！",
    "en": "That voice!",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev49:284",
@@ -383,7 +410,8 @@
    "jp": "………お姉さま…",
    "en": ".........Dear sister...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   }
  ]
 }

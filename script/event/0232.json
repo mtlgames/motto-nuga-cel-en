@@ -5,7 +5,8 @@
    "jp": "効果はイマイチねぇ…#nもうちょっと苦しむかと#n思ってたんだけど…",
    "en": "It isn't working terribly#nwell... I had thought they#nwould suffer a little more...",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev232:79",
@@ -19,7 +20,8 @@
    "jp": "#Kn[0,14]あなた…なんで、#n敵を褒めたりしてるの？",
    "en": "#Kn[0,14]You there... Why are#nyou praising the enemy?",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev232:83",
@@ -33,7 +35,8 @@
    "jp": "#Kn[1,9999]相手を強いと感じるって事は#nあなたのいやがらせが上手く#nいってないってことよ",
    "en": "#Kn[1,9999]If they strike you as#nstrong, that means your#nharassment is not going well.",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev232:87",
@@ -47,7 +50,8 @@
    "jp": "#Kn[1,9999]#Kn[0,15]あなた、口答えが多いわよ",
    "en": "#Kn[1,9999]#Kn[0,15]You talk back a great deal, don't you?",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev232:91",
@@ -61,7 +65,8 @@
    "jp": "#Kn[1,9999]まあ、これから更なる#nいやがらせをして頂けるらし#nいので、別にいいですけど…",
    "en": "#Kn[1,9999]Well, I hear you will kindly be#nharassing them even more from#nnow on, so I don't really mind...",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev232:95",
@@ -75,7 +80,8 @@
    "jp": "#Kn[1,9999]……………………",
    "en": "#Kn[1,9999].........",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev232:99",
@@ -89,7 +95,8 @@
    "jp": "よろしい、では#nミナトタワーの食糧に#n毒を盛って来なさい",
    "en": "Very good. Then go and put poison#nin the food at Minato Tower.",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev232:103",
@@ -103,7 +110,8 @@
    "jp": "毒よ毒",
    "en": "Poison, I said. Poison.",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev232:107",
@@ -117,7 +125,8 @@
    "jp": "#Kn[0,15]なによ五月蠅いわね、#nすぐ死なれたらつまらない#nから弱いやつよ",
    "en": "#Kn[0,15]What? You are so noisy. It#nwould be no fun if they died#nright away, so it is a weak one.",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev232:111",
@@ -131,7 +140,8 @@
    "jp": "この前、あたくしは#nいやがらせについて、#nなんと言いましたか？",
    "en": "And what was it that I told you#nthe other day about harassment?",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev232:115",
@@ -145,7 +155,8 @@
    "jp": "理解しているようね？#nじゃあいってらっしゃいな",
    "en": "So you do understand.#nThen off you go, my dear.",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev232:119",

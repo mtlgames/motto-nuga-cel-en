@@ -31,7 +31,8 @@ GETA = 0x81AC                    # 〓: what a freed kanji shows
 HALF_TABLE = 0x8B9DC8C           # byte -> HalfFont cell, 0xFF = draw nothing
 SPINE_CODE = 0x9980              # freed kanji codes that show the sideways letters, from space on
 SPINE_SCALE = 0.68               # the cards draw names at 0.62 or 0.7, and a line height is not scaled
-SPINE_ROOM, SPINE_SMALL = 80, 0.70 # line heights that fit above the card's gauge; longer names shrink by this
+SPINE_DROP = 4                   # rows the sideways letters sit lower: the turn badge covered half of the first one
+SPINE_ROOM, SPINE_SMALL = 76, 0.70 # line heights that fit above the card's gauge; longer names shrink by this
 
 TOKEN, DIGIT, DIGITS = 1, ord("0"), 75
 FIT = 3                          # in a format: the rest of the string is narrowed to FIT_UNITS
@@ -432,6 +433,9 @@ def install_spine(records, pool):
     """The sideways glyphs of the battle cards, and the text each letter expands to: 16 bytes per letter from space."""
     text, small = bytearray(), bytearray()
     for code, _, advance, rows in latin("spine"):
+        if any(map(any, rows[-SPINE_DROP:])):
+            raise ValueError(f"no room to lower the sideways {chr(code)}")
+        rows = [[False] * 32] * SPINE_DROP + rows[:-SPINE_DROP]
         bitmap = b"".join(int("".join("01"[bit] for bit in row[:32]), 2).to_bytes(4, "big") for row in rows)
         kanji = SPINE_CODE + code - 0x20
         records.set(kanji, 30, 30, len(bitmap), pool.add(bitmap) - BITMAPS)

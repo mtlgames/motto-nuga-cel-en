@@ -12,7 +12,8 @@
    "jp": "拝啓、レナ姉さん#n今リオ姉さんのせいで#n領地が…",
    "en": "\"Dear Rena-neesan, at this#nvery moment, because of#nRio-neesan, our territory is...\"",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev221:81",
@@ -26,7 +27,8 @@
    "jp": "#Kn[1,9999]#Kn[0,00]あふぅ…ふあぁぁ…#n現状は正しく報告#nしませんと～",
    "en": "#Kn[1,9999]#Kn[0,00]*Yawn*... *yaaawn*... One#nmust report the situation#naccurately, you know~",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev221:85",
@@ -40,7 +42,8 @@
    "jp": "リオ姉さんは責任を#nとる気が無いようですっと…",
    "en": "\"Rio-neesan appears to#nhave no intention of taking#nresponsibility...\" There we go.",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev221:89",
@@ -54,7 +57,8 @@
    "jp": "まあ、責任を追及しても#n始まりませんよねぇ…#n今は策を練りませんと",
    "en": "Well, hunting for who's to blame#nwon't get us anywhere... We#nneed to think of a plan now.",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev221:93",
@@ -68,7 +72,8 @@
    "jp": "#Kn[0,12]とりあえず、レナ姉さん#nに援軍要請ですかねぇ",
    "en": "#Kn[0,12]For a start, we could ask Rena-neesan#nfor reinforcements, I suppose...",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev221:97",
@@ -82,7 +87,8 @@
    "jp": "#Kn[1,9999]#Kn[0,00]意地を張る場面ではありま#nせんよ？このまま報告せず#nに占領されたら…",
    "en": "#Kn[1,9999]#Kn[0,00]This is no time to be stubborn,#nyou know. If we lose this#nplace without reporting it...",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev221:101",
@@ -96,7 +102,8 @@
    "jp": "#Kn[1,9999]では、お願い致しますね？",
    "en": "#Kn[1,9999]Then I'm counting on you, all right?",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev221:105",

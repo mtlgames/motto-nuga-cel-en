@@ -12,7 +12,8 @@
    "jp": "#Kn[1,9999]ピヨ！？　#nあなた本を…よ、読む気…！？",
    "en": "#Kn[1,9999]Piyo!? That book... D-Do#nyou intend to read it...!?",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev10:80",
@@ -26,7 +27,8 @@
    "jp": "#Kn[1,9999]だって珍しいじゃない",
    "en": "#Kn[1,9999]Well, it is a rare sight.",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev10:83",
@@ -40,7 +42,8 @@
    "jp": "#Kn[1,9999]どれ、見せてみなさい…#nなんだ、童話じゃない",
    "en": "#Kn[1,9999]Come, let me see it...#nWhy, it is only a fairy tale.",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev10:86",
@@ -54,14 +57,16 @@
    "jp": "そうなの？　ってあなたが#n読もうとしてた本でしょうに",
    "en": "\"Is it?\" You were the#none about to read it!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev10:88",
    "jp": "これは有名な女神と魔王という#nお話ですわ。あなた読んだこと#n無いの？",
    "en": "This is a famous story called#nThe Goddess and the Demon#nKing. Have you never read it?",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev10:89",
@@ -82,7 +87,8 @@
    "jp": "#Kn[1,9999]よく解りましたわね？",
    "en": "#Kn[1,9999]However did you guess?",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev10:95",
@@ -96,7 +102,8 @@
    "jp": "#Kn[1,9999]じゃあ、お話の内容を言って#nごらんなさい",
    "en": "#Kn[1,9999]Then try telling me what#nhappens in the story.",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev10:98",
@@ -110,7 +117,8 @@
    "jp": "#Kn[1,9999]魔王が？",
    "en": "#Kn[1,9999]The Demon King...?",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev10:100",
@@ -124,7 +132,8 @@
    "jp": "…まあ、いいでしょ。#nそれで？",
    "en": "...Well, that will do. And then?",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev10:103",
@@ -138,7 +147,8 @@
    "jp": "#Kn[1,9999]#Kn[0,0]はやっ！　#n省略しすぎですわ！",
    "en": "#Kn[1,9999]#Kn[0,0]That was fast! You#nleft out far too much!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev10:106",
@@ -152,7 +162,8 @@
    "jp": "#Kn[1,9999]童話を５行に省略するのも#nある意味頭が良いってことなの#nかしら？",
    "en": "#Kn[1,9999]I suppose boiling a whole#nfairy tale down to 5 lines#nis clever, in a sense...?",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev10:109",
@@ -166,7 +177,8 @@
    "jp": "#Kn[1,9999]勉強でしたの！？　#nあ、待ちなさいピヨ！",
    "en": "#Kn[1,9999]That was studying!? Ah,#nwait right there, Piyo!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   }
  ]
 }

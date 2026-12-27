@@ -204,7 +204,8 @@
    "jp": "#Kn[0,0]ッ！？",
    "en": "#Kn[0,0]!?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev73:155",
@@ -218,7 +219,8 @@
    "jp": "あ、ううぅ…失礼しました！",
    "en": "Ah, uuugh... Please excuse me!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   }
  ]
 }

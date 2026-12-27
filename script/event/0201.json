@@ -3,9 +3,10 @@
   {
    "id": "ev201:77",
    "jp": "そおぉおおおれ！　#n一億光年ホームランッ！",
-   "en": "Aaand THERE it goes! The#nhundred-million-light-year home run!",
+   "en": "Aaand THERE it goes! The#nhundred-million-light-year#nhome run!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev201:79",
@@ -89,7 +90,8 @@
    "jp": "#Kn[1,9999]ぬがっ！？　#nこ、ここ…この",
    "en": "#Kn[1,9999]Nwagh!? Wh-Wh... Why, you...",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev201:103",
@@ -103,14 +105,16 @@
    "jp": "#Kn[1,9999]あなた…前言撤回ですわ",
    "en": "#Kn[1,9999]Darling... I take back what I just said.",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev201:108",
    "jp": "#Kn[0,14]ピヨ！　決着をつけますわ！",
    "en": "#Kn[0,14]Piyo! I shall settle this#nwith you once and for all!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev201:109",
@@ -124,7 +128,8 @@
    "jp": "#Kn[1,9999]#Kn[0,14]でぇええぇぇい！　#n魔球１．７！！",
    "en": "#Kn[1,9999]#Kn[0,14]Raaaaaagh! Magic Pitch 1.7!!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev201:113",
@@ -138,14 +143,16 @@
    "jp": "#Kn[1,9999]#Kn[0,14]バット構えてないバッターの#n顔面にボール投げた人間の#n声なんて聞こえませんわ！",
    "en": "#Kn[1,9999]#Kn[0,14]I cannot hear a person who throws#nballs in a batter's face before#nshe has even raised her bat!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev201:115",
    "jp": "#Kn[0,9999]#Kn[0,14]もう一発っ！　#nふんぬっ！",
    "en": "#Kn[0,9999]#Kn[0,14]And here is another! Hnnngh!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev201:117",
@@ -159,7 +166,8 @@
    "jp": "#Kn[1,9999]うりゃああああ～！",
    "en": "#Kn[1,9999]Uryaaaaaah!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev201:126",

@@ -5,7 +5,8 @@
    "jp": "さて、どうしたものかしら。#n戦闘準備出来てると#n思ってたんだけど…",
    "en": "Now then, what should#nwe do? I thought we were#nall ready for battle, but...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev3:78",
@@ -26,7 +27,8 @@
    "jp": "コスチュームってことは#n赤槍だね！",
    "en": "If it's costumes, that#nmeans the Red Spear!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev3:85",
@@ -54,7 +56,8 @@
    "jp": "ちゃんとジュースも買ったよ！",
    "en": "I made sure to buy juice, too!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev3:93",
@@ -66,9 +69,10 @@
   {
    "id": "ev3:96",
    "jp": "そんなに毎日お菓子食べると#n太っちゃうよ？",
-   "en": "If you eat sweets every single day#nlike that, you'll get fat, you know?",
+   "en": "If you eat sweets every#nsingle day like that,#nyou'll get fat, you know?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev3:98",
@@ -80,9 +84,10 @@
   {
    "id": "ev3:101",
    "jp": "わかってるよ～…あ！　今日は#nピヨコ饅頭Ｚの発売日だ！　#nちょっと行ってくる～",
-   "en": "I knooow... Oh! Piyoko Bun Z goes#non sale today! I'll be right baaack!",
+   "en": "I knooow... Oh! Piyoko Bun Z goes on#nsale today! I'll be right baaack!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev3:104",
@@ -96,14 +101,16 @@
    "jp": "#Kn[1,9999]あんなに毎日走り回ってるん#nだし、大丈夫ですよきっと…",
    "en": "#Kn[1,9999]She runs around so much every#nday, I'm sure she'll be all right...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev3:107",
    "jp": "行き過ぎるところがあったら#nまた私が言いますから…#nケホケホ",
    "en": "If she ever goes too far,#nI'll have another word#nwith her... *cough cough*",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev3:108",
@@ -117,7 +124,8 @@
    "jp": "はい…ふふふ",
    "en": "Okay... Hee hee.",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   }
  ]
 }

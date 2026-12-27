@@ -5,42 +5,48 @@
    "jp": "さて皆さん、長期休暇は#nいかがでしたか？",
    "en": "Now then, everyone, how#nwas your nice long vacation?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev19:77",
    "jp": "リフレッシュした所で#n次の作戦を伝えます",
    "en": "Since you're all refreshed, I'll tell#nyou about our next operation.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev19:78",
    "jp": "偵察隊の報告をセレナと#n検討した結果",
    "en": "Serena and I have gone#nover the scouting party's#nreport, and as a result...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev19:79",
    "jp": "チヨダ区：オレンジネイル軍を#n攻めることにしました",
-   "en": "...we've decided to attack the#nOrange Nail army of Chiyoda Ward!",
+   "en": "...we've decided to attack the Orange#nNail army of Chiyoda Ward!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev19:80",
    "jp": "ぶっちゃけ、有力勢力は#nチヨダとシンジュクしか#n残ってなくて",
    "en": "To be frank, the only major powers#nleft are Chiyoda and Shinjuku...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev19:81",
    "jp": "消去法で決めたってのも#nあるんだけどね",
    "en": "...so it was partly just a#nprocess of elimination.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev19:83",
@@ -54,7 +60,8 @@
    "jp": "そこが問題なのです",
    "en": "That is exactly the problem.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev19:87",
@@ -68,7 +75,8 @@
    "jp": "あまりにも情報がなさすぎます",
    "en": "There is far too little#ninformation about them.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev19:91",
@@ -82,7 +90,8 @@
    "jp": "用心した方が良い#nということですね…",
    "en": "So you're saying we#nhad better be careful...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev19:98",
@@ -152,7 +161,8 @@
    "jp": "なんだい？",
    "en": "What is it?",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev19:133",
@@ -166,7 +176,8 @@
    "jp": "そうか、ご苦労…",
    "en": "Have they, now. Good work...",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev19:142",
@@ -180,7 +191,8 @@
    "jp": "良好…",
    "en": "Satisfactory...",
    "box": "dialogue",
-   "speaker": "マスター"
+   "speaker": "マスター",
+   "balloon": "right"
   },
   {
    "id": "ev19:145",
@@ -194,7 +206,8 @@
    "jp": "そうか…。#nならば、我が軍の力を見せて#nやろう…",
    "en": "Is that so... Then I shall show#nthem the might of our army...",
    "box": "dialogue",
-   "speaker": "マスター"
+   "speaker": "マスター",
+   "balloon": "right"
   },
   {
    "id": "ev19:147",

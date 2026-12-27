@@ -45,7 +45,8 @@
    "jp": "#Kn[1,9999]わッ！？　#nみつかっちゃった！",
    "en": "#Kn[1,9999]Whoa!? She found Piyo!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev80:100",
@@ -120,7 +121,8 @@
    "jp": "#Kn[1,9999]うう、マスターひどい～…",
    "en": "#Kn[1,9999]Uuu, Master, you're so meeean...",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev80:127",
@@ -155,7 +157,8 @@
    "jp": "ええ～！？　#nそんなのひどいよー！！　#n…あ",
    "en": "Whaaaat!? That's so mean!! ...Oh.",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev80:144",
@@ -169,7 +172,8 @@
    "jp": "#Kn[1,9999]わわ！　しまった！",
    "en": "#Kn[1,9999]Waaah! Oh no!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev80:149",
@@ -190,14 +194,16 @@
    "jp": "うぅ～…",
    "en": "Uuuh...",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev80:163",
    "jp": "本当はこんな大事にはしたく#nなかったのですが…残念です",
    "en": "I truly did not wish to make such#na fuss over this... It is a shame.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev80:165",
@@ -211,7 +217,8 @@
    "jp": "私は別に自分のオヤツが摘み#n食いされたから怒っているの#nではありません",
    "en": "I am not angry simply#nbecause someone helped#nthemselves to my snack.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev80:170",
@@ -225,21 +232,24 @@
    "jp": "う、うん…",
    "en": "Y-Yeah...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev80:176",
    "jp": "事件当時は丁度掃除した後、#n床には生乾きのワックス…",
    "en": "At the time of the incident, the#nfloor had just been cleaned,#nand the wax was still half wet...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev80:177",
    "jp": "そこに残された一つだけの足跡#n消えたお饅頭…導き出される#n答えは一つです",
    "en": "A single set of footprints, and#nthe vanished buns... They#npoint to only one answer.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev80:179",
@@ -253,7 +263,8 @@
    "jp": "でも足跡はピヨの物だけ#nだったのよ？",
    "en": "But the only footprints#nthere were yours, Piyo.",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev80:183",
@@ -267,14 +278,16 @@
    "jp": "私が発見した時にはまだ#nワックスが乾いていません#nでした",
    "en": "When I made the discovery,#nthe wax had not yet dried.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev80:187",
    "jp": "ですから乾いてから誰かが#n食べたという事はありえません#nそれこそ空を飛べでも…",
    "en": "So they were eaten before#nit dried. To leave no prints,#none would have to fly...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev80:191",
@@ -288,7 +301,8 @@
    "jp": "………",
    "en": "......",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev80:196",
@@ -302,7 +316,8 @@
    "jp": "………",
    "en": "......",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev80:202",
@@ -316,7 +331,8 @@
    "jp": "な、なによ？　#n別に昨日今日飛び始めた#n訳じゃないでしょ？",
    "en": "Wh-What? It's not like I only#nstarted flying yesterday, is it?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev80:208",
@@ -330,7 +346,8 @@
    "jp": "ん？　なによ？",
    "en": "Hm? What is it?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev80:211",
@@ -344,14 +361,16 @@
    "jp": "ええ、全部食べたわよ？　#nあ、セレナのだったの？　#nごめんなさいね",
    "en": "Yeah, I ate them all. Oh, were they#nyours, Serena? Sorry about that.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev80:215",
    "jp": "#Kn[0,14]ほらーーーー！　#nピヨじゃなかったじゃない！",
    "en": "#Kn[0,14]Seeeeee!? It wasn't Piyo!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev80:217",
@@ -365,14 +384,16 @@
    "jp": "#Kn[1,9999]みんな酷いよ！　#n違うっていってるのに全然#n信じてくれないの！",
    "en": "#Kn[1,9999]You're all so mean! Piyo kept#nsaying it wasn't her, and#nnobody believed her at all!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev80:221",
    "jp": "え？　なに？　#nそんな話になってたの？",
    "en": "Huh? What? Is that#nwhat this was about?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev80:224",
@@ -400,7 +421,8 @@
    "jp": "#Kn[1,9999]う…",
    "en": "#Kn[1,9999]Uuh...",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev80:233",
@@ -440,7 +462,8 @@
    "jp": "そ、それはヤダ！！　#n解った！！　#nピヨ、もう摘み食いしない！",
    "en": "N-No, not that!! Okay!! Piyo#nwon't sneak any more food!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev80:251",
@@ -454,7 +477,8 @@
    "jp": "なにを纏めに入っているの#nですか？　#nクレット…",
    "en": "And why are you the one#nwrapping things up? Crett...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev80:256",

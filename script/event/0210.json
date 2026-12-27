@@ -45,7 +45,8 @@
    "jp": "すごいですねー",
    "en": "Wow, this is amazing...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev210:120",
@@ -59,14 +60,16 @@
    "jp": "もう…そこまでドジじゃないよ",
    "en": "Oh, come on... I'm not that clumsy...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev210:124",
    "jp": "っきゃ！？",
    "en": "Eep!?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev210:130",
@@ -80,7 +83,8 @@
    "jp": "へ、平気…慣れてるから…",
    "en": "I-I'm fine... I'm used to it...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev210:134",
@@ -94,7 +98,8 @@
    "jp": "…あれ？#nこれなんだろう？",
    "en": "...Huh? I wonder what this is...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev210:138",
@@ -108,7 +113,8 @@
    "jp": "え？#nど、どういうこと？",
    "en": "Huh? Wh-What do you mean?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev210:140",
@@ -122,7 +128,8 @@
    "jp": "ちょ、ちょっとレイア？！",
    "en": "W-Wait, Leia?!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev210:146",

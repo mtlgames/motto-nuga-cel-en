@@ -12,14 +12,16 @@
    "jp": "静かなる大地。#n静かなる風…。#n静かなる太陽の炎…",
    "en": "O silent earth. O silent wind...#nO silent fire of the sun...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev61:79",
    "jp": "そして静かなる恵みの雨…",
    "en": "And O silent, gracious rain...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev61:81",
@@ -33,14 +35,16 @@
    "jp": "フフフ…#nあはははははははは！！",
    "en": "Hmhmhm... Ahahahahahahaha!!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev61:84",
    "jp": "ついに、ついにきたのよ！　#nこの時が！！",
    "en": "At last, at long last, it has#ncome! The hour is here!!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev61:85",
@@ -52,9 +56,10 @@
   {
    "id": "ev61:86",
    "jp": "全ての勢力は滅び、もうすぐ#n世界は我がザンビ軍のものと#nなる！！",
-   "en": "Every power has fallen, and soon the#nworld will belong to our Zanbi Army!!",
+   "en": "Every power has fallen, and#nsoon the world will belong#nto our Zanbi Army!!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev61:88",
@@ -68,21 +73,24 @@
    "jp": "#Kn[1,9999]見て、ルゥ…この場所#nこの大気に集まり渦巻く争いの#n遺恨…禍々しい憎悪…",
    "en": "#Kn[1,9999]Look, Ruu... See the grudges of#nwar, the baleful hatred, swirling#nin the very air of this place...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev61:90",
    "jp": "そう、この負のエネルギーこそ#n必要だったのよ！",
    "en": "Yes, this negative energy#nis exactly what I needed!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev61:91",
    "jp": "あなた達愚かな人間が争って#nきてくれたおかげで…#n復活が出来るわ！！",
    "en": "And thanks to you foolish#nhumans and all your fighting...#nthe revival can begin!!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev61:92",
@@ -96,7 +104,8 @@
    "jp": "#Kn[1,9999]ククク…あはははは！　#n今こそ開放の時！！",
    "en": "#Kn[1,9999]Heheheh... Ahahahaha!#nNow is the hour of release!!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev61:103",
@@ -117,7 +126,8 @@
    "jp": "アン！　みなさん！",
    "en": "Ann! Everyone!",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev61:114",
@@ -131,7 +141,8 @@
    "jp": "ほんと…#nあなたたちはおバカねぇ…",
    "en": "Honestly... You girls really#nare stupid, aren't you?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev61:118",
@@ -145,14 +156,16 @@
    "jp": "#Kn[1,9999]とりあえず…揃ったとこで#n相手してあげるわ！",
    "en": "#Kn[1,9999]Well, now that we're all#nhere... I'll play with you!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev61:120",
    "jp": "かかってらっしゃい！",
    "en": "Come and get me!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   }
  ]
 }

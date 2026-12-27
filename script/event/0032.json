@@ -26,7 +26,8 @@
    "jp": "パレットよ…",
    "en": "Palette...",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "ザンビ",
+   "balloon": "right"
   },
   {
    "id": "ev32:92",
@@ -38,23 +39,26 @@
   {
    "id": "ev32:94",
    "jp": "人間の最大勢力も滅んだ…。#nこれからは魔族のカオス#nカルチャーの新時代だ…",
-   "en": "The mightiest power of mankind#nhas fallen... Now dawns a new age,#nthe Chaos Culture of demonkind...",
+   "en": "Mankind's mightiest power has#nfallen. Now dawns a new age,#ndemonkind's Chaos Culture...",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "ザンビ",
+   "balloon": "right"
   },
   {
    "id": "ev32:95",
    "jp": "全軍に告げよ！　#nこれから人間界を、我が力で#n屈服させる！",
    "en": "Tell all my hosts! From this#nday, the human world shall#nkneel before my might!",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "ザンビ",
+   "balloon": "right"
   },
   {
    "id": "ev32:96",
    "jp": "攻めて攻めて攻めまくれ！！",
    "en": "Attack, attack, and attack again!!",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "ザンビ",
+   "balloon": "right"
   },
   {
    "id": "ev32:98",
@@ -68,7 +72,8 @@
    "jp": "うぅ…",
    "en": "Ugh...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev32:109",
@@ -82,7 +87,8 @@
    "jp": "#Kn[0,0]ルゥ……、っ！！　#nこ、ここは！？",
    "en": "#Kn[0,0]Ruu...? Ah!! Wh-Where are we!?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev32:112",
@@ -96,14 +102,16 @@
    "jp": "うう…#nどうやら私達はあの尋問の後…",
    "en": "Ohh... It seems that after#nthe interrogation, we...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev32:121",
    "jp": "ほえ？　ココは…",
    "en": "Huh? Where are we...?",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev32:124",
@@ -117,7 +125,8 @@
    "jp": "あれ？　…マスターとマヤは？",
    "en": "Huh? ...Where are the#nMaster and Maya?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev32:129",
@@ -131,14 +140,16 @@
    "jp": "そんな…！",
    "en": "Oh, no...!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev32:134",
    "jp": "#Kn[0,0]クレットもいない…！",
    "en": "#Kn[0,0]Crett's not here either...!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev32:135",
@@ -159,7 +170,8 @@
    "jp": "#Kn[0,0]千代さん！",
    "en": "#Kn[0,0]Chiyo-san!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev32:142",
@@ -180,7 +192,8 @@
    "jp": "リール…",
    "en": "Riel...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev32:149",
@@ -194,7 +207,8 @@
    "jp": "マスター、マヤ、クレット…#n無事でいてね…",
    "en": "Master, Maya, Crett...#nPlease be safe...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev32:160",
@@ -300,7 +314,7 @@
   {
    "id": "ev32:205",
    "jp": "マスター…二人だけだと…#n少し心細いですね",
-   "en": "Master... It's a little lonely#nwith just the two of us, isn't it?",
+   "en": "Master... It's a little scary with#njust the two of us, isn't it?",
    "box": "dialogue",
    "speaker": "マヤ"
   },
@@ -445,7 +459,8 @@
    "jp": "#Kn[1,9999]#Kn[0,4]クレット！　無事だったのね！",
    "en": "#Kn[1,9999]#Kn[0,4]Crett! You're all right!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev32:255",

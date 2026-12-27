@@ -5,7 +5,8 @@
    "jp": "#Kn[0,10]ミナトは……強いですね",
    "en": "#Kn[0,10]Minato is... strong, isn't it?",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev229:79",
@@ -19,7 +20,8 @@
    "jp": "#Kn[1,9999]でも、厳しい戦いの中で#n見えてきた事もあるでしょう",
    "en": "#Kn[1,9999]But surely these hard battles#nhave taught us something too.",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev229:83",
@@ -33,21 +35,24 @@
    "jp": "#Kn[1,9999]戦いの事になると嬉しそう#nですね～リオ姉さん",
    "en": "#Kn[1,9999]You always sound so happy when#nit's about fighting, Rio-neesan.",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev229:87",
    "jp": "相手も苦しい思いをして#nいるはずです",
    "en": "Our opponents must#nbe suffering as well.",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev229:89",
    "jp": "#Kn[0,00]つまり、ここで踏ん張れるか#nどうかが勝負の分かれ目",
    "en": "#Kn[0,00]In other words, whether we can hold#nour ground here will decide it all.",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev229:91",
@@ -61,14 +66,16 @@
    "jp": "#Kn[1,9999]ここで勝利すればトーキョー#nを統一したも同然です",
    "en": "#Kn[1,9999]If we win here, Tokyo#nis as good as united.",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev229:95",
    "jp": "#Kn[0,00]我らに勝利を！#nイエローフラウに栄光を！",
    "en": "#Kn[0,00]Victory to us! Glory to Yellow Frau!",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev229:97",
@@ -82,7 +89,8 @@
    "jp": "#Kn[1,9999]#Kn[0,00]勝利を～～",
    "en": "#Kn[1,9999]#Kn[0,00]To victoryyy~",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev229:101",
@@ -103,7 +111,8 @@
    "jp": "あふぅ…はぁい？",
    "en": "*Yawn*... Yeees?",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev229:107",
@@ -117,7 +126,8 @@
    "jp": "どうって……#nいつも通りじゃないですか",
    "en": "What do you mean...? She's#nthe same as ever, isn't she?",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev229:111",
@@ -131,7 +141,8 @@
    "jp": "#Kn[1,9999]ルカ姉さんはいつも私達の事#nを考えていてくれて#nますよね？",
    "en": "#Kn[1,9999]Luka-neesan is always#nthinking about us, isn't she?",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev229:115",
@@ -143,9 +154,10 @@
   {
    "id": "ev229:117",
    "jp": "#Kn[0,04]今はいつもの調子よりも#n私達の為に頑張ろうって気持#nが勝ってるのだと思います～",
-   "en": "#Kn[0,04]I think that right now, her wish#nto do her best for us is just#nwinning out over her usual mood~",
+   "en": "#Kn[0,04]I think that right now, her wish to do#nher best for us is just winning#nout over her usual mood~",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev229:119",
@@ -159,7 +171,8 @@
    "jp": "レナ姉さん？",
    "en": "Rena-neesan?",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev229:123",
@@ -173,7 +186,8 @@
    "jp": "末っ子ですから～",
    "en": "I'm the youngest, after all~",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev229:127",
@@ -187,7 +201,8 @@
    "jp": "#Kn[1,9999]#Kn[0,04]ふふふ……",
    "en": "#Kn[1,9999]#Kn[0,04]Hehehe...",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev229:131",
@@ -201,7 +216,8 @@
    "jp": "はい～",
    "en": "Okaaay~",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev229:137",

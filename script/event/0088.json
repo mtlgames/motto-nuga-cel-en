@@ -59,7 +59,8 @@
    "jp": "はい？",
    "en": "Yes?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev88:110",
@@ -73,7 +74,8 @@
    "jp": "ええ、入って",
    "en": "Sure, come in.",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev88:121",
@@ -87,7 +89,8 @@
    "jp": "いらっしゃい…あ、あれ？　#nマスター？",
    "en": "Welcome... Huh? Oh? Master?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev88:124",
@@ -101,7 +104,8 @@
    "jp": "レイア、そんな言い方…#nケホケホッ",
    "en": "Leia, don't say it like#nthat... *Cough cough*!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev88:128",
@@ -120,7 +124,8 @@
    "jp": "え、あ、はい…元気ですよ？　#nケホケホッ",
    "en": "Huh? Oh, yes... I'm fine,#nreally. *Cough cough*!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev88:133",
@@ -134,7 +139,8 @@
    "jp": "た、たまたまです…#nちょっと喉がからんで…#nケホケホッ！",
    "en": "Th-That was just by chance...#nI had a little tickle in my#nthroat... *Cough cough*!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev88:136",
@@ -148,7 +154,8 @@
    "jp": "…はい",
    "en": "...Okay.",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev88:145",
@@ -162,7 +169,8 @@
    "jp": "#Kn[1,9999]うう…はい",
    "en": "#Kn[1,9999]Uuu... Okay.",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev88:151",
@@ -176,7 +184,8 @@
    "jp": "そこの戸棚の一番上です…#n手伝います…あわっ！",
    "en": "It's on the top shelf of that#ncupboard... I'll help you... Awah!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev88:159",
@@ -202,7 +211,8 @@
    "jp": "#Kn[0,0]うぎゅ！！",
    "en": "#Kn[0,0]Oof!!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev88:168",
@@ -216,21 +226,24 @@
    "jp": "#Kn[1,9999]はい…",
    "en": "#Kn[1,9999]Okay...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev88:177",
    "jp": "す、すいません…#nマスター",
    "en": "I-I'm sorry... Master.",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev88:178",
    "jp": "#Kn[0,10]も、もう大丈夫ですから…#nそ、その…手を…",
    "en": "#Kn[0,10]I-I'm all right now, so...#nu-um... your hand...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev88:180",
@@ -244,7 +257,8 @@
    "jp": "もう！　レイア！",
    "en": "Oh, honestly! Leia!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev88:184",
@@ -263,7 +277,8 @@
    "jp": "う、わわっ！　#nうぎゅ！",
    "en": "Wa-Wawah! Oof!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev88:195",
@@ -277,7 +292,8 @@
    "jp": "は、鼻が…",
    "en": "M-My nose...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev88:199",
@@ -291,7 +307,8 @@
    "jp": "#Kn[0,0]え！？　やだ…",
    "en": "#Kn[0,0]What!? Oh, no...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev88:203",
@@ -305,14 +322,16 @@
    "jp": "うう…",
    "en": "Uuu...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev88:210",
    "jp": "あ、はい…#nありがとうございます",
    "en": "Oh, yes... Thank you very much.",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev88:212",
@@ -333,7 +352,8 @@
    "jp": "ありがとう…",
    "en": "Thank you...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev88:226",
@@ -347,7 +367,8 @@
    "jp": "うん、解った…#n大丈夫なんだけどな…",
    "en": "Yeah, okay... I'm really#nall right, though...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev88:230",
@@ -361,7 +382,8 @@
    "jp": "うん、じゃあね…",
    "en": "Okay, see you...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   }
  ]
 }

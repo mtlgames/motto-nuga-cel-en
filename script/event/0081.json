@@ -19,7 +19,8 @@
    "jp": "ちょっと貰いすぎちゃって…#n食べる？",
    "en": "Someone gave me too#nmany... Want some?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev81:86",
@@ -33,7 +34,8 @@
    "jp": "#Kn[1,9999]美味しそう…",
    "en": "#Kn[1,9999]Looks delicious...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev81:88",
@@ -47,7 +49,8 @@
    "jp": "#Kn[1,9999]私はいいわ、#nもう少ししてからで…",
    "en": "#Kn[1,9999]I'm fine. I'll wait a little bit longer...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev81:90",
@@ -61,7 +64,8 @@
    "jp": "ピヨちゃん…",
    "en": "Piyo-chan...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev81:96",
@@ -75,7 +79,8 @@
    "jp": "このお饅頭…#nピヨちゃん食べる？",
    "en": "This bun... Would you#nlike to eat it, Piyo-chan?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev81:99",
@@ -89,7 +94,8 @@
    "jp": "ピヨちゃん、よく食べてるね…",
    "en": "You're eating really well, Piyo-chan...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev81:110",
@@ -103,7 +109,8 @@
    "jp": "#Kn[1,9999]まだ食べれる？　#nこれもあげようか？",
    "en": "#Kn[1,9999]Do you still have room? Shall#nI give you this one, too?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev81:113",
@@ -117,7 +124,8 @@
    "jp": "そろそろかな…",
    "en": "It should be about time...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev81:115",
@@ -131,7 +139,8 @@
    "jp": "ああ、躓いてしまいました",
    "en": "Oh dear, I seem to have tripped.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev81:121",
@@ -145,14 +154,16 @@
    "jp": "#Kn[1,9999]美味しそうになったわね…",
    "en": "#Kn[1,9999]Now you look delicious...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev81:125",
    "jp": "ピヨ…ここに寝て？",
    "en": "Piyo... Lie down here, okay?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev81:127",
@@ -166,7 +177,8 @@
    "jp": "だって…立ったままだと#n食べにくいでしょ？",
    "en": "Well... if you're standing up,#nyou'll be hard to eat, won't you?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev81:134",
@@ -180,14 +192,16 @@
    "jp": "面倒だわ、#n縛ってしまいましょう…",
    "en": "This is tiresome. Let#nus just tie her up...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev81:140",
    "jp": "はい…",
    "en": "Yes, ma'am...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev81:142",
@@ -201,7 +215,8 @@
    "jp": "ガクガク…",
    "en": "*Tremble, tremble*...",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev81:158",
@@ -215,7 +230,8 @@
    "jp": "#Kn[0,0]！？",
    "en": "#Kn[0,0]!?",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev81:163",
@@ -236,7 +252,8 @@
    "jp": "ガクガクガクガク…！",
    "en": "*Tremble, tremble, tremble*...!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev81:170",
@@ -257,14 +274,16 @@
    "jp": "…ふう",
    "en": "...Phew.",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev81:182",
    "jp": "#Kn[0,0]ひぃッ！！",
    "en": "#Kn[0,0]Eeek!!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev81:184",
@@ -278,7 +297,8 @@
    "jp": "ルゥちゃん！？　#n今開けるね！",
    "en": "Ruu-chan!? I'll open up right now!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev81:189",
@@ -292,7 +312,8 @@
    "jp": "ルゥちゃーーーん！　#nみんながピヨを食べようと#nするんだよーーー！",
    "en": "Ruu-chaaaan! Everybody's#ntrying to eat Piyoooo!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev81:192",
@@ -306,7 +327,8 @@
    "jp": "え？",
    "en": "Huh?",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev81:202",
@@ -320,21 +342,24 @@
    "jp": "#Kn[0,0]キャーーーーーー！！！",
    "en": "#Kn[0,0]KYAAAAAAAH!!!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev81:211",
    "jp": "#Kn[0,9999]はあはあはぁ…ゆ、夢？",
    "en": "#Kn[0,9999]*Pant, pant*... A-A dream?",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev81:214",
    "jp": "そ、そうだよね…#nみんながそんな…",
    "en": "Y-Yeah, of course...#nThey'd never do that...",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev81:216",
@@ -348,7 +373,8 @@
    "jp": "#Kn[0,0]わわッ！　レイアちゃん！？",
    "en": "#Kn[0,0]Wawah! Leia-chan!?",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev81:220",
@@ -362,7 +388,8 @@
    "jp": "#Kn[0,6]う、うん！　気をつける！",
    "en": "#Kn[0,6]Y-Yeah! I'll be careful!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev81:223",
@@ -376,7 +403,8 @@
    "jp": "なに？",
    "en": "What?",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev81:227",
@@ -390,7 +418,8 @@
    "jp": "いやぁぁぁぁぁぁぁぁ！！！",
    "en": "NOOOOOOOOOO!!!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev81:235",

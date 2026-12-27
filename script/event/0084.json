@@ -5,7 +5,8 @@
    "jp": "#Kn[0,4]１、２、３…#n１、２、３…",
    "en": "#Kn[0,4]One, two, three... One, two, three...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev84:78",
@@ -19,7 +20,8 @@
    "jp": "え？　なにって…#n編み物ですよ？",
    "en": "Hm? What am I doing...?#nI am knitting, of course.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev84:81",
@@ -33,7 +35,8 @@
    "jp": "#Kn[1,9999]…？　#nあ、順番が…#n多分こうですよね…",
    "en": "#Kn[1,9999]...? Oh, I have the order#nwrong... It must go like this...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev84:84",
@@ -47,7 +50,8 @@
    "jp": "#Kn[1,9999]#Kn[0,4]はい、完成です！",
    "en": "#Kn[1,9999]#Kn[0,4]There, all finished!",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev84:87",
@@ -61,7 +65,8 @@
    "jp": "#Kn[1,9999]…ん？",
    "en": "#Kn[1,9999]...Hm?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev84:90",
@@ -82,7 +87,8 @@
    "jp": "#Kn[1,9999]え？　#nああ、ごめんなさいこれじゃ#n解りにくいですよね",
    "en": "#Kn[1,9999]Pardon? Oh, I am sorry. It#nmust be hard to tell like this.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev84:94",
@@ -96,7 +102,8 @@
    "jp": "#Kn[0,4]はい♪　#nこれでわかりますよね？",
    "en": "#Kn[0,4]There ♪ Now you#ncan tell, can you not?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev84:97",
@@ -110,7 +117,8 @@
    "jp": "#Kn[1,9999]マスター喜んで下さるかしら？",
    "en": "#Kn[1,9999]Will the Master be#npleased with it, I wonder?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev84:99",
@@ -124,14 +132,16 @@
    "jp": "ええ、お部屋にいらっしゃる#nかしら…",
    "en": "Yes. I wonder if he is in his room...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev84:108",
    "jp": "マスター、失礼致します。#n突然押しかけてしまい、#n申し訳ありません…",
    "en": "Pardon me, Master. I am sorry#nto drop in on you so suddenly...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev84:110",
@@ -145,21 +155,24 @@
    "jp": "こちら、趣味で編んでみたの#nですが、マスターにと思い#nまして…",
    "en": "I knitted this as a hobby,#nand I thought that you might#nlike to have it, Master...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev84:113",
    "jp": "ちょっと季節に合わないかも#nしれませんが、如何で#nしょうか？",
    "en": "It may not quite suit the#nseason, but what do you think?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev84:114",
    "jp": "少しだけでも、身に着けて#n頂けませんか？",
    "en": "Would you try it on,#nif only for a moment?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev84:116",
@@ -226,7 +239,8 @@
    "jp": "#Kn[0,0]あ！　#n違うんですよ、マスター",
    "en": "#Kn[0,0]Ah! No, not like that, Master.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev84:138",
@@ -240,7 +254,8 @@
    "jp": "#Kn[1,9999]#Kn[0,4]マフラーはこうやって…#nはい、できました",
    "en": "#Kn[1,9999]#Kn[0,4]A scarf goes on like#nthis... There, all done.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev84:141",
@@ -252,9 +267,10 @@
   {
    "id": "ev84:142",
    "jp": "#Kn[1,9999]#Kn[0,4]マフラーをあんなつけ方したり#nして…やんちゃで可愛いですよ#nマスター♪",
-   "en": "#Kn[1,9999]#Kn[0,4]Wearing a scarf like that... You#nare so adorably playful, Master ♪",
+   "en": "#Kn[1,9999]#Kn[0,4]Wearing a scarf like that... You are#nso adorably playful, Master ♪",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev84:143",
@@ -268,7 +284,8 @@
    "jp": "#Kn[0,4]それでは、また自信作が#n出来たらお持ちしますね",
    "en": "#Kn[0,4]Well then, I will bring you my next#nmasterpiece when it is done.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev84:146",
@@ -282,7 +299,8 @@
    "jp": "#Kn[1,9999]ふふふ…",
    "en": "#Kn[1,9999]Heh heh heh...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   }
  ]
 }

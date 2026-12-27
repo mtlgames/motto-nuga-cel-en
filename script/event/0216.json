@@ -33,7 +33,8 @@
    "jp": "#Kn[0,14]そんなみっともないマネは#nできないわ！",
    "en": "#Kn[0,14]I can't do anything that embarrassing!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev216:88",
@@ -47,7 +48,8 @@
    "jp": "#Kn[0,12]よし、演説を行うわよ！",
    "en": "#Kn[0,12]All right, I'm gonna make a speech!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev216:92",
@@ -61,7 +63,8 @@
    "jp": "#Kn[1,9999]#Kn[0,02]私のナイスな演説で#n戦意を高揚させ、#n支配力を回復するの！",
    "en": "#Kn[1,9999]#Kn[0,02]My awesome speech will get#neveryone fired up to fight,#nand our control will recover!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev216:96",
@@ -75,7 +78,8 @@
    "jp": "#Kn[1,9999]#Kn[0,00]さあ！やるわよ！",
    "en": "#Kn[1,9999]#Kn[0,00]Come on! Let's do this!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev216:100",

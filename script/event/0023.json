@@ -12,7 +12,8 @@
    "jp": "あら、やっぱり取り返しに#n来たんですね",
    "en": "Oh my, so you did#ncome to take it back.",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev23:79",
@@ -40,7 +41,8 @@
    "jp": "#Kn[1,9999]あらあら、それは困りました…#n返すと私が怒られるんですが",
    "en": "#Kn[1,9999]Oh my, my, that is a#nproblem... If I give it back, I#nshall be scolded, you see...",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev23:90",
@@ -54,14 +56,16 @@
    "jp": "#Kn[1,9999]では、ドロボウになりたく#nありませんのでー…",
    "en": "#Kn[1,9999]Well then, since I do not#nwant to be a thief~...",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev23:96",
    "jp": "口封じをさせて頂きますね",
    "en": "I shall just have to silence you all.",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev23:99",

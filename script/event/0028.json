@@ -5,7 +5,8 @@
    "jp": "#Kn[0,4]や、やりましたっ！　#nこれでミナトタワーへの砲撃が#n止みます！",
    "en": "#Kn[0,4]W-We did it! Now they'll#nstop shelling Minato Tower!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev28:78",
@@ -26,7 +27,8 @@
    "jp": "あらあら…これまでですか…#n残念",
    "en": "Oh myyy... Is this the#nend for me? What a pity.",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev28:87",
@@ -40,14 +42,16 @@
    "jp": "尋問ですか？　#n怖いですわぁ…",
    "en": "An interrogation? Oh, how scaaary...",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev28:92",
    "jp": "#Kn[0,6]き、緊張感の無い…",
    "en": "#Kn[0,6]N-Not a trace of fear...",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev28:94",
@@ -61,7 +65,8 @@
    "jp": "……",
    "en": "...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   }
  ]
 }

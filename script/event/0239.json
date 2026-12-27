@@ -12,7 +12,8 @@
    "jp": "……ありがとうございます",
    "en": "...Thank you very much.",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev239:79",
@@ -26,7 +27,8 @@
    "jp": "……………",
    "en": "......",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev239:83",
@@ -40,7 +42,8 @@
    "jp": "うぅ………",
    "en": "Uuu...",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev239:87",
@@ -54,7 +57,8 @@
    "jp": "魔璃亜様、おいたわしや…",
    "en": "Oh, Maria-sama... You poor thing...",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev239:91",
@@ -68,14 +72,16 @@
    "jp": "い、いえいえ！#nいえいえいえ！",
    "en": "N-No, no! No, no, no, no!",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev239:95",
    "jp": "べ、別に大衆浴場に馴染ん#nでる魔璃亜様ってイメージ#n崩れるとか思ってません！",
    "en": "I-I wasn't thinking how being#nso at home in a public bath#nruins your image, Maria-sama!",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev239:97",
@@ -89,7 +95,8 @@
    "jp": "はっ！ま、また#nやってしまいましたか！？",
    "en": "Ah! D-Did I do it again!?",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev239:101",
@@ -103,7 +110,8 @@
    "jp": "お仕置きですか～～！？",
    "en": "Am I going to be punished~!?",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev239:105",
@@ -117,7 +125,8 @@
    "jp": "ひぃ！",
    "en": "Eeek!",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev239:109",
@@ -131,7 +140,8 @@
    "jp": "へ………？",
    "en": "Huh...?",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev239:113",
@@ -145,7 +155,8 @@
    "jp": "は、はぁ……",
    "en": "O-Oh... Thank you...",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev239:117",
@@ -159,7 +170,8 @@
    "jp": "いい、いえいえ！#n滅相もない！",
    "en": "N-N-No, no! Perish the thought!",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev239:121",
@@ -173,7 +185,8 @@
    "jp": "は、はい",
    "en": "Y-Yes, ma'am.",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev239:125",
@@ -250,7 +263,8 @@
    "jp": "月一………？",
    "en": "Once a month...?",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev239:159",
@@ -264,7 +278,8 @@
    "jp": "あ……ああああ！#n申し訳ございませんんん！！",
    "en": "Ah... Aaaah! I am so terribly sorryyy!!",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev239:163",
@@ -278,7 +293,8 @@
    "jp": "は、はいぃ……#nあのぅ………",
    "en": "Y-Yes, ma'am... Um...",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev239:167",
@@ -292,7 +308,8 @@
    "jp": "魔璃亜様……？",
    "en": "Maria-sama...?",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev239:175",
@@ -362,7 +379,8 @@
    "jp": "ひぃやぁ！？",
    "en": "Eeeyaah!?",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev239:206",
@@ -374,9 +392,10 @@
   {
    "id": "ev239:208",
    "jp": "あ、あの、魔璃亜様？#nお言葉がおかしく…！",
-   "en": "U-Um, Maria-sama? You're#nstarting to talk funny...!",
+   "en": "U-Um, Maria-sama? Your#nchoice of words...!",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev239:210",
@@ -397,7 +416,8 @@
    "jp": "ひゃ、１００度以上って…！#nし、し死んじゃいますよ！？",
    "en": "O-Over 100 Celsius...!? I-I'll die!",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev239:216",
@@ -411,7 +431,8 @@
    "jp": "そ、そんなぁ～～！？",
    "en": "Oh, nooo~!?",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev239:220",
@@ -425,7 +446,8 @@
    "jp": "し、死んじゃうんですよ！？#n嫌に決まってますぅ！",
    "en": "I-I'd die, you know!?#nOf course I hate it!",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev239:224",
@@ -439,7 +461,8 @@
    "jp": "へ……？",
    "en": "Huh...?",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev239:228",
@@ -453,7 +476,8 @@
    "jp": "い、いえ！いいえ！#nマッサージさせて頂きます！",
    "en": "N-No! Not at all! Please#nlet me massage you!",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev239:232",
@@ -467,7 +491,8 @@
    "jp": "はい、ありがとうございます#n……ふふふ",
    "en": "Yes, thank you... Hee hee hee.",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev239:236",
@@ -481,7 +506,8 @@
    "jp": "はい…わかりました、ふふ",
    "en": "Yes... Understood. Hee hee.",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev239:240",

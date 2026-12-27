@@ -5,7 +5,8 @@
    "jp": "何にもしないで、ボーとしてる#n区は滅びちゃえーってね…",
    "en": "Any ward that just sits around can#ngo to ruiiin... That's what I say.",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev194:78",
@@ -19,14 +20,16 @@
    "jp": "んーー#n…もうちょっと様子を見ましょうか",
    "en": "Hmmm... Let's wait and see#njust a teensy bit longer.",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev194:80",
    "jp": "これからやる気を見せるかも#nしれないからね",
    "en": "They might still show#nus some spirit, after all.",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev194:81",
@@ -40,14 +43,16 @@
    "jp": "ゲームオーバーに向けて#nカウントダウン開始よ…ふふふっ",
    "en": "Let the countdown to Game#nOver begin... Hee hee hee.",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev194:83",
    "jp": "ゲームオーバーが嫌だったら、#nキリキリとゲームを進める事ね！",
-   "en": "If you don't fancy a game over,#nhop to it and get on with the game!",
+   "en": "If you don't fancy a game over, hop#nto it and get on with the game!",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev194:84",
@@ -61,7 +66,8 @@
    "jp": "んん！？何でもないわよ！#nほほほほほ…",
    "en": "Hm!? Oh, nobody at#nall! Hohohohoho...",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev194:86",

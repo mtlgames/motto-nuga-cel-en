@@ -1,6 +1,7 @@
 # Width gate (tools/fit.py): group	unit	widest line in screen pixels	proof shot	lines, scale without a #Scale tag, what the box is
 # Boxes were read off ruler and marker shots (tools/marker.py). Shots: work/qa/shots/boxes/, remade by those builds.
 dialogue	px	232	work/qa/shots/boxes/dialogue.png	lines=3 scale=0.8 speech balloon; the bar without a portrait is wider
+dialogue_right	px	232	work/qa/shots/boxes/dialogue_right.png	lines=3 scale=0.8 under=204 balloon of a speaker on the left: the page heart covers x 427-457, beside its second and third line
 choice	px	230	work/qa/shots/boxes/choice.png	lines=1 scale=1.0 one answer, highlighted across 235 px
 bar	px	440	work/qa/shots/boxes/bar.png	lines=3 scale=0.8 message bar across the screen, as high as its text
 bar_answer	px	140	work/qa/shots/boxes/bar_answer.png	lines=1 scale=0.8 answers under a bar, centred, highlight 115-147 px

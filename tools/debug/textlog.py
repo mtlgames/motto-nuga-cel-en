@@ -91,15 +91,10 @@ def main():
         if args.warp:
             g.warp(*args.warp)   # clears the breakpoints, so the log starts after it
         for poke in args.poke:
-            where, value = poke.split("=")
-            base, _, offset = where.lstrip("*").partition("+")
-            address = int(base, 16)
-            if where.startswith("*"):
-                address = g.u32(address)
-            g.poke32(address + int(offset or "0", 16), int(value, 16))
+            g.poke(poke)
         log = Log(g)
         for i, step in enumerate(regen.expand(args.route, {}).split(";")):
-            g.play(step)
+            g.step(step)
             if args.every and i % args.every == 0:
                 g.shot(f"{i:03d}.png")
         g.shot("end.png")

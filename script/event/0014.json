@@ -5,7 +5,8 @@
    "jp": "#Kn[0,4]セレナさんの言う通り、#nあっさりと侵入できたわ！",
    "en": "#Kn[0,4]It's just like Serena-san said.#nWe got in without any trouble!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev14:78",
@@ -19,7 +20,8 @@
    "jp": "！？",
    "en": "!?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev14:84",
@@ -40,14 +42,16 @@
    "jp": "#Kn[1,9999]これって…セレナさん！？",
    "en": "#Kn[1,9999]This is... Serena-san!?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev14:106",
    "jp": "いない！？",
    "en": "She's gone!?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev14:109",
@@ -61,7 +65,8 @@
    "jp": "アハハハハハ！　#n笑っちゃうネェ",
    "en": "Ah ha ha ha ha! Oh, that's a laugh!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:115",
@@ -75,7 +80,8 @@
    "jp": "こうも簡単に引っかかって#nくれるとは…",
    "en": "To think you'd walk#ninto it as easy as this...",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:120",
@@ -89,7 +95,8 @@
    "jp": "そのようね…",
    "en": "Looks that way...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev14:126",
@@ -103,7 +110,8 @@
    "jp": "お姉様のおっしゃる通りですわ#nレッドランス軍…投降しなさい",
    "en": "It is just as you say, dear sister.#nRed Lance army... surrender.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev14:133",
@@ -117,7 +125,8 @@
    "jp": "#Kn[1,9999]セレナさん！！",
    "en": "#Kn[1,9999]Serena-san!!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev14:139",
@@ -131,14 +140,16 @@
    "jp": "#Kn[1,9999]そんなぁ…セレナちゃんが…",
    "en": "#Kn[1,9999]No way... Serena-chan...",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev14:144",
    "jp": "無駄な抵抗は止めなさい…#nこの状況であなた達に勝ち目が#nないこと位…解るでしょう？",
-   "en": "Cease this useless resistance...#nSurely you can see that you have no#nchance of winning as things stand?",
+   "en": "Cease this useless resistance...#nSurely you see that you have#nno chance of winning like this?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev14:146",
@@ -159,14 +170,16 @@
    "jp": "賢明な判断ですね…。#nこの者達を牢獄に連れて#n行きなさい…",
    "en": "A wise decision... Take these#npeople away to the dungeon...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev14:153",
    "jp": "はっ！！",
    "en": "Yes, ma'am!!",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev14:156",
@@ -180,14 +193,16 @@
    "jp": "あはははは、愉快愉快。#nやっぱり戦いはココ…頭だね",
    "en": "Ah ha ha ha! What a treat! Battles#nare won up here... with brains.",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:172",
    "jp": "どうしたんだいセレナ？　#n浮かない顔してさ…",
    "en": "What's the matter, Serena?#nWhy the long face...",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:173",
@@ -201,7 +216,8 @@
    "jp": "フフン、あまりいい気分では#nないだろうけど、コレは戦い#n仕方がないことなんだよ…",
    "en": "Hmhm, I don't suppose it#nfeels too good, but this is#nwar. It can't be helped...",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:175",
@@ -215,35 +231,40 @@
    "jp": "セレナ…",
    "en": "Serena...",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:177",
    "jp": "アタシはね…うれしいのさ#nあんたが自分からココに#n来てくれるなんて…",
    "en": "Me, I'm... happy, see.#nThat you'd come here to#nme of your own accord...",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:179",
    "jp": "セレナ、ずっとココにいて#nおくれ、二人で世界を統一#nしようじゃないか",
    "en": "Serena, stay here with me#nfor good. Let's unite the#nworld, just the two of us.",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:180",
    "jp": "チカラのある者が頂点を目指す#nのは義務なんだよ、フフフ…",
    "en": "If you've got power, it's your duty#nto aim for the top. Heh heh heh...",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:191",
    "jp": "んきゅー！　#n開かない開かない！",
    "en": "Nnngyuuu! It won't#nopen, it won't open!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev14:193",
@@ -257,7 +278,8 @@
    "jp": "むきゅう…",
    "en": "Mukyuu...",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev14:199",
@@ -271,14 +293,16 @@
    "jp": "とりあえずは大人しくしてる#nしかないわね…",
    "en": "For now, all we can do#nis behave ourselves...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev14:202",
    "jp": "ジタバタするにも…今は…",
    "en": "Even if we're going to put#nup a struggle... right now...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev14:205",
@@ -297,9 +321,10 @@
   {
    "id": "ev14:209",
    "jp": "ダディャーナザァンオンドゥル#nルラギッタンディスカー！！　#nってやつだね！",
-   "en": "\"TACHIBANA-SAAAN! HAFF YOU#nREARRY BETWAYED USH!?\" Like that!",
+   "en": "\"TACHIBANA-SAAAN! HAFF#nYOU REARRY BETWAYED#nUSH!?\" Like that!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev14:211",
@@ -313,7 +338,8 @@
    "jp": "そのことなんですが…本当に#n私達を裏切ったのでしょうか？",
    "en": "About that... Did she#nreally betray us, I wonder?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev14:217",
@@ -327,7 +353,8 @@
    "jp": "はい…",
    "en": "Yes...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev14:221",
@@ -341,7 +368,8 @@
    "jp": "ええ、それは…",
    "en": "Yes, it's...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev14:226",
@@ -376,7 +404,8 @@
    "jp": "#Kn[0,10]な、どうしたんですか！？　#nそんなに静まり返って！",
    "en": "#Kn[0,10]Wh-What is the matter!? Why#nhave you all gone so quiet!?",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev14:254",
@@ -390,7 +419,8 @@
    "jp": "#Kn[0,0]へっ！？　な、なななななな#n何を言ってるんですかピヨ！",
    "en": "#Kn[0,0]Huh!? Wh-Wh-Wh-Wh-Whatever#nare you talking about, Piyo!?",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev14:257",
@@ -404,7 +434,8 @@
    "jp": "#Kn[0,0]そ、それは！？",
    "en": "#Kn[0,0]Th-That is...!?",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev14:259",
@@ -418,7 +449,8 @@
    "jp": "と、とにかく！　#n今鍵をあけますね！",
    "en": "I-In any case! I shall#nopen the lock at once!",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev14:263",
@@ -432,14 +464,16 @@
    "jp": "#Kn[0,4]おまかせください！",
    "en": "#Kn[0,4]Leave it to me!",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev14:266",
    "jp": "#Kn[0,9999]#Kn[0,4]パネールポエレール♪#nフルレットォ！",
    "en": "#Kn[0,9999]#Kn[0,4]Panelle Poerelle ♪ Fulletto!",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev14:267",
@@ -453,7 +487,8 @@
    "jp": "何って、魔法の呪文ですが？",
    "en": "What, you ask? A magic#nincantation, of course.",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev14:272",
@@ -467,7 +502,8 @@
    "jp": "#Kn[0,10]パエールポレール……あれ？",
    "en": "#Kn[0,10]Paerelle Porelle...... Huh?",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev14:275",
@@ -481,28 +517,32 @@
    "jp": "#Kn[0,6]じゅ、呪文なんて飾りですわ！　#n偉い人には解らないのですわ！",
    "en": "#Kn[0,6]I-Incantations are only for#nshow! The higher-ups simply#ndo not understand that!",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev14:279",
    "jp": "#Kn[0,9999]パレールモレール#nフルラットー！　#nマジックハンマー！",
    "en": "#Kn[0,9999]Parelle Morelle Fullatto!#nMagic Hammer!",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev14:280",
    "jp": "えい！",
    "en": "Hah!",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev14:282",
    "jp": "えい！　えい！　えい！",
    "en": "Hah! Hah! Hah!",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev14:285",
@@ -516,21 +556,24 @@
    "jp": "私はルゥではありませんわ！　#nちょっとまちなさい！",
    "en": "I am not Ruu, I tell you!#nDo wait a moment!",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev14:289",
    "jp": "なかなか頑丈ねぇ…ハァハァ#nこうなったら！　#nうぉおおおおおりゃああ！",
-   "en": "Quite the sturdy one... *pant, pant*#nIn that case! Uoooooh... RAAAGH!!",
+   "en": "Quite the sturdy one... *pant, pant* In#nthat case! Uoooooh... RAAAGH!!",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev14:292",
    "jp": "ひゃあ！#n手がしびれた～～～！",
    "en": "Eeek! My hands have#ngone all nuuumb!",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev14:295",
@@ -544,14 +587,16 @@
    "jp": "ひゃあ！　見つかった！　#n逃げなきゃ！　あっ！？",
    "en": "Eeek! I have been#nspotted! I must run! Ah!?",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev14:301",
    "jp": "いったぁ～い！",
    "en": "Owwwie!",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev14:303",
@@ -565,14 +610,16 @@
    "jp": "みんな、なぜ下着ではなく#n水着を着けているのかは#nツッコンじゃだめよ！",
    "en": "Now, nobody ask why she's#nwearing a swimsuit under#nthere and not underwear!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev14:308",
    "jp": "大人の事情だから！",
    "en": "It's for grown-up reasons!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev14:310",
@@ -586,7 +633,8 @@
    "jp": "そ！　色々と大変なのよ！",
    "en": "That's right! It's a tough#nbusiness, in all sorts of ways!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev14:315",
@@ -607,7 +655,8 @@
    "jp": "うっひゃあー",
    "en": "Eeeeeek!",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev14:326",
@@ -621,7 +670,8 @@
    "jp": "ん？　開きました…",
    "en": "Hm? It's open...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev14:331",
@@ -633,9 +683,10 @@
   {
    "id": "ev14:334",
    "jp": "牢屋番もいないことだし#n今のうちにココから出るわ！",
-   "en": "There's no jailer around, either.#nLet's get out of here while we can!",
+   "en": "There's no jailer around, either. Let's#nget out of here while we can!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev14:335",
@@ -656,21 +707,24 @@
    "jp": "なんだって！？　#nいったいどうやって！",
    "en": "What was that!? How in#nblazes did they manage it!?",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:353",
    "jp": "癪だねぇ…#nこうなったら私の手で#n引導を渡してやるよ！",
    "en": "Now that's just irritating...#nFine, then I'll finish 'em off#nwith my own two hands!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:361",
    "jp": "#Kn[0,0]にゃ！　あの部屋！",
    "en": "#Kn[0,0]Mrow! That room!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev14:363",
@@ -684,21 +738,24 @@
    "jp": "#Kn[0,4]よかった！　これで！",
    "en": "#Kn[0,4]Thank goodness! Now we can...!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev14:367",
    "jp": "#Kn[0,9999]装備完了！",
    "en": "#Kn[0,9999]All geared up!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev14:371",
    "jp": "そこまでだよあんた達！",
    "en": "That's as far as you go, you lot!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:373",
@@ -712,14 +769,16 @@
    "jp": "#Kn[1,9999]私自ら始末してやるよ！　#n表に出な！",
    "en": "#Kn[1,9999]I'll take care of you#nmyself! Step outside!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:424",
    "jp": "な、なかなかやるじゃないか！　#nしかし、残念ながらあんた達の#n負けだね…",
-   "en": "N-Not half bad, are you! But sorry#nto say, you lot have already lost...",
+   "en": "N-Not half bad, are you! But sorry to#nsay, you lot have already lost...",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:426",
@@ -733,28 +792,32 @@
    "jp": "クククク…アハハハハハハ！！",
    "en": "Heh heh heh heh...#nAh ha ha ha ha ha!!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:429",
    "jp": "あんた達が牢屋でおネンネ#nしてる間に、ミナト区に大量の#n爆発物を仕掛けておいたのさ！",
    "en": "While you lot were beddy-bye#nin your cell, I had Minato#nstuffed with explosives!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:430",
    "jp": "ついでにあんた達が持ってる#n『#Color[3]欠落たる異聞書#Color[0]』…",
    "en": "And while they were at it, that#n'#Color[3]Lost Apocrypha#Color[0]' of yours...",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:431",
    "jp": "今頃はアタシの部下が#n手に入れている頃かねぇ？　#nフフフ",
    "en": "My people should be getting#ntheir hands on it right about#nnow, eh? Heh heh heh.",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:434",
@@ -775,7 +838,8 @@
    "jp": "#Kn[1,9999]はっはっは！　#n戦いは腕力じゃない#n…頭なんだよ、ふふ",
    "en": "#Kn[1,9999]Ha ha ha! Battles ain't#nabout muscle... They're#nabout brains, heh heh.",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:441",
@@ -787,30 +851,34 @@
   {
    "id": "ev14:442",
    "jp": "少しでもおかしなマネを#nしてごらん？　このスイッチを#n押しちまうよ？",
-   "en": "Just you try anything funny. I might#ngo and push this little switch, see?",
+   "en": "Just you try anything funny.#nI might go and push#nthis little switch, see?",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:443",
    "jp": "外に出たから、景気よく#n吹っ飛ぶミナトタワーが#nよく見えるだろうねぇ",
    "en": "Now that we're outside, we'll#nhave a lovely view of Minato#nTower going up with a bang.",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:444",
    "jp": "さぁ、さっさと投降しな！",
    "en": "Come on, hurry up and surrender!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:448",
    "jp": "その通りです…",
    "en": "That is quite right...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev14:450",
@@ -824,21 +892,24 @@
    "jp": "#Kn[1,9999]戦いというのは…#n頭で戦うものなのです…#nお姉様…",
    "en": "#Kn[1,9999]Battles are won with#nbrains... dear sister...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev14:457",
    "jp": "！？　セレナ！　#nこの剣はどういうッ！？",
    "en": "!? Serena! What's the#nmeaning of this sword--!?",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:458",
    "jp": "まさか…#nあたしを裏切るつもりかい！？",
    "en": "Don't tell me... you#nmean to betray me!?",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:459",
@@ -852,7 +923,8 @@
    "jp": "セレナさん！",
    "en": "Serena-san!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev14:465",
@@ -866,21 +938,24 @@
    "jp": "爆発物設置は全て失敗に#n終わってます。#n仕掛けにむかった兵士は…",
    "en": "Every attempt to plant the explosives#nhas ended in failure. As for the#nsoldiers who went to set them...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev14:471",
    "jp": "私が倒したわ…",
    "en": "I took them down...",
    "box": "dialogue",
-   "speaker": "アン"
+   "speaker": "アン",
+   "balloon": "right"
   },
   {
    "id": "ev14:474",
    "jp": "#Kn[0,0]あなたは…アングレット！",
    "en": "#Kn[0,0]You're... Annglet!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev14:476",
@@ -894,7 +969,8 @@
    "jp": "アンは…元々レッドランスに#nいた戦士です…",
    "en": "Ann is... a warrior who used#nto be with Red Lance...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev14:482",
@@ -908,7 +984,8 @@
    "jp": "初…ミ…モガっ！",
    "en": "News to Mi...ku Hatsu-- mmph!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev14:487",
@@ -929,28 +1006,32 @@
    "jp": "宝石？",
    "en": "A gem?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev14:501",
    "jp": "きれー",
    "en": "Pretty...",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev14:504",
    "jp": "きさま！？　#n私の『#Color[3]欠落たる異聞書#Color[0]』を#n返せ！！",
    "en": "Why, you!? Give me back#nmy '#Color[3]Lost Apocrypha#Color[0]'!!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:507",
    "jp": "#Kn[0,0]『#Color[3]欠落たる異聞書#Color[0]』！？　#nその宝石が！？",
    "en": "#Kn[0,0]The '#Color[3]Lost Apocrypha#Color[0]'!? That gem is!?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev14:508",
@@ -962,16 +1043,18 @@
   {
    "id": "ev14:511",
    "jp": "そうだったの…私達はてっきり#n３冊の本のことを意味している#nものだと思ってた…",
-   "en": "So that's how it was... We just#nassumed that it meant three books...",
+   "en": "So that's how it was... We#njust assumed that it#nmeant three books...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev14:512",
    "jp": "なかなか見つからない#nハズだわ…",
    "en": "No wonder we've had such#ntrouble finding them...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev14:514",
@@ -985,21 +1068,24 @@
    "jp": "これで私達は#n『#Color[3]欠落たる異聞書#Color[0]』の２つを#n手に入れた事になる",
    "en": "With this, two parts of the '#Color[3]Lost#nApocrypha#Color[0]' are now in our hands.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev14:519",
    "jp": "うぐぐ！　セレナ！！　#nあんたが私を騙すとは！",
    "en": "Grrrgh! Serena!! To#nthink you'd trick me!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:520",
    "jp": "アンとか言ったか！　#n…あんたがセレナを#nそそのかしたって訳かい！",
    "en": "And you, Ann, or whatever#nyour name is! ...So you're the#none who put Serena up to this!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:521",
@@ -1027,7 +1113,8 @@
    "jp": "何者です？",
    "en": "Who are you?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev14:536",
@@ -1041,7 +1128,8 @@
    "jp": "…相談？",
    "en": "...A matter to discuss?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev14:538",
@@ -1055,7 +1143,8 @@
    "jp": "…聞きましょう",
    "en": "...Let us hear it.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev14:540",
@@ -1076,7 +1165,8 @@
    "jp": "うわさレベルでしか聞き及んで#nおりませんが…",
    "en": "I have heard of it only as a rumor...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev14:543",
@@ -1097,7 +1187,8 @@
    "jp": "！！",
    "en": "!!",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev14:547",
@@ -1118,7 +1209,8 @@
    "jp": "裏切る振りをして進入しろ#nということですね…",
    "en": "You are telling me to get inside#nby pretending to turn traitor...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev14:551",
@@ -1132,7 +1224,8 @@
    "jp": "『#Color[3]欠落たる異聞書#Color[0]』か…",
    "en": "The '#Color[3]Lost Apocrypha#Color[0]'...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev14:553",
@@ -1146,7 +1239,8 @@
    "jp": "ルゥさん…#nでは協力お願いします",
    "en": "Ruu-san... I ask for#nyour cooperation, then.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev14:563",
@@ -1160,14 +1254,16 @@
    "jp": "作戦では皆が牢獄に#n入れられます",
    "en": "According to the plan, everyone#nwill be put in the dungeon.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev14:565",
    "jp": "私の誘導で簡単に牢獄へ#n入れるよう手配しますので#n彼女らの救助を頼みましたよ",
    "en": "I shall guide you into the#ndungeon without difficulty.#nPlease see to their rescue.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev14:566",
@@ -1181,7 +1277,8 @@
    "jp": "まさか…そんな…",
    "en": "It can't be... No...",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:578",
@@ -1195,7 +1292,8 @@
    "jp": "く…",
    "en": "Ngh...",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:581",
@@ -1223,7 +1321,8 @@
    "jp": "セレナ…",
    "en": "Serena...",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:585",
@@ -1237,28 +1336,32 @@
    "jp": "…ああ……よくわかったよ",
    "en": "...Yeah...... I understand, all right.",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:588",
    "jp": "だが！　あたしはそれを#n認めるわけにはいかない！",
    "en": "But! That's something#nI just can't accept!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:589",
    "jp": "それを認めたら…あたしは#nあたしではなくなってしまう！",
    "en": "If I accepted that... I#nwouldn't be me anymore!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:590",
    "jp": "自分の人生を否定しなきゃ#n得られない安息なんて#nゴメンだね！",
-   "en": "If I've got to deny my whole life to get#na bit of peace, then you can keep it!",
+   "en": "If I've got to deny my whole#nlife to get a bit of peace,#nthen you can keep it!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:595",
@@ -1272,14 +1375,16 @@
    "jp": "敗北は認めるよ！　#nこのエリアはお前達の#n好きにするがいい！",
    "en": "I'll admit I lost! Do whatever#nyou like with this area!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:599",
    "jp": "だがこれで終わらないよ！#nさらばだ！",
    "en": "But this ain't over! Farewell!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev14:601",
@@ -1293,14 +1398,16 @@
    "jp": "わわ！　逃げちゃった！",
    "en": "Wawah! She got away!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev14:609",
    "jp": "お姉様…",
    "en": "Dear sister...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev14:611",
@@ -1314,7 +1421,8 @@
    "jp": "みなさんすみませんでした…",
    "en": "Everyone, I am truly sorry...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev14:615",
@@ -1333,9 +1441,10 @@
   {
    "id": "ev14:621",
    "jp": "ホントに～？　ムラサキちゃん#nいいとこ見せようと思ってるん#nじゃないの～？",
-   "en": "Reeeally? You're not just trying to#nlook good, are you, Murasaki-chan~?",
+   "en": "Reeeally? You're not just#ntrying to look good, are#nyou, Murasaki-chan~?",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev14:622",
@@ -1363,7 +1472,8 @@
    "jp": "遠回しな言い方をしてしまって#nごめんなさいね",
    "en": "I am sorry for putting it in#nsuch a roundabout way.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev14:630",
@@ -1377,14 +1487,16 @@
    "jp": "『#Color[3]欠落たる異聞書#Color[0]』はこれで#n二つ",
    "en": "That makes two parts#nof the '#Color[3]Lost Apocrypha#Color[0]'.",
    "box": "dialogue",
-   "speaker": "アン"
+   "speaker": "アン",
+   "balloon": "right"
   },
   {
    "id": "ev14:635",
    "jp": "あと一つの所在…それは私にも#nわからないが…何か分かったら#n情報を提供しよう…",
    "en": "Where the last one lies...#neven I don't know. But if I#nlearn anything, I'll pass it on...",
    "box": "dialogue",
-   "speaker": "アン"
+   "speaker": "アン",
+   "balloon": "right"
   },
   {
    "id": "ev14:637",
@@ -1405,21 +1517,24 @@
    "jp": "勘違いをしないで。　私は別に#nレッドランスの味方じゃない…",
    "en": "Don't misunderstand. I'm#nno ally of Red Lance...",
    "box": "dialogue",
-   "speaker": "アン"
+   "speaker": "アン",
+   "balloon": "right"
   },
   {
    "id": "ev14:642",
    "jp": "私の目的は『#Color[3]欠落たる異聞書#Color[0]』#nの真実…それだけよ…",
-   "en": "What I want is the truth of the#n'#Color[3]Lost Apocrypha#Color[0]'... Nothing more...",
+   "en": "What I want is the truth of the '#Color[3]Lost#nApocrypha#Color[0]'... Nothing more...",
    "box": "dialogue",
-   "speaker": "アン"
+   "speaker": "アン",
+   "balloon": "right"
   },
   {
    "id": "ev14:646",
    "jp": "#Kn[0,0]消えた！？",
    "en": "#Kn[0,0]She vanished!?",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev14:647",
@@ -1461,7 +1576,8 @@
    "jp": "パレットよ",
    "en": "Palette.",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "ザンビ",
+   "balloon": "right"
   },
   {
    "id": "ev14:668",
@@ -1475,7 +1591,8 @@
    "jp": "#Kn[1,9999]世界は動き出したようだな",
    "en": "#Kn[1,9999]The world, it seems,#nhas begun to move.",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "ザンビ",
+   "balloon": "right"
   },
   {
    "id": "ev14:671",
@@ -1489,21 +1606,23 @@
    "jp": "我が望み…わかっているな",
    "en": "What I desire... You know it well.",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "ザンビ",
+   "balloon": "right"
   },
   {
    "id": "ev14:673",
    "jp": "心得ております",
-   "en": "I do indeed, my lord.",
+   "en": "I do indeed.",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev14:674",
    "jp": "カオスカルチャー、#n新時代の創造…#nそれこそが我が望み…",
-   "en": "Chaos Culture. The creation of a#nnew age... That is what I desire...",
+   "en": "Chaos Culture. The creation of a new#nage... That is what I desire...",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "ザンビ",
+   "balloon": "right"
   },
   {
    "id": "ev14:675",
@@ -1517,7 +1636,8 @@
    "jp": "世界に混沌を…#nパレット…#n邪魔なものは…",
    "en": "Chaos unto the world... Palette...#nThose who stand in my way...",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "ザンビ",
+   "balloon": "right"
   },
   {
    "id": "ev14:677",
@@ -1531,12 +1651,13 @@
    "jp": "そろそろ舞台からおろせ…",
    "en": "It is time they were#ntaken off the stage...",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "ザンビ",
+   "balloon": "right"
   },
   {
    "id": "ev14:679",
    "jp": "はっ…",
-   "en": "Yes, my lord...",
+   "en": "Understood...",
    "box": "dialogue",
    "speaker": "パレット"
   }

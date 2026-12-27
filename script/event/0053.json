@@ -19,7 +19,8 @@
    "jp": "ここは絶対に死守して#nみせるわ！",
    "en": "We'll hold this place no#nmatter what it takes!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev53:85",
@@ -33,7 +34,8 @@
    "jp": "うん！　負けない！",
    "en": "Yeah! We won't lose!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   }
  ]
 }

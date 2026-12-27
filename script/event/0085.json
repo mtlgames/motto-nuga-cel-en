@@ -5,7 +5,8 @@
    "jp": "…以上です。#n定例作戦会議はこれで#n終了となります",
    "en": "...And that is all. This concludes#nour regular strategy meeting.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev85:78",
@@ -26,14 +27,16 @@
    "jp": "#Kn[1,9999]３秒前までは寝てたのに…",
    "en": "#Kn[1,9999]She was asleep until 3 seconds ago...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev85:88",
    "jp": "クレット、マスターちょっと#nお時間宜しいですか？",
    "en": "Crett, Master, might I have#na moment of your time?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev85:90",
@@ -47,7 +50,8 @@
    "jp": "なんの相談かしら？",
    "en": "I wonder what they need to discuss?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev85:100",
@@ -61,14 +65,16 @@
    "jp": "まあ、そりゃそうよね",
    "en": "Yeah, I guess they would.",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev85:110",
    "jp": "…以上により、シブヤから#nコスチューム資源の買い入れと#n食料輸出は順調といえます",
-   "en": "...So we can say that buying costume#nmaterials from Shibuya and exporting#nfood are both going smoothly.",
+   "en": "...So buying costume materials#nfrom Shibuya and exporting#nfood are both going smoothly.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev85:112",
@@ -82,7 +88,8 @@
    "jp": "ええ、なんとか対等な立場を#n保っております",
    "en": "Yes. We are managing to keep#nourselves on an equal footing.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev85:115",
@@ -94,9 +101,10 @@
   {
    "id": "ev85:116",
    "jp": "今後のこともあります。#n私達は侵略者ではないと周囲の#n区に喧伝もしませんと",
-   "en": "We have the future to consider.#nWe must also show the wards#naround us that we are not invaders.",
+   "en": "We have the future to consider. We#nmust also show the wards around#nus that we are not invaders.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev85:118",
@@ -108,16 +116,18 @@
   {
    "id": "ev85:119",
    "jp": "苦労だなんてそんな…",
-   "en": "Oh, I would hardly call it worry...",
+   "en": "Oh, it is hardly a hardship...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev85:120",
    "jp": "私の前々からやりたかった事を#nやれているのです。#n苦労なんて思っておりません",
    "en": "I am able to do what I have wanted#nto do for a long time. I do not#nthink of it as a hardship at all.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev85:121",
@@ -143,14 +153,16 @@
    "jp": "はい…ありがとうございます",
    "en": "Yes... Thank you very much.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev85:128",
    "jp": "今後も一層マスターのお力に#nなれるように努力致します",
    "en": "I will strive to be of even greater#nhelp to you from now on, Master.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev85:129",
@@ -164,14 +176,16 @@
    "jp": "性格ですので、こればっかりは#n…ふふふ",
    "en": "It is my nature, so that is one thing#nI cannot help... Heh heh heh.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev85:138",
    "jp": "ええ、おっしゃる通りです。#n軍師としてはこれぐらい当然#nです…",
    "en": "Yes, it is just as you say.#nFor a strategist, this much#nis only to be expected...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev85:139",
@@ -185,14 +199,16 @@
    "jp": "いえ、そんなことは…",
    "en": "No, not at all...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev85:145",
    "jp": "…ところでクレット",
    "en": "...By the way, Crett.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev85:146",
@@ -206,7 +222,8 @@
    "jp": "毛が生え揃うのが随分早いん#nですね",
    "en": "Your coat has grown back#nrather quickly, hasn't it?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev85:149",
@@ -220,7 +237,8 @@
    "jp": "#Kn[1,9999]#Kn[0,4]そんなことは…ふふふ",
    "en": "#Kn[1,9999]#Kn[0,4]Why, I would never... Heh heh heh.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev85:152",

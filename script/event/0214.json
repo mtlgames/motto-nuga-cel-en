@@ -5,7 +5,8 @@
    "jp": "#Kn[0,02]ふふん#nレッドランスって#n最近調子が良いみたいね。",
    "en": "#Kn[0,02]Hmhm! Sounds like Red Lance#nhas been on a roll lately.",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev214:79",
@@ -19,7 +20,8 @@
    "jp": "#Kn[0,00]そ、そうよ！南の方の区を#n随分と占領して、こっちの#n方まで来てるのよ",
    "en": "#Kn[0,00]Y-Yeah! They've grabbed a whole#nbunch of wards down south, and#nnow they're all the way up here!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev214:83",
@@ -33,7 +35,8 @@
    "jp": "#Kn[0,02]んふふ…#n戦いの匂いがするわ！",
    "en": "#Kn[0,02]Mmhmhm... I smell a fight!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev214:87",
@@ -47,7 +50,8 @@
    "jp": "ロア、あたしは戦えそう#nだから嬉しいけど、#nこのままだと私達の…",
    "en": "Roa, I'm just happy I might get to#nfight, but if this keeps up, our...",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev214:91",
@@ -61,7 +65,8 @@
    "jp": "…ロア？",
    "en": "...Roa?",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev214:95",
@@ -75,7 +80,8 @@
    "jp": "#Kn[0,14]ちょっとロア！？#nあなた寝てるんじゃ#nないでしょうね？",
    "en": "#Kn[0,14]Hey, Roa!? You're#nnot asleep, are you!?",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev214:99",
@@ -89,7 +95,8 @@
    "jp": "#Kn[0,14]寝てた人間は#n皆そう言うのよ",
    "en": "#Kn[0,14]That's what they all say#nwhen you wake them up!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev214:103",
@@ -103,7 +110,8 @@
    "jp": "#Kn[0,00]え？う、うん",
    "en": "#Kn[0,00]Huh? Y-Yeah.",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev214:107",
@@ -117,7 +125,8 @@
    "jp": "#Kn[1,9999]そ、そうね、でも～",
    "en": "#Kn[1,9999]Y-Yeah, I guess, but...",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev214:111",
@@ -138,7 +147,8 @@
    "jp": "う、うん…",
    "en": "O-Okay...",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev214:117",
@@ -152,7 +162,8 @@
    "jp": "………",
    "en": "......",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev214:123",
@@ -166,7 +177,8 @@
    "jp": "#Kn[0,14]あ～～～！もうッ！！#nあの子ったら！",
    "en": "#Kn[0,14]Aaargh! Honestly! That girl!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev214:127",
@@ -180,7 +192,8 @@
    "jp": "いきなり喋り出すんだから！#n私のキャラがイマイチ#n薄いじゃないッ！",
    "en": "She just starts talking out#nof nowhere! She's making#nME look like the bland one!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev214:131",
@@ -194,7 +207,8 @@
    "jp": "#Kn[0,00]そ、そう？",
    "en": "#Kn[0,00]Y-You think?",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev214:135",
@@ -208,7 +222,8 @@
    "jp": "#Kn[0,04]うんうん",
    "en": "#Kn[0,04]Mm-hm, mm-hm.",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev214:139",
@@ -222,7 +237,8 @@
    "jp": "#Kn[0,12]そう！そうそう！それ！",
    "en": "#Kn[0,12]Yes! Yes, yes! That!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev214:143",
@@ -236,7 +252,8 @@
    "jp": "#Kn[0,00]お、まだあるのね！",
    "en": "#Kn[0,00]Ooh, there's more!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev214:147",
@@ -250,7 +267,8 @@
    "jp": "#Kn[0,14]お前喧嘩#n売ってんのかーーーッ！！",
    "en": "#Kn[0,14]Are you trying to pick#na fight with meee!?",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev214:152",
@@ -264,7 +282,8 @@
    "jp": "ふう、ふう……#nよし、レッドランスに#n侵攻するわ！",
    "en": "Huff, huff... Right, we're#ninvading Red Lance!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev214:156",
@@ -278,14 +297,16 @@
    "jp": "最近待機命令ばかりで、#nうずうずしてたのよ！#nそれに…",
    "en": "It's been nothing but standby#norders lately, and I've been#nitching to go! Besides...",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev214:160",
    "jp": "#Kn[0,14]部下にコケにされて、#n黙っていられるかッ！",
-   "en": "#Kn[0,14]My own troops made a fool of me!#nLike I'm gonna sit here and take that!",
+   "en": "#Kn[0,14]My own troops made a fool#nof me! Like I'm gonna#nsit here and take that!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev214:162",
@@ -299,14 +320,16 @@
    "jp": "#Kn[1,9999]#Kn[0,14]うるさいわねッ！#n最初に出てくるのが#nやられ役と誰が決めた！",
    "en": "#Kn[1,9999]#Kn[0,14]Oh, shut up! Who decided#nthat whoever shows up first is#nthe one who gets creamed!?",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev214:166",
    "jp": "私は最初から#nエンディングよ！",
    "en": "I'm the ending, right from the start!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev214:168",

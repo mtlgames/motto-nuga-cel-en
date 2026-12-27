@@ -5,7 +5,8 @@
    "jp": "ふっふっふっふっふ",
    "en": "Heh heh heh heh heh.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev212:78",
@@ -19,7 +20,8 @@
    "jp": "#Kn[0,14]あなたたち！#nよくもチュートリアルで#nタコ殴りにしてくれたわね！",
    "en": "#Kn[0,14]You lot! How dare you gang up and#nbeat me to a pulp in the tutorial!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev212:82",
@@ -40,14 +42,16 @@
    "jp": "#Kn[1,9999]今度は本気で相手を#nしてあげるわ！",
    "en": "#Kn[1,9999]This time I'll take you on for real!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev212:89",
    "jp": "ふっふっふ。#nこの姿になった私は手加減#nできないわよ",
    "en": "Heh heh heh. Once I'm in this#nform, I can't go easy on you.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev212:91",
@@ -61,14 +65,16 @@
    "jp": "#Kn[1,9999]問答無用！　ちなみに負けたら#nＧＡＭＥＯＶＥＲだから！",
    "en": "#Kn[1,9999]No more talk! And by the way,#nlose and it's GAME OVER!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev212:140",
    "jp": "そ、そんな…#nこの姿でも負けるなんて…#n奴らは化け物か！",
    "en": "N-No way... I lost, even in this#nform... What are they, monsters!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev212:142",
@@ -82,7 +88,8 @@
    "jp": "#Kn[0,10]にゃっ！？　こ、これは…#nそう！#nちょっとしたサプライズよ！",
    "en": "#Kn[0,10]Mrow!? Th-This was... Right!#nIt was just a little surprise!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev212:145",
@@ -96,7 +103,8 @@
    "jp": "#Kn[0,6]セ、セレナ？　#nそ、その手はまさか…",
    "en": "#Kn[0,6]S-Serena? Th-That#nhand... You don't mean...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev212:147",
@@ -124,7 +132,8 @@
    "jp": "あはははは…",
    "en": "Ahahahaha...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   }
  ]
 }

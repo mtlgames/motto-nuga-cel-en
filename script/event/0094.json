@@ -12,7 +12,8 @@
    "jp": "#Kn[0,4]ルゥちゃんいらっしゃい～",
    "en": "#Kn[0,4]Welcome, Ruu-chan!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev94:80",
@@ -26,7 +27,8 @@
    "jp": "ルールさん、丁度今から#nご飯なのですがご一緒に#nいかがですか？",
    "en": "Ruru-san, we are just about to#neat. Would you care to join us?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev94:85",
@@ -66,7 +68,8 @@
    "jp": "#Kn[1,9999]むぅ…",
    "en": "#Kn[1,9999]Mrrr...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev94:107",
@@ -80,7 +83,8 @@
    "jp": "#Kn[1,9999]#Kn[0,0]おお！　#nルゥちゃんが震えてる！",
    "en": "#Kn[1,9999]#Kn[0,0]Whoa! Ruu-chan's trembling!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev94:111",
@@ -94,28 +98,32 @@
    "jp": "あっ！",
    "en": "Ah!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev94:119",
    "jp": "あなたも馴染んできたわね～",
    "en": "You're really starting to#nfit in around here, huh?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev94:122",
    "jp": "確かにそうですね",
    "en": "That's certainly true.",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev94:125",
    "jp": "#Kn[0,4]いいことだよ～",
    "en": "#Kn[0,4]That's a good thing~",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev94:127",
@@ -129,7 +137,8 @@
    "jp": "#Kn[1,9999]ん？　どうしたの～？",
    "en": "#Kn[1,9999]Hm? What's wrooong?",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev94:130",
@@ -143,7 +152,8 @@
    "jp": "#Kn[0,0]ああ！？　最後に食べようと#n思ってたのに～！　#nピヨコ饅頭ハバネロ味～！",
    "en": "#Kn[0,0]Aaah!? I was saving that for#nlaaast! My habanero Piyoko Bun!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev94:134",
@@ -164,7 +174,8 @@
    "jp": "えへへぇ～照れるなぁ",
    "en": "Ehehe~ You're making me blush!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev94:142",
@@ -178,7 +189,8 @@
    "jp": "あ、マスター、これ安全なのを#n確保しておきましたので#nどうぞ…",
    "en": "Oh, Master, I set aside a safe one#nfor you, so please, have this...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev94:147",
@@ -192,7 +204,8 @@
    "jp": "#Kn[0,6]あー、もう、育ちが良いのに#nなんでこう手癖が悪いんだろ…",
    "en": "#Kn[0,6]Oh, honestly. All that#nbreeding, and she still can't#nkeep her hands to herself...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev94:152",
@@ -225,7 +238,8 @@
    "jp": "#Kn[1,9999]あんたは大騒ぎでしょうが…",
    "en": "#Kn[1,9999]You're the one making a huge fuss...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev94:164",
@@ -239,7 +253,8 @@
    "jp": "いいえ、なーんにも…",
    "en": "Nope, not a thiiing...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev94:170",
@@ -251,16 +266,18 @@
   {
    "id": "ev94:172",
    "jp": "#Kn[1,9999]マスターのを横取りしといて#nなに言ってんのよ…",
-   "en": "#Kn[1,9999]You swiped it from the Master, and#nyou've got the nerve to say that...?",
+   "en": "#Kn[1,9999]You swiped it from the#nMaster, and you've got#nthe nerve to say that...?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev94:177",
    "jp": "…ルールさんはマスターとも#n随分仲良くなられたのですね？",
    "en": "...Ruru-san, you have become#nvery close to the Master#nas well, have you not?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev94:179",
@@ -302,7 +319,8 @@
    "jp": "じー………",
    "en": "Staaare.........",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev94:193",
@@ -316,7 +334,8 @@
    "jp": "………",
    "en": "......",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev94:199",
@@ -337,21 +356,24 @@
    "jp": "#Kn[1,9999]ルールちゃんが面白い#n顔してたから～",
    "en": "#Kn[1,9999]'Cause you were making#nfunny faces, Ruru-chan~",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev94:208",
    "jp": "まあね！　って言ってから#n黙り込んで、百面相し出すから#n何かと思って…",
-   "en": "You said \"I suppose so!\", then went#nquiet and started pulling a hundred#nfaces, so we wondered what was up...",
+   "en": "You said \"I suppose so!\", went quiet#nand started pulling faces, so#nwe wondered what was up...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev94:211",
    "jp": "ええ…",
    "en": "Yes...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev94:213",
@@ -372,21 +394,24 @@
    "jp": "うう、難しい言葉だ！　#n流石ルールちゃん！",
    "en": "Uuu, such hard words!#nThat's Ruru-chan for you!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev94:220",
    "jp": "意味が通ってませんけどね…",
    "en": "It does not make any#nsense, however...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev94:223",
    "jp": "君子が逆切れするってこと？",
    "en": "So the wise man flies off the handle?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev94:225",
@@ -400,7 +425,8 @@
    "jp": "え？　別に誰もそんなこと#n聞いてませんよ？",
    "en": "Huh? But nobody#nasked you about that.",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev94:230",
@@ -421,7 +447,8 @@
    "jp": "連絡ってホワイトテールの#n本拠地に入れちゃって#nいいのかしらね？",
    "en": "Contact her? Is it really okay for us#nto call White Tail's headquarters?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev94:240",

@@ -5,7 +5,8 @@
    "jp": "………",
    "en": "......",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev236:79",
@@ -19,7 +20,8 @@
    "jp": "ッ～～………",
    "en": "Nnngh......",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev236:83",
@@ -33,7 +35,8 @@
    "jp": "#Kn[0,15]どういう事ですのッ！？",
    "en": "#Kn[0,15]What is the meaning of this!?",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev236:87",
@@ -47,7 +50,8 @@
    "jp": "あなた達！手を抜いてる#nでしょう！？そんなに#n私が嫌い！？",
    "en": "You people! You are#nslacking off, aren't you!?#nDo you hate me that much!?",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev236:91",
@@ -61,7 +65,8 @@
    "jp": "あなた…生意気ですわね",
    "en": "You there... How very#nimpertinent of you.",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev236:95",
@@ -75,7 +80,8 @@
    "jp": "#Kn[0,9999]魔璃亜様大好きですと#n１００回書き取りが終わる#nまでくすぐりの刑",
    "en": "#Kn[0,9999]I sentence you to tickling,#nuntil you finish writing \"I#nlove Maria-sama\" 100 times.",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev236:99",
@@ -89,7 +95,8 @@
    "jp": "く、見てなさいよ……#nレッドランス軍！",
    "en": "Ngh, just you wait... Red Lance army!",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   }
  ]
 }

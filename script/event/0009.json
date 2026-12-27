@@ -12,7 +12,8 @@
    "jp": "レイア…",
    "en": "Leia...",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev9:79",
@@ -26,14 +27,16 @@
    "jp": "覚悟？　#n覚悟ならとっくにしている",
    "en": "Prepare myself? I've been#nprepared for a long time.",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev9:82",
    "jp": "この地を平和にする覚悟をな…",
    "en": "Prepared to bring peace to this land...",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev9:83",
@@ -47,7 +50,8 @@
    "jp": "#Kn[0,0]ブルーセイルから、#n私から逃げたお前が#nそれを言うか！",
    "en": "#Kn[0,0]You ran away from Blue Sail,#nfrom me, and you dare say that!?",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev9:87",
@@ -59,16 +63,18 @@
   {
    "id": "ev9:88",
    "jp": "#Kn[1,9999]#Kn[0,14]叶える気もない理想は戯言で、#nそれを吐く者はいる",
-   "en": "#Kn[1,9999]#Kn[0,14]Ideals you have no intention#nof fulfilling are drivel, and#nsome people do spout them.",
+   "en": "#Kn[1,9999]#Kn[0,14]Ideals you never mean to live#nup to are drivel, and some#npeople do spout them.",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev9:89",
    "jp": "#Kn[0,9999]だが、私は違うぞ！　#n私は己の理想の為に戦う！",
    "en": "#Kn[0,9999]But I'm not one of them!#nI fight for my own ideals!",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev9:91",

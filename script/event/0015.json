@@ -12,7 +12,8 @@
    "jp": "あれ？",
    "en": "Huh?",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev15:81",
@@ -26,7 +27,8 @@
    "jp": "…え？",
    "en": "...Huh?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev15:87",
@@ -40,28 +42,32 @@
    "jp": "あ、そっか。セレナちゃんは#nルゥちゃん見てなかったよね！　#n実はトシマ区でね～",
    "en": "Oh, right! Serena-chan never#ngot to see Ruu-chan! See,#nback in Toshima Ward~",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev15:93",
    "jp": "だーーー！　#n私はルゥではありません！",
    "en": "Aaaaaah! I am not Ruu!",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev15:94",
    "jp": "魔法少女！　#nミューテル・ルール！　#nですわ！",
    "en": "I am the magical girl! Mutel#nRuru! And do not forget it!",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev15:98",
    "jp": "#Kn[0,6]せめて口調を変えれば#nいいのに…",
    "en": "#Kn[0,6]She could at least change#nthe way she talks...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev15:100",
@@ -82,7 +88,8 @@
    "jp": "ガーーーー！！",
    "en": "Gaaaaah!!",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev15:109",
@@ -96,21 +103,24 @@
    "jp": "そ、そうですわ！",
    "en": "Y-Yes, quite right!",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev15:112",
    "jp": "これからも手を貸して#n差し上げてもよろしいかと#n思いましてね！　どうです？",
    "en": "I was thinking that I might be#nwilling to go on lending you#na hand! What do you say?",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev15:116",
    "jp": "なんでわざわざ変装して…",
    "en": "Why go to the trouble of a disguise...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev15:118",
@@ -124,14 +134,16 @@
    "jp": "素直に言うのは照れくさいの#nでは？",
    "en": "Maybe she's too shy to#ncome right out and say it?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev15:123",
    "jp": "ギギギギッ！",
    "en": "Grrrrrr!",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev15:127",
@@ -171,7 +183,8 @@
    "jp": "#Kn[0,6]え！？　あ、ああ…どうって事#nありませんでしたわ！",
    "en": "#Kn[0,6]Huh!? O-Oh, that...#nIt was nothing at all!",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev15:141",
@@ -192,14 +205,16 @@
    "jp": "え…ええ！　解りましたわ！　#nそこまで言われては断れません",
    "en": "Y... Yes! Very well! When you put#nit like that, I can hardly refuse.",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev15:145",
    "jp": "手を貸して差し上げますわ！",
    "en": "I shall lend you a hand!",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev15:150",
@@ -220,7 +235,8 @@
    "jp": "#Kn[1,9999]#Kn[0,14]ム！",
    "en": "#Kn[1,9999]#Kn[0,14]Hmph!",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev15:165",
@@ -234,14 +250,16 @@
    "jp": "ええ、宜しくね！",
    "en": "Yes, a pleasure!",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev15:171",
    "jp": "やれやれ…",
    "en": "Good grief...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev15:173",
@@ -262,7 +280,8 @@
    "jp": "まあ、良いんじゃない？　#nマスターも良いって#n言ってるんだし",
    "en": "Eh, it's fine, isn't it? The#nMaster says so, too.",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev15:179",
@@ -283,7 +302,8 @@
    "jp": "さあ？　ガードの甘い魚屋でも#n見つけたんじゃない？",
    "en": "Who knows? Maybe she found#na fish shop with lousy security.",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev15:183",

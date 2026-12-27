@@ -135,7 +135,7 @@
   {
    "id": "ev205:186",
    "jp": "#X[-20]最後に服を変化させるアイテムで合成をすると#n#X[-20]こんな風にボーナスルーレットが出ます。#n#X[-20]このルーレットの数と色に対応したステータスがＵＰします。",
-   "en": "#X[-20]Lastly, if you craft with an item that changes a#n#X[-20]costume, you get a bonus roulette like this. The#n#X[-20]stats that match its number and color will go UP.",
+   "en": "#X[-20]Lastly, crafting with an item that changes a costume brings up a bonus#n#X[-20]roulette like this. The stats that match its number and color will go UP.",
    "box": "tutorial"
   },
   {

@@ -5,7 +5,8 @@
    "jp": "#Kn[0,2]それでね！　すごーーーく#n大きな観覧車があってね！　#nがーーーって！",
    "en": "#Kn[0,2]And then! There was this#nsuuuuper big Ferris wheel!#nAnd it went whoooosh!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev77:78",
@@ -19,7 +20,8 @@
    "jp": "ルゥちゃんもあの時は#nわーーー、とか#nあーーー、とかいってたよ～",
    "en": "But Ruu-chan, you were#ngoing 'Waaaah!' and#n'Aaaah!' back then, tooo!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev77:80",
@@ -33,7 +35,8 @@
    "jp": "#Kn[0,4]ルゥちゃんメリーゴーランド#n大好きだよね～",
    "en": "#Kn[0,4]Ruu-chan, you just looove#nthe merry-go-round!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev77:83",
@@ -47,7 +50,8 @@
    "jp": "楽しんできたみたいね…",
    "en": "Sounds like they had fun...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev77:89",
@@ -61,7 +65,8 @@
    "jp": "どうしたの？",
    "en": "What's wrong?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev77:92",
@@ -75,7 +80,8 @@
    "jp": "#Kn[0,4]レイアちゃん、チケットくれて#n本当にありがとうね～",
    "en": "#Kn[0,4]Leia-chan, thank you sooo#nmuch for giving us the ticket!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev77:97",
@@ -103,7 +109,8 @@
    "jp": "あ、はーい？　#n開いてますよ",
    "en": "Oh, yes? It's open.",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev77:114",
@@ -117,7 +124,8 @@
    "jp": "あれ？　セレナさん？　#nどうしたんですか？",
    "en": "Huh? Serena-san?#nWhat brings you here?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev77:117",
@@ -131,7 +139,8 @@
    "jp": "これ…映画のペアチケット？",
    "en": "Is this... a pair of movie tickets?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev77:120",
@@ -145,7 +154,8 @@
    "jp": "そ、そうですか…",
    "en": "O-Oh, I see...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev77:122",
@@ -159,7 +169,8 @@
    "jp": "え、悪いですよ、そんな…#nセレナさんがマスターと行けば#nいいじゃないですか…",
    "en": "Oh, I couldn't possibly...#nYou could just go with the#nMaster yourself, Serena-san...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev77:124",
@@ -173,7 +184,8 @@
    "jp": "いえ、別に…",
    "en": "No, it's nothing...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev77:126",
@@ -187,7 +199,8 @@
    "jp": "え、そ、そんな…",
    "en": "Huh? B-But I...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev77:129",

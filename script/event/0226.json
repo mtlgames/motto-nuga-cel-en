@@ -12,7 +12,8 @@
    "jp": "#Kn[1,9999]………",
    "en": "#Kn[1,9999]......",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "balloon": "right"
   },
   {
    "id": "ev226:80",
@@ -26,12 +27,13 @@
    "jp": "#Kn[1,9999]……………",
    "en": "#Kn[1,9999]......",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "balloon": "right"
   },
   {
    "id": "ev226:84",
    "jp": "#Kn[1,02]馬鹿の考え休みに似たり～#n…あれ？",
-   "en": "#Kn[1,02]A fool might as well#nnap as think~! ...Huh?",
+   "en": "#Kn[1,02]A fool's thinking is as#ngood as a nap~! ...Huh?",
    "box": "dialogue",
    "speaker": "リオ"
   },
@@ -40,7 +42,8 @@
    "jp": "#Kn[1,9999]…………………#nまあ、暗殺とか考えた#n俺が馬鹿だったよ",
    "en": "#Kn[1,9999]............ Well, yeah, I was a fool#nto even think of assassination.",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "balloon": "right"
   },
   {
    "id": "ev226:88",
@@ -54,7 +57,8 @@
    "jp": "………？",
    "en": "......?",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev226:92",
@@ -68,14 +72,16 @@
    "jp": "ミナトとはガチで決着を#nつけなきゃいけない気が#nしてよ……",
    "en": "I just feel like I gotta settle#nthings with Minato for real...",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "balloon": "right"
   },
   {
    "id": "ev226:96",
    "jp": "ああいう男に絡め手で#n勝っても嬉しくない#nっていうか…",
    "en": "Like, beating a man like#nthat with some sneaky trick#nwouldn't make me happy...",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "balloon": "right"
   },
   {
    "id": "ev226:98",
@@ -89,7 +95,8 @@
    "jp": "#Kn[1,9999]#Kn[0,06]…………",
    "en": "#Kn[1,9999]#Kn[0,06]......",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev226:102",
@@ -103,7 +110,8 @@
    "jp": "#Kn[1,9999]俺…乗り越える壁を見つけた#n感じなんだよ！らしくねぇ#nかもしれないけどさ！",
    "en": "#Kn[1,9999]It's like... I found a wall I#ngotta climb over! Maybe#nthat ain't like me, but still!",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "balloon": "right"
   },
   {
    "id": "ev226:106",
@@ -124,7 +132,8 @@
    "jp": "#Kn[1,9999]#Kn[0,14]べ、別におかしくねぇ！#n偽物な訳あるか馬鹿ッ！！",
    "en": "#Kn[1,9999]#Kn[0,14]I-I ain't acting weird! And like#nhell I'm an impostor, you idiot!!",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "balloon": "right"
   },
   {
    "id": "ev226:113",
@@ -145,7 +154,8 @@
    "jp": "#Kn[0,08]！？！？……あ、あぁあ…#nレナちゃん、ミナトで捕まっ#nてあんな事やこんな事を！？",
    "en": "#Kn[0,08]!?!? ...A-Aaah... Rena-chan,#nthey caught you in Minato#nand did this and that to you!?",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev226:121",
@@ -159,7 +169,8 @@
    "jp": "#Kn[1,9999]#Kn[0,10]そ、そそそ、そんな訳あるか！#n妙な想像するなぁ！！",
    "en": "#Kn[1,9999]#Kn[0,10]L-L-L-Like hell they did! Don't#ngo imagining weird stuff!!",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "balloon": "right"
   },
   {
    "id": "ev226:125",
@@ -173,7 +184,8 @@
    "jp": "レナちゃん、気を強く持ってね？#n私達は何があっても#nレナちゃんの味方だから",
    "en": "Rena-chan, be strong, all#nright? Whatever happened,#nwe're on your side.",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev226:129",
@@ -187,7 +199,8 @@
    "jp": "#Kn[1,9999]#Kn[0,14]さり気なく自分誉めてん#nじゃねーぞ、ごらぁ！",
    "en": "#Kn[1,9999]#Kn[0,14]Quit sneakin' in compliments#nto yourself, ya punk!",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "balloon": "right"
   },
   {
    "id": "ev226:134",
@@ -208,7 +221,8 @@
    "jp": "#Kn[1,9999]ルカ姉……？",
    "en": "#Kn[1,9999]Luka-nee...?",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "balloon": "right"
   },
   {
    "id": "ev226:142",
@@ -222,7 +236,8 @@
    "jp": "#Kn[0,06]余所からはそう思われて#nないだろうけどねぇ～",
    "en": "#Kn[0,06]I bet nobody else out there#nsees us that waaay...",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev226:146",
@@ -236,7 +251,8 @@
    "jp": "可愛い妹にあんな事や#nそんな事をされたのでは#n黙っていられません！",
    "en": "...when this and that have#nbeen done to my darling little#nsister, I cannot stay silent!",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev226:150",
@@ -250,7 +266,8 @@
    "jp": "#Kn[1,9999]#Kn[0,00]今こそ！四姉妹の力を#n集めて戦う時です！",
    "en": "#Kn[1,9999]#Kn[0,00]Now is the time! The four of us sisters#nmust join our strength and fight!",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev226:154",
@@ -262,9 +279,10 @@
   {
    "id": "ev226:159",
    "jp": "#Kn[0,02]おお～～～こんなに綺麗な#n後ろ回し蹴りは初めて#n見ました～",
-   "en": "#Kn[0,02]Oooh... I've never seen such a#nbeautiful spinning back kick before~",
+   "en": "#Kn[0,02]Oooh... I've never seen such#na beautiful spinning#nback kick before~",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev226:161",
@@ -276,9 +294,10 @@
   {
    "id": "ev226:163",
    "jp": "#Kn[1,9999]やめて！辛い記憶を掘り#n起こさなくてもいいの！#n今は休んで！",
-   "en": "#Kn[1,9999]Stop! You don't have to dig up those#npainful memories! Just rest for now!",
+   "en": "#Kn[1,9999]Stop! You don't have to dig up#nthose painful memories!#nJust rest for now!",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev226:165",
@@ -292,14 +311,16 @@
    "jp": "#Kn[1,9999]いきますよ！みんな！#n華の四姉妹の結束と怒りとを#n見せてやりましょう！",
    "en": "#Kn[1,9999]Let's go, everyone! We'll#nshow them the unity and the#nfury of the four fair sisters!",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev226:169",
    "jp": "#Kn[0,00]#Kn[0,00]えいえい！お～～～！",
    "en": "#Kn[0,00]#Kn[0,00]Hip, hip! Hooraaay!",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev226:171",
@@ -320,7 +341,8 @@
    "jp": "#Kn[1,9999]なんだか、イマイチ#n纏まって無い感じですが、#nお～～～",
    "en": "#Kn[1,9999]We don't quite seem to be pulling#ntogether, but... hooraaay~",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   }
  ]
 }

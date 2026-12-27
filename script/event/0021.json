@@ -12,7 +12,8 @@
    "jp": "そう…。#nさがってよろしいですわ",
    "en": "I see... You may go now.",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev21:79",
@@ -33,7 +34,8 @@
    "jp": "パレットさん、#n心配してくださるの？",
    "en": "Why, Palette-san, are#nyou worried about me?",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev21:84",
@@ -45,7 +47,7 @@
   {
    "id": "ev21:85",
    "jp": "このまま何もしないとあなたの#nエリアも時間の問題かなぁ～#nと思ってね！",
-   "en": "I just thought, if you sit there#nand do nothing, it's only a matter#nof time for your area, too~!",
+   "en": "I just thought, if you sit there#nand do nothing, your area#nwill be next before long~!",
    "box": "dialogue",
    "speaker": "パレット"
   },
@@ -54,7 +56,8 @@
    "jp": "そうですわね、それは困り#nましたわ",
    "en": "That is true, isn't it~ Oh my,#nthat would be a problem.",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev21:87",
@@ -68,7 +71,8 @@
    "jp": "なんでしょう？",
    "en": "What might that be?",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev21:90",
@@ -82,14 +86,16 @@
    "jp": "#Kn[0,0]な！？",
    "en": "#Kn[0,0]Oh my!?",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev21:93",
    "jp": "#Kn[0,9999]もにょもにょとしか言ってない#nですわ…",
    "en": "#Kn[0,9999]All you said was \"mumble mumble\"...",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev21:95",
@@ -110,14 +116,16 @@
    "jp": "#Kn[1,9999]なるほど…ふむふむ…#nそれはいい考えですわ",
    "en": "#Kn[1,9999]I see... Mm-hm, mm-hm...#nWhy, that is a good idea.",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev21:99",
    "jp": "ところで、常々思っていたの#nですが、どうしてこんな#n回りくどいことを？",
    "en": "By the way, I have always#nwondered~ Why do you do things#nin such a roundabout way?",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev21:101",
@@ -131,7 +139,8 @@
    "jp": "そういうものなのかしらねぇ",
    "en": "Is that how it works, I wonder~",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev21:103",

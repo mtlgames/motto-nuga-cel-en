@@ -5,7 +5,8 @@
    "jp": "#Kn[0,4]気持ちいい～♪",
    "en": "#Kn[0,4]This feels sooo good ♪",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev16:77",
@@ -19,7 +20,8 @@
    "jp": "それ！",
    "en": "Take that!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev16:86",
@@ -33,7 +35,8 @@
    "jp": "#Kn[1,9999]ところで今日はなんでこうして#n遊んでますの？",
    "en": "#Kn[1,9999]By the way, why is it that we#nare out playing like this today?",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev16:88",
@@ -47,7 +50,8 @@
    "jp": "#Kn[1,9999]はぁ？",
    "en": "#Kn[1,9999]I beg your pardon?",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev16:96",
@@ -61,7 +65,8 @@
    "jp": "#Kn[1,9999]あなたは入らないの？",
    "en": "#Kn[1,9999]You are not going in?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev16:99",
@@ -82,14 +87,16 @@
    "jp": "泳げないのね",
    "en": "You can't swim, can you.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev16:111",
    "jp": "#Kn[0,4]ふぅ…気持ちよかったわ…",
    "en": "#Kn[0,4]Phew... That felt great...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev16:113",
@@ -103,7 +110,8 @@
    "jp": "どうしたの？",
    "en": "What's wrong?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev16:122",
@@ -124,7 +132,8 @@
    "jp": "え？　別に意識してるわけでは#nないけど…自然というか…",
    "en": "Pardon? It is not as though#nI try for it... It simply comes#nnaturally, I suppose...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev16:132",
@@ -138,14 +147,16 @@
    "jp": "はぁ…うらやましいわ…",
    "en": "Haah... I'm so jealous...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev16:135",
    "jp": "私なんか好きな食べ物を#n我慢してもぜんぜんスリムに#nならないし…",
    "en": "Even when I give up my#nfavorite foods, I don't get#nthe least bit slimmer...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev16:138",
@@ -159,7 +170,8 @@
    "jp": "#Kn[1,9999]ほんとに？",
    "en": "#Kn[1,9999]Really?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev16:143",
@@ -173,7 +185,8 @@
    "jp": "ぷに？",
    "en": "Squish?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev16:146",
@@ -187,7 +200,8 @@
    "jp": "#Kn[1,9999]#Kn[0,14]…あっちで遊んでろ～！",
    "en": "#Kn[1,9999]#Kn[0,14]...Go and play over theeere!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev16:150",
@@ -208,14 +222,16 @@
    "jp": "#Kn[1,9999]そりゃ怒るわよ…",
    "en": "#Kn[1,9999]Well, of course she got mad...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev16:159",
    "jp": "プロポーションなんてそんな#n気にすることじゃないわよ",
    "en": "There is no need to worry#nso much about your figure.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev16:161",
@@ -229,7 +245,8 @@
    "jp": "#Kn[1,9999]あら？#nマヤはそういった人がいるの？",
    "en": "#Kn[1,9999]Oh? Do you have#nsomeone like that, Maya?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev16:164",
@@ -250,7 +267,8 @@
    "jp": "#Kn[1,9999]怪しいわ…#nマヤの好きな人って誰なの？",
    "en": "#Kn[1,9999]Fishy... So, Maya,#nwho is it that you like?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev16:171",
@@ -264,7 +282,8 @@
    "jp": "#Kn[1,9999]ねぇ…誰？",
    "en": "#Kn[1,9999]Come on... Who?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev16:173",
@@ -285,7 +304,8 @@
    "jp": "#Kn[1,9999]ほんとにぃ～？",
    "en": "#Kn[1,9999]Reeeally?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev16:177",
@@ -299,7 +319,8 @@
    "jp": "え？　私？　私は",
    "en": "Huh? Me? I'm...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev16:182",
@@ -313,7 +334,8 @@
    "jp": "#Kn[1,9999]#Kn[0,14]ピ～ヨ～！！",
    "en": "#Kn[1,9999]#Kn[0,14]Piiiyooo!!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev16:186",
@@ -327,14 +349,16 @@
    "jp": "って、ばか～！　#nまちなさ～～～～～いッ！！",
    "en": "Wha-- You dummy!#nGet back heeeeere!!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev16:191",
    "jp": "若いっていいわね、フフ",
    "en": "How nice it is to be young. Heh heh.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev16:193",
@@ -355,7 +379,8 @@
    "jp": "？　どうしたのムラサキ、#n顔を赤らめて。#n熱でも出たの？",
    "en": "Hm? What is the matter,#nMurasaki? Your face is red. Have#nyou come down with a fever?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev16:200",
@@ -376,7 +401,8 @@
    "jp": "あらあら…",
    "en": "Oh dear...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev16:208",
@@ -390,7 +416,8 @@
    "jp": "は、はい…",
    "en": "Y-Yes...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev16:212",
@@ -404,7 +431,8 @@
    "jp": "#Kn[1,9999]きゃ",
    "en": "#Kn[1,9999]Eep!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev16:222",
@@ -418,7 +446,8 @@
    "jp": "いいえ、私こそ…",
    "en": "No, no, I'm the one who should...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev16:232",
@@ -439,7 +468,8 @@
    "jp": "#Kn[1,9999]あんた、何わけのわからない#nこと言ってるの…",
    "en": "#Kn[1,9999]What kind of nonsense#nare you talking now...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev16:243",
@@ -453,7 +483,8 @@
    "jp": "#Kn[1,9999]#Kn[0,4]はは…千代さん、笑うのが#n大好きなんですね",
    "en": "#Kn[1,9999]#Kn[0,4]Ha ha... You really love to#nlaugh, don't you, Chiyo-san?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev16:246",
@@ -474,7 +505,8 @@
    "jp": "千代さん…私もそう思います。#nそういう世界になったら#nいいなって",
    "en": "Chiyo-san... I think so, too.#nIt would be so nice if the#nworld became like that.",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev16:249",
@@ -488,7 +520,8 @@
    "jp": "#Kn[0,4]千代さん…すばらしいです！　#n私もその意見に大賛成です！！",
    "en": "#Kn[0,4]Chiyo-san... That's wonderful!#nI'm all for that idea, too!!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev16:251",
@@ -509,7 +542,8 @@
    "jp": "え？　…はい。#n私でよければ",
    "en": "Huh? ...Yes. If you'll have me.",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev16:254",
@@ -537,7 +571,8 @@
    "jp": "#Kn[0,4]ムラサキと千代さん、#nすごく気があってるみたいね！",
    "en": "#Kn[0,4]Murasaki and Chiyo-san#nreally seem to be hitting it off!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev16:266",
@@ -551,7 +586,8 @@
    "jp": "ちっちっち！　わかってない#nなぁレイアちゃんは…",
    "en": "Tsk, tsk, tsk! You just#ndon't get it, Leia-chan...",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev16:271",
@@ -565,7 +601,8 @@
    "jp": "ステキだと思わない？",
    "en": "Don't you think it's lovely?",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev16:274",
@@ -579,14 +616,16 @@
    "jp": "乙女と乙女が手をつないで#n仲良くして…ああ！　#nもうステキだわ！",
    "en": "Two maidens, holding hands#nand being good friends...#nAah! It's just so lovely!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev16:277",
    "jp": "だからジャマしちゃダメ！　#nこれからもっとすごいことが#nあるかもしれないから！",
    "en": "So you can't get in their#nway! Something even more#namazing might happen next!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev16:280",
@@ -600,7 +639,8 @@
    "jp": "#Kn[1,9999]#Kn[0,4]それは言いたいけど、言ったら#n怒られるからヒ・ミ・ツ♪",
    "en": "#Kn[1,9999]#Kn[0,4]I wanna say it, but I'd get in#ntrouble if I did, so it's a se-cret ♪",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev16:284",
@@ -614,7 +654,8 @@
    "jp": "#Kn[1,9999]しかし何だね！　#nこのまま戦闘がなく物語りが#n進みそうだね！",
    "en": "#Kn[1,9999]But hey, you know what? It#nlooks like the story's gonna#ngo on without any battles!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev16:288",
@@ -635,7 +676,8 @@
    "jp": "#Kn[1,9999]…",
    "en": "#Kn[1,9999]...",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev16:298",
@@ -649,7 +691,8 @@
    "jp": "#Kn[1,9999]…",
    "en": "#Kn[1,9999]...",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev16:302",
@@ -663,7 +706,8 @@
    "jp": "#Kn[1,9999]…",
    "en": "#Kn[1,9999]...",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev16:304",
@@ -698,7 +742,8 @@
    "jp": "#Kn[1,9999]う、うるさい！",
    "en": "#Kn[1,9999]Sh-Shut up!",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev16:318",
@@ -712,7 +757,8 @@
    "jp": "#Kn[1,9999]#Kn[0,0]ぎくぅ！",
    "en": "#Kn[1,9999]#Kn[0,0]Urk!",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev16:321",
@@ -726,21 +772,24 @@
    "jp": "#Kn[1,9999]#Kn[0,10]な！　なに言ってるのよ！　#n恥ずかしいわけないでしょ！",
    "en": "#Kn[1,9999]#Kn[0,10]Wha--! What are you talking about!?#nWhy would I be embarrassed!?",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev16:324",
    "jp": "#Kn[0,9999]みなさい！　#nこのキュートなボディをっ！",
    "en": "#Kn[0,9999]Feast your eyes! On this#ncute little bod of mine!",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev16:334",
    "jp": "な、なによ！",
    "en": "Wh-What!?",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev16:336",
@@ -759,7 +808,7 @@
   {
    "id": "ev16:342",
    "jp": "私よりも…",
-   "en": "Smaller than mine...",
+   "en": "Even smaller than Piyo's...",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
@@ -768,14 +817,16 @@
    "jp": "なっ！",
    "en": "Wha--!",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev16:345",
    "jp": "なにが言いたいのよッ！！",
    "en": "Just what are you trying to say!?",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev16:347",
@@ -789,7 +840,8 @@
    "jp": "ひゃあ～！",
    "en": "Eeeeek!",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev16:356",
@@ -803,14 +855,16 @@
    "jp": "#Kn[0,0]うぅ…で、デカイ！",
    "en": "#Kn[0,0]Urgh... Th-They're huge!",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev16:360",
    "jp": "#Kn[0,9999]あうぅぅ…",
    "en": "#Kn[0,9999]Awuuu...",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev16:361",
@@ -824,7 +878,8 @@
    "jp": "うわあああああああん！",
    "en": "Waaaaaaaaaah!",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev16:365",
@@ -845,7 +900,8 @@
    "jp": "ひっく…",
    "en": "*Sniffle*...",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev16:371",
@@ -859,7 +915,8 @@
    "jp": "あう？",
    "en": "Awu?",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev16:373",
@@ -880,7 +937,8 @@
    "jp": "…ほんと？",
    "en": "...Really?",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev16:382",
@@ -894,28 +952,32 @@
    "jp": "#Kn[0,4]うんっ！　私もう泣かない！　#nぺたんこの魅力でかんばる！",
    "en": "#Kn[0,4]Okay! No more crying! I'll win them#nover with my flat-chested charm!",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev16:385",
    "jp": "#Kn[0,9999]…",
    "en": "#Kn[0,9999]...",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev16:386",
    "jp": "……",
-   "en": "...",
+   "en": "......",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev16:388",
    "jp": "………",
-   "en": "......",
+   "en": ".........",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev16:390",
@@ -929,7 +991,8 @@
    "jp": "#Kn[0,14]くわあああああああッ！！！　#nてめぇら、全員生きて帰れると#nおもうなよッ！！",
    "en": "#Kn[0,14]GRAAAAAAAAH!!! Don't you#nbrats think a single damn one#nof you is getting home alive!!",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev16:394",
@@ -943,7 +1006,8 @@
    "jp": "#Kn[1,9999]でかい乳はみんな#n消えうせろぉぉぉぉぉ！！",
    "en": "#Kn[1,9999]Every last pair of big boobs#ncan just DISAPPEEEEAR!!",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev16:398",
@@ -964,28 +1028,32 @@
    "jp": "#Kn[1,9999]キィ～ッ！",
    "en": "#Kn[1,9999]Eeeeergh!",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev16:450",
    "jp": "あんたもぺたんこだろ…",
    "en": "You're pretty flat yourself, you know...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev16:453",
    "jp": "#Kn[0,14]なによなによ！　#nこれで勝ったと思うなよ！",
    "en": "#Kn[0,14]Oh, big deal! Don't you#ngo thinking you've won!",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev16:454",
    "jp": "#Kn[0,9999]#Kn[0,14]ぺたんこパワーをみせて#nやるわ！",
    "en": "#Kn[0,9999]#Kn[0,14]I'll show you my Flat Power!",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev16:456",
@@ -1006,7 +1074,8 @@
    "jp": "自分の胸を認めて、#n行ってしまった…",
    "en": "She came to terms with her#nown chest, and off she went...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev16:504",
@@ -1020,14 +1089,16 @@
    "jp": "す、凄く意味の無い#n戦いをした気がするわ…",
    "en": "I-I feel like we just fought#nan awfully pointless battle...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev16:510",
    "jp": "#Kn[0,0]みんな！　どうしたの！",
    "en": "#Kn[0,0]Everyone! What happened!?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev16:512",
@@ -1041,7 +1112,8 @@
    "jp": "ぺたんこ星人…ですか？",
    "en": "The Flat-chested alien...?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev16:517",

@@ -5,7 +5,8 @@
    "jp": "#Kn[0,6]ねぇ…あれ、なに？",
    "en": "#Kn[0,6]Hey... What is THAT?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev83:78",
@@ -19,7 +20,8 @@
    "jp": "ヒューーー！　#nコホーーーーー！",
    "en": "Hwoooo! Kohoooooo!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev83:84",
@@ -33,7 +35,8 @@
    "jp": "#Kn[1,9999]アップ、ダウン…#nらいとさーくるっ！",
    "en": "#Kn[1,9999]Up, down... Wax on, wax off!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev83:88",
@@ -47,7 +50,8 @@
    "jp": "ピヨは綺麗にならなきゃ#nいけないの！",
    "en": "Piyo HAS to get beautiful!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev83:92",
@@ -61,7 +65,8 @@
    "jp": "#Kn[1,9999]ルゥちゃんには負けない！",
    "en": "#Kn[1,9999]I won't lose to Ruu-chan!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev83:97",
@@ -75,14 +80,16 @@
    "jp": "それが…#n………ごにょごにょごにょ…#nって事があって",
    "en": "Well... Psst, psst, psst... And#nso that's how it happened.",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev83:102",
    "jp": "#Kn[0,5]ぷっははははっ！",
    "en": "#Kn[0,5]Pff, ahahahaha!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev83:104",
@@ -103,7 +110,8 @@
    "jp": "#Kn[1,9999]方向性が間違ってる気がする#nけど、そういう事を意識する#nのは良いんじゃない？",
    "en": "#Kn[1,9999]I think she's going in the wrong#ndirection, but isn't it good that#nshe's thinking about that stuff?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev83:111",
@@ -124,7 +132,8 @@
    "jp": "#Kn[0,5]ライバル出現ね、マヤ？",
    "en": "#Kn[0,5]Looks like you've got#na rival, huh, Maya?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev83:115",
@@ -145,7 +154,8 @@
    "jp": "シュッ！　シュシュッ！！",
    "en": "Swish! Swish, swish!!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev83:125",
@@ -159,7 +169,8 @@
    "jp": "#Kn[1,9999]ああ、ルゥさん丁度良い#nところに…",
    "en": "#Kn[1,9999]Oh, Ruu-san, you've come#nat just the right time...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev83:129",
@@ -173,7 +184,8 @@
    "jp": "#Kn[0,0]あっ！　ルゥちゃん！",
    "en": "#Kn[0,0]Ah! Ruu-chan!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev83:134",
@@ -185,9 +197,10 @@
   {
    "id": "ev83:136",
    "jp": "#Kn[1,9999]今は私のルートなんだから#nあんまり話しちゃ駄目だよ！",
-   "en": "#Kn[1,9999]This is MY route right now, so#nyou're not allowed to talk too much!",
+   "en": "#Kn[1,9999]This is MY route right now, so you're#nnot allowed to talk too much!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev83:138",
@@ -201,7 +214,8 @@
    "jp": "実はね…ごにょごにょ",
    "en": "Well, you see... Psst, psst...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev83:143",
@@ -215,7 +229,8 @@
    "jp": "#Kn[1,9999]#Kn[0,5]落ち着いてよ…別にあなたの#nことじゃないでしょ？",
    "en": "#Kn[1,9999]#Kn[0,5]Calm down... It's not like#nit's about YOU, right?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev83:147",
@@ -229,7 +244,8 @@
    "jp": "負けないからね！",
    "en": "I'm not gonna lose!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev83:152",
@@ -241,9 +257,10 @@
   {
    "id": "ev83:154",
    "jp": "#Kn[1,9999]負けな…はふぅ…",
-   "en": "#Kn[1,9999]Not gonna lo... Hafuu...",
+   "en": "#Kn[1,9999]Not gonna lo... uhhh...",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev83:158",
@@ -257,7 +274,8 @@
    "jp": "#Kn[1,9999]ピヨちゃん！？",
    "en": "#Kn[1,9999]Piyo-chan!?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev83:169",
@@ -271,7 +289,8 @@
    "jp": "変な訓練の他にも食事制限を#nしてたみたいで…",
    "en": "It seems that on top of that#nweird training, she was#ncutting back on food, too...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev83:174",
@@ -285,7 +304,8 @@
    "jp": "…一日三食しか食べてなかった#nみたい",
    "en": "...Apparently she only#nate three meals a day.",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev83:177",
@@ -299,7 +319,8 @@
    "jp": "ピヨちゃんには過酷な事#nなんです…",
    "en": "For Piyo-chan, that's#na terrible ordeal...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev83:184",

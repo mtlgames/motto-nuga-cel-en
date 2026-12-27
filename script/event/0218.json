@@ -5,7 +5,8 @@
    "jp": "と、いう訳で、スギナミが#nレッドランスに#n占領されてしまいましたぁ",
    "en": "And sooo, Suginami has been#ntaken over by Red Lance.",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev218:79",
@@ -24,23 +25,26 @@
   {
    "id": "ev218:83",
    "jp": "#Kn[1,9999]#Kn[0,6]あふぅ……リオ姉さんが#n戦いたそうにしているって#n報告する前に……",
-   "en": "#Kn[1,9999]#Kn[0,6]*Yawn*... Before I could report that#nRio-neesan looked eager to fight...",
+   "en": "#Kn[1,9999]#Kn[0,6]*Yawn*... Before I could#nreport that Rio-neesan#nlooked eager to fight...",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev218:85",
    "jp": "#Kn[0,9999]スギナミ占領の知らせが#n届いてしまいましたぁ",
    "en": "#Kn[0,9999]...the news arrived that#nSuginami had been taken.",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev218:87",
    "jp": "あまりのスピード占領に#nロア、ビックリです…",
    "en": "Such a speedy conquest.#nRoa is quite surprised...",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev218:89",
@@ -61,7 +65,8 @@
    "jp": "あふぅ…捕虜になったとは#n聞いておりませんので#n大丈夫なのでは～",
    "en": "*Yawn*... I haven't heard#nthat she was captured,#nso I'm sure she's fiiine...",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev218:95",
@@ -75,7 +80,8 @@
    "jp": "それは、きっと気まずい#nのよ…無力感と絶望で消え#n去りそうになってるのよ",
    "en": "I'm sure she feels awkward...#nShe's so helpless and hopeless#nthat she's about to fade away...",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev218:99",
@@ -89,7 +95,8 @@
    "jp": "#Kn[1,9999]#Kn[0,10]そ、そうよね…ごめんなさい#n気がつかない姉でごめんね？",
    "en": "#Kn[1,9999]#Kn[0,10]Y-You're right... I'm sorry.#nI'm sorry your big sister is#nso slow to notice things...",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev218:103",
@@ -103,7 +110,8 @@
    "jp": "#Kn[0,09]私、妹の心も思いやれない#n駄目な姉なんだわ…",
    "en": "#Kn[0,09]I can't even understand my#nown little sisters' feelings.#nI'm a failure as a sister...",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev218:107",
@@ -115,9 +123,10 @@
   {
    "id": "ev218:109",
    "jp": "#Kn[1,9999]ああ、消えてしまいたい…#n畳の目の数を数える#n日々に戻りたい…",
-   "en": "#Kn[1,9999]Aah, I want to disappear... I#nwant to go back to my days of#ncounting the weave in the tatami...",
+   "en": "#Kn[1,9999]Aah, I want to disappear... I want to#ngo back to my days of counting#nthe weave in the tatami...",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev218:111",
@@ -131,7 +140,8 @@
    "jp": "#Kn[0,9999]そ、そう……？",
    "en": "#Kn[0,9999]Y-You think...?",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev218:115",
@@ -145,7 +155,8 @@
    "jp": "ルカ姉さんが指示を出して#nくれるからロア達が動けるの#nですよ～",
    "en": "Roa and the others can only#nact because you give us#nour orders, Luka-neesan.",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev218:119",
@@ -166,14 +177,16 @@
    "jp": "#Kn[1,9999]概ねそんな感じですよ～",
    "en": "#Kn[1,9999]That's more or less how it is, yes~",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev218:125",
    "jp": "頼りにしてくれてるの？",
    "en": "So you do rely on me?",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev218:127",
@@ -187,7 +200,8 @@
    "jp": "#Kn[1,9999]今、面倒な姉だな～って#n思ってない？",
    "en": "#Kn[1,9999]You aren't thinking \"What a pain#nof a sister\" right now, are you?",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev218:131",
@@ -208,7 +222,8 @@
    "jp": "#Kn[0,00]ああ！やっぱりっ！#nもう国に帰らせて#n頂きますっ！",
    "en": "#Kn[0,00]Aah! I knew it! That does it,#nI'm going home to my family!",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev218:137",
@@ -222,7 +237,8 @@
    "jp": "#Kn[1,9999]#Kn[0,00]そんな事は些細な事ですっ！",
    "en": "#Kn[1,9999]#Kn[0,00]That is a trivial detail!",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev218:141",
@@ -236,14 +252,16 @@
    "jp": "#Kn[1,9999]ルカ姉さん、リオ姉さんの#nスギナミが占領されて#nしまった今……",
    "en": "#Kn[1,9999]Luka-neesan, now that Rio-neesan's#nSuginami has been taken...",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev218:145",
    "jp": "レッドランスはイエロー#nフラウの完全占領を目指して#n攻めてくるでしょう",
    "en": "...Red Lance will surely#ncome after us next, to take#nover Yellow Frau completely.",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev218:147",
@@ -264,7 +282,8 @@
    "jp": "#Kn[1,9999]ルカ姉さん、#n私達だけでは不安です、#n一緒に頑張りましょう？",
    "en": "#Kn[1,9999]Luka-neesan, we'd be uneasy#non our own. Won't you join us?",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev218:153",

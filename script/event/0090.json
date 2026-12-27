@@ -12,7 +12,8 @@
    "jp": "はい、大丈夫です。#n色々ご心配をお掛けしました…",
    "en": "I'm fine, thank you. I'm sorry I#nmade you all worry so much...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev90:80",
@@ -26,7 +27,8 @@
    "jp": "#Kn[1,9999]#Kn[0,0]っ！？　な、なんで知って…！",
    "en": "#Kn[1,9999]#Kn[0,0]--!? H-How do you know about...!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev90:83",
@@ -40,7 +42,8 @@
    "jp": "#Kn[1,9999]あ、うぅ…",
    "en": "#Kn[1,9999]Ah, uuu...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev90:88",
@@ -54,7 +57,8 @@
    "jp": "そんなに怒らなくても#nクレットちゃんも病気したら#n看病して貰えばいいじゃない？",
    "en": "You don't have to get so mad. If#nyou get sick, Crett-chan, you can#nhave him nurse you, too, right?",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev90:92",
@@ -66,16 +70,18 @@
   {
    "id": "ev90:95",
    "jp": "まあまあ、クレット、#nマスターがご厚意でして頂いた#n事です",
-   "en": "Now, now, Crett. The Master did#nit out of the kindness of his heart.",
+   "en": "Now, now, Crett. The Master did it#nout of the kindness of his heart.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev90:96",
    "jp": "あまりムラサキを叱責する#nのも、マスターのお心に反する#nと思いませんか？",
    "en": "Do you not think that scolding#nMurasaki too harshly would go#nagainst the Master's wishes?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev90:98",
@@ -89,7 +95,8 @@
    "jp": "#Kn[1,9999]お褒めに預かり光栄です",
    "en": "#Kn[1,9999]I am honored by your praise.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev90:103",
@@ -103,7 +110,8 @@
    "jp": "ええ、ありがとう…",
    "en": "I will, thank you...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev90:108",
@@ -117,14 +125,16 @@
    "jp": "みんな、心配しすぎだよ。#nでも、本当にありがとう…",
    "en": "You all worry too much.#nBut thank you, really...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev90:112",
    "jp": "ムラサキちゃん、昔は凄く#n元気だったから、余計に#n心配だよね～？",
    "en": "You used to have sooo much#nenergy, Murasaki-chan! No#nwonder we're worried, huh?",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev90:113",
@@ -145,7 +155,8 @@
    "jp": "#Kn[0,2]そうなんだよ～！　#nピヨの上を行ってたよ！",
    "en": "#Kn[0,2]She sure diiid! She#neven had Piyo beat!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev90:120",
@@ -166,7 +177,8 @@
    "jp": "#Kn[1,9999]う？　今なんだか酷いことを#nさり気なく言われたような？",
    "en": "#Kn[1,9999]Huh? Did somebody just sneak#nin something mean about me?",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev90:129",
@@ -180,14 +192,16 @@
    "jp": "へ～…",
    "en": "Huh, you don't say...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev90:135",
    "jp": "な、なんだか恥ずかしいです…",
    "en": "Th-This is a little embarrassing...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev90:137",
@@ -208,7 +222,8 @@
    "jp": "…では、この際お話しようかと#n思います…",
    "en": "...Well then, I think I'll take#nthis chance to tell you all...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev90:144",
@@ -222,7 +237,8 @@
    "jp": "…実は…",
    "en": "...The truth is...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev90:146",
@@ -250,7 +266,8 @@
    "jp": "その…今は持ち直したって",
    "en": "Um... They said she's#npulled through for now.",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev90:163",
@@ -264,7 +281,8 @@
    "jp": "そ、それが…",
    "en": "W-Well, about that...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev90:167",
@@ -276,9 +294,10 @@
   {
    "id": "ev90:169",
    "jp": "せめて、このまま…普通に#n過ごさせてあげて欲しいって…",
-   "en": "They want us to at least... let her go#non living a normal life, just like this...",
+   "en": "They want us to at least...#nlet her go on living a#nnormal life, just like this...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev90:172",
@@ -290,9 +309,10 @@
   {
    "id": "ev90:173",
    "jp": "#Kn[1,9999]ど、どうしようもないから…#n最後まで普段のままが本人の#n幸せだろう、って",
-   "en": "#Kn[1,9999]Th-There's nothing they can do...#nShe'll be happiest if things stay the#nsame as always, right to the end...",
+   "en": "#Kn[1,9999]Th-There's nothing they can do...#nShe'll be happiest if things stay#nas always, right to the end...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev90:176",
@@ -313,7 +333,8 @@
    "jp": "うう…ムラサキ…",
    "en": "*Sob*... Murasaki...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   }
  ]
 }

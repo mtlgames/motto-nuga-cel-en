@@ -30,6 +30,16 @@ def test_lines_are_broken_to_the_box_and_stay_put():
     assert wrap.finish(e, once) == once
 
 
+def test_the_page_heart_covers_no_letter_of_the_right_balloon():
+    e = entry("ミナトの地を守りましょう", balloon="right")
+    once = wrap.finish(e, "They snatch people from Ota Ward and areas nearby, so nobody ever notices.")
+    _, box = wrap.box_of(e)
+    first, *low = once.split("#n")
+    assert low and wrap.pixels(first, box) <= 232 and all(wrap.pixels(line, box) <= 204 for line in low)
+    wide = "Weird or not, it cannot be helped! This"      # 231 px
+    assert not fit.too_big(wide, box) and "under the first line" in fit.too_big(f"Yes.#n{wide}", box)
+
+
 def test_every_stored_line_is_in_its_final_form():
     moved = [e["id"] for e in fit.entries() if e.get("en") and wrap.finish(e, e["en"]) != e["en"]]
     assert not moved, moved[:10]

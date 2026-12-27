@@ -12,14 +12,16 @@
    "jp": "しばらくは仕方ないかもね。#n姉同然と思ってた人とあんな#n形で別れたんじゃ…",
    "en": "She'll need some time, I#nguess. They were like sisters,#nand to part that way...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev86:81",
    "jp": "………トシマはマスターが#n居なくなってしまったので#n対応が大変だそうです",
    "en": "......I hear Toshima lost its#nMaster, so they're having a#nhard time dealing with it all.",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev86:82",
@@ -54,7 +56,8 @@
    "jp": "#Kn[1,9999]あら、ピヨコ饅頭？　#nありがとう…",
    "en": "#Kn[1,9999]Oh, a Piyoko Bun? Thank you...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev86:100",
@@ -75,7 +78,8 @@
    "jp": "…ん…私、どうして？",
    "en": "...Mm... Why am I...?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev86:114",
@@ -87,9 +91,10 @@
   {
    "id": "ev86:116",
    "jp": "ああ、そうでしたか…#n急に気が遠くなって…",
-   "en": "Ah, is that what happened...?#nEverything suddenly went faint...",
+   "en": "Ah, is that what happened...?#nI suddenly felt so faint...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev86:117",
@@ -103,7 +108,8 @@
    "jp": "そういう訳には…",
    "en": "I could not possibly...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev86:120",
@@ -227,14 +233,16 @@
    "jp": "そうですね…",
    "en": "It really is...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev86:172",
    "jp": "#Kn[0,4]もぐもぐもぐもぐもぐ…",
    "en": "#Kn[0,4]Munch munch munch munch munch...",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev86:174",
@@ -248,7 +256,8 @@
    "jp": "#Kn[0,4]んん？　#nピヨコ饅頭の新味～さっき#nセレナちゃんにもあげたんだ",
    "en": "#Kn[0,4]Mmm? It's a new flavor of#nPiyoko Bun~ I gave one to#nSerena-chan before, too!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev86:176",
@@ -269,21 +278,24 @@
    "jp": "いいよー疲れたならこの味#nだよ！",
    "en": "Suuure! If you're tired,#nthis is the flavor for you!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev86:183",
    "jp": "うん、ありがと…うぐふぅッ！",
    "en": "Yeah, thanks... Urgh-GUFFF!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev86:187",
    "jp": "#Kn[0,0]レイア！？",
    "en": "#Kn[0,0]Leia!?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev86:189",
@@ -297,7 +309,8 @@
    "jp": "#Kn[0,0]ムラサキ！！",
    "en": "#Kn[0,0]Murasaki!!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev86:194",
@@ -311,7 +324,8 @@
    "jp": "#Kn[1,9999]……ピヨちゃん、その#nピヨコ饅頭って何味？",
    "en": "#Kn[1,9999]......Piyo-chan, what flavor#nare those Piyoko Buns?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev86:198",
@@ -325,7 +339,8 @@
    "jp": "#Kn[1,9999]………！",
    "en": "#Kn[1,9999]......!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   }
  ]
 }

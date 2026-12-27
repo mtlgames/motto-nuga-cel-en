@@ -5,14 +5,16 @@
    "jp": "マスター我が軍は順調#nですね！　このまま一気に#nいきたいところです！",
    "en": "Master, our army's doing#ngreat! I'd love to keep going#nlike this, all in one push!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev7:78",
    "jp": "さて、次はオオタ区の#nブルーセイル軍あたりを攻めて#nみてはいかがでしょうか？",
    "en": "Now then, how about attacking the#nBlue Sail army in Ota Ward next?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev7:80",
@@ -40,21 +42,24 @@
    "jp": "むむむ…",
    "en": "Hmmm...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev7:85",
    "jp": "マヤ…これは戦いなのですよ。#nそれにあたし達だって平和の#n為に戦っているのですから",
    "en": "Maya... This is war. And#nbesides, we're fighting for#nthe sake of peace, too.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev7:86",
    "jp": "形は違えどやろうとしている#nことは同じなのです",
-   "en": "The form may be different, but#nwhat we're trying to do is the same.",
+   "en": "We may go about it differently, but#nwe're after the same thing.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev7:87",
@@ -75,7 +80,8 @@
    "jp": "#Kn[0,0]にゃ！　何を言い出すの#nですか？　戦闘の指揮は#nセレナの役割ですよ！",
    "en": "#Kn[0,0]Mrow! What are you saying all#nof a sudden!? Commanding#nin battle is Serena's job!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev7:93",
@@ -96,7 +102,8 @@
    "jp": "レイア…#nそれはどういうこと？　#n知り合いなの？",
    "en": "Leia... What do you#nmean? Do you know her?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev7:100",
@@ -110,21 +117,24 @@
    "jp": "肥えるべき存在？　#n太っちょなの？",
    "en": "Can't squeeze by? Is she that fat?",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev7:106",
    "jp": "ひゃあ！　レイアちゃんが#nまじめになってるぅ！！",
    "en": "Eeek! Leia-chan's being all serious!!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev7:109",
    "jp": "ピヨちゃん、#nちょっと黙っててね…",
    "en": "Piyo-chan, could you be#nquiet for just a little while...?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev7:111",
@@ -145,7 +155,8 @@
    "jp": "…レイア、やってみなさい。#nバックアップは私がするから…",
    "en": "...Leia, go ahead and#ntry. I will back you up...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev7:117",
@@ -159,21 +170,24 @@
    "jp": "にゃにゃ！　#n何を勝手なことを！",
    "en": "Mrow-wow! You can't just#ndecide that on your own!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev7:123",
    "jp": "マスター、責任は私が取ります",
    "en": "Master, I will take responsibility.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev7:124",
    "jp": "今回のことはレイアに任せて#nいただけませんか？",
    "en": "Would you please#nleave this one to Leia?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev7:126",
@@ -199,7 +213,8 @@
    "jp": "…しっかりやるのですよ",
    "en": "...Be sure to do it properly.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev7:133",
@@ -213,14 +228,16 @@
    "jp": "…レイア…",
    "en": "...Leia...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev7:143",
    "jp": "マスター、どうかお願いします",
    "en": "Master, I beg of you, please.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "",
+   "balloon": "right"
   },
   {
    "id": "ev7:144",
@@ -255,7 +272,8 @@
    "jp": "どうしたの？",
    "en": "What's the matter?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev7:167",
@@ -269,14 +287,16 @@
    "jp": "………",
    "en": "......",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev7:169",
    "jp": "ムラサキ、ブルーセイル軍#nってさ、平和の為に戦ってる#nって言ってるけどさ",
    "en": "Murasaki, you know how#nthe Blue Sail army says it's#nfighting for the sake of peace?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev7:170",
@@ -290,7 +310,8 @@
    "jp": "あれは…全部嘘よ",
    "en": "That's... all a lie.",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev7:172",
@@ -302,9 +323,10 @@
   {
    "id": "ev7:174",
    "jp": "表立っては平和と言って民衆#nにはいい顔をしてるけど裏では#n邪法の研究をしているのよ…",
-   "en": "In public they talk about peace and#nplay nice with the people, but in#nsecret, they're researching evil arts...",
+   "en": "In public they talk peace and play#nnice with people, but in secret#nthey're researching evil arts...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev7:176",
@@ -316,23 +338,26 @@
   {
    "id": "ev7:177",
    "jp": "#Kn[1,9999]本来、人間が邪法の研究を#nするなんて有り得ない",
-   "en": "#Kn[1,9999]Normally, no human would ever#nresearch evil arts. It's unthinkable.",
+   "en": "#Kn[1,9999]Normally, no human would#never research evil#narts. It's unthinkable.",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev7:178",
    "jp": "しかし、リールはその世界平和#nという名目の為、力を欲した#nのよ…",
-   "en": "But Riel craved power, all in the#nname of that \"world peace\" of hers...",
+   "en": "But Riel craved power, all in the name#nof that \"world peace\" of hers...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev7:179",
    "jp": "ブルーセイル軍が#n研究の名の下に何を#nやっているか知ってる？",
    "en": "Do you know what Blue Sail gets#nup to in the name of research?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev7:181",
@@ -344,9 +369,10 @@
   {
    "id": "ev7:182",
    "jp": "人体実験よ。オオタ区に限らず#n近隣のエリアから気付かれない#nように人をさらってね",
-   "en": "Human experiments. They snatch#npeople from Ota Ward and the areas#nnearby, so that nobody notices.",
+   "en": "Human experiments. They snatch#npeople from Ota Ward and areas#nnearby, so nobody notices.",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev7:184",
@@ -360,7 +386,8 @@
    "jp": "#Kn[1,9999]本当よ。私はこの目で見て#nきたんだから…",
    "en": "#Kn[1,9999]It's true. I've seen it#nwith my own eyes...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev7:187",
@@ -374,14 +401,16 @@
    "jp": "そ、ブルーセイル軍にいたの。#nブルーセイルの指揮官としてね",
    "en": "Yeah... I was in Blue Sail.#nI was their commander.",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev7:191",
    "jp": "なによ…",
    "en": "What is it...?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev7:192",
@@ -402,28 +431,32 @@
    "jp": "つらいよ…",
    "en": "It is hard...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev7:199",
    "jp": "でもね…私は大丈夫！　#nマスターを始め、みんなと#nいるとすごく楽しいし…",
    "en": "But you know... I'm all right!#nIt's so much fun being with#nthe Master and everyone...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev7:201",
    "jp": "楽しいっていうのは…好きって#n言うことだと思うんだ…",
    "en": "And I think having fun with people...#nmeans that you love them...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev7:204",
    "jp": "だからがんばれる…。#nつらいこともあるけど、その先#nには楽しいことあるから！",
    "en": "So I can keep going...#nThings get tough, but there#nare good times ahead!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev7:206",
@@ -437,7 +470,8 @@
    "jp": "#Kn[1,9999]ん？",
    "en": "#Kn[1,9999]Hm?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev7:208",
@@ -451,14 +485,16 @@
    "jp": "あら",
    "en": "Oh my.",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev7:214",
    "jp": "何よ！　失礼ね！",
    "en": "What's that supposed#nto mean!? How rude!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev7:216",
@@ -472,14 +508,16 @@
    "jp": "#Kn[1,9999]#Kn[0,14]もう…。あなた今まで私の事#nなんだと思ってたのよ！",
    "en": "#Kn[1,9999]#Kn[0,14]Honestly... Just what have you#nbeen taking me for all this time!?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev7:219",
    "jp": "#Kn[0,9999]#Kn[0,14]ピヨ・レベルの頭だと思って#nたんでしょ！",
    "en": "#Kn[0,9999]#Kn[0,14]You thought I had a brain#non Piyo's level, didn't you!?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev7:221",
@@ -493,7 +531,8 @@
    "jp": "#Kn[1,9999]ぷっ",
    "en": "#Kn[1,9999]Pfft!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev7:225",
@@ -507,14 +546,16 @@
    "jp": "#Kn[1,9999]ふぅ…#nなんか気が抜けちゃったよ…",
    "en": "#Kn[1,9999]Whew... I feel like all the#ntension just went out of me...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev7:228",
    "jp": "じゃあ、そろそろ出撃の準備が#nあるから…",
    "en": "Well, I need to start getting#nready to head out...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev7:230",
@@ -528,7 +569,8 @@
    "jp": "ムラサキ…",
    "en": "Murasaki...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev7:235",
@@ -542,7 +584,8 @@
    "jp": "ありがと",
    "en": "Thanks.",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev7:239",
@@ -577,7 +620,8 @@
    "jp": "ふえっくちっ！　うぅ…",
    "en": "Ah-choo! Uuugh...",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev7:264",
@@ -589,9 +633,10 @@
   {
    "id": "ev7:266",
    "jp": "#Kn[1,9999]あうぅ…ごめんルゥちゃん…#nだれかうわさしているのかなぁ",
-   "en": "#Kn[1,9999]Awww... Sorry, Ruu-chan... I wonder#nif somebody's gossiping about me...",
+   "en": "#Kn[1,9999]Awww... Sorry, Ruu-chan...#nI wonder if somebody's#ngossiping about me...",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev7:268",
@@ -605,7 +650,8 @@
    "jp": "#Kn[0,4]ええ！　#nそんなぁ照れるなぁ…",
    "en": "#Kn[0,4]Whaaat! Aww, you're#nmaking me blush...",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev7:272",

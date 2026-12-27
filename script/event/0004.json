@@ -33,7 +33,8 @@
    "jp": "ええ、わかりましたわ！　#nみんなに戦闘に備えるように#n伝えなさいですわ！",
    "en": "Yes, I am aware! Tell everyone#nto prepare for battle at once!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev4:90",
@@ -47,7 +48,8 @@
    "jp": "レッドランス…ピヨ…#nあなたもくるのね…",
    "en": "Red Lance... Piyo... So#nyou are coming, too...",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev4:103",
@@ -61,7 +63,8 @@
    "jp": "…うん…#n実は今日は大切なお話が#nあるのですわ…",
    "en": "...Um... The truth is, I have something#nimportant to tell you today...",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev4:105",
@@ -75,7 +78,8 @@
    "jp": "ピヨ…あなたも知っての通り#nこの世界はもうすぐ戦いに#nなりますわ",
    "en": "Piyo... As you know, this#nworld will soon be at war.",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev4:107",
@@ -89,7 +93,8 @@
    "jp": "あなたはミナト区出身…。#n私はシブヤ区出身でこの#nエリアを治める家柄の娘…",
    "en": "You are from Minato Ward... I am#nfrom Shibuya Ward, a daughter#nof the family that governs it...",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev4:109",
@@ -103,7 +108,8 @@
    "jp": "私…シブヤ区のマスターに#n選ばれたの…",
    "en": "I... have been chosen as the#nMaster of Shibuya Ward...",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev4:112",
@@ -115,9 +121,10 @@
   {
    "id": "ev4:113",
    "jp": "#Kn[1,9999]そう。これからエリアごとの#n戦いが始まるわ…。だから#nミナト区のあなたとは",
-   "en": "#Kn[1,9999]Yes. The areas will now go to war#nwith each other... And so, with#nyou being from Minato Ward, we...",
+   "en": "#Kn[1,9999]Yes. The areas will now go to war#nwith each other... And with you#nbeing from Minato Ward, we...",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev4:115",
@@ -131,7 +138,8 @@
    "jp": "#Kn[0,14]いや、ありがとう！　#nえへへ…じゃなくて！　#nどういうことかわかってんの！",
    "en": "#Kn[0,14]Oh, why, thank you! Eh heh#nheh... No, not that! Do you#neven get what this means!?",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev4:119",
@@ -145,7 +153,8 @@
    "jp": "#Kn[0,10]え、いや、そうなんだけど、#n私の言ってることはそういう#nことじゃなくて",
    "en": "#Kn[0,10]Huh? Well, yes, it does, but#nthat's not what I'm trying to say!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev4:122",
@@ -159,7 +168,8 @@
    "jp": "もうあなたとは会えないって#nことですわ！！",
    "en": "I am saying that I can#nnever see you again!!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev4:125",
@@ -173,21 +183,24 @@
    "jp": "なんでって当たり前じゃない！",
    "en": "How come!? Isn't it obvious!?",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev4:127",
    "jp": "私はシブヤ区のマスターに#nなるのよ！　#nあなたはミナト区の人間！",
    "en": "I am going to be the Master#nof Shibuya Ward! And you#nbelong to Minato Ward!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev4:128",
    "jp": "これからは敵になるん#nですのよ！！",
    "en": "From now on, we shall be enemies!!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev4:129",
@@ -199,9 +212,10 @@
   {
    "id": "ev4:131",
    "jp": "そう、あなたとは敵…#nだから会うのも今日で最後…",
-   "en": "Yes, you and I are enemies... So#ntoday is the last time we will meet...",
+   "en": "Yes, you and I are enemies...#nSo today is the last#ntime we will meet...",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev4:133",
@@ -213,9 +227,10 @@
   {
    "id": "ev4:134",
    "jp": "#Kn[1,9999]おかしくてもなんでも仕方が#nありませんわ！　これは…#n決まったことなのですから…",
-   "en": "#Kn[1,9999]Weird or not, it cannot be helped! This#nis... This has already been decided...",
+   "en": "#Kn[1,9999]Weird or not, it cannot be#nhelped! This is... This has#nalready been decided...",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev4:142",
@@ -243,7 +258,8 @@
    "jp": "さよならですわ…",
    "en": "This is goodbye...",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev4:150",
@@ -264,7 +280,8 @@
    "jp": "ピヨ…さ、さよならですわ！！",
    "en": "Piyo... G-Goodbye!!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev4:167",
@@ -278,7 +295,8 @@
    "jp": "#Kn[0,14]解っています！　#nそれはミナト区を占領出来れば#n解決ですわ！",
    "en": "#Kn[0,14]I know! That will be solved#nonce we occupy Minato Ward!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev4:170",
@@ -292,14 +310,16 @@
    "jp": "ピヨ…",
    "en": "Piyo...",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev4:180",
    "jp": "#Kn[0,0]レッドランス軍、#n私が相手ですわ！",
    "en": "#Kn[0,0]Red Lance army, I shall#nbe your opponent!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev4:182",
@@ -313,14 +333,16 @@
    "jp": "ピヨ…",
    "en": "Piyo...",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev4:189",
    "jp": "ピヨちゃん…余計なことは#n考えてはダメよ…。#nこれは戦いなのだから…",
    "en": "Piyo-chan... You mustn't#nthink about anything else#nright now... This is a battle...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev4:190",
@@ -341,7 +363,8 @@
    "jp": "フン！　 飛んで日にいる#n夏みかんですわ！",
    "en": "Hmph! Like a mango to a flame!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev4:201",
@@ -355,14 +378,16 @@
    "jp": "#Kn[1,9999]日にいる？　夏みかん？",
    "en": "#Kn[1,9999]To a flame? A mango?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev4:206",
    "jp": "い、意味がわからないわ…",
    "en": "Th-That makes no sense at all...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev4:208",
@@ -383,14 +408,16 @@
    "jp": "ことわざじゃないけど…",
    "en": "That isn't a proverb, though...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev4:215",
    "jp": "#Kn[0,14]返り討ちですわ！",
    "en": "#Kn[0,14]I shall turn the tables on you!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev4:216",

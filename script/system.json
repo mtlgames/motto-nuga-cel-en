@@ -1445,7 +1445,7 @@
   {
    "id": "elf:397400",
    "jp": "#Speed[0]#Pos[%d,%d]#Scale[0.8]アイテム#Pos[%d,%d]%s",
-   "en": "#Speed[0]#Pos[%d,%d]#Scale[0.8]Item#Pos[%d,%d]%s",
+   "en": "#Speed[0]#Pos[%d,%d]#Scale[0.8]     Item#Pos[%d,%d]%s",
    "box": "system",
    "max": 55
   },
@@ -1473,7 +1473,7 @@
   {
    "id": "elf:3974c4",
    "jp": "#Speed[0]#Pos[%d,%d]#Scale[0.75]スキル#Pos[%d,%d]%s#Pos[%d,%d]疲労%s#Pos[%d,%d]#Scale[0.8]%s",
-   "en": "#Speed[0]#Pos[%d,%d]#Scale[0.75]Skill#Pos[%d,%d]%s#Pos[%d,%d]Fatigue %s#Pos[%d,%d]#Scale[0.8]%s",
+   "en": "#Speed[0]#Pos[%d,%d]#Scale[0.75]   Skill#Pos[%d,%d]%s#Pos[%d,%d]#Width[0.7]Fatigue#Width[1.0]%s#Pos[%d,%d]#Scale[0.8]%s",
    "box": "system",
    "max": 95
   },
@@ -1634,21 +1634,21 @@
   {
    "id": "elf:4794f4",
    "jp": "#Speed[0]#Color[7]体　　/#n攻#n魔#n防#n魔防#n速",
-   "en": "#Speed[0]#Color[7]HP    /#nAttack#nMagic#nDefense#nResist#nSpeed",
+   "en": "#Speed[0]#Color[7]HP        /#nAttack#nMagic#nDefense#nResist#nSpeed",
    "box": "system",
    "max": 47
   },
   {
    "id": "elf:479bac",
    "jp": "たたかう",
-   "en": "Attack",
+   "en": "   Attack",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:479d98",
    "jp": "スキル",
-   "en": "Skill",
+   "en": "   Skill",
    "box": "system",
    "max": 7
   },
@@ -1662,14 +1662,14 @@
   {
    "id": "elf:479e94",
    "jp": "　一覧",
-   "en": " List",
+   "en": "      List",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:479e9c",
    "jp": "耐久度順",
-   "en": "Durability",
+   "en": " Durability",
    "box": "system",
    "max": 11
   },
@@ -1683,35 +1683,35 @@
   {
    "id": "elf:479eb4",
    "jp": "攻撃力順",
-   "en": "Attack",
+   "en": "   Attack",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:479ec0",
    "jp": "防御力順",
-   "en": "Defense",
+   "en": "  Defense",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:479ecc",
    "jp": "魔力順",
-   "en": "Magic",
+   "en": "  Magic",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:479ed4",
    "jp": "魔防御順",
-   "en": "Resist",
+   "en": "    Resist",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:479ee0",
    "jp": "速度順",
-   "en": "Speed",
+   "en": "  Speed",
    "box": "system",
    "max": 7
   },
@@ -1732,28 +1732,28 @@
   {
    "id": "elf:479f98",
    "jp": "　回復",
-   "en": " Healing",
+   "en": "   Healing",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:479fa0",
    "jp": "　攻撃",
-   "en": " Attack",
+   "en": "   Attack",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:479fa8",
    "jp": "　補助",
-   "en": " Support",
+   "en": "  Support",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:47a0d0",
    "jp": "#Speed[0]#Color[7]アイテム",
-   "en": "#Speed[0]#Color[7]Item",
+   "en": "#Speed[0]#Color[7]     Item",
    "box": "system",
    "max": 27
   },
@@ -1767,7 +1767,7 @@
   {
    "id": "elf:47a10c",
    "jp": "#Speed[0]#Color[7]　　からっぽ",
-   "en": "#Speed[0]#Color[7]  Empty",
+   "en": "#Speed[0]#Color[7]             Empty",
    "box": "system",
    "max": 31
   },
@@ -1781,7 +1781,7 @@
   {
    "id": "elf:47a1ac",
    "jp": "#Speed[0]#Color[7]　隊列",
-   "en": "#Speed[0]#Color[7] Formation",
+   "en": "#Speed[0]#Color[7]  Formation",
    "box": "system",
    "max": 27
   },
@@ -1795,7 +1795,7 @@
   {
    "id": "elf:47a1ec",
    "jp": "#Speed[0]#Color[7]逃げる",
-   "en": "#Speed[0]#Color[7]Run",
+   "en": "#Speed[0]#Color[7]    Run",
    "box": "system",
    "max": 27
   },

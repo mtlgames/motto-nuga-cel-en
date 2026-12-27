@@ -12,7 +12,8 @@
    "jp": "#Kn[1,9999]……………………",
    "en": "#Kn[1,9999].........",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev228:81",
@@ -26,7 +27,8 @@
    "jp": "#Kn[1,9999]………………ん～",
    "en": "#Kn[1,9999]......Hmmm.",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev228:85",
@@ -47,7 +49,8 @@
    "jp": "#Kn[1,9999]ロアちゃん、ご苦労様",
    "en": "#Kn[1,9999]Well done, Roa-chan.",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev228:91",
@@ -68,7 +71,8 @@
    "jp": "#Kn[1,9999]リオちゃんは人を元気に#nする天才だから大丈夫よ",
    "en": "#Kn[1,9999]You're a genius at cheering people#nup, Rio-chan. I'm sure it did.",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev228:97",
@@ -89,7 +93,8 @@
    "jp": "#Kn[1,9999]レナちゃん",
    "en": "#Kn[1,9999]Rena-chan.",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev228:103",
@@ -103,7 +108,8 @@
    "jp": "#Kn[1,9999]劣勢ですが、イエローフラウ#nはまだ戦えます",
    "en": "#Kn[1,9999]We are at a disadvantage, but#nYellow Frau can still fight.",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev228:107",
@@ -117,14 +123,16 @@
    "jp": "私はレナちゃんの、皆の#n奮戦でこの状況を打開できる#nと信じています",
    "en": "I believe we can turn this#naround if you and everyone#nelse fight hard, Rena-chan.",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev228:111",
    "jp": "苦労をかけますが、#nもう少しだけ、#n力を貸して下さい",
    "en": "I know I'm asking a lot of#nyou, but please, lend me#nyour strength a little longer.",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev228:113",
@@ -145,7 +153,8 @@
    "jp": "#Kn[1,9999]ふふ……",
    "en": "#Kn[1,9999]Hehe...",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev228:119",

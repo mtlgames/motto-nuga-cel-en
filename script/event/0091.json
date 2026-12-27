@@ -5,7 +5,8 @@
    "jp": "おはようございます",
    "en": "Good morning.",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev91:77",
@@ -26,7 +27,8 @@
    "jp": "…どうしたんですか？",
    "en": "...Is something the matter?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev91:85",
@@ -40,7 +42,8 @@
    "jp": "#Kn[1,9999]いえ、なんだかみんな…#n落ち着かない感じがするな、#nって",
    "en": "#Kn[1,9999]Oh, it's just that everybody#nseems... kind of restless.",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev91:88",
@@ -61,7 +64,8 @@
    "jp": "#Kn[1,9999]……？　#nごほごほッ！",
    "en": "#Kn[1,9999]......? *Cough, hack*!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev91:95",
@@ -75,7 +79,8 @@
    "jp": "#Kn[1,9999]ええ、別にそんな大した#nことでは…",
    "en": "#Kn[1,9999]Yes, it's really nothing#nworth fussing over...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev91:99",
@@ -96,7 +101,8 @@
    "jp": "あの、本当に何か…？",
    "en": "Um, is there really nothing...?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev91:106",
@@ -110,7 +116,8 @@
    "jp": "え…？",
    "en": "Huh...?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev91:108",
@@ -124,7 +131,8 @@
    "jp": "知ってるって…何をです？",
    "en": "You know... about what?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev91:110",
@@ -138,7 +146,8 @@
    "jp": "詳細が解りました",
    "en": "I have learned the details.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev91:117",
@@ -152,14 +161,16 @@
    "jp": "ムラサキの病状です…#n医療班の方からレポートを#n頂きました",
    "en": "The details of Murasaki's#ncondition... The medical team#nhas given me their report.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev91:122",
    "jp": "#Kn[0,0]えッ！？",
    "en": "#Kn[0,0]What!?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev91:124",
@@ -173,7 +184,8 @@
    "jp": "#Kn[0,10]あ、ああ…#nレイアちょっと待って！",
    "en": "#Kn[0,10]Ah, aah... Leia, wait a minute!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev91:128",
@@ -194,7 +206,8 @@
    "jp": "ああ…",
    "en": "Aaah...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev91:133",
@@ -285,7 +298,8 @@
    "jp": "#Kn[1,9999]え…ええ！？",
    "en": "#Kn[1,9999]Huh... WHAAAT!?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev91:154",
@@ -299,7 +313,8 @@
    "jp": "ぷっ！　くくくく………",
    "en": "Pfft! Heh heh heh...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev91:160",
@@ -320,7 +335,8 @@
    "jp": "#Kn[1,9999]つまり私達の勘違いだったって#nことです",
    "en": "#Kn[1,9999]In other words, it was all a#nmisunderstanding on our part.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev91:165",
@@ -334,7 +350,8 @@
    "jp": "ツバを飲み込む時よく絡んで#nしまうんです…",
    "en": "When I swallow my spit, it often#ngoes down the wrong way...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev91:171",
@@ -348,7 +365,8 @@
    "jp": "#Kn[1,9999]だから大丈夫ですっていつも#n言ってたじゃないですかぁ…",
    "en": "#Kn[1,9999]But I always told you I was fiiine...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev91:175",
@@ -362,7 +380,8 @@
    "jp": "#Kn[1,9999]ええ！？　#nそんな！　私は何も…！　#nマスター助けて下さい！",
    "en": "#Kn[1,9999]Whaaat!? No! I didn't do anything...!#nMaster, please help me!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev91:179",
@@ -388,7 +407,8 @@
    "jp": "#Kn[1,9999]あ、ありがとうございます",
    "en": "#Kn[1,9999]Th-Thank you very much.",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev91:189",
@@ -402,14 +422,16 @@
    "jp": "#Kn[1,9999]ひーーん…レイアが怖いよう…",
    "en": "#Kn[1,9999]Eeeep... Leia's scaring me...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev91:195",
    "jp": "#Kn[0,0]ええっ！？　そんなぁ",
    "en": "#Kn[0,0]Whaaat!? Oh, nooo...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev91:197",
@@ -430,7 +452,8 @@
    "jp": "レイア、それは逆切れ…",
    "en": "Leia, you can't get mad at#nme for your own mistake...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev91:202",
@@ -444,7 +467,8 @@
    "jp": "#Kn[1,9999]ひゃーーーー！",
    "en": "#Kn[1,9999]Eeeeeek!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev91:209",
@@ -458,7 +482,8 @@
    "jp": "#Kn[1,9999]かな？　はは…",
    "en": "#Kn[1,9999]I guess so? Ahaha...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   }
  ]
 }

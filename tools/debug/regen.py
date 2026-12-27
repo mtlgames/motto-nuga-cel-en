@@ -5,7 +5,8 @@ usage: python -X utf8 tools/debug/regen.py [tools/debug/scenes.tsv] [--iso ISO] 
 scenes.tsv columns: name, from, saves, route, need.
   from   boot | warp CAT NUM (see warp.py) | the name of another scene, whose savestate this one starts from
   saves  a scene whose memory stick (the save it wrote) seeds this one, or -
-  route  presses from there; NAME*N repeats a step group N times, $X is a macro defined by a "@X<TAB>route" line
+  route  presses from there; (a,b)*N repeats steps N times, $X is a macro defined by a "@X<TAB>route" line,
+         "poke *999ef3c+54=1869f" writes to the running game's data (docs/re/debug.md)
   need   names that must be in the engine's heap (menu_shop_window ...), "script" for a warp's script, or -
 Every member of 05_Event.uni is also a scene (event_NNN), generated from the ISO under test.
 Writes work/states/NAME.ppst, work/qa/scenes/NAME.png and work/qa/scenes/results.tsv; exit 1 if any scene fails."""
@@ -159,7 +160,7 @@ def run_scene(scene, iso, log=False):
             if log:
                 texts = textlog.Log(g)
             for step in scene["route"].split(";") if scene["route"] else []:
-                g.play(step)
+                g.step(step)
                 # a flow script may hand over and be unloaded before the route ends: look after each step
                 if proof and not loaded:
                     loaded = proof in heap(g)

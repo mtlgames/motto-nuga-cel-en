@@ -12,7 +12,8 @@
    "jp": "#Kn[0,00]んん？なんだありゃ？",
    "en": "#Kn[0,00]Hmm? What's that over there?",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev234:82",
@@ -26,7 +27,8 @@
    "jp": "#Kn[1,9999]ルカ姉…ミナトの奴ら俺ら#nを捕まえようとしてないみた#nいだし、こそこそすんなよ",
    "en": "#Kn[1,9999]Luka-nee... Doesn't look like the#nMinato guys are trying to catch#nus, so quit sneaking around.",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "balloon": "right"
   },
   {
    "id": "ev234:86",
@@ -40,7 +42,8 @@
    "jp": "#Kn[1,9999]ルカ姉さん…#n一番声が大きいです",
    "en": "#Kn[1,9999]Luka-neesan... Yours is#nthe loudest voice here.",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev234:90",
@@ -54,7 +57,8 @@
    "jp": "で、どうしたリオ？",
    "en": "So, what's up, Rio?",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "balloon": "right"
   },
   {
    "id": "ev234:94",
@@ -68,7 +72,8 @@
    "jp": "ああん？",
    "en": "Huuuh?",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "balloon": "right"
   },
   {
    "id": "ev234:98",
@@ -82,7 +87,8 @@
    "jp": "なんだと！？",
    "en": "What!?",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "balloon": "right"
   },
   {
    "id": "ev234:111",
@@ -96,7 +102,8 @@
    "jp": "#Kn[0,00]おいお前！なにやってんだ！？",
    "en": "#Kn[0,00]Hey, you! What're you doing!?",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "balloon": "right"
   },
   {
    "id": "ev234:117",
@@ -117,7 +124,8 @@
    "jp": "#Kn[1,9999]随分と大胆かつ鮮やかな#n手並みですねぇ",
    "en": "#Kn[1,9999]Quite the bold and brilliant#npiece of handiwork~",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev234:123",
@@ -131,7 +139,8 @@
    "jp": "番兵ならそこで延びてるぜ…#nそんな事よりお前！",
    "en": "The guard's out cold right over#nthere... Never mind that. You!",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "balloon": "right"
   },
   {
    "id": "ev234:127",
@@ -145,7 +154,8 @@
    "jp": "#Kn[0,14]誰の差し金でこんな事を…！",
    "en": "#Kn[0,14]Who put you up to this...!?",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "balloon": "right"
   },
   {
    "id": "ev234:131",
@@ -159,14 +169,16 @@
    "jp": "まあ、そうでしょうねぇ…",
    "en": "Well, no, I don't suppose you can...",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev234:135",
    "jp": "どうした処であんな事やこん#nな事になるんですから、言わ#nない方が義理も立ちますよね",
    "en": "It's this and that for you#neither way. At least if you#nkeep quiet, you'll stay loyal.",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev234:137",
@@ -180,7 +192,8 @@
    "jp": "#Kn[1,9999]#Kn[0,04]あふぅ…聞くまでも無く、#nこの方がどこの所属かは#n判りますけどね",
    "en": "#Kn[1,9999]#Kn[0,04]*Yawn*... We hardly need to#nask. It's plain to see where#nthis person belongs, though~",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev234:141",
@@ -194,7 +207,8 @@
    "jp": "……部隊章を取り忘れて#nますよ、ブラックロックの#n兵士さん",
    "en": "...You forgot to take off your unit#nbadge, Black Rock soldier-san.",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev234:145",
@@ -208,7 +222,8 @@
    "jp": "#Kn[0,04]こんなに簡単に引っかかって#nしまうなんて…可愛そうに、#nもうあなたはお終いです",
    "en": "#Kn[0,04]To be fooled so easily... You poor#nthing. It's all over for you now.",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev234:149",
@@ -222,7 +237,8 @@
    "jp": "#Kn[1,9999]こらこらルカ姉、言い方が#n物騒だぞ…おいお前、#nもう良いからいきな！",
    "en": "#Kn[1,9999]Hey, hey, Luka-nee, that sounds#nway too scary... Hey, you,#nthat's enough. Get outta here!",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "balloon": "right"
   },
   {
    "id": "ev234:153",
@@ -234,9 +250,10 @@
   {
    "id": "ev234:155",
    "jp": "されたいのかよ…っていうか#nなんだよそれ…いいから帰っ#nてボスにバレたって伝えな",
-   "en": "What, you want us to? And what#neven IS that...? Just go home and#ntell your boss you got caught.",
+   "en": "What, you want us to? And what even#nIS that...? Just go home and#ntell your boss you got caught.",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "balloon": "right"
   },
   {
    "id": "ev234:157",
@@ -257,7 +274,8 @@
    "jp": "#Kn[0,06]ル、ルカ姉…？#nなんで残念そうなの…？",
    "en": "#Kn[0,06]L-Luka-nee...? Why do#nyou look disappointed...?",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev234:165",
@@ -271,7 +289,8 @@
    "jp": "ですねぇ……",
    "en": "Indeed we do...",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev234:169",
@@ -285,7 +304,8 @@
    "jp": "こんな陰険な事する人は#n他に思い当たりませんので…",
    "en": "I can't think of anyone else#nwho would do something#nso underhanded...",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev234:173",
@@ -299,7 +319,8 @@
    "jp": "#Kn[1,9999]そうだったのか…",
    "en": "#Kn[1,9999]Oh, so that's how it is...",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev234:177",
@@ -313,7 +334,8 @@
    "jp": "念の為メッセージでも#n残しとくかね",
    "en": "Maybe I'll leave 'em a#nmessage, just in case.",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "balloon": "right"
   },
   {
    "id": "ev234:181",
@@ -327,7 +349,8 @@
    "jp": "#Kn[0,14]なんだよゴラ",
    "en": "#Kn[0,14]What's with that look, huh?",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "balloon": "right"
   },
   {
    "id": "ev234:185",
@@ -341,7 +364,8 @@
    "jp": "#Kn[1,9999]#Kn[0,10]そ、そそそそそそそそ#nそんな事できるかッ！",
    "en": "#Kn[1,9999]#Kn[0,10]L-L-L-L-L-L-L-Like#nhell I could do that!",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "balloon": "right"
   },
   {
    "id": "ev234:189",
@@ -353,14 +377,15 @@
   {
    "id": "ev234:191",
    "jp": "#Kn[0,11]そ、そうよ！今ここを#n見られたら、私達が犯人に#n見えちゃうわ！",
-   "en": "#Kn[0,11]Th-That's right! If anyone sees us#nhere now, WE'LL look like the culprits!",
+   "en": "#Kn[0,11]Th-That's right! If anyone#nsees us here now, WE'LL#nlook like the culprits!",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev234:193",
    "jp": "#Kn[0,9999]#Kn[1,00]そ、そうだな！よし、#n番兵の額に『ブラック#nロック参上！』っと…",
-   "en": "#Kn[0,9999]#Kn[1,00]Y-Yeah, good point! Okay, on#nthe guard's forehead... \"Black#nRock was here!\" There we go...",
+   "en": "#Kn[0,9999]#Kn[1,00]Y-Yeah, good point! Okay, on#nthe guard's forehead... 'Black#nRock was here!' There we go...",
    "box": "dialogue",
    "speaker": "レナ"
   },
@@ -369,7 +394,8 @@
    "jp": "#Kn[1,9999]さ、早く早く！",
    "en": "#Kn[1,9999]H-Hurry, hurry!",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev234:197",
@@ -383,7 +409,8 @@
    "jp": "#Kn[0,02]名乗り出ないの～？#nぐふふ…",
    "en": "#Kn[0,02]Not gonna go and tell#ntheeem? Heh heh heh...",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev234:201",
@@ -397,21 +424,24 @@
    "jp": "#Kn[1,9999]げふぅッ！",
    "en": "#Kn[1,9999]Gwufh!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev234:208",
    "jp": "いつでもどこでも#nこの調子ですねぇ…",
    "en": "Anytime, anywhere, we're#nalways like this, aren't we...?",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev234:220",
    "jp": "#Kn[0,15]ばれた…ですって？",
    "en": "#Kn[0,15]You were found out... did you say?",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev234:222",
@@ -425,7 +455,8 @@
    "jp": "#Kn[1,9999]#Kn[0,04]へぇ……ふふふ",
    "en": "#Kn[1,9999]#Kn[0,04]My, my... Hmhmhm.",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev234:226",
@@ -439,7 +470,8 @@
    "jp": "#Kn[0,14]じゃあ、お仕置きねぇ",
    "en": "#Kn[0,14]Then I sentence you to... Hmm...",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev234:230",
@@ -453,7 +485,8 @@
    "jp": "あなた、何が嫌い？",
    "en": "You there, what do you hate?",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev234:234",
@@ -474,7 +507,8 @@
    "jp": "そう……",
    "en": "I see...",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev234:240",
@@ -488,7 +522,8 @@
    "jp": "#Kn[0,14]じゃあ……猫じゃらしで#nくすぐり１２時間の刑",
    "en": "#Kn[0,14]Then... I sentence you to 12 hours#nof tickling with foxtail grass.",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev234:244",
@@ -502,14 +537,16 @@
    "jp": "連れていきなさい",
    "en": "Take her away.",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev234:248",
    "jp": "はッ！",
    "en": "Yes, ma'am!",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev234:250",

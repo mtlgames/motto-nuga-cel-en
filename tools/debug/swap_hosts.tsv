@@ -1,0 +1,22 @@
+# Hosts of tools/debug/swap.py (format there): host, scene, route, window (regex), groups, crop for the QA sheets (x,y,w,h)
+character	clinic_hurt	6 circle;200 -;6 circle;200 -	WinStatusL1	character	0,0,240,200
+costume	ally	6 right;20 -;6 circle;120 -;6 circle;120 -	WinStatusL2	equipment	0,130,240,142
+board	ally	6 right;20 -;6 circle;120 -;6 circle;120 -	StatusTxt1	board	240,180,240,92
+hero_name	move	6 circle;60 -	menu_state_sub_window	hero_name	0,40,240,40
+speech	menu_main	6 up;40 -	menu_text_window	speech	0,160,300,86
+area_owner	move	6 down;60 -;6 circle;60 -	menu_state_sub_window	area_owner	0,40,240,40
+area_menu	move	6 circle;60 -	menu_window	area_menu	0,140,240,132
+area_value	move	6 circle;60 -	menu_state_window	area_value	0,100,240,50
+help	area_commands	6 down;100 -	message_window	help	210,190,270,82
+question	move	6 down;60 -;6 circle;90 -;6 down;30 -;6 down;30 -;6 circle;100 -	menu_q_window	question	240,160,240,60
+skill_auto	ally	6 circle;120 -;6 circle;120 -	StatusAutoSkillTxt	OriginSkillAuto.0	0,180,240,92
+skill_battle	ally	6 circle;120 -;6 circle;120 -	MkCharacterStatusWin	OriginSkillBattle.0	0,180,240,92
+item	shop_rich	8 rtrigger;100 -	WinStatusL3	OriginItem.0	0,30,240,220
+item_effect	battle_bag	6 triangle;60 -	WinBtItemTxt2	OriginItem.176	150,130,180,142
+skill_effect	battle_skill	6 triangle;60 -	WinBtItemTxt	OriginSkillBattle.236	150,130,180,142
+facility	move	poke *999ef3c+1687c=0;6 circle;90 -;(6 down,20 -)*5;6 circle;150 -;6 circle;150 -;6 circle;150 -	menu_other_sel_window	facility_name	0,140,480,132
+facility_text	move	poke *999ef3c+1687c=0;6 circle;90 -;(6 down,20 -)*5;6 circle;150 -;6 circle;150 -;6 circle;150 -	menu_other_tuto_window	OriginFacilities.32	0,140,480,132
+save_message	system	6 circle;120 -;6 circle;120 -	mcMessWin04	save_message	0,200,480,72
+bar	new_difficulty	8 circle;240 -	MW_DefiMessage	bar	0,90,480,90
+craft_value	craft_menu	poke *999ef3c+54=1869f;poke *999ef3c+12bf8=4b,4b,65,65;poke *999ef3c+13b94=4;6 circle;200 -;6 circle;200 -;6 circle;200 -	ItemComList2	craft_value	0,30,480,200
+gallery_face	gallery	6 circle;300 -	WinStatusL2	gallery_face	0,0,240,272

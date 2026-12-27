@@ -5,14 +5,16 @@
    "jp": "ぎいいぃいいいぃいい#nいいいええぇぇーーーー！",
    "en": "Gyiiiiiiiiiiiiii! Yeeeeeeeeeeeek!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev223:80",
    "jp": "いだッ！！いだい！！#nレナ姉！ひざ！あたしのひざ#nが変な方向に曲がってッ！",
-   "en": "Ow!! Owww!! Rena-nee! My knee! My#nknee's bending in a weird direction!",
+   "en": "Ow!! Owww!! Rena-nee! My#nknee! My knee's bending#nin a weird direction!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev223:82",
@@ -26,14 +28,16 @@
    "jp": "#Kn[1,9999]あぎゃああぁぁ！！",
    "en": "#Kn[1,9999]Agyaaaaaaah!!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev223:90",
    "jp": "#Kn[0,06]ああ……#nリオちゃん大丈夫かしら……",
    "en": "#Kn[0,06]Aah... I wonder if#nRio-chan is all right...",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev223:92",
@@ -47,14 +51,16 @@
    "jp": "レナ姉！マジでヤバい！変な#n音が！あたしの関節から聞い#nた事の無い音が聞こえるッ！",
    "en": "Rena-nee! This is seriously#nbad! My joints are making a#nnoise I've never heard before!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev223:103",
    "jp": "リオちゃん、ちょっと#n見ない間に脚、伸びた？",
    "en": "Rio-chan, did your legs get#nlonger while I wasn't looking?",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev223:105",
@@ -68,14 +74,16 @@
    "jp": "うぎゃあああぁぁぁああああ#nあぁぁあぁああぁああぁああ#nああああああああ！！！",
    "en": "Ugyaaaaaaaaaaaaaah!#nAaaaaaaaaaaaaaaaah!#nAaaaaaaaaaaaaaaaah!!!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev223:113",
    "jp": "レナちゃんレナちゃん、#nそれぐらいにしておいて#nあげましょう？",
    "en": "Rena-chan, Rena-chan, won't#nyou let her off with that much?",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev223:115",
@@ -89,7 +97,8 @@
    "jp": "#Kn[0,10]それはそうかもしれないけど",
    "en": "#Kn[0,10]That may be true, but...",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev223:119",
@@ -103,14 +112,16 @@
    "jp": "いだぁッ！！！#nじぬッ！！#nじんじゃぅぅうう！！",
    "en": "Owww!!! I'm dyin'!! I'm gonna diiie!!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev223:124",
    "jp": "#Kn[0,06]リオちゃん、泡吹いてる#nじゃない……もう十分よ、#nね？",
-   "en": "#Kn[0,06]Rio-chan is foaming at the mouth...#nThat's quite enough now, all right?",
+   "en": "#Kn[0,06]Rio-chan is foaming at the#nmouth... That's quite#nenough now, all right?",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev223:126",
@@ -124,7 +135,8 @@
    "jp": "ア、ア……アア…ア",
    "en": "A... aa... aaah... a...",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev223:132",
@@ -138,7 +150,8 @@
    "jp": "#Kn[1,9999]#Kn[0,11]え、そんな、いきなり…",
    "en": "#Kn[1,9999]#Kn[0,11]Huh? B-But that's so sudden...",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev223:136",
@@ -159,7 +172,8 @@
    "jp": "え、ええと…多分勝てない#nからなんとか仲良くして#nみんなで統治みたいな…",
    "en": "U-Um... We probably can't#nwin, so maybe we could make#nfriends and all rule together...",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev223:142",
@@ -173,7 +187,8 @@
    "jp": "#Kn[0,06]ひぃっ",
    "en": "#Kn[0,06]Eek!",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev223:146",
@@ -185,9 +200,10 @@
   {
    "id": "ev223:148",
    "jp": "#Kn[1,9999]へへ……レナ姉が何か#n考えたって上手くいく#nはずがないって…",
-   "en": "#Kn[1,9999]Heh heh... Like any plan Rena-nee#ncomes up with is ever gonna work...",
+   "en": "#Kn[1,9999]Heh heh... Like any plan#nRena-nee comes up with#nis ever gonna work...",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev223:150",
@@ -201,7 +217,8 @@
    "jp": "#Kn[1,9999]ぐべらッ！！！",
    "en": "#Kn[1,9999]Gblargh!!!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev223:157",
@@ -215,7 +232,8 @@
    "jp": "#Kn[1,9999]#Kn[0,06]え、ええ……",
    "en": "#Kn[1,9999]#Kn[0,06]O-Okay...",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev223:161",
@@ -229,7 +247,8 @@
    "jp": "#Kn[1,9999]吐いたツバ飲まんとけよ！",
    "en": "#Kn[1,9999]Don't you dare take#nthat back, ya hear!?",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev223:165",
@@ -243,7 +262,8 @@
    "jp": "#Kn[1,9999]あでぶっ！！！！",
    "en": "#Kn[1,9999]Gyaff!!!!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   }
  ]
 }

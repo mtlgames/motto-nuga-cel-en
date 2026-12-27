@@ -12,7 +12,8 @@
    "jp": "#Kn[1,9999]ええ、部屋にずっと居る事が#n多かったけど、最近はよく#n出かけてるみたいね",
    "en": "#Kn[1,9999]Yeah. She used to be in her#nroom all the time, but it looks#nlike she goes out a lot now.",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev18:81",
@@ -26,14 +27,16 @@
    "jp": "今、次の勢力を下調べ中で#n丁度暇だから良いんだけどね#nところで…",
    "en": "We're still scouting out our next#nopponent, so things are slow#nand I don't mind. By the way...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev18:85",
    "jp": "あの千代って子、#nどこのエリアに住んでるの？",
    "en": "That Chiyo girl. Which#narea does she live in?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev18:88",
@@ -47,14 +50,16 @@
    "jp": "ふーーん…",
    "en": "Hmmmm...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev18:98",
    "jp": "#Kn[0,4]それでピヨちゃんがレイアの#n花瓶割っちゃってね",
    "en": "#Kn[0,4]And then Piyo-chan went and#nbroke Leia's vase, you see.",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev18:100",
@@ -68,7 +73,8 @@
    "jp": "#Kn[1,9999]もう、ミナトタワー中を上に#n行ったり下に行ったり大騒ぎで#n追いかけっこ",
    "en": "#Kn[1,9999]Oh, it was chaos! They#nchased each other up and#ndown, all over Minato Tower.",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev18:103",
@@ -82,7 +88,8 @@
    "jp": "#Kn[1,9999]#Kn[0,4]可笑しいよね",
    "en": "#Kn[1,9999]#Kn[0,4]It is funny, isn't it?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev18:105",
@@ -96,7 +103,8 @@
    "jp": "え？　ええ、みんな家族みたい#nで凄く楽しいわ",
    "en": "Huh? Yes, we're all like one#nfamily. It's so much fun.",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev18:108",
@@ -110,7 +118,8 @@
    "jp": "ん？　どうしたの？",
    "en": "Hm? What's the matter?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev18:111",
@@ -131,7 +140,8 @@
    "jp": "え？　うん、またね！",
    "en": "Huh? Okay, see you again!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   }
  ]
 }

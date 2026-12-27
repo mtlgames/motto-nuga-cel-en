@@ -52,6 +52,30 @@ class Game:
             self.f += n
             self._run_to(self.f)
 
+    def poke(self, expression):
+        """Write 32-bit values: "ADDR=VALUE,VALUE.." or "*PTR+OFFSET=VALUE.." (all hex; *PTR follows a pointer)."""
+        where, values = expression.split("=")
+        base, _, offset = where.lstrip("*").partition("+")
+        address = int(base, 16)
+        if where.startswith("*"):
+            address = self.u32(address)
+        for i, value in enumerate(values.split(",")):
+            self.poke32(address + int(offset or "0", 16) + 4 * i, int(value, 16))
+
+    def step(self, step):
+        """One step of a scene's route: presses, or `poke EXPRESSION` (docs/re/debug.md lists what is where)."""
+        if step.strip().startswith("poke "):
+            self.poke(step.strip()[5:])
+        else:
+            self.play(step)
+
+    def reload(self, state):
+        """Go back to a savestate without starting the emulator again."""
+        self.run.press(())
+        self.run.ws.call("game.state.load", path=str(state), wait=True)
+        self.run.base = self.run.ws.call("cpu.status")["us"]
+        self.f = 0
+
     def _run_to(self, frame):
         if not self.breaks:
             return self.run.run_to(frame)

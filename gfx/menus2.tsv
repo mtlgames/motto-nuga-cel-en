@@ -2097,7 +2097,7 @@ ead3fef411	20,108,84,23	col:110	Cost	title_bar	at=23,105,90,29 align=l size=19 f
 be422b9817	130,231,46,34	copy:225,231	Funds	menu	at=131,234,62,29 align=l size=18 fill=#000000 stroke=#ffffff:3 shadow=1,1,#00000080
 49c4f6648d,961f2d82c4	39,350,48,34	copy:134,350	Funds	menu	at=40,354,72,29 align=l size=18 fill=#000000 stroke=#ffffff:3 shadow=1,1,#00000080
 b3e3b6f67d	39,351,48,34	copy:134,351	Funds	menu	at=40,355,72,29 align=l size=18 fill=#000000 stroke=#ffffff:3 shadow=1,1,#00000080
-b3e3b6f67d	32,324,64,31	copy:127,324	Quantity	menu	at=36,324,94,30 align=l size=18 fill=#000000 stroke=#ffffff:3 shadow=1,1,#00000080
+b3e3b6f67d	32,324,64,31	copy:127,324	Quantity	menu	at=33,324,90,30 xscale=0.8 align=l size=17 fill=#000000 stroke=#ffffff:3 shadow=1,1,#00000080
 49c4f6648d	68,43,34,33	copy:258,43
 49c4f6648d	102,46,94,29	copy:197,46	Worn by	menu	at=75,46,116,30 align=l size=19 fill=#000000 stroke=#ffffff:3 shadow=1,1,#00000080
 961f2d82c4	72,78,68,30	copy:167,78	Equipped	menu	at=75,78,92,30 align=l size=18 fill=#000000 stroke=#ffffff:3 shadow=1,1,#00000080 minx=0.7
@@ -2110,7 +2110,7 @@ b3e3b6f67d	32,324,64,31	copy:127,324	Quantity	menu	at=36,324,94,30 align=l size=
 # Status panel
 604b0f679b	9,41,42,24	col:52	HP	menu	at=11,39,44,30 align=l size=17 fill=#000000 stroke=#ffffff:2.5 shadow=1,1,#00000060
 604b0f679b	166,42,44,22	fill:#101010	Fatigue	menu	at=167,39,42,28 size=15 fill=#ffffff stroke=#101010:0 minx=0.6
-604b0f679b	11,73,40,23	col:56	Weapon	title_bar	at=13,70,68,30 align=l size=17 fill=#283c78
+604b0f679b	11,73,40,23	col:56	Weapon	title_bar	at=11,70,56,30 minx=0.6 align=l size=17 fill=#283c78
 604b0f679b	34,104,29,24	fill:#e2e0dc	ATK	menu	at=25,102,38,28 align=r size=15 fill=#000000 stroke=#ffffff:2.5 shadow=1,1,#00000060
 604b0f679b	126,104,29,24	fill:#e2e0dc	DEF	menu	at=119,102,34,28 align=r size=15 fill=#000000 stroke=#ffffff:2.5 shadow=1,1,#00000060
 604b0f679b	218,104,29,24	fill:#e2e0dc	MAG	menu	at=211,102,34,28 align=r size=15 fill=#000000 stroke=#ffffff:2.5 shadow=1,1,#00000060

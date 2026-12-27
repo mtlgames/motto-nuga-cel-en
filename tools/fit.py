@@ -4,7 +4,8 @@ usage: python -X utf8 tools/fit.py            the gate: skill's boxes.py (each g
 
 docs/boxes.tsv has one row per group (boxes.py's columns): group, "px", widest line in screen pixels, shot, note. The
 note starts with lines=N (most lines the box shows) and scale=F (the scale the game draws at when the string has no
-#Scale tag of its own: the window's 0.7, or what a list puts in front); digits=N where a %s is a number. docs/re/engine.md explains the boxes."""
+#Scale tag of its own: the window's 0.7, or what a list puts in front); digits=N where a %s is a number; under=N where
+the lines below the first have less room. docs/re/engine.md explains the boxes."""
 import bisect
 import re
 import subprocess
@@ -78,6 +79,8 @@ def group(entry):
     ident, box = entry["id"], entry["box"]
     if box == "system":
         return SYSTEM[bisect.bisect_right(SYSTEM, int(ident[4:], 16), key=lambda run: run[0]) - 1][1]
+    if box == "dialogue" and entry.get("balloon") == "right":
+        return "dialogue_right"
     if box == "tll":
         if "#Scale[1.0]" in entry["jp"]:
             return "speech"
@@ -117,14 +120,15 @@ def lines(string, scale=1.0, word=WORD):
 
 
 def boxes():
-    """{group: (widest line, most lines, scale, what a %s stands for)} from docs/boxes.tsv."""
+    """{group: (widest line, most lines, scale, what a %s stands for, widest line under the first)} from
+    docs/boxes.tsv."""
     out = {}
     for row in BOXES.read_text(encoding="utf-8").splitlines():
         if row and not row.startswith("#"):
             name, _, width, _, note = row.split("\t")
-            got = dict(re.findall(r"\b(lines|scale|digits)=([\d.]+)", note))
+            got = dict(re.findall(r"\b(lines|scale|digits|under)=([\d.]+)", note))
             word = "8" * int(got["digits"]) if "digits" in got else WORD
-            out[name] = float(width), int(got["lines"]), float(got["scale"]), word
+            out[name] = float(width), int(got["lines"]), float(got["scale"]), word, float(got.get("under", width))
     return out
 
 
@@ -136,9 +140,14 @@ def entries():
 def too_big(string, box):
     """What is wrong with `string` in `box`, or None."""
     width, most, *how = box
+    under = how.pop() if len(how) > 2 else width
     widths, count = lines(string, *how)
     if round(max(widths)) > width:      # boxes were read off the shots in whole pixels
         return f"{max(widths):.0f} px, the box has {width:.0f}"
+    if under < width and "#n" in string:
+        low = max(max(lines(row, *how)[0]) for row in string.split("#n")[1:])
+        if round(low) > under:
+            return f"{low:.0f} px under the first line, the box has {under:.0f} there"
     if count > most:
         return f"{count} lines, the box has {most}"
     return None
@@ -148,7 +157,7 @@ def show_groups():
     known, seen = boxes() if BOXES.is_file() else {}, {}
     for e in entries():
         if g := group(e):
-            widths, count = lines(e["jp"], *known.get(g, (0, 0, 1.0))[2:])
+            widths, count = lines(e["jp"], *known.get(g, (0, 0, 1.0))[2:4])
             row = seen.setdefault(g, [0, 0, 0, ""])
             row[0] += 1
             row[2] = max(row[2], count)

@@ -19,28 +19,32 @@
    "jp": "#Kn[0,0]ま、まずそこなの！？",
    "en": "#Kn[0,0]Th-That's where you start!?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev29:84",
    "jp": "#Kn[0,9999]ちょっとマヤ、あなたタワーの#n事になると本当おかしいわよ？",
    "en": "#Kn[0,9999]Hey, Maya, you know you#nget really weird when it#ncomes to that tower, right?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev29:87",
    "jp": "折角トチョウに砲台を造って#n貰ったのに使う機会が無かった#nものですから～",
    "en": "Well, you see~ I had a cannon#nbuilt at Tocho, and I never#ngot a chance to use it...",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev29:88",
    "jp": "そんな感じでレッドランスを#n攻撃する事になったので～",
-   "en": "So, one thing led to another, and#nwe ended up attacking Red Lance~",
+   "en": "So, one thing led to another, and we#nended up attacking Red Lance~",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev29:90",
@@ -61,7 +65,8 @@
    "jp": "#Kn[1,9999]は、話が反れて進まない気が#nするわ…セレナさん、私が#nマヤをなだめてるからお話を",
    "en": "#Kn[1,9999]I-I think we're getting off track.#nSerena-san, I'll calm Maya#ndown, so you do the talking.",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev29:101",
@@ -82,7 +87,8 @@
    "jp": "……",
    "en": "...",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev29:104",
@@ -103,7 +109,8 @@
    "jp": "恩人を売る事はできませんの～",
    "en": "I couldn't possibly sell out#nsomeone I owe so much~",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev29:107",
@@ -117,7 +124,8 @@
    "jp": "あ、あら～？　ヒドイです～#n鎌をかけたんですか～？",
    "en": "O-Oh myyy? How meaaan...#nWas that a trick question~?",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev29:110",
@@ -131,7 +139,8 @@
    "jp": "もう何も話しません～",
    "en": "I'm not saying another wooord~",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev29:113",
@@ -145,7 +154,8 @@
    "jp": "#Kn[0,14]レイア！　放して！　#nあの人に自分のした事の罪深さ#nを教えないと！",
    "en": "#Kn[0,14]Leia! Let me go! She has to know#nwhat a terrible thing she did!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev29:119",

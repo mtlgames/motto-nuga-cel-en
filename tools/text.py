@@ -33,6 +33,7 @@ EVENT, FLOW, TABLES = "05_Event.uni", "01_Minku_gz.uni", "02_SD.uni"
 
 SPEAKER = 0xD1
 PORTRAIT = 0xCE   # slot, OriginChara record (9999 = nobody), expression; the plate shows that record's name
+LEFT_SLOT = 0xFF000000   # window slot 0: the speaker stands left, the balloon right, with the page heart in its corner
 OPCODES = {0xCD: "dialogue", SPEAKER: "name", 0xD3: "choice", 0xF9: "tutorial"}
 COMMENT = 0x0C   # the interpreter steps over it: its strings are the authors' notes (docs/re/text.md)
 STORY = {(TABLES, 101): 101, (TABLES, 102): 102}   # member -> story file. FLOW 13-18 are drafts nothing draws
@@ -274,7 +275,8 @@ def catalog():
                     name_entry(place(i), dec(raw))
                 elif which == "event":
                     cat.add(f"event/{path[0]:04d}.json", f"ev{path[0]}:{i}", place(i), dec(raw), box=OPCODES[opcode],
-                            **({"speaker": speakers.get(slot, "")} if opcode == 0xCD else {}))
+                            **({"speaker": speakers.get(slot, "")} if opcode == 0xCD else {}),
+                            **({"balloon": "right"} if opcode == 0xCD and slot == LEFT_SLOT else {}))
                 else:   # 599 is an unreachable sample
                     cat.add("flow.json", f"flow{path[0]}:{i}", place(i), dec(raw), box=OPCODES[opcode])
         elif which == "tll":
@@ -379,6 +381,9 @@ def apply(texts, cat=None, english=False):
             room = max(len(raw), len(old)) + 1
             image.put(off, raw.ljust(room, b"\0"), "text", old.ljust(room, b"\0"))
         if english:
+            for off, (old, new) in eboot_text.PLACED.items():
+                raw = tokens.fit(new, len(old))
+                image.put(off, raw.ljust(len(old) + 1, b"\0"), "engine-patch", old + b"\0")
             engine.install(image, list(tokens.index), moved)
 
     def patch_sfo(data):

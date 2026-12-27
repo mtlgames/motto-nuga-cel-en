@@ -12,7 +12,8 @@
    "jp": "うう…こんな、こんな結末…",
    "en": "Ohh... For it to end#nlike this... like this...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev64:81",
@@ -26,7 +27,8 @@
    "jp": "うぐっえぐっ…",
    "en": "*Sniff*... *hic*...",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev64:87",
@@ -40,7 +42,8 @@
    "jp": "…無理よ。　流石にそこまで#n調べられなかった…",
    "en": "...It's no use. Even I couldn't#nfind out that much...",
    "box": "dialogue",
-   "speaker": "アン"
+   "speaker": "アン",
+   "balloon": "right"
   },
   {
    "id": "ev64:93",
@@ -54,7 +57,8 @@
    "jp": "滅ぼすしか…ありません",
    "en": "We have no choice...#nbut to destroy him.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev64:99",
@@ -73,16 +77,18 @@
   {
    "id": "ev64:103",
    "jp": "マ…この男は今までの#n暮らしを、思いを、否定し#n魔王として私達と戦いました",
-   "en": "The Mas... This man rejected the#nlife we shared, and our feelings,#nand fought us as the Demon King.",
+   "en": "The Mas... This man rejected the life#nwe shared, and our feelings, and#nfought us as the Demon King.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev64:104",
    "jp": "もう…#n私達のマスターは居ないのです",
    "en": "Our Master... is no longer here.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev64:107",
@@ -96,7 +102,8 @@
    "jp": "セレナ、私の魔術で…",
    "en": "Serena, with my magic, I could...",
    "box": "dialogue",
-   "speaker": "アン"
+   "speaker": "アン",
+   "balloon": "right"
   },
   {
    "id": "ev64:113",
@@ -110,7 +117,8 @@
    "jp": "そう…",
    "en": "I see...",
    "box": "dialogue",
-   "speaker": "アン"
+   "speaker": "アン",
+   "balloon": "right"
   },
   {
    "id": "ev64:118",
@@ -124,7 +132,8 @@
    "jp": "ぐっ、がはっ！！！",
    "en": "Ngh... Gahk!!!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev64:124",
@@ -145,7 +154,8 @@
    "jp": "#Kn[1,9999]マスター…もう独りは…#nお傍…に…",
    "en": "#Kn[1,9999]Master... I can't be alone again...#nLet me stay... by your side...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev64:131",

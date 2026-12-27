@@ -5,14 +5,16 @@
    "jp": "ここにいては危険にゃ！　#nたしかこの森の奥には、#nロストヴィレッジがあったはず",
    "en": "Mrow! It's dangerous to stay here!#nI'm sure the Lost Village was#nsomewhere deep in this forest.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev39:77",
    "jp": "ひとまずそこで姿を隠すにゃ！",
    "en": "Let's go into hiding there for meow!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev39:79",
@@ -26,14 +28,16 @@
    "jp": "大昔に滅んじゃってそのままに#nなっている村よ！",
    "en": "It's the village that died out ages#nago and was left just as it was!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev39:81",
    "jp": "人からも魔族からも見向きも#nされてないから隠れるのに#n都合が良いわ！",
    "en": "Neither humans nor demons#ngive it a second look, so it's#nthe perfect place to hide!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev39:83",
@@ -47,7 +51,8 @@
    "jp": "#Kn[0,0]！　レイア！　敵よ！",
    "en": "#Kn[0,0]Ah! Leia! Enemies!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev39:87",
@@ -68,7 +73,8 @@
    "jp": "#Kn[0,0]レイア！　#n怪我は大丈夫かにゃ！？",
    "en": "#Kn[0,0]Mrow! Leia! Are you okay!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev39:179",

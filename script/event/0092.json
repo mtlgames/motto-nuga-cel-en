@@ -12,7 +12,8 @@
    "jp": "#Kn[0,2]ルゥちゃん、どうしたのー？　#n今はルゥちゃんが鬼だよ～？",
    "en": "#Kn[0,2]What's wroooong, Ruu-chan?#nYou're it now, you know~",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev92:80",
@@ -26,7 +27,8 @@
    "jp": "#Kn[1,9999]もう…疲れたなら休む～？　#nルールちゃん？",
    "en": "#Kn[1,9999]Geez... If you're tired, you#nwanna take a break? Ruru-chan?",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev92:84",
@@ -40,7 +42,8 @@
    "jp": "#Kn[0,4]あいあい～…#nもぐもぐ…うまうま",
    "en": "#Kn[0,4]Okey-dokey~... Munch#nmunch... Nom nom.",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev92:87",
@@ -52,9 +55,10 @@
   {
    "id": "ev92:88",
    "jp": "#Kn[0,4]へへ～ピヨ、レイアちゃんから#n脳筋って言われてるからね！",
-   "en": "#Kn[0,4]Ehehe~ That's 'cause Leia-chan#nsays Piyo's got muscles for brains!",
+   "en": "#Kn[0,4]Ehehe~ That's 'cause Leia-chan says#nPiyo's got muscles for brains!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev92:89",
@@ -68,7 +72,8 @@
    "jp": "あれ？　マヤちゃんだ…",
    "en": "Huh? It's Maya-chan...",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev92:93",
@@ -82,7 +87,8 @@
    "jp": "いたいた！　はぁ、はぁ、はぁ、#nル、ルールさん大変なの！",
    "en": "There you are! Hah, hah,#nhah... R-Ruru-san, it's terrible!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev92:98",
@@ -96,7 +102,8 @@
    "jp": "#Kn[1,9999]シブヤ区の兵士さん達が…#n暴動を起しかけてるって！",
    "en": "#Kn[1,9999]The soldiers of Shibuya Ward...#nThey're about to start a riot!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev92:102",
@@ -110,7 +117,8 @@
    "jp": "シブヤ区の独立を！",
    "en": "Independence for Shibuya Ward!",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev92:114",
@@ -124,7 +132,8 @@
    "jp": "#Kn[0,14]こらーーー！　あなた達！　#n纏まっているところに変な#n波風立てるんじゃありません！",
    "en": "#Kn[0,14]Stop thaaat! You lot! Do not go#nmaking waves when everything#nhas settled down so nicely!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev92:119",
@@ -138,21 +147,24 @@
    "jp": "私達のシブヤは占領された#n訳でも、降伏した訳でも#nありませんわ！",
    "en": "Our Shibuya has not been#noccupied, nor has it surrendered!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev92:121",
    "jp": "以前にお話したでしょう！？　#nつまりですわね…",
    "en": "Did I not explain this to you before!?#nYou see, what it means is...",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev92:125",
    "jp": "へぇ…いつもはアレな感じ#nだけど、ああしてると#nマスターっぽいわね",
    "en": "Huh... She's usually, well, you#nknow, but seeing her like that,#nshe really looks like a Master.",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev92:127",
@@ -164,9 +176,10 @@
   {
    "id": "ev92:129",
    "jp": "そんなこと言って…マヤも#n同じような事考えてるん#nじゃないの？",
-   "en": "You say that... but aren't you thinking#npretty much the same thing, Maya?",
+   "en": "You say that... but aren't you#nthinking pretty much#nthe same thing, Maya?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev92:131",
@@ -180,14 +193,16 @@
    "jp": "オン、オフを使い分けるのも#n良いマスターの条件なのです。#nその点ルゥさんは…",
    "en": "A good Master must also know when#nto switch on and when to switch#noff. In that regard, Ruu-san is...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev92:139",
    "jp": "だーーーーー！　なんで#nそんな物分りが悪いんですの！　#nもうみんな表に出なさい！！",
    "en": "Raaaaagh! Why are you all so#nslow to understand!? That does#nit, everybody step outside!!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev92:143",
@@ -201,7 +216,8 @@
    "jp": "まだまだのようですね…#n私達が直接出て行くと拙いので#n陰からフォローしましょう",
    "en": "She has some way to go yet... It#nwould be unwise for us to step in,#nso let us help from the shadows.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev92:148",

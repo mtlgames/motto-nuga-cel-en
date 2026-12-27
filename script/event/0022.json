@@ -5,14 +5,16 @@
    "jp": "みなさん、目ぼしい勢力は#nシンジュク区パープルメイス軍#nのみとなりました！",
    "en": "Everyone, the only power left#nworth mentioning is the Purple#nMace army of Shinjuku Ward!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev22:77",
    "jp": "シンジュクを落とせば全エリア#n制覇も目前です！",
    "en": "Once we take Shinjuku, conquering#nevery area will be within reach!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev22:79",
@@ -24,9 +26,10 @@
   {
    "id": "ev22:82",
    "jp": "ばかねぇ。#nもし誰か別の勢力に揃えられ#nでもしたらどうするのよ",
-   "en": "Silly. What would we do if some other#npower went and got the whole set?",
+   "en": "Silly. What would we do if#nsome other power went#nand got the whole set?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev22:84",
@@ -47,7 +50,8 @@
    "jp": "伝説の異聞書を念の為か…#nなんだか余裕ね",
    "en": "The legendary Apocrypha, \"just in#ncase\"... How very relaxed of you.",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev22:96",
@@ -61,7 +65,8 @@
    "jp": "どうしたの？　#nそんなに慌てて？",
    "en": "What is the matter? Why#nare you in such a panic?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev22:100",
@@ -82,7 +87,8 @@
    "jp": "#Kn[1,9999]まさかこのタイミングで攻めて#nくるとは！　油断しました…",
    "en": "#Kn[1,9999]To think that they would attack at#na time like this! I was careless...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev22:108",
@@ -96,7 +102,8 @@
    "jp": "はーい、お邪魔しますよー",
    "en": "Hellooo, pardon the intrusion~",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev22:116",
@@ -110,7 +117,8 @@
    "jp": "こんにちは、#nレッドランスの皆さん",
    "en": "Good day to you all, Red Lance.",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev22:122",
@@ -124,7 +132,8 @@
    "jp": "そんなの簡単なことよ。#n正面から歩いてきただけだから",
    "en": "Oh, that was easy. We just#nwalked in through the front.",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev22:128",
@@ -138,7 +147,8 @@
    "jp": "今頃、門兵たちはぐぅぐぅ#n寝てるわよ♪　あはははは",
    "en": "Your gate guards should#nbe fast asleep right about#nnow ♪ Ah ha ha ha!",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev22:132",
@@ -159,14 +169,16 @@
    "jp": "こちらのセリフ、というやつ#nですね",
    "en": "I believe the phrase#nis \"that's my line\"~",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev22:187",
    "jp": "なかなかお強いですわね…",
    "en": "My, you are quite strong, aren't you...",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev22:189",
@@ -187,7 +199,8 @@
    "jp": "じゃ～ん！　#nこれ、必要になったから#n持ってくね！",
    "en": "Ta-daaah! Turns out we need#nthis, so I'll be taking it with me!",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev22:207",
@@ -208,7 +221,8 @@
    "jp": "#Kn[1,9999]#Kn[0,4]じゃ、これで帰るね、#nウェル、やっちゃって！",
    "en": "#Kn[1,9999]#Kn[0,4]Well, we'll be heading home#nnow. Wel, do your thing!",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev22:213",
@@ -222,7 +236,8 @@
    "jp": "はい、煙幕ですわ",
    "en": "Here you are, a smokescreen~",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev22:223",
@@ -236,7 +251,8 @@
    "jp": "#Kn[1,9999]えほっ！　えほえほっ！！",
    "en": "#Kn[1,9999]*Cough*! *Cough, cough*!!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev22:228",
@@ -250,7 +266,8 @@
    "jp": "じゃねーーー…",
    "en": "Toodleees...",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "balloon": "right"
   },
   {
    "id": "ev22:234",
@@ -271,7 +288,8 @@
    "jp": "排煙口のスイッチはどこっ！？",
    "en": "Where is the switch#nfor the smoke vents!?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev22:243",

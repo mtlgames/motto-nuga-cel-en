@@ -5,7 +5,8 @@
    "jp": "#Kn[0,0]にゃ！？　#nど、どういうことですか！",
    "en": "#Kn[0,0]Mrow!? Wh-What is#nthe meaning of this!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev65:78",
@@ -17,9 +18,10 @@
   {
    "id": "ev65:80",
    "jp": "むぐぐぐ！　#nこうなったら！　私が目を#n覚まさせてあげます！",
-   "en": "Mrrrgh! In that case, I'll just have#nto open your eyes for you, Master!",
+   "en": "Mrrrgh! In that case, I'll just have to#nopen your eyes for you, Master!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev65:128",
@@ -47,7 +49,8 @@
    "jp": "#Kn[1,9999]む！？　#nぺたんこ星人発見！",
    "en": "#Kn[1,9999]Hm!? Flat-chested alien spotted!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev65:138",
@@ -61,7 +64,8 @@
    "jp": "#Kn[1,9999]相手になるわよぺたんこ星人！",
    "en": "#Kn[1,9999]Piyo will take you on,#nflat-chested alien!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev65:142",
@@ -82,7 +86,8 @@
    "jp": "もうすぐ…本当の平和が…",
    "en": "Soon... there will be true peace...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev65:153",
@@ -96,7 +101,8 @@
    "jp": "そうです！　#nまずは壊れたミナトタワーを#n直さないと！",
    "en": "That's right! First of all, we have#nto fix our broken Minato Tower!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev65:159",
@@ -110,7 +116,8 @@
    "jp": "さあ、レッツゴー！",
    "en": "Okay, let's gooo!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   }
  ]
 }

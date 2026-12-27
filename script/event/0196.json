@@ -89,7 +89,8 @@
    "jp": "#Kn[1,9999]#Kn[0,0]きゃあああああああ！",
    "en": "#Kn[1,9999]#Kn[0,0]Kyaaaaaaaaah!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev196:103",
@@ -110,14 +111,16 @@
    "jp": "#Kn[0,9999]いやぁー",
    "en": "#Kn[0,9999]Nooooo!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev196:111",
    "jp": "あらあら…#n布団に潜り込んじゃって…",
    "en": "Oh my... She has burrowed#nright under the covers...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev196:117",
@@ -131,14 +134,16 @@
    "jp": "う、うう…",
    "en": "U-Uuugh...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev196:120",
    "jp": "な、なんで私はいつもこんな#n感じなんだろ…",
    "en": "Wh-Why do things always#nturn out like this for me...?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev196:122",

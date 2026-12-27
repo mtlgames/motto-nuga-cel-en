@@ -12,7 +12,8 @@
    "jp": "ピ、ピヨ！？",
    "en": "P-Piyo!?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev31:83",
@@ -26,7 +27,8 @@
    "jp": "根が単純だからね…",
    "en": "She's a simple soul at heart...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev31:89",
@@ -40,7 +42,8 @@
    "jp": "やっと正気に戻ったのね",
    "en": "So you've finally come#nback to your senses.",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev31:94",
@@ -61,7 +64,8 @@
    "jp": "#Kn[0,8]うう…",
    "en": "#Kn[0,8]Ohhh...",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev31:102",
@@ -75,7 +79,8 @@
    "jp": "#Kn[0,8]うううぅ…",
    "en": "#Kn[0,8]Ohhhhh...",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev31:104",
@@ -96,7 +101,8 @@
    "jp": "#Kn[0,10]ううううぅ…",
    "en": "#Kn[0,10]Ohhhhhhh...",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev31:107",
@@ -117,7 +123,8 @@
    "jp": "ううっ！？",
    "en": "Ohh!?",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev31:113",
@@ -145,7 +152,8 @@
    "jp": "#Kn[0,10]うううううぅ…だめ、このまま#nでは喋ってしまいます…",
    "en": "#Kn[0,10]Ohhhhhhhh... Oh no, at this rate#nI'm going to tell you everything...",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev31:121",
@@ -166,7 +174,8 @@
    "jp": "#Kn[1,9999]こうなったら…最後の手段です",
    "en": "#Kn[1,9999]Then I have no choice...#nIt's time for my last resort.",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev31:130",
@@ -187,7 +196,8 @@
    "jp": "#Kn[1,9999]自爆、します。#n１０…",
    "en": "#Kn[1,9999]I will now self-destruct. 10...",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev31:140",
@@ -208,7 +218,8 @@
    "jp": "#Kn[1,9999]９…８…時空振動爆弾ですので#n防御不可能です。喋ってる間に#n３…２",
    "en": "#Kn[1,9999]9... 8... It is a spacetime quake#nbomb, so there is no defense.#nAnd while I was talking, 3... 2...",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   },
   {
    "id": "ev31:147",
@@ -222,7 +233,8 @@
    "jp": "#Kn[1,9999]０、ザンビ様バンザ～イ",
    "en": "#Kn[1,9999]0. Long live Lord Zanbiii~",
    "box": "dialogue",
-   "speaker": "ウェル"
+   "speaker": "ウェル",
+   "balloon": "right"
   }
  ]
 }

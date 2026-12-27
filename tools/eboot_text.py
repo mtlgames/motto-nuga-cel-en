@@ -24,6 +24,9 @@ FIRMWARE = ((0x371AFC, 0x371E34), (0x373470, 0x373488), (0x392720, 0x392788))
 # engine.install() points them at a copy, at most MOVED_ROOM bytes long.
 MOVED = {0x392768: (0x882792C, 0x8827934)}
 MOVED_ROOM = 63
+# strings without words that need another place in the narrower font: offset -> (original, new). The slash between HP and
+# full HP in the battle's bottom bar is drawn at a fixed spot and lay on the last digit.
+PLACED = {0x479578: (b"#Speed[0]#Color[7]/", b"#Speed[0]#Color[7] /")}
 # kana, kanji, full-width letters and ？ (the unknown-speaker name); a lone space, digit or symbol is no text
 JAPANESE = re.compile("[぀-ヿ一-鿿Ａ-Ｚａ-ｚ？]")
 NOT_TEXT = re.compile("[\x00-\x08\x0b\x0c\x0e-\x1f\x7f｡-ﾟ\ue000-\uf8ff]")

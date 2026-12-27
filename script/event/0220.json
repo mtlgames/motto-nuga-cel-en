@@ -5,7 +5,8 @@
    "jp": "なんだか戦う事に#nなってしまいましたねぇ",
    "en": "It seems we've ended up#nhaving to fight, somehow...",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev220:79",
@@ -19,7 +20,8 @@
    "jp": "#Kn[1,9999]#Kn[0,06]……あふぅ",
    "en": "#Kn[1,9999]#Kn[0,06]......*Yawn*...",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev220:83",
@@ -33,7 +35,8 @@
    "jp": "#Kn[1,9999]ええ、まぁ、ほどほどに～",
    "en": "#Kn[1,9999]Yes, well, in moderation~",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev220:87",

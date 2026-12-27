@@ -5,7 +5,8 @@
    "jp": "#Kn[0,08]い、いいぃ、い、いきき#nいきま、いきいます！",
    "en": "#Kn[0,08]L-L-Le-Let's, let's g-go, l-let's g-g-go!",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev227:79",
@@ -26,7 +27,8 @@
    "jp": "え、ええ…戦いってその…#nぬ、脱げたりとかするでしょう？",
    "en": "Y-Yes... In a battle, um... your clothes#ncome off and such, don't they?",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev227:85",
@@ -40,7 +42,8 @@
    "jp": "そ、それに乗じてあんな事#nやこんな事があったら、#nどうしようって…",
    "en": "A-And what if someone#ntook advantage of that to#ndo this and that to me...",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev227:89",
@@ -54,7 +57,8 @@
    "jp": "#Kn[1,9999]それに、つつ、捕まったり#nしたら、したらッ！！",
    "en": "#Kn[1,9999]And if I g-g-got#ncaptured, then... then!!",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev227:93",
@@ -75,7 +79,8 @@
    "jp": "#Kn[0,06]本当に自慢じゃねぇな",
    "en": "#Kn[0,06]That's REALLY nothing to brag about.",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "balloon": "right"
   },
   {
    "id": "ev227:99",
@@ -89,7 +94,8 @@
    "jp": "#Kn[1,9999]そ、そう…？#n大丈夫かな……？",
    "en": "#Kn[1,9999]I-Is that so...? Will I be all right...?",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev227:103",
@@ -103,7 +109,8 @@
    "jp": "そ、そうか、そうよね",
    "en": "Y-Yes, that's right.#nWe were, weren't we?",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev227:107",
@@ -117,7 +124,8 @@
    "jp": "#Kn[1,9999]え、ええ！",
    "en": "#Kn[1,9999]Y-Yes!",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "balloon": "right"
   },
   {
    "id": "ev227:113",
@@ -131,7 +139,8 @@
    "jp": "#Kn[0,04]へへ～",
    "en": "#Kn[0,04]Heheee!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev227:117",

@@ -5,14 +5,16 @@
    "jp": "はぁ～～ん、#n良い湯だね～～ん",
    "en": "Aaaah, what a nice hot baaath!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev238:78",
    "jp": "そ～～ですね～～～",
    "en": "It suuure iiis~",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev238:81",
@@ -26,7 +28,8 @@
    "jp": "トーキョーって温泉結構#nあるのに、何故か入る#n機会が無かったからね～",
    "en": "Tokyo's got a bunch of hot#nsprings, but somehow we never#ngot a chance to take a dip.",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev238:87",
@@ -40,7 +43,8 @@
    "jp": "レナ姉、なんか#nおっさん臭い言い方だな！",
    "en": "Rena-nee, you sound#nlike some old geezer!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev238:93",
@@ -54,7 +58,8 @@
    "jp": "野郎じゃないよ～だ！",
    "en": "I'm nobody's son~!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev238:99",
@@ -68,7 +73,8 @@
    "jp": "待たないよ～だ！",
    "en": "Nope, not gonnaaa!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev238:105",
@@ -82,7 +88,8 @@
    "jp": "ルカ姉？どうしたの？",
    "en": "Luka-nee? What's wrong?",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev238:114",
@@ -124,7 +131,8 @@
    "jp": "………",
    "en": "......",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev238:135",
@@ -145,14 +153,16 @@
    "jp": "な、なんだよぅ！？",
    "en": "Wh-What!?",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev238:143",
    "jp": "リオ姉さんが自意識過剰#nなんて高度な言葉を#n知っていた事に…",
    "en": "That Rio-neesan would know#nsuch advanced words as#n\"excessively self-conscious\"...",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev238:146",
@@ -173,21 +183,24 @@
    "jp": "な、なに？苛めか！？#n皆して寄ってたかってッ！",
    "en": "Wh-What? Are you bullying me!?#nYou're all ganging up on me!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev238:154",
    "jp": "私だって色々と#n成長してるんだぞ！！",
    "en": "I've been growing in all#nkinds of ways too, y'know!!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev238:157",
    "jp": "あまりキャラに合わない事#nをすると、ブレて使いにくく#nなりますよぉ",
    "en": "Stray too far out of character#nand the writers won't know#nwhat to do with you~",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev238:160",
@@ -201,21 +214,24 @@
    "jp": "みてろ！私は馬鹿キャラ#nじゃないんだからな！",
    "en": "Just watch! I am NOT#nthe idiot character!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev238:166",
    "jp": "最早手遅れです～",
    "en": "It's much too late for that~",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev238:169",
    "jp": "キーーー！#n阿鼻叫喚、悪衣悪食！#n以心伝心、一騎当千！",
    "en": "Grrrr! Pandemonium! Austerity!#nTelepathy! Invincibility!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev238:172",
@@ -236,14 +252,16 @@
    "jp": "不撓不屈！！#n泰然自若！！#n和顔愛語！！",
    "en": "Indefatigability!!#nImperturbability!! Affability!!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev238:181",
    "jp": "おお～………",
    "en": "Oooh...",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev238:184",
@@ -257,7 +275,8 @@
    "jp": "一網打尽…焼肉定食！",
    "en": "A clean sweep... Survival#nof the... fried rice!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev238:189",
@@ -271,14 +290,16 @@
    "jp": "あの…リオ姉さん？",
    "en": "Um... Rio-neesan?",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev238:195",
    "jp": "冷やし中華ぁ……",
    "en": "Cold noooodles...",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev238:201",
@@ -593,21 +614,24 @@
    "jp": "あ～美味しかった！",
    "en": "Ahh, that was yummy!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev238:343",
    "jp": "お疲れ様でした～",
    "en": "Good work, everyone~",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev238:345",
    "jp": "では、これぐらいで～…",
    "en": "Then I think that will do~...",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev238:348",
@@ -621,7 +645,8 @@
    "jp": "え？",
    "en": "Huh?",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev238:354",
@@ -642,7 +667,8 @@
    "jp": "ええ～と、ほらロアは#nそういうキャラでは#n無いので～",
    "en": "Ummm, well, you see, Roa#nisn't that sort of character~",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev238:363",
@@ -656,7 +682,8 @@
    "jp": "あ～～～れ～～～～",
    "en": "Oh, nooooo~",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev238:372",

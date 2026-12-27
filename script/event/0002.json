@@ -19,7 +19,8 @@
    "jp": "と、いう訳でこれからあなた達#nに戦闘のイロハを教えるわ！",
    "en": "And so, I'm now going to teach#nyou lot the ABCs of battle!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev2:90",
@@ -33,7 +34,8 @@
    "jp": "最後にサーを付けんか！",
    "en": "The last word out of#nyour mouth will be \"sir\"!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev2:93",
@@ -54,14 +56,16 @@
    "jp": "宜しい、では始めるわ！",
    "en": "Very good. Then let's begin!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev2:168",
    "jp": "#Kn[0,4]勝ちました！",
    "en": "#Kn[0,4]We won!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev2:170",
@@ -75,7 +79,8 @@
    "jp": "まあ、ざっとこんなものね",
    "en": "Well, that was easy enough.",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev2:176",
@@ -103,7 +108,8 @@
    "jp": "クレットさん？　#n何をブツブツ言ってるんです？",
    "en": "Crett-san? What are#nyou mumbling about?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev2:184",
@@ -117,7 +123,8 @@
    "jp": "なんだか怖い…",
    "en": "That's a little scary...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev2:221",
@@ -131,7 +138,8 @@
    "jp": "えらく…強いわねこのネコ…",
    "en": "This cat is... ridiculously strong...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev2:226",
@@ -145,7 +153,8 @@
    "jp": "まだまだねぇ、あなた達。#nコスチュームを装備しても#nその程度なの？",
    "en": "You've got a long way to go,#ngirls. Is that the best you can#ndo, even in those costumes?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev2:233",
@@ -159,14 +168,16 @@
    "jp": "#Kn[0,0]なにいってるの！",
    "en": "#Kn[0,0]What are you talking about!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev2:237",
    "jp": "#Kn[0,9999]最高級の素材を使って、#n職人が丹精込めて作った#n特注品なのよ！",
    "en": "#Kn[0,9999]They're custom-made! The finest#nmaterials, with a craftsman's#nheart and soul in every stitch!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev2:240",
@@ -180,7 +191,8 @@
    "jp": "よくある手ですね…#n５点セットでさらにお得に！　#nとか",
    "en": "It is a common trick... \"Buy#nthe set of five and save#neven more!\" and so forth.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev2:246",
@@ -192,16 +204,18 @@
   {
    "id": "ev2:249",
    "jp": "#Kn[0,0]ああ！　#n何よそのやっちゃったね、#nでも気にしてないよ？",
-   "en": "#Kn[0,0]Hey! What's with those eyes!? Like#nyou're all saying, \"Oops, you blew it,",
+   "en": "#Kn[0,0]Hey! What's with those eyes!?#nLike you're all saying,#n\"Oops, you blew it,",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev2:250",
    "jp": "#Kn[0,9999]みたいな目は！",
    "en": "#Kn[0,9999]but don't worry, we don't mind\"!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev2:253",
@@ -215,7 +229,8 @@
    "jp": "…………",
    "en": "......",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev2:258",
@@ -229,7 +244,8 @@
    "jp": "１００００Ｇ…",
    "en": "10,000 G...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev2:262",
@@ -243,7 +259,8 @@
    "jp": "………………",
    "en": ".........",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev2:266",
@@ -257,7 +274,8 @@
    "jp": "い、１着で…",
    "en": "F-For one...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev2:272",
@@ -271,7 +289,8 @@
    "jp": "ど、どうしよう…#nもったいなくて着れないよ",
    "en": "Wh-What do I do...?#nIt's too good to wear...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev2:278",
@@ -285,7 +304,8 @@
    "jp": "ピヨコ饅頭を１０年間食べ続け#nられるぐらい…",
    "en": "Enough to keep eating#nPiyoko Buns for ten years...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev2:283",
@@ -299,14 +319,16 @@
    "jp": "#Kn[0,14]うるさい、うるさ～い！",
    "en": "#Kn[0,14]Oh, hush! Hush, hush, huuush!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev2:291",
    "jp": "#Kn[0,9999]素材は良いもの使ってるん#nだから、きっと強くなるわよ！　#n文句いわずにこの…",
    "en": "#Kn[0,9999]They're made from good stuff,#nso I'm sure they'll get stronger!#nNow quit whining and...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev2:293",
@@ -320,7 +342,8 @@
    "jp": "それは勿論レッドランスの",
    "en": "Why, of course it came#nfrom Red Lance's...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev2:296",
@@ -334,7 +357,8 @@
    "jp": "こ、国庫から…",
    "en": "F-From the treasury...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev2:299",
@@ -355,14 +379,16 @@
    "jp": "た、たた戦うには良い#nコスチュームが必要#nじゃない！？",
    "en": "B-B-But you need good#ncostumes to fight, don't you!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev2:303",
    "jp": "だ、だから気を利かせて！",
    "en": "S-So I was just being thoughtful!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev2:304",
@@ -383,14 +409,16 @@
    "jp": "な、何？　その手は？　#nちょ、ま、にゃーーーー！",
    "en": "Wh-What? What's that hand#nfor? H-Hey, wait, mrooooow!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev2:311",
    "jp": "…止めないんですか？",
    "en": "...Aren't you going to stop her?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev2:313",
@@ -411,7 +439,8 @@
    "jp": "ケホケホ…",
    "en": "*cough cough*...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev2:321",
@@ -573,7 +602,7 @@
   {
    "id": "ev2:429",
    "jp": "#X[-20]前列に置いて中列の#n#X[-20]敵を狙ってもいいわ！#n#X[-20]レイア、ピヨがこれね。",
-   "en": "#X[-20]...or stand in the front row and target the#n#X[-20]enemy's middle row! That's Leia and Piyo.",
+   "en": "#X[-20]...or stand in the front row and target the enemy's#n#X[-20]middle row! Leia and Piyo fight at that range.",
    "box": "tutorial"
   },
   {
@@ -663,7 +692,7 @@
   {
    "id": "ev2:466",
    "jp": "#X[-20]これも戦闘が終わっても#n#X[-20]全快したりしないわ",
-   "en": "#X[-20]This doesn't fully recover after a battle, either.",
+   "en": "#X[-20]Fatigue doesn't go away completely after a battle, either.",
    "box": "tutorial"
   },
   {

@@ -40,7 +40,8 @@
    "jp": "ルゥちゃん？",
    "en": "Ruu-chan?",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev95:86",
@@ -54,7 +55,8 @@
    "jp": "#Kn[1,9999]#Kn[0,0]うひゃああ！！",
    "en": "#Kn[1,9999]#Kn[0,0]Hyaaaah!!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev95:90",
@@ -68,7 +70,8 @@
    "jp": "#Kn[1,9999]#Kn[0,14]もう！　折角遊びに来たのに#nずっと難しい顔で唸ってて#nピヨつまんない～",
    "en": "#Kn[1,9999]#Kn[0,14]Geez! I came all this way to#nplay, and you just keep groaning#nand frowning. Piyo's bored~",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev95:94",
@@ -82,7 +85,8 @@
    "jp": "こころ？",
    "en": "Your heart?",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev95:97",
@@ -96,7 +100,8 @@
    "jp": "#Kn[0,4]またまた～ピヨ騙されない#nからね？　どうせ今晩のオカズ#nの事とか考えてたんでしょ？",
    "en": "#Kn[0,4]Oh, suuure, you can't fool Piyo!#nYou were just thinking about#nwhat's for dinner tonight, right?",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev95:101",
@@ -110,7 +115,8 @@
    "jp": "#Kn[1,9999]#Kn[0,4]うわわ！　追いかけっこだね！　#nこっちこっち～！　",
    "en": "#Kn[1,9999]#Kn[0,4]Wawah! It's a game of tag!#nOver here, over here~!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev95:103",
@@ -131,7 +137,8 @@
    "jp": "#Kn[0,4]ふっふっふ、ピヨの勝ちだね！",
    "en": "#Kn[0,4]Heh heh heh, Piyo wins!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev95:115",
@@ -152,7 +159,8 @@
    "jp": "#Kn[0,4]あ、マヤちゃんだ",
    "en": "#Kn[0,4]Oh, it's Maya-chan!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev95:124",
@@ -166,7 +174,8 @@
    "jp": "た、たいっ…大変…はっはっ…",
    "en": "It's... t-ter... terrible... Hah... hah...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev95:130",
@@ -180,7 +189,8 @@
    "jp": "ま、マスた…マスター…",
    "en": "The M-Mas... The Master...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev95:132",
@@ -194,7 +204,8 @@
    "jp": "お、お…そっ…わ、れて…",
    "en": "He g-got... a... s... tack...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev95:135",
@@ -208,7 +219,8 @@
    "jp": "#Kn[1,9999]あのっ…さっき、と…つぜん",
    "en": "#Kn[1,9999]Um... just now... all of a... sudden...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev95:138",
@@ -229,7 +241,8 @@
    "jp": "はぁ！　はぁ！　#n…ふぅ…ふぅ…はああぁぁ…",
    "en": "Hah! Hah! ...Phew...#nphew... Haaaaah...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev95:144",
@@ -243,7 +256,8 @@
    "jp": "ああ実は、マスターが赤槍から#nおすそわけでアイスを貰ったの#n…ふぅ、ふぅ",
    "en": "Oh, well, the Master got a#nstack of ice cream cups from#nthe Red Spear... Phew, phew...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev95:147",
@@ -257,7 +271,8 @@
    "jp": "#Kn[1,9999]凄い沢山だから冷蔵庫に入ら#nなくてね？　急いで食べないと#n溶けちゃうから…ふぅふぅ",
    "en": "#Kn[1,9999]There's so much, it won't fit in#nthe fridge, you see? We've got to#neat it fast or it'll melt... Phew...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev95:149",
@@ -271,7 +286,8 @@
    "jp": "#Kn[1,9999]ええ…ふぅふぅ…",
    "en": "#Kn[1,9999]Yes... Phew, phew...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev95:152",
@@ -285,7 +301,8 @@
    "jp": "#Kn[1,9999]何か叫んでたね…ふぅはぁ",
    "en": "#Kn[1,9999]She was shouting something,#nwasn't she...? Phew, hah...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev95:154",
@@ -299,7 +316,8 @@
    "jp": "#Kn[1,9999]あ、ピヨちゃん！　#n待って～…はぁ…私の分…#n残ってるといいなぁ",
    "en": "#Kn[1,9999]Ah, Piyo-chan! Wait for meee... Hah...#nI hope there's some left for me...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev95:164",
@@ -320,7 +338,8 @@
    "jp": "ええ、まだ溶けてませんよ？　",
    "en": "Yes, it has not melted yet.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev95:175",
@@ -334,7 +353,8 @@
    "jp": "そんなに急いで…#n食いしん坊ですね。マスターは#nバニラでいいですか？",
    "en": "Rushing in like that... You#nreally love your food, don't you?#nMaster, is vanilla okay for you?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev95:180",
@@ -353,14 +373,16 @@
    "jp": "はい、どうぞ。",
    "en": "Here you are.",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev95:188",
    "jp": "ええっと～では…#nこのチョコでいいですか？",
    "en": "Umm, then... would this#nchocolate one be okay?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev95:191",
@@ -374,14 +396,16 @@
    "jp": "ああ、随分急いでたでしょう？　#n溶けちゃうといけない#nからって…",
    "en": "Ah, she was in a great hurry,#nwas she not? She said that#nit must not be left to melt...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev95:197",
    "jp": "ドライアイスがあるから暫くは#n大丈夫だったんですけどね…",
    "en": "We have dry ice, so it would've#nbeen fine for a while, though...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev95:198",
@@ -395,14 +419,16 @@
    "jp": "ええ？　赤槍さんからアイスの#nおすそわけがありまして…#n発注し過ぎたらしいんです",
    "en": "Pardon? He got a stack of#nice cream cups. The Red#nSpear ordered too many.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev95:204",
    "jp": "なんでも桁を二つも間違えた#nとか…ルールさんはバニラと#nチョコどっちがいいですか？",
    "en": "I heard they were off by two#nwhole digits... Ruru-san, would#nyou like vanilla or chocolate?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev95:208",
@@ -430,7 +456,8 @@
    "jp": "ルールさん？",
    "en": "Ruru-san?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev95:216",
@@ -444,7 +471,8 @@
    "jp": "#Kn[1,9999]え？　ええ…で、どちらに…",
    "en": "#Kn[1,9999]Huh? O-Okay... So,#nwhich one will it...?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev95:218",

@@ -5,7 +5,8 @@
    "jp": "なかなか頑張るものね",
    "en": "They do hold out#nrather well, don't they?",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev233:79",
@@ -19,7 +20,8 @@
    "jp": "でも、まあ…いやがらせは#nかなり効いているでしょう…#n出ますよ",
    "en": "But, well... by now the#nharassment must be taking#nquite a toll... We march.",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev233:83",
@@ -33,7 +35,8 @@
    "jp": "ブラックロックは正式に#nレッドランスに宣戦布告する、#nという事です",
    "en": "I mean that Black Rock is formally#ndeclaring war on Red Lance.",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev233:87",
@@ -47,7 +50,8 @@
    "jp": "#Kn[1,9999]#Kn[0,14]なんですか？#nその疑いの目は？",
    "en": "#Kn[1,9999]#Kn[0,14]What is it? Why are you#ngiving me that doubtful look?",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev233:91",
@@ -61,7 +65,8 @@
    "jp": "そう？ふふふ……ああ、#n楽しみだわ…補給不足で#nフラフラの敵兵を嬲るの！",
    "en": "Is that so? Hmhmhm... Aah, I can't#nwait... to torment enemy soldiers#nreeling from lack of supplies!",
    "box": "dialogue",
-   "speaker": "魔璃亜"
+   "speaker": "魔璃亜",
+   "balloon": "right"
   },
   {
    "id": "ev233:95",

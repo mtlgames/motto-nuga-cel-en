@@ -12,7 +12,8 @@
    "jp": "#Kn[0,6]な、なんかマヤちゃんの様子が#nおかしいよ？",
    "en": "#Kn[0,6]U-Um, isn't Maya-chan#nacting kinda funny?",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev26:83",
@@ -33,7 +34,8 @@
    "jp": "そうだったの？　じゃあ電灯が#nタワー型なのも…",
    "en": "Are they? Then the#ntower-shaped lamp is also...",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev26:88",
@@ -47,14 +49,16 @@
    "jp": "そ、そうでしたの…",
    "en": "I-I see...",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev26:94",
    "jp": "#Kn[0,0]うわわっ！　#nのんびり話してる場合では#nありませんわね！",
    "en": "#Kn[0,0]Eeek! This is no time#nfor a leisurely chat!",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev26:96",

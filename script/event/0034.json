@@ -19,7 +19,8 @@
    "jp": "え、ロストヴィレッジって#nあの？",
    "en": "Huh? The Lost Village?#nYou mean THAT one?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev34:80",
@@ -40,7 +41,8 @@
    "jp": "わかりました！　#nさ、マスター急ぎましょう！",
    "en": "All right! Come on, Master, let's hurry!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev34:84",
@@ -54,14 +56,16 @@
    "jp": "#Kn[1,9999]ザンビ軍！",
    "en": "#Kn[1,9999]The Zanbi Army!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev34:177",
    "jp": "く…",
    "en": "Kh...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev34:179",
@@ -75,7 +79,8 @@
    "jp": "#Kn[1,9999]はい。ロストヴィレッジまで#n急ぎましょう！",
    "en": "#Kn[1,9999]I'm fine. Let's hurry#nto the Lost Village!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   }
  ]
 }

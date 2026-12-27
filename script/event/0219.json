@@ -5,7 +5,8 @@
    "jp": "#Kn[0,10]あふぅ…リオ姉さん…#nそろそろ姉さん達に謝りに#n行った方が良いのでは～",
    "en": "#Kn[0,10]*Yawn*... Rio-neesan... Isn't#nit about time you went and#napologized to my sisters?",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev219:79",
@@ -19,7 +20,8 @@
    "jp": "#Kn[1,9999]ロア、姉さん達に#nかくまってる？って聞かれ#nたら白状しますからね～",
    "en": "#Kn[1,9999]If my sisters ask whether Roa's hiding#nyou, Roa will confess, you know~",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev219:83",
@@ -33,7 +35,8 @@
    "jp": "#Kn[1,9999]レナ姉さんに叱られたく#n無いのでぇ",
    "en": "#Kn[1,9999]I don't want Rena-neesan#nto scold me, so...",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev219:87",
@@ -47,7 +50,8 @@
    "jp": "#Kn[0,04]よく構ってくれるので～",
    "en": "#Kn[0,04]Well, she pays me lots of attention~",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev219:91",
@@ -59,9 +63,10 @@
   {
    "id": "ev219:93",
    "jp": "#Kn[1,9999]#Kn[0,04]あふあふ…リオ姉さんも#nツンデレってないで普段から#n甘えたらいいですよぉ",
-   "en": "#Kn[1,9999]#Kn[0,04]*Yawn*... Quit going tsundere on us#nand let her spoil you too, Rio-neesan~",
+   "en": "#Kn[1,9999]#Kn[0,04]*Yawn*... Quit going tsundere#non us and let her spoil#nyou too, Rio-neesan~",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev219:95",
@@ -75,7 +80,8 @@
    "jp": "#Kn[1,9999]#Kn[0,04]見事なツンデレです～",
    "en": "#Kn[1,9999]#Kn[0,04]What a splendid tsundere~",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev219:99",
@@ -96,7 +102,8 @@
    "jp": "#Kn[0,00]あれ？どうしたんですかぁ？",
    "en": "#Kn[0,00]Oh? Is something the matter?",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev219:105",
@@ -117,35 +124,40 @@
    "jp": "#Kn[1,9999]読んでみますね～#nえ～…",
    "en": "#Kn[1,9999]I'll read it out, then~ Let's see...",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev219:111",
    "jp": "スギナミのボスってイエロー#nフラウの中で武闘派#nなんだって？",
    "en": "\"So I hear the boss of Suginami#nis supposed to be Yellow#nFrau's big tough fighter?\"",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev219:113",
    "jp": "すげー弱かったんですけど#nかっこ笑い",
    "en": "\"She was, like, super#nweak. Parenthesis, L-O-L.\"",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev219:115",
    "jp": "こりゃ楽勝だと思ったんで#nお前達の区を全部占領する#n事にしたわよ",
    "en": "\"This looks like a total cakewalk,#nso I've decided to take over#nevery last one of your wards.\"",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev219:117",
    "jp": "首を洗ってまってな#nレッドランスのパレットより",
    "en": "\"Wash your necks and wait for the#naxe. From Palette of Red Lance.\"",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev219:119",
@@ -159,7 +171,8 @@
    "jp": "#Kn[1,9999]レッドランスにパレット#nなんて人居ましたか～？",
    "en": "#Kn[1,9999]Was there anybody called#nPalette in Red Lance~?",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev219:123",
@@ -173,7 +186,8 @@
    "jp": "は、はい？",
    "en": "Y-Yes?",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev219:127",
@@ -187,7 +201,8 @@
    "jp": "#Kn[1,9999]#Kn[0,10]し、しかし……",
    "en": "#Kn[1,9999]#Kn[0,10]B-But...",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "balloon": "right"
   },
   {
    "id": "ev219:131",
@@ -201,7 +216,8 @@
    "jp": "#Kn[1,9999]あの～リオ姉さん？#n知りませんよ～？",
    "en": "#Kn[1,9999]Um, Rio-neesan? Don't blame#nme if this goes wrong~",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   },
   {
    "id": "ev219:135",
@@ -215,7 +231,8 @@
    "jp": "#Kn[1,9999]ん～…",
    "en": "#Kn[1,9999]Mmm...",
    "box": "dialogue",
-   "speaker": "ロア"
+   "speaker": "ロア",
+   "balloon": "right"
   }
  ]
 }

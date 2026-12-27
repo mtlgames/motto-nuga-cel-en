@@ -19,7 +19,8 @@
    "jp": "#Kn[0,4]甘いですわ！　#nその位置に地雷を置くのは#n定石でしてよ！",
    "en": "#Kn[0,4]How naive! Placing a mine on that#nsquare is a standard opening!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev82:84",
@@ -40,7 +41,8 @@
    "jp": "#Kn[0,4]さて、では約束通りミナトの#nマスターを一日借りますわよ？",
    "en": "#Kn[0,4]Now then, as promised,#nI shall be borrowing the#nMaster of Minato for the day.",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev82:94",
@@ -75,7 +77,8 @@
    "jp": "そうですね…マスターが#n好きなのかもしれませんよ？",
    "en": "Let's see... Maybe it's#nbecause she likes the Master?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev82:109",
@@ -87,9 +90,10 @@
   {
    "id": "ev82:110",
    "jp": "#Kn[1,9999]予想ですけどね…好きな人と#n買い物に行くからあんなに#nニコニコしてたのでは？",
-   "en": "#Kn[1,9999]It's only a guess... But maybe she#nwas all smiles because she's going#nshopping with someone she likes?",
+   "en": "#Kn[1,9999]It's just a guess... But maybe she was#nsmiling because she's shopping#nwith someone she likes?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev82:111",
@@ -103,14 +107,16 @@
    "jp": "#Kn[1,9999]少し前までは攻めた、#n攻められたでギスギスして#nましたけど…",
    "en": "#Kn[1,9999]Until a little while ago, we#nwere attacking each other#nand things were very tense...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev82:113",
    "jp": "今は物資のやりとりも上手く#nいって、良い関係になってる#nようですし",
-   "en": "But now we trade supplies smoothly,#nand we seem to be on good terms.",
+   "en": "But now we trade supplies#nsmoothly, and we seem#nto be on good terms.",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev82:115",
@@ -124,7 +130,8 @@
    "jp": "昔から領地合併には領主の#n婚姻が一番と言われています#nからね",
    "en": "And they've always said that the#nbest way to unite two lands is#nmatrimony between their lords.",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev82:118",
@@ -138,7 +145,8 @@
    "jp": "#Kn[1,9999]ですから、自然な…え？　#nは、はい",
    "en": "#Kn[1,9999]So it would only be#nnatur-- Huh? Y-Yes.",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev82:120",
@@ -152,7 +160,8 @@
    "jp": "#Kn[1,9999]どうしようって…#nピヨちゃん、もしかして",
    "en": "#Kn[1,9999]What do you do...?#nPiyo-chan, don't tell me you...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev82:122",
@@ -166,7 +175,8 @@
    "jp": "#Kn[1,9999]さあ、どうでしょう…#nでも…",
    "en": "#Kn[1,9999]Hmm, I wonder... But...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev82:125",
@@ -178,9 +188,10 @@
   {
    "id": "ev82:126",
    "jp": "ルゥさんスマートで綺麗だし、#n性格も明るくてハキハキしてる#nから魅力的ですよね",
-   "en": "Ruu-san is slim and pretty, and#nshe's cheerful and speaks her#nmind, so she is attractive, isn't she?",
+   "en": "Ruu-san is slim and pretty, and she's#ncheerful and speaks her mind,#nso she is attractive, isn't she?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev82:128",
@@ -192,9 +203,10 @@
   {
    "id": "ev82:130",
    "jp": "ええ、でも大丈夫ですよ？　#nピヨちゃんだって…あれ？",
-   "en": "Yes, but don't worry, okay?#nPiyo-chan, you're also very... Huh?",
+   "en": "Yes, but don't worry, okay? Piyo-chan,#nyou're also very... Huh?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev82:132",
@@ -208,7 +220,8 @@
    "jp": "#Kn[0,0]きゃっ！",
    "en": "#Kn[0,0]Eek!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev82:135",
@@ -222,7 +235,8 @@
    "jp": "え、ええ、それは良い#nことだと思います",
    "en": "Y-Yes, I think that's a very good idea.",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev82:139",
@@ -236,7 +250,8 @@
    "jp": "#Kn[0,6]え？　えっ？",
    "en": "#Kn[0,6]Huh? Wha?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev82:141",
@@ -250,7 +265,8 @@
    "jp": "ピヨちゃん、ギリギリな上に#n意味がわからないわ…",
    "en": "Piyo-chan, that's legally risky,#nand it makes no sense...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev82:150",

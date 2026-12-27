@@ -5,7 +5,8 @@
    "jp": "ベタなリアクションだねぇ…。#nあたしの名はクレット。#n見てのとおり喋るネコよ",
    "en": "What a corny reaction... The#nname's Crett. And as you#ncan see, I'm a talking cat.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:80",
@@ -19,7 +20,8 @@
    "jp": "あんた、さっきからよくある#nゲームのようなシリアスな#n設定話してるけどさ",
    "en": "You've been going on with this#nserious backstory, like something#nout of any old game, right?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:82",
@@ -33,7 +35,8 @@
    "jp": "ぶっちゃけ言うと、#nこのゲームはそんなゲーム#nじゃないんだよ！",
    "en": "Well, to put it bluntly, this#nisn't that kind of game!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:85",
@@ -54,7 +57,8 @@
    "jp": "パッケージ見りゃ#nわかるじゃん…",
    "en": "One look at the box#nwould've told you that...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:89",
@@ -68,7 +72,8 @@
    "jp": "な？",
    "en": "See?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:91",
@@ -82,28 +87,32 @@
    "jp": "#Kn[0,14]ば、ばか！　#n何をいってるんだお前は！",
    "en": "#Kn[0,14]Y-You idiot! What are you saying!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:95",
    "jp": "#Kn[0,9999]滅多な事を言うんじゃない！　#nただでさえ色々厳しいんだ！",
    "en": "#Kn[0,9999]Don't go blurting things like that!#nWe've got it hard enough as it is!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:97",
    "jp": "このゲームはこの世界を#n可愛い女の子達と統一する話",
    "en": "This is a game about uniting the#nworld with a bunch of cute girls.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:99",
    "jp": "以上！",
    "en": "The end!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:100",
@@ -117,7 +126,8 @@
    "jp": "#Kn[1,9999]男はまったく出てこない#n立ち絵的な意味で",
    "en": "#Kn[1,9999]There are no men at all. Not#nas character art, anyway.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:103",
@@ -131,7 +141,8 @@
    "jp": "#Kn[1,9999]今回はかっこいい男が、#nやれ攻めだ！　やれ受けだ！　#nとかやらないから♪",
    "en": "#Kn[1,9999]This time you won't get any hot#nguys fussing over who's on top#nand who's on the bottom ♪",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:106",
@@ -152,14 +163,16 @@
    "jp": "っというわけで、そろそろ#nまじめに本編に行かないとね♪",
    "en": "And sooo, it's about time#nwe got serious and moved#non to the main story ♪",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:110",
    "jp": "ここらへんで本編スタート！",
    "en": "The main story starts#nright about here!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:111",
@@ -173,7 +186,8 @@
    "jp": "#Kn[1,9999]ない",
    "en": "#Kn[1,9999]You don't have one.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:114",
@@ -192,9 +206,10 @@
   {
    "id": "ev1:117",
    "jp": "む～、しょうがないなぁ。#nじゃあ、適当にしゃべって…#nヨロシク",
-   "en": "Hmm, oh, fine. Then just say#nwhatever you like... Thanks a bunch.",
+   "en": "Hmm, oh, fine. Then just#nsay whatever you#nlike... Thanks a bunch.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:119",
@@ -222,7 +237,8 @@
    "jp": "#Kn[0,6]あの、いきなりスタート前から#nこんな調子で大丈夫なんで#nしょうか？",
    "en": "#Kn[0,6]Um, we haven't even started#nyet, and it's already like#nthis... Will we be all right?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev1:126",
@@ -234,9 +250,10 @@
   {
    "id": "ev1:129",
    "jp": "わ、私はおふざけごとは#nごめんだわ！　#nあんた達と一緒にしないで！",
-   "en": "W-Well, I want no part of this clowning#naround! Don't lump me in with you lot!",
+   "en": "W-Well, I want no part of this#nclowning around! Don't#nlump me in with you lot!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev1:132",
@@ -250,7 +267,8 @@
    "jp": "みんな少し、落ち着きなさい…#nこれはこれで一つの手法と#nいうやつです…ふふ",
    "en": "Settle down a little, everyone...#nThis, too, is what one calls#na technique... Heh heh.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev1:139",
@@ -341,7 +359,8 @@
    "jp": "おはようございますマスター。#nもう、お昼ですよ。#n今日はいかがなさいますか？",
    "en": "Good morning, Master! Well,#nit's already noon. What#nare your plans for today?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:171",
@@ -355,7 +374,8 @@
    "jp": "#Kn[1,9999]どうしましたセレナ？　#n軍師がそんなに慌てて…。#n兵達が驚きますよ！",
    "en": "#Kn[1,9999]What's wrong, Serena? A#nstrategist getting all flustered?#nYou'll scare the troops!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:174",
@@ -369,7 +389,8 @@
    "jp": "#Kn[1,9999]で、用件は？",
    "en": "#Kn[1,9999]So, what is it?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:177",
@@ -411,7 +432,8 @@
    "jp": "にゃ！　やりましたねセレナ！　#nついにこの時が！　マスター！　#n早速攻撃の準備を！",
    "en": "Mrow! You did it, Serena! The time#nhas come at last! Master! Let's#nget ready to attack, right now!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:187",
@@ -430,14 +452,16 @@
    "jp": "流石マスター！　#n守ってばかりでは勝てない#nですからね！",
    "en": "That's our Master! You can't#nwin if all you ever do is defend!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:193",
    "jp": "世界を統一し、このカオスな#n時代に平和を！",
    "en": "Let's unite the world and bring#npeace to this age of chaos!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:194",
@@ -451,14 +475,16 @@
    "jp": "えー、マスター…攻められる#n時に攻めちゃいましょうよー",
    "en": "Awww, Master... Let's attack#nwhile the attacking's good!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:200",
    "jp": "平和な世界は一度世界統一でも#nしないと実現しませんって",
    "en": "You won't get a peaceful world#nwithout uniting it first, you know.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:202",
@@ -472,7 +498,8 @@
    "jp": "それなら余計に統一を急ぐべき#nですよ！　マスターご決断を！",
    "en": "Then that's all the more#nreason to hurry up and unite it!#nMaster, your decision, please!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:206",
@@ -491,7 +518,8 @@
    "jp": "やった！　ではセレナ、#n攻撃準備を通達して！",
    "en": "Yes! Serena, give the order#nto prepare for the attack!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:213",
@@ -503,9 +531,10 @@
   {
    "id": "ev1:218",
    "jp": "またまたー、冗談ですよね？　#n改めて言ってみよー！",
-   "en": "Oh, youuu! You're joking, right?#nLet's try that answer one more time!",
+   "en": "Oh, youuu! You're joking, right? Let's#ntry that answer one more time!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:222",
@@ -533,7 +562,8 @@
    "jp": "#Kn[0,0]にゃんとっ！",
    "en": "#Kn[0,0]Meow-what!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:227",
@@ -547,21 +577,24 @@
    "jp": "にゃるほど…#n『#Color[3]欠落たる異聞書#Color[0]』か",
    "en": "I see-ow... The '#Color[3]Lost Apocrypha#Color[0]', huh?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:230",
    "jp": "マスターこれは一応気にして#nおいたほうがよろしいですね！",
    "en": "Master, we'd better keep this#none in mind, just in case!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:231",
    "jp": "セレナ、こっちの情報収集にも#n努めてください！",
    "en": "Serena, please work on gathering#ninformation about this, too!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:232",
@@ -699,7 +732,8 @@
    "jp": "#Kn[1,9999]ピヨちゃん？　#nそれにレイア",
    "en": "#Kn[1,9999]Piyo-chan? And Leia, too?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev1:281",
@@ -713,14 +747,16 @@
    "jp": "#Kn[0,0]ちょっとピヨ！　#nな、なにを言ってるの！",
    "en": "#Kn[0,0]Hey, Piyo! Wh-What are you saying!?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev1:285",
    "jp": "#Kn[0,9999]#Kn[0,14]私そんなことひとつも言って#nないわよ！　勝手なこと#n言わないでちょうだい！",
    "en": "#Kn[0,9999]#Kn[0,14]I never said anything of the#nsort! Don't go making things up!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev1:287",
@@ -734,7 +770,8 @@
    "jp": "#Kn[0,10]ちょっ！　だまりなさい！",
    "en": "#Kn[0,10]Hey! Be quiet!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev1:290",
@@ -748,14 +785,16 @@
    "jp": "#Kn[1,9999]#Kn[0,10]ま、マスター、#nこのコの言ってることは#n全部ウソだから！",
    "en": "#Kn[1,9999]#Kn[0,10]M-Master, everything#nthis girl says is a lie!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev1:293",
    "jp": "#Kn[0,9999]#Kn[0,10]私、そんなこと一言も#n言ってないんだから！！",
    "en": "#Kn[0,9999]#Kn[0,10]I never said one word of that, got it!?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev1:295",
@@ -767,44 +806,50 @@
   {
    "id": "ev1:297",
    "jp": "でも…がんばったら、その、#nちゃんと褒めて…#nいや、な、なんでもないわ！",
-   "en": "But... if I do my best, um, I'd like you#nto praise me... N-No, i-it's nothing!",
+   "en": "But... if I do my best, um, I'd#nlike you to praise me...#nN-No, i-it's nothing!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev1:300",
    "jp": "あ、別にそうしてもらいたい#nとかそんなんじゃなくて、#nでも、ちょっとだけなら…",
    "en": "Ah, it's not like I want#nyou to or anything, but,#nwell, maybe just a little...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev1:305",
    "jp": "ちょっとレイア！　#nピヨちゃんが白目むいてるわ！",
    "en": "Wait, Leia! Piyo-chan's eyes#nhave rolled back in her head!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev1:310",
    "jp": "へっ？",
    "en": "Huh?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev1:313",
    "jp": "ピヨちゃん！",
    "en": "Piyo-chan!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev1:316",
    "jp": "#Kn[0,0]ちょっとピヨ！　#nしっかりしなさい！",
    "en": "#Kn[0,0]Hey, Piyo! Pull yourself together!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev1:318",
@@ -818,7 +863,8 @@
    "jp": "#Kn[0,4]よかったぁ…",
    "en": "#Kn[0,4]Thank goodness...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev1:323",
@@ -832,7 +878,8 @@
    "jp": "いやあ～、何言ってるのよ#nこのコは！",
    "en": "Ah ha ha, what is this#ngirl talking about!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev1:328",
@@ -846,7 +893,8 @@
    "jp": "#Kn[0,10]そ、そうよ！　もう寝ぼけて#nないでさっさとマスターに#n挨拶しなさい！",
    "en": "#Kn[0,10]Th-That's right! Now stop#ntalking in your sleep and#nsay hello to the Master!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev1:331",
@@ -860,7 +908,8 @@
    "jp": "#Kn[1,9999]#Kn[0,4]うんうん！",
    "en": "#Kn[1,9999]#Kn[0,4]Good, good!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev1:333",
@@ -874,7 +923,8 @@
    "jp": "#Kn[1,9999]なー！！",
    "en": "#Kn[1,9999]Gaaah!!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev1:337",
@@ -888,7 +938,8 @@
    "jp": "ではマスター！　#n後ほど！　ははは",
    "en": "Well then, Master! See#nyou later! Ha ha ha...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev1:345",
@@ -923,7 +974,8 @@
    "jp": "#Kn[0,0]ムラサキ…だめよ！　#nあなたは部屋で寝てないと！",
    "en": "#Kn[0,0]Murasaki... You can't! You#nshould be in your room, in bed!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:360",
@@ -944,14 +996,16 @@
    "jp": "にゃ！　だ、ダメですよ！　#nそんな身体では！",
    "en": "Mrow! N-No, you can't!#nNot in your condition!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:364",
    "jp": "あなたが良くても皆の#n足手まといになる可能性だって#nあるんですから！",
-   "en": "Even if you're fine with it, you might#nend up dragging everyone else down!",
+   "en": "Even if you're fine with it, you#nmight end up dragging#neveryone else down!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:365",
@@ -979,7 +1033,8 @@
    "jp": "ムラサキ…そこまで…。#nマスターどうしましょうか？　#n参加を認めますか？",
    "en": "Murasaki... It means that much#nto you... Master, what should#nwe do? Will you let her join?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:372",
@@ -1005,7 +1060,8 @@
    "jp": "#Kn[1,9999]ムラサキ…",
    "en": "#Kn[1,9999]Murasaki...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:383",
@@ -1019,7 +1075,8 @@
    "jp": "マスター、ここはムラサキの#n意思を尊重してあげませんか？",
    "en": "Master, won't you respect#nMurasaki's wishes here?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:392",
@@ -1033,7 +1090,8 @@
    "jp": "このコの場合ドジっコなのか#n病弱でコケたのか微妙ね…",
    "en": "With this girl, it's hard to say#nif she tripped because she's a#nklutz or because she's frail...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev1:401",
@@ -1068,7 +1126,8 @@
    "jp": "ミナト区・レッドランスも#n動き出すか…",
    "en": "So Minato Ward's Red Lance#nis on the move as well...",
    "box": "dialogue",
-   "speaker": "？？？"
+   "speaker": "？？？",
+   "balloon": "right"
   },
   {
    "id": "ev1:416",
@@ -1082,14 +1141,16 @@
    "jp": "しばらくは様子見かなぁ…。#nまぁ、この世界がどう動くか",
    "en": "Watch and wait for a while,#nI suppose... Well, let's see#nwhich way this world moves.",
    "box": "dialogue",
-   "speaker": "？？？"
+   "speaker": "？？？",
+   "balloon": "right"
   },
   {
    "id": "ev1:418",
    "jp": "あっと、このことは王にはまだ#n報告しなくていいわよ。#nわかったわね",
    "en": "Oh, and there's no need to#nreport this to the king just#nyet. Is that understood?",
    "box": "dialogue",
-   "speaker": "？？？"
+   "speaker": "？？？",
+   "balloon": "right"
   },
   {
    "id": "ev1:419",
@@ -1103,7 +1164,8 @@
    "jp": "これでこの世界の各マスターが#n立ち上がったわね…すべては#n計画通りってこと…ふふふ",
    "en": "And with that, every Master in#nthis world has risen up... All#naccording to plan... Heh heh heh.",
    "box": "dialogue",
-   "speaker": "？？？"
+   "speaker": "？？？",
+   "balloon": "right"
   }
  ]
 }

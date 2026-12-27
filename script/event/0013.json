@@ -12,7 +12,8 @@
    "jp": "どうしました？",
    "en": "What is it?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev13:79",
@@ -33,7 +34,8 @@
    "jp": "流石ですね。#n確かにブンキョウ区の方が#n手薄で攻めやすくみえます",
    "en": "Very sharp of you. The Bunkyo#nside does indeed look more#nthinly held and easier to attack.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev13:82",
@@ -45,9 +47,10 @@
   {
    "id": "ev13:83",
    "jp": "ですが、実はトシマ区に限らず#nブンキョウ区に隣接する区は#n全てそちら側が手薄なのです",
-   "en": "However, it is not only Toshima.#nEvery ward that borders on Bunkyo#nWard is thinly held on that side.",
+   "en": "However, it is not only Toshima. Every#nward that borders on Bunkyo#nWard is thinly held on that side.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev13:85",
@@ -61,21 +64,24 @@
    "jp": "ええ、その訳は大昔にあった#n魔族との戦争にあります",
    "en": "Yes. The reason lies in the war#nwith the demons, long, long ago.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev13:87",
    "jp": "ブンキョウ区はトーキョーの#n中心部に位置し、交通の便も#n良かった為…",
    "en": "Bunkyo Ward lies at the very#ncenter of Tokyo, and it was easy#nto reach from anywhere, so...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev13:88",
    "jp": "激しい戦闘が毎日のように#n行われ、荒れ果て人の住めない#n土地になってしまったのです…",
-   "en": "...fierce battles raged there#nday after day, until it became a#nwasteland where no one could live...",
+   "en": "...fierce battles raged there day after#nday, until it became a wasteland#nwhere no one could live...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev13:91",
@@ -96,14 +102,16 @@
    "jp": "それは大丈夫のはずですが…#nやはり禁忌の地だという認識が#nあるのでしょう…",
    "en": "It should be safe by now... But#nI suppose people still think#nof it as forbidden ground...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev13:96",
    "jp": "中心部のロストヴィレッジを#n初め、今でも多くの街が廃墟の#nままのようです",
    "en": "Many of its towns still lie in#nruins even now, starting with#nthe Lost Village at its center.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev13:99",
@@ -117,7 +125,8 @@
    "jp": "そういえば、マスターもここと#n少しだけ縁がありますね",
    "en": "Come to think of it, the Master#nhas a slight connection#nto this place as well.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev13:102",
@@ -129,23 +138,26 @@
   {
    "id": "ev13:103",
    "jp": "ブンキョウ区の激戦の中、#n当時猛威を振るっていた魔王が#n討たれたのですが",
-   "en": "In the fierce fighting in Bunkyo Ward,#nthe Demon King, who was wreaking#nhavoc at the time, was slain.",
+   "en": "In the fierce fighting in Bunkyo Ward,#nthe Demon King, who was then#nwreaking havoc, was slain.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev13:104",
    "jp": "その時に魔王を倒した中心人物#nがマスターのご先祖様だという#n話ですよ",
-   "en": "And they say that the central#nfigure in defeating the Demon King#nwas an ancestor of our Master.",
+   "en": "And they say that the central figure#nin defeating the Demon King#nwas an ancestor of our Master.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev13:108",
    "jp": "#Kn[0,0]へぇ！　マスターって凄い人が#nご先祖様なのね！",
-   "en": "#Kn[0,0]Wow! So the Master's got#nsomebody amazing for an ancestor!",
+   "en": "#Kn[0,0]Wow! So the Master's got somebody#namazing for an ancestor!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev13:110",
@@ -157,16 +169,18 @@
   {
    "id": "ev13:113",
    "jp": "え？　ああ、確かに倒された#n訳ではない、という文献もある#nようですね",
-   "en": "Pardon? Ah, yes, it seems some#ndocuments do say that the Demon#nKing was not actually defeated.",
+   "en": "Pardon? Ah, yes, some documents#ndo say that the Demon King#nwas not actually defeated.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev13:116",
    "jp": "クレットは物知りね～",
    "en": "You know so much, Crett~",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev13:118",
@@ -180,7 +194,8 @@
    "jp": "ところで、さっきから妙に#n静かな人が…",
    "en": "By the way, somebody's been#nstrangely quiet for a while now...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev13:124",
@@ -194,7 +209,8 @@
    "jp": "こら！　ピヨ！　#n何一人だけ寝てるの！　#n起きなさい！",
    "en": "Hey! Piyo! Everyone#nelse is awake! Get up!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev13:130",
@@ -206,16 +222,18 @@
   {
    "id": "ev13:131",
    "jp": "#Kn[1,9999]#Kn[0,14]地震じゃないわよまったく！　#n寝ぼけてないで座りなさい",
-   "en": "#Kn[1,9999]#Kn[0,14]It's not an earthquake, for crying out#nloud! Quit dreaming and sit down!",
+   "en": "#Kn[1,9999]#Kn[0,14]It's not an earthquake, for#ncrying out loud! Quit#ndreaming and sit down!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev13:132",
    "jp": "#Kn[0,9999]#Kn[0,14]途中から御伽噺チックになった#nけど、一応作戦会議中なのよ？",
    "en": "#Kn[0,9999]#Kn[0,14]It did turn into a bit of a fairy#ntale partway through, but this IS#na strategy meeting, you know?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev13:134",
@@ -229,14 +247,16 @@
    "jp": "さて、納得して頂けた#nようですね？",
    "en": "Now then, it seems#nyou are all satisfied?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev13:139",
    "jp": "では、予定は変更せずイタバシ#nからトシマへ侵攻します",
    "en": "In that case, our plans remain#nunchanged. We shall advance#non Toshima from Itabashi.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev13:141",

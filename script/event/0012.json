@@ -12,21 +12,24 @@
    "jp": "かしてごらんなさい！　#nん～！　んん～！！　#nはぁ…だめだわ",
    "en": "Give it here! Nnngh!#nNnnnngh!! Haah... It's no use.",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev12:79",
    "jp": "まるで鍵でもかかってるみたい",
    "en": "It's almost like it's#nlocked or something.",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev12:82",
    "jp": "これでは…#nどうしようもありませんね…",
    "en": "Then... there's nothing#nwe can do, is there...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev12:84",
@@ -40,14 +43,16 @@
    "jp": "かも知れませんね…",
    "en": "That may be so...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev12:88",
    "jp": "しかし、この本をあと２冊#n探さなきゃいけないんでしょ？　#nあまりにも情報がなさ過ぎるわ",
    "en": "But we have to find two more#nof these books, right? We've#ngot way too little to go on.",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev12:90",
@@ -61,14 +66,16 @@
    "jp": "マスター、少しずつですが、#n我が軍も力をつけてきました！　#nここで提案なのですが",
    "en": "Master, little by little, our#narmy's been getting stronger,#ntoo! So here's my suggestion.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev12:95",
    "jp": "そろそろトシマ区のグリーン#nシーズ軍あたりを攻めてみては#nいかがでしょうか？",
-   "en": "How about we take on the Green#nSeeds army in Toshima Ward next?",
+   "en": "How about we take on the#nGreen Seeds army in#nToshima Ward next?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev12:96",
@@ -80,9 +87,10 @@
   {
    "id": "ev12:99",
    "jp": "攻略失敗したエリアの話は#n聞いています。グリーンシーズ#nに気安く手をだすなと…",
-   "en": "I've heard about the areas that#ntried and failed. They say never to#nmeddle lightly with Green Seeds...",
+   "en": "I've heard about the areas that tried#nand failed. They say never#nto trifle with Green Seeds...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev12:102",
@@ -96,7 +104,8 @@
    "jp": "にゃんと…#nそんな鉄壁なとこだったとは…#n知らなかったにゃ…",
    "en": "Mrow... I had no idea it#nwas locked up that tight...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev12:108",
@@ -110,7 +119,8 @@
    "jp": "セレナ、何かいい策があると#nいうのですか？",
    "en": "Serena, you've got a#nplan up your sleeve?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev12:111",
@@ -145,7 +155,8 @@
    "jp": "#Kn[0,4]さすがセレナさんね。#n裏をかくって言うわけか",
    "en": "#Kn[0,4]That's our Serena-san.#nSo we outfox them, huh?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev12:118",
@@ -159,7 +170,8 @@
    "jp": "欺く？",
    "en": "Deception?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev12:122",
@@ -194,7 +206,8 @@
    "jp": "そのことですが…実は#nセレナさん、ラミュウさんとは#n血の繋がらない姉妹なんです",
    "en": "About that... The truth is,#nSerena-san and Lamyu-san are#nsisters, though not by blood.",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev12:133",
@@ -215,28 +228,32 @@
    "jp": "#Kn[1,9999]私が…病で伏せているとき、#nセレナさんが昔の話をして#nくれたときがあったんです",
    "en": "#Kn[1,9999]Once, when I was... sick#nin bed, Serena-san told#nme a story from her past.",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev12:138",
    "jp": "あまり詳しいことは、お話に#nなりませんでしたがこの戦乱が#n起きる前までは",
    "en": "She didn't go into much detail,#nbut until this war broke out...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev12:139",
    "jp": "二人でトシマ区に暮らしていた#nそうです",
    "en": "...it seems the two of them#nlived together in Toshima Ward.",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev12:140",
    "jp": "病弱だったセレナさんはよく#n姉であるラミュウさんに迷惑を#n掛けていたと…",
    "en": "Serena-san was sickly, and she#nsaid she was often a burden on#nLamyu-san, her older sister...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev12:142",
@@ -248,9 +265,10 @@
   {
    "id": "ev12:145",
    "jp": "っていうかちょっと待ってよ、#nそれが本当ならセレナさんは#nラミュウと戦えるの？",
-   "en": "Hey, wait a minute. If that's true,#ncan Serena-san even fight Lamyu?",
+   "en": "Hey, wait a minute. If that's true, can#nSerena-san even fight Lamyu?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev12:148",
@@ -271,14 +289,16 @@
    "jp": "疑念…疑念は信頼を崩壊させる#n引き金です…気をつけた方が#n良いと思います",
    "en": "Doubt... Doubt is the trigger that#nbrings trust crashing down...#nI think we should be careful...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev12:160",
    "jp": "大変大変～～～っ！！",
    "en": "Trouble, trouble, big trouuuble!!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev12:162",
@@ -299,7 +319,8 @@
    "jp": "#Kn[1,9999]ルゥちゃんが！",
    "en": "#Kn[1,9999]It's Ruu-chan! She...!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev12:169",
@@ -313,7 +334,8 @@
    "jp": "#Kn[1,9999]私の水着のぱんつとったの！",
    "en": "#Kn[1,9999]She took my swimsuit bottoms!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev12:172",
@@ -334,7 +356,8 @@
    "jp": "聞いてよ！　私がね、この前#n買ったかわいい水着を#nルゥちゃんに見せたら",
    "en": "Listen to this! So I was showing#nRuu-chan the cute swimsuit I#nbought the other day, and...",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev12:187",
@@ -348,7 +371,8 @@
    "jp": "#Kn[1,9999]ほんとにかわいいですわ～！　#nピヨ、ちょっとその水着#nよこしなさいですわ！",
    "en": "#Kn[1,9999]Oh, it truly is cuuute! Piyo, hand that#nswimsuit over to me this instant!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev12:191",
@@ -362,7 +386,8 @@
    "jp": "#Kn[1,9999]いいからよこしなさい！",
    "en": "#Kn[1,9999]Never mind that, just hand it over!",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev12:194",
@@ -376,14 +401,16 @@
    "jp": "#Kn[1,9999]嫌ですわ～。#nこの真紅の水着！　#nやっぱりかわいいですわ～♪",
    "en": "#Kn[1,9999]I shall do no such thing~#nThis crimson swimsuit! It#nreally is too cute for words ♪",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "balloon": "right"
   },
   {
    "id": "ev12:204",
    "jp": "ってなわけで返して#nくれないのぉー！",
    "en": "And that's how it went, and#nnow she won't give it baaack!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev12:206",
@@ -397,7 +424,8 @@
    "jp": "うう、レイアちゃん冷たい…",
    "en": "Waah, Leia-chan's so cold...",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev12:210",
@@ -418,7 +446,8 @@
    "jp": "ありがとうマヤちゃん！　#n……レイアちゃん…",
    "en": "Thank you, Maya-chan!#n...And Leia-chan...",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev12:216",
@@ -432,7 +461,8 @@
    "jp": "いじわるー！　べぇ～だ！",
    "en": "You're a big meanie! Bleeeh!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev12:220",
@@ -446,14 +476,16 @@
    "jp": "#Kn[1,9999]うひゃあー！#nマヤちゃんたすけてぇ～！！",
    "en": "#Kn[1,9999]Eeeek! Maya-chan, save meee!!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev12:225",
    "jp": "ちょっとレイア、おちついて！",
    "en": "Hey, Leia, calm down!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev12:227",
@@ -488,7 +520,8 @@
    "jp": "#Speed[4]セレナ、また一人でこんな#nところに…どうしたの？",
    "en": "#Speed[4]Serena, all alone in a place like#nthis again... What's the matter?",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev12:251",
@@ -502,7 +535,8 @@
    "jp": "雲？",
    "en": "The clouds?",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev12:253",
@@ -516,7 +550,8 @@
    "jp": "#Speed[4]雲はただ漂っている…#n自分の意思で動くわけでもなく#n風に流されるまま…",
    "en": "#Speed[4]Clouds only drift... They don't#nmove by their own will. They just#ngo where the wind carries them...",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev12:255",
@@ -530,7 +565,8 @@
    "jp": "#Speed[4]あなたはどっちなの？",
    "en": "#Speed[4]Which one are you?",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev12:257",
@@ -544,7 +580,8 @@
    "jp": "#Speed[4]自分の意思で動くの？#nそれとも…流されるだけ？",
    "en": "#Speed[4]Do you choose your own path?#nOr... just go with the flow?",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev12:259",
@@ -558,14 +595,16 @@
    "jp": "#Speed[4]解らなければ#nアタシについてきなさい",
    "en": "#Speed[4]If you don't know, then follow me.",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev12:261",
    "jp": "#Speed[4]アタシの言う通りについて#nくれば…あなたは自由に#nなれるわよ",
    "en": "#Speed[4]Follow me and do just as#nI say... and you'll be free.",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev12:262",
@@ -593,7 +632,8 @@
    "jp": "ほう…#nレッドランスが攻めてくるか…",
    "en": "Oh ho... So Red Lance#nis coming to attack...",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev12:283",
@@ -605,9 +645,10 @@
   {
    "id": "ev12:285",
    "jp": "いい度胸だ。#nこのトシマのラミュウに#n喧嘩を売るか…",
-   "en": "They've got guts. Picking a fight#nwith Lamyu of Toshima, are they...",
+   "en": "They've got guts. Picking a fight with#nLamyu of Toshima, are they...",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev12:286",
@@ -621,7 +662,8 @@
    "jp": "迂回？　",
    "en": "Roundabout?",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev12:288",
@@ -635,21 +677,24 @@
    "jp": "かかったか…それでこそ#nわざわざ北方を手薄にして#nおいた意味があったというもの",
    "en": "So they took the bait... Then it#nwas worth going out of my way#nto leave the north thinly held.",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev12:290",
    "jp": "よし！　奴らがエリア北に#n侵入次第、一斉に叩け！",
    "en": "Right! The moment that lot#nset foot in the north of the#narea, hit 'em all at once!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev12:291",
    "jp": "もちろん、悟られぬよう#nあくまで手薄を装っておけよ",
    "en": "And mind you keep up the#nact that we're thinly held,#nso they don't catch on.",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev12:292",
@@ -661,9 +706,10 @@
   {
    "id": "ev12:293",
    "jp": "フフ…セレナ…#n楽しもうじゃないか…#nフフフ…",
-   "en": "Heh heh... Serena... Let's enjoy#nourselves, shall we... Heh heh heh...",
+   "en": "Heh heh... Serena... Let's#nenjoy ourselves, shall#nwe... Heh heh heh...",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   }
  ]
 }

@@ -12,7 +12,8 @@
    "jp": "あ！　マヤちゃん！#nえ、えっと…えへへ",
    "en": "Ah! Maya-chan! U-Um... Eh heh heh.",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev5:81",
@@ -26,7 +27,8 @@
    "jp": "#Kn[1,9999]#Kn[0,4]あ、これは…",
    "en": "#Kn[1,9999]#Kn[0,4]Oh, this is...",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev5:84",
@@ -47,7 +49,8 @@
    "jp": "#Kn[1,9999]#Kn[0,6]え？",
    "en": "#Kn[1,9999]#Kn[0,6]Huh?",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev5:89",
@@ -68,7 +71,8 @@
    "jp": "えーーと…#n自分の部屋で読もっと",
    "en": "Ummm... I guess I'll#ngo read in my room.",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   }
  ]
 }

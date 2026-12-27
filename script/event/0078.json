@@ -12,7 +12,8 @@
    "jp": "はい～…",
    "en": "Yeees...?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev78:82",
@@ -26,7 +27,8 @@
    "jp": "う～…ムラサキ～…",
    "en": "Uuugh... Murasakiii...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev78:85",
@@ -40,7 +42,8 @@
    "jp": "もう、ウジウジしてる自分に#n嫌気がさしてぇ…",
    "en": "I'm just so sick of myself,#nmoping around like thiiis...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev78:88",
@@ -54,7 +57,8 @@
    "jp": "うぅ…随分と見透かして#nくれるじゃない…",
    "en": "Ugh... You really do see#nright through me, don't you...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev78:90",
@@ -68,7 +72,8 @@
    "jp": "忘れるもんですか…ああ、#nそうか、あなたには情け無い#n所ばかり見せてるわね",
    "en": "How could I forget...? Oh,#nright. You've only ever seen#nme at my worst, haven't you?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev78:92",
@@ -89,7 +94,8 @@
    "jp": "………ん～ん",
    "en": ".........Nuh-uh.",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev78:96",
@@ -103,7 +109,8 @@
    "jp": "なんでもお見通しね…",
    "en": "There's no hiding anything#nfrom you, is there...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev78:99",
@@ -124,7 +131,8 @@
    "jp": "そうは言ってもね…本人を#n目の前にするとどうしても…",
    "en": "That's easy for you to say...#nWhen he's right there in#nfront of me, I just can't...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev78:103",
@@ -138,7 +146,8 @@
    "jp": "ぷッなによそれ…",
    "en": "Pfft! What is THAT supposed to be...?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev78:107",
@@ -152,7 +161,8 @@
    "jp": "#Kn[1,9999]も、もう…#n解ったわ、行ってくる…#n笑顔でね？",
    "en": "#Kn[1,9999]Oh, s-stop it... All right, I'll#ngo... With a smile, right?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev78:110",
@@ -166,7 +176,8 @@
    "jp": "#Kn[1,9999]おおっと！　#nもう、そっちこそ相変わらず#nドジなんだから…",
    "en": "#Kn[1,9999]Whoa there! Honestly, you're the#none who's as clumsy as ever...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev78:112",

@@ -5,7 +5,8 @@
    "jp": "ううん…",
    "en": "Hmm...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev24:78",
@@ -19,7 +20,8 @@
    "jp": "ああ、皆さん…実はちょっと#nシンジュクのマスターについて#n考えていました",
    "en": "Ah, everyone... The truth is,#nI was thinking a little about#nthe Master of Shinjuku.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev24:80",
@@ -33,7 +35,8 @@
    "jp": "面白い人だよね！　#nピヨ友達になりたいな！",
    "en": "She's so funny! Piyo wants#nto be friends with her!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev24:86",
@@ -47,7 +50,8 @@
    "jp": "そう、問題はそれなのです",
    "en": "Yes, that is precisely the problem.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev24:92",
@@ -61,14 +65,16 @@
    "jp": "あの方が、かつてオオタ区に#n裏から介入し、",
    "en": "That she once meddled in Ota#nWard from behind the scenes...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev24:94",
    "jp": "邪法の技術を提供、研究をして#nいた人だとは到底思えません",
    "en": "...supplying and researching#nthe techniques of evil arts... I#nsimply cannot believe it of her.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev24:97",
@@ -89,7 +95,8 @@
    "jp": "パレットさんが本拠地を攻め#nられているにも関わらず姿を#n見せないのも気になります",
    "en": "It also troubles me that Palette-san#ndoes not show herself, even with#ntheir headquarters under attack.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev24:103",
@@ -103,7 +110,8 @@
    "jp": "お忘れですか？　リールさんが#nシンジュクは異聞書に興味は#n無い、と言っておられたのを",
    "en": "Have you forgotten? Riel-san#ntold us that Shinjuku had no#ninterest in the Apocrypha.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev24:106",
@@ -117,7 +125,8 @@
    "jp": "#Kn[1,9999]そう、そもそも今回異聞書を#n奪いに来た事のつじつまが#n合わないのです…",
    "en": "#Kn[1,9999]Yes. The very fact that#nthey came to steal the#nApocrypha does not add up...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   },
   {
    "id": "ev24:110",
@@ -129,9 +138,10 @@
   {
    "id": "ev24:113",
    "jp": "ピヨしっかり！　そこまで#n複雑な話ではありませんわ！",
-   "en": "Piyo, pull yourself together! It#nis not that complicated a story!",
+   "en": "Piyo, pull yourself together! It#nis hardly that complicated!",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "balloon": "right"
   },
   {
    "id": "ev24:117",
@@ -145,7 +155,8 @@
    "jp": "そう、おそらく…#n黒幕は別に居る…",
    "en": "Yes. Most likely... the true#nmastermind is someone else...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "balloon": "right"
   }
  ]
 }

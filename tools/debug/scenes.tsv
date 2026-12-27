@@ -13,7 +13,7 @@ menu_main	warp 1 502	-	(6 circle,60 -)*46;300 -;6 cross;90 -;6 cross;200 -	menu_
 move	menu_main	-	$U;$U;$L;$C	menu_area_thread
 area_commands	move	-	6 circle;90 -;6 down;60 -	menu_area_thread
 area_invest	move	-	6 circle;90 -;(6 down,20 -)*3;$C;$C;$C	menu_area_thread
-shop	menu_main	-	$U;$L;$C	menu_bg menu_window
+shop	menu_main	-	$U;$L;$C;120 -	menu_bg menu_window
 shop_buy	shop	-	$C;$C	MkCostumeStatusList
 shop_try	shop	-	$D;$C;$C	MkCostumeStatusList
 shop_sell	shop	-	$D;$D;$C;$C	MkCostumeStatusList
@@ -58,10 +58,46 @@ gallery_cg	gallery	clear_save	6 down;30 -;6 circle;300 -	-
 gallery_ending	gallery	clear_save	6 down;30 -;6 down;30 -;6 circle;300 -	-
 gallery_sidestory	gallery	clear_save	6 down;30 -;6 down;30 -;6 down;30 -;6 circle;300 -	-
 day_end	warp 1 503	-	(200 -,6 circle)*2;500 -	script
-meet_504	warp 1 504	-	(200 -,6 circle)*2;200 -	script
-meet_505	warp 1 505	-	(200 -,6 circle)*2;200 -	script
-brief_548	warp 1 548	-	(200 -,6 circle)*2;200 -	-
+meet_504	warp 1 504	-	(200 -,6 circle)*2;500 -	script
+meet_505	warp 1 505	-	(200 -,6 circle)*2;400 -	script
+brief_548	warp 1 548	-	(200 -,6 circle)*2;400 -	-
 brief_549	warp 1 549	-	(200 -,6 circle)*2;200 -	-
 brief_550	warp 1 550	-	(200 -,6 circle)*2;200 -	-
 game_over	warp 1 553	-	200 -	script
 tutorial	warp 1 599	-	(200 -,6 circle)*2;200 -	script
+# New game: difficulty, options, name entry (key pages, random name), the confirm question
+new_difficulty	boot	-	1500 -;6 start;300 -;8 left;60 -;8 circle;180 -	-
+new_options	new_difficulty	-	8 circle;180 -	-
+name_entry	new_options	-	8 circle;180 -	-
+name_random	name_entry	-	8 select;60 -	-
+name_confirm	name_random	-	8 start;90 -	-
+# Every command of the ward panel, answered yes
+area_explore	move	-	6 circle;90 -;$D;$C;$C;$C	-
+area_restore	move	-	6 circle;90 -;(6 down,20 -)*4;$C;$C;$C	-
+area_demolish	move	-	6 circle;90 -;(6 down,20 -)*5;$C;$C;$C	-
+area_build	move	-	poke *999ef3c+1687c=0;6 circle;90 -;(6 down,20 -)*5;6 circle;150 -;6 circle;150 -;6 circle;150 -	-
+recruit_result	ally_recruit	-	6 circle;120 -;6 circle;200 -;6 circle;200 -;6 circle;200 -	-
+clinic_list	ally	-	poke *999ef3c+12c=5;$D;$D;6 circle;200 -;6 circle;200 -	-
+clinic_question	ally	-	poke *999ef3c+12c=5;$D;$D;6 circle;200 -;6 down;30 -;6 circle;200 -	-
+# Money and a bag with one of everything: items in the shop, in battle and in the workshop
+@MONEY	poke *999ef3c+54=1869f
+shop_rich	shop	-	$MONEY;$C	-
+shop_items	shop_rich	-	8 rtrigger;100 -	-
+shop_item_text	shop_items	-	6 triangle;100 -	-
+shop_buy_ask	shop_items	-	$C;$C	-
+shop_bought	shop_buy_ask	-	6 left;30 -;6 circle;200 -	-
+battle_bag	battle	-	poke *999ef3c+12bf8=1e,1f,20,21;poke *999ef3c+13b94=4;(6 down,20 -)*4;6 circle;100 -	btl_unit
+battle_item_text	battle_bag	-	6 triangle;100 -	btl_unit
+battle_skill_text	battle_skill	-	6 triangle;100 -	btl_unit
+battle_guard	battle	-	$D;$D;$C;$C	btl_unit
+craft_menu	shop_craft	-	6 circle;200 -;6 down;30 -;6 circle;250 -	-
+@BAG	poke *999ef3c+54=1869f;poke *999ef3c+12bf8=4b,4b,65,65;poke *999ef3c+13b94=4
+craft_costume	craft_menu	-	$BAG;6 circle;200 -;6 circle;200 -;6 circle;200 -	-
+craft_made	craft_costume	-	6 down;60 -;6 down;60 -;6 circle;200 -	-
+craft_items	craft_menu	-	$BAG;6 circle;200 -;6 down;30 -;6 circle;200 -	-
+craft_item_made	craft_items	-	6 circle;120 -	-
+craft_manual	craft_items	-	8 rtrigger;100 -	-
+craft_manual_pick	craft_manual	-	6 circle;150 -;6 circle;150 -	-
+craft_mixed	craft_manual_pick	-	6 circle;150 -;6 circle;200 -	-
+story_page	gallery_sidestory	clear_save	6 circle;300 -;200 -	-
+clinic_hurt	ally	-	poke *999ef3c+12c=5;poke *999ef3c+250=5;poke *999ef3c+374=5;poke *999ef3c+498=5;poke *999ef3c+5bc=5;$D;$D	-

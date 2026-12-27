@@ -12,14 +12,16 @@
    "jp": "あ、レイアさん、いつも#nありがとうございます～",
    "en": "Oh, Leia-san, thank you for#nyour business, as alwaaays!",
    "box": "dialogue",
-   "speaker": "店員"
+   "speaker": "店員",
+   "balloon": "right"
   },
   {
    "id": "ev76:79",
    "jp": "今、日頃のご愛顧にお応えして#n１０Ｇお買い上げのお客様を#n対象に福引券を配ってます",
    "en": "To thank our loyal customers,#nwe're giving a lottery ticket to#neveryone who spends 10 G!",
    "box": "dialogue",
-   "speaker": "店員"
+   "speaker": "店員",
+   "balloon": "right"
   },
   {
    "id": "ev76:80",
@@ -31,9 +33,10 @@
   {
    "id": "ev76:81",
    "jp": "ええ、すでにピヨさん達にも#n沢山福引して頂いています～",
-   "en": "Yes, Piyo-san and the others have#nalready had lots and lots of triiies!",
+   "en": "Yes, Piyo-san and the others#nhave already had lots#nand lots of triiies!",
    "box": "dialogue",
-   "speaker": "店員"
+   "speaker": "店員",
+   "balloon": "right"
   },
   {
    "id": "ev76:82",
@@ -47,7 +50,8 @@
    "jp": "ふふふふふ、#nこちらも商売ですから",
    "en": "Hehehehehe. Well, we do#nhave a business to run.",
    "box": "dialogue",
-   "speaker": "店員"
+   "speaker": "店員",
+   "balloon": "right"
   },
   {
    "id": "ev76:84",
@@ -61,7 +65,8 @@
    "jp": "ちっ、意外と手強い…",
    "en": "Tch, she's tougher than I thought...",
    "box": "dialogue",
-   "speaker": "店員"
+   "speaker": "店員",
+   "balloon": "right"
   },
   {
    "id": "ev76:86",
@@ -73,9 +78,10 @@
   {
    "id": "ev76:87",
    "jp": "いえ、なんでもありません…#nではこの箱の中からクジを#nどうぞ～",
-   "en": "Oh, nothing at all... Now then,#nplease draw a ticket from this booox!",
+   "en": "Oh, nothing at all... Now then, please#ndraw a ticket from this booox!",
    "box": "dialogue",
-   "speaker": "店員"
+   "speaker": "店員",
+   "balloon": "right"
   },
   {
    "id": "ev76:89",
@@ -89,7 +95,8 @@
    "jp": "お…",
    "en": "Oh...",
    "box": "dialogue",
-   "speaker": "店員"
+   "speaker": "店員",
+   "balloon": "right"
   },
   {
    "id": "ev76:91",
@@ -103,7 +110,8 @@
    "jp": "大当たり～",
    "en": "Jackpoooot!",
    "box": "dialogue",
-   "speaker": "店員"
+   "speaker": "店員",
+   "balloon": "right"
   },
   {
    "id": "ev76:95",
@@ -234,7 +242,8 @@
    "jp": "#Kn[1,9999]#Kn[0,0]ッ！？",
    "en": "#Kn[1,9999]#Kn[0,0]!?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev76:148",
@@ -248,7 +257,8 @@
    "jp": "#Kn[1,9999]#Kn[0,11]う、う…あ、あげるわよ！　#n別に要らなかったから、どう#nしようかと思ってたとこだし！",
    "en": "#Kn[1,9999]#Kn[0,11]Uh, uh... Y-You can have it! I#ndidn't really want it, so I was just#nwondering what to do with it!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev76:152",
@@ -262,7 +272,8 @@
    "jp": "#Kn[1,9999]え、ええ、じゃあね！",
    "en": "#Kn[1,9999]Y-Yeah. See you!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev76:162",

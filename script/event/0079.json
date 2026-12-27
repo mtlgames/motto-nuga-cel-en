@@ -141,7 +141,8 @@
    "jp": "#Kn[0,4]おおーーわた飴だ！　#nピヨこれ買う！",
    "en": "#Kn[0,4]Ooooh, cotton candy!#nPiyo's buying one!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev79:148",
@@ -169,7 +170,8 @@
    "jp": "上手くいったようです…",
    "en": "It seems to have worked...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev79:162",
@@ -183,7 +185,8 @@
    "jp": "うう…私もマスターと回り#nたかったな…",
    "en": "Ohh... I wanted to go around#nwith the Master, too...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev79:166",
@@ -197,14 +200,16 @@
    "jp": "……はい",
    "en": "......Okay.",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev79:169",
    "jp": "セレナさんは余裕だな…#nこれが大人の魅力って#nやつなのかな…",
    "en": "Serena-san is so composed...#nI wonder if that's what they#ncall grown-up charm...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev79:177",
@@ -335,7 +340,8 @@
    "jp": "#Kn[1,9999]#Kn[0,0]ちょっ！？　こら！！　#n空気読みなさいよピヨ！",
    "en": "#Kn[1,9999]#Kn[0,0]Wha--!? Hey!! Read the room, Piyo!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev79:224",
@@ -349,7 +355,8 @@
    "jp": "#Kn[0,6]押さえ切れませんでした…",
    "en": "#Kn[0,6]I couldn't hold her back...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev79:230",

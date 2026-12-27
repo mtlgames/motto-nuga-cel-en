@@ -26,28 +26,32 @@
    "jp": "あはははっ！　#n驚いてるようだね！　#nちょっと良い気分♪",
    "en": "Ah ha ha ha! Surprised, are#nyou? Now that feels good ♪",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev20:85",
    "jp": "戦闘は頭だけど、手っ取り早い#nチカラも必要だよねぇ？　#nそこで目をつけたのが、ココ",
-   "en": "Battles are about brains, but you#nneed some quick and easy power too,#neh? So I set my sights on this place.",
+   "en": "Battles are about brains, but you#nneed some easy power too, eh?#nSo I set my sights on this place.",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev20:86",
    "jp": "お人好しの研究集団#nチヨダってワケ…",
    "en": "Chiyoda, that soft-hearted#nbunch of researchers...",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev20:89",
    "jp": "ホント、バカみたいに#n人の言うこと鵜呑みにするの！　#nお勉強だけできてもダメだねぇ",
-   "en": "Honestly, they swallow whatever#nyou tell 'em, like fools! Book#nsmarts alone won't get you far, eh?",
+   "en": "Honestly, they swallow whatever you#ntell 'em, like fools! Book smarts#nalone won't get you far, eh?",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev20:92",
@@ -68,7 +72,8 @@
    "jp": "#Kn[1,9999]勝ち馬に乗ってるあんたは#nどうなんだい？　#nルゥ？",
    "en": "#Kn[1,9999]And what about you, riding along#nwith the winning side? Eh, Ruu?",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev20:96",
@@ -82,14 +87,16 @@
    "jp": "#Kn[1,9999]お友達が強い区に居て#n良かったねぇ？　#nこりゃあんたの区は安泰だ",
    "en": "#Kn[1,9999]Lucky you, having a friend in#na strong ward, eh? That ward#nof yours is safe and sound.",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev20:98",
    "jp": "はっ！　助けてもらう、なんて#n情けないマネ！　それこそ#n私の誇りが許さないね！",
    "en": "Hah! Getting rescued, what a#npathetic thing to do! Now THAT#nis what my pride won't allow!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev20:101",
@@ -101,9 +108,10 @@
   {
    "id": "ev20:102",
    "jp": "#Kn[1,9999]あはははは！　解るもんか！　#nそいつはあたしより#n上手くやってるだけかもよ？",
-   "en": "#Kn[1,9999]Ah ha ha ha! How would you#nknow!? Could be she's just playing#nthe game better than me, eh?",
+   "en": "#Kn[1,9999]Ah ha ha ha! How would you know!?#nCould be she's just playing#nthe game better than me, eh?",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev20:105",
@@ -115,16 +123,18 @@
   {
    "id": "ev20:106",
    "jp": "セレナ…もうすぐだ#nあたしは最強のチカラを#n手に入れて世界を征服する",
-   "en": "Serena... It won't be long now.#nI'll get my hands on the greatest#npower of all and conquer the world.",
+   "en": "Serena... It won't be long now. I'll get#nmy hands on the greatest power#nof all and conquer the world.",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev20:107",
    "jp": "そしたらまた二人で暮らそう",
    "en": "And then we'll live together#nagain, just the two of us.",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev20:109",
@@ -145,28 +155,32 @@
    "jp": "さあ！　#nお喋りの時間は終わりだよ！",
    "en": "All right, you lot! Enough talk!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev20:115",
    "jp": "チヨダの技術の結晶！！　#nとくと味わいな！",
    "en": "The crowning glory of#nChiyoda's technology!! Have#nyourselves a good long taste!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev20:116",
    "jp": "マスター！　排除物です！　#n制裁をッ！！　#n力による世界制覇をッ！",
    "en": "Master! Eliminate them! Punish#nthem!! Take the world by force!!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev20:119",
    "jp": "我が道をジャマするモノ…。#nすべて消滅！",
    "en": "All who bar my path... shall perish!",
    "box": "dialogue",
-   "speaker": "マスター"
+   "speaker": "マスター",
+   "balloon": "right"
   },
   {
    "id": "ev20:120",
@@ -201,7 +215,8 @@
    "jp": "ぐおおお…",
    "en": "Grooooh...",
    "box": "dialogue",
-   "speaker": "マスター"
+   "speaker": "マスター",
+   "balloon": "right"
   },
   {
    "id": "ev20:178",
@@ -215,7 +230,8 @@
    "jp": "ダメですっ！！！",
    "en": "You mustn't!!!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev20:184",
@@ -229,7 +245,8 @@
    "jp": "#Kn[1,9999]このモンスターは…#n千代さんなんです！",
    "en": "#Kn[1,9999]This monster... is Chiyo-san!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev20:189",
@@ -250,14 +267,16 @@
    "jp": "正確には…チヨダの魔科学で#n生み出されたモンスターは、",
    "en": "To be exact... the monster#nthat was created by#nChiyoda's magical science...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev20:194",
    "jp": "オレンジネイル軍マスター#nである流瀬千代と一心同体#nなんです！　だから…だから…",
    "en": "...is one in body and soul#nwith Chiyo Ryuse, the Master#nof Orange Nail! So... So...!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev20:197",
@@ -271,14 +290,16 @@
    "jp": "…戦いの前に千代さんから#nメールが来たんです。そこには#nエリアの為に身を捧げる事と",
    "en": "...Before the battle, Chiyo-san#nwrote to me. She said she'd#nsacrifice herself for her ward...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev20:199",
    "jp": "チヨダの魔科学の詳細が#n書かれていました",
    "en": "...and described Chiyoda's#nmagical science in detail.",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev20:200",
@@ -348,7 +369,8 @@
    "jp": "なに…そんなことって…",
    "en": "What...? How could such a thing...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev20:229",
@@ -362,14 +384,16 @@
    "jp": "ククク…ハハハハハ！！　#nそれは好都合だ！　#nいいねぇ、友情ってのはさ！",
    "en": "Heh heh heh... Ha ha ha ha#nha!! Now that's handy! Ain't#nfriendship a lovely thing!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev20:233",
    "jp": "さあ、マスター！　#n奴らを倒すんだよッ！",
    "en": "Come on, Master! Take 'em down!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev20:236",
@@ -397,14 +421,16 @@
    "jp": "グアアアアアアア！",
    "en": "GRAAAAAAAAH!",
    "box": "dialogue",
-   "speaker": "マスター"
+   "speaker": "マスター",
+   "balloon": "right"
   },
   {
    "id": "ev20:260",
    "jp": "#Kn[0,0]千代さん！",
    "en": "#Kn[0,0]Chiyo-san!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev20:262",
@@ -418,12 +444,13 @@
    "jp": "千代さん！　しっかりして！　#n千代さん！！",
    "en": "Chiyo-san! Hold on! Chiyo-san!!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev20:264",
    "jp": "ごめんなさい…まさか…まさか#n魔科学がこんな使われ方を#nされるとは…く…",
-   "en": "I'm sorry... I never thought...#nthat our magical science would#nbe used like this... Ngh...",
+   "en": "I'm sorry... I never... I never#nthought our magical science#nwould be used like this... Ngh...",
    "box": "dialogue",
    "speaker": "千代"
   },
@@ -432,14 +459,16 @@
    "jp": "チッ！　役立たずが…",
    "en": "Tch! Useless piece of junk...",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev20:270",
    "jp": "実験体は実験体らしく、#nおとなしく寝てれば#nいいものを…",
    "en": "If the test subject had just#nstayed asleep nice and quiet,#nlike a test subject should...",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev20:271",
@@ -460,14 +489,16 @@
    "jp": "フン！　上等だ！　#n魔科学の真の力！　#n見せてやるッ！",
    "en": "Hah! Fine by me! I'll show you the#ntrue power of magical science!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev20:323",
    "jp": "ぐうううぅぅうう！　ばかな！　#nバカなバカなバカなぁぁぁ！",
    "en": "Gaaaaaah! Impossible! This#ncan't, can't, can't be happening!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev20:325",
@@ -481,14 +512,16 @@
    "jp": "ははッ！　#nセレナ…お前は優しいねぇ、#n今度は…いつか……いつか",
    "en": "Haha! Serena... You're a kind#none, aren't you. Next time...#nsomeday...... Someday...",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev20:330",
    "jp": "私があんたに情けをかけて#nやるんだ！　#n待ってなぁ！",
    "en": "I'll be the one showing#nyou mercy! You just wait!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "balloon": "right"
   },
   {
    "id": "ev20:333",
@@ -502,7 +535,8 @@
    "jp": "逃げた！　追うわよ！",
    "en": "She's running! After her!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev20:338",
@@ -523,7 +557,8 @@
    "jp": "ムラサキさん…私は…もう…",
    "en": "Murasaki-san... I... I#ndon't think I'll make it...",
    "box": "dialogue",
-   "speaker": "千代"
+   "speaker": "千代",
+   "balloon": "right"
   },
   {
    "id": "ev20:350",
@@ -537,7 +572,8 @@
    "jp": "ふふ…ありがとう…",
    "en": "Heh heh... Thank you...",
    "box": "dialogue",
-   "speaker": "千代"
+   "speaker": "千代",
+   "balloon": "right"
   },
   {
    "id": "ev20:352",
@@ -551,21 +587,24 @@
    "jp": "…ムラサキさん…",
    "en": "...Murasaki-san...",
    "box": "dialogue",
-   "speaker": "千代"
+   "speaker": "千代",
+   "balloon": "right"
   },
   {
    "id": "ev20:355",
    "jp": "お友達って…いいものですね…",
    "en": "Friends are... a wonderful#nthing, aren't they...",
    "box": "dialogue",
-   "speaker": "千代"
+   "speaker": "千代",
+   "balloon": "right"
   },
   {
    "id": "ev20:357",
    "jp": "…一緒に笑ってくれて…#nそして一緒に…泣いてくれて…",
    "en": "...You laughed with me...#nand you... cried with me...",
    "box": "dialogue",
-   "speaker": "千代"
+   "speaker": "千代",
+   "balloon": "right"
   },
   {
    "id": "ev20:358",
@@ -579,7 +618,8 @@
    "jp": "…あ…ありがとう…",
    "en": "...Th-Thank you...",
    "box": "dialogue",
-   "speaker": "千代"
+   "speaker": "千代",
+   "balloon": "right"
   },
   {
    "id": "ev20:360",
@@ -593,7 +633,8 @@
    "jp": "こんな…こんなことって…",
    "en": "This... This can't be happening...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev20:370",
@@ -614,7 +655,8 @@
    "jp": "なんとか、何か…#n助ける方法は無いの！？",
    "en": "Isn't there some way,#nany way... to save her!?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev20:379",
@@ -628,7 +670,8 @@
    "jp": "#Kn[1,9999]#Kn[0,0]リール！？",
    "en": "#Kn[1,9999]#Kn[0,0]Riel!?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev20:383",
@@ -649,7 +692,8 @@
    "jp": "#Kn[0,0]助かるんですか！？",
    "en": "#Kn[0,0]She can be saved!?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev20:388",
@@ -663,7 +707,8 @@
    "jp": "リール…ありがとう",
    "en": "Riel... Thank you.",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev20:392",
@@ -677,14 +722,16 @@
    "jp": "はい！",
    "en": "Yes!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev20:423",
    "jp": "いいぞ、入ってくれ",
    "en": "All right. You can come in.",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev20:425",
@@ -698,14 +745,16 @@
    "jp": "処置が早かったのが幸いしたな#n彼女の体内外の精神も問題なく#n治療できた",
    "en": "We acted quickly. I had no#ntrouble healing her spirit, both#ninside and outside her body.",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev20:434",
    "jp": "２、３日もすれば目を覚ます#nだろう…",
    "en": "She should wake up#nin two or three days...",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev20:436",
@@ -719,7 +768,8 @@
    "jp": "フッ…。では私はまだやること#nがあるのでこれで失礼する…",
    "en": "Heh... Well, I still have things#nto do, so I'll be going...",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev20:440",
@@ -733,14 +783,16 @@
    "jp": "…レイア…",
    "en": "...Leia...",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev20:443",
    "jp": "人から感謝されるというのは…#n心地よいものだな…#n思い出したよ",
-   "en": "Being thanked by someone... It feels#ngood... I'd forgotten that until now.",
+   "en": "Being thanked by someone...#nIt feels good... I'd#nforgotten that until now.",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev20:445",
@@ -754,7 +806,8 @@
    "jp": "フ…。では…",
    "en": "Heh... See you...",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "balloon": "right"
   },
   {
    "id": "ev20:455",

@@ -19,7 +19,8 @@
    "jp": "マスター達が帰るまでここを#n死守します",
    "en": "We'll hold this place at all costs until#nthe Master and the others return.",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev38:85",
@@ -33,7 +34,8 @@
    "jp": "うん！ 負けない！",
    "en": "Yeah! We won't lose!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   }
  ]
 }

@@ -82,7 +82,8 @@
    "jp": "#Kn[1,9999]#Kn[0,0]うわわっ！",
    "en": "#Kn[1,9999]#Kn[0,0]Eeek!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev202:98",
@@ -96,7 +97,8 @@
    "jp": "#Kn[1,9999]#Kn[0,14]何が苦労よ！　予定通りに#n行ったのはオオタ区ぐらいな#nものじゃない！",
    "en": "#Kn[1,9999]#Kn[0,14]Worked, my foot! Ota Ward was about#nthe only thing that went to plan!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev202:101",
@@ -110,14 +112,16 @@
    "jp": "#Kn[1,9999]#Kn[0,14]人のせいにするんじゃ#nないわよ！",
    "en": "#Kn[1,9999]#Kn[0,14]Don't you go blaming other people!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev202:103",
    "jp": "#Kn[0,9999]#Kn[0,14]あんたの悪事がイマイチ地味#nだから、ミナト区のやつらを#n誘導するのに苦労したのよ！",
-   "en": "#Kn[0,9999]#Kn[0,14]Your evil deeds were so drab, I had a#nhard time steering that Minato bunch!",
+   "en": "#Kn[0,9999]#Kn[0,14]Your evil deeds were so drab,#nI had a hard time steering#nthat Minato bunch!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev202:104",
@@ -131,7 +135,8 @@
    "jp": "#Kn[1,9999]#Kn[0,14]こっちのセリフよ！　#nこうなったら勝負よ！",
    "en": "#Kn[1,9999]#Kn[0,14]That's MY line! All#nright, let's settle this!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev202:107",
@@ -145,7 +150,8 @@
    "jp": "ふふん！　っと、そうだ！　#n殴り合いも良いけど…#nゲームで勝負ってのはどう？",
    "en": "Hmhm! Oh, wait, I know! A#nfistfight's fine and all, but... how#nabout we settle it with a game?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev202:111",
@@ -159,7 +165,8 @@
    "jp": "そう、トーキョーをお互い#n半分づつ支配するの",
    "en": "Right. We split Tokyo down the#nmiddle and each rule one half.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev202:115",
@@ -173,14 +180,16 @@
    "jp": "それで５００年でどれだけ#n人間の数を増やせるか#n競うのよ！",
    "en": "And then we compete to see#nwho can raise the human#npopulation the most in 500 years!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev202:117",
    "jp": "もちろん健康状態その他も#nポイントになるわ！",
    "en": "Of course, their health and all#nthe rest count for points, too!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev202:119",
@@ -194,7 +203,8 @@
    "jp": "#Kn[1,9999]でしょう？　#nでは、マスター見てて下さいね",
    "en": "#Kn[1,9999]Doesn't it? Well then, Master,#nplease keep your eyes on me.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev202:130",

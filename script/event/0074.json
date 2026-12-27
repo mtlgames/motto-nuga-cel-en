@@ -5,7 +5,8 @@
    "jp": "よし！　お料理をします！",
    "en": "All right! I'm going to cook!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev74:78",
@@ -17,9 +18,10 @@
   {
    "id": "ev74:79",
    "jp": "#Kn[1,9999]やっぱり手料理っていうのは#nポイントが凄く高いらしいん#nです！",
-   "en": "#Kn[1,9999]They say a home-cooked meal really#ndoes score you a whole lot of points!",
+   "en": "#Kn[1,9999]They say a home-cooked#nmeal really does score#nyou a whole lot of points!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev74:81",
@@ -33,7 +35,8 @@
    "jp": "#Kn[0,0]わわっ！　#nピヨちゃん見ちゃ駄目！",
    "en": "#Kn[0,0]Waaah! Piyo-chan,#nyou can't look at that!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev74:85",
@@ -47,14 +50,16 @@
    "jp": "うん、腕によりをかけて#n凄いのを作るわ！",
    "en": "Yep! I'll put everything I've got into#nit and make something amazing!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev74:88",
    "jp": "これでイチコロ…か、#nふふふ…",
    "en": "This'll knock him off#nhis feet... Hehehe...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev74:96",
@@ -68,7 +73,8 @@
    "jp": "今日は随分と買い込む#nじゃない。#n何かのお祝い？",
    "en": "You're buying an awful lot#ntoday. Celebrating something?",
    "box": "dialogue",
-   "speaker": "店員"
+   "speaker": "店員",
+   "balloon": "right"
   },
   {
    "id": "ev74:100",
@@ -82,14 +88,16 @@
    "jp": "なるほどね、それじゃあいつも#nご贔屓にして貰ってるお礼に…",
    "en": "I see, I see. Then as thanks#nfor always shopping with us...",
    "box": "dialogue",
-   "speaker": "店員"
+   "speaker": "店員",
+   "balloon": "right"
   },
   {
    "id": "ev74:102",
    "jp": "こいつをオマケしちゃう！",
    "en": "I'll throw this in for free!",
    "box": "dialogue",
-   "speaker": "店員"
+   "speaker": "店員",
+   "balloon": "right"
   },
   {
    "id": "ev74:104",
@@ -103,7 +111,8 @@
    "jp": "#Kn[1,9999]ふふん、これは#nマンドラゴラっていってね。#n惚れ薬の材料なのよ",
    "en": "#Kn[1,9999]Hmhm, this is what they#ncall a mandrake. It's an#ningredient for love potions.",
    "box": "dialogue",
-   "speaker": "店員"
+   "speaker": "店員",
+   "balloon": "right"
   },
   {
    "id": "ev74:107",
@@ -117,7 +126,8 @@
    "jp": "#Kn[1,9999]そそ、まあ効果は眉唾だけど、#n試してみたかったり…#nするんじゃない？",
    "en": "#Kn[1,9999]That's right. Well, whether it#nworks is anyone's guess, but...#ndon't you kinda want to try it?",
    "box": "dialogue",
-   "speaker": "店員"
+   "speaker": "店員",
+   "balloon": "right"
   },
   {
    "id": "ev74:109",
@@ -131,7 +141,8 @@
    "jp": "#Kn[1,9999]ふっふっふっ…まあ、そんなに#n高いものでもないから#n取っといてよ",
    "en": "#Kn[1,9999]Heh heh heh... Well, it's not all#nthat pricey, so go on, keep it.",
    "box": "dialogue",
-   "speaker": "店員"
+   "speaker": "店員",
+   "balloon": "right"
   },
   {
    "id": "ev74:112",
@@ -166,14 +177,16 @@
    "jp": "#Kn[1,9999]#Kn[0,0]う、わわわっ！？",
    "en": "#Kn[1,9999]#Kn[0,0]Wh-Whoaaa!?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev74:130",
    "jp": "#Kn[0,9999]#Kn[0,0]あっ！？",
    "en": "#Kn[0,9999]#Kn[0,0]Ah!?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev74:131",
@@ -187,7 +200,8 @@
    "jp": "#Kn[1,9999]#Kn[0,11]う、うん…",
    "en": "#Kn[1,9999]#Kn[0,11]Y-Yeah...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev74:134",
@@ -201,7 +215,8 @@
    "jp": "#Kn[1,9999]#Kn[0,11]そ、そうね、呼んでくる…",
    "en": "#Kn[1,9999]#Kn[0,11]R-Right, I'll go call him...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "balloon": "right"
   },
   {
    "id": "ev74:136",
@@ -250,7 +265,8 @@
    "jp": "ピヨ！　ピヨ！！　#nしっかりしなさい！！",
    "en": "Piyo! Piyo!! Stay with me!!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev74:167",
@@ -264,7 +280,8 @@
    "jp": "見せてもらおうかッ！！　#n新型のコスチュームの性能と#nやらをッ！！",
    "en": "Now show me!! Show me what this#nnew model of costume can do!!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev74:171",
@@ -278,14 +295,16 @@
    "jp": "はい！",
    "en": "Right!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "balloon": "right"
   },
   {
    "id": "ev74:178",
    "jp": "#Kn[0,0]！！　心停止です！",
    "en": "#Kn[0,0]!! Her heart has stopped!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "balloon": "right"
   },
   {
    "id": "ev74:180",
@@ -306,7 +325,8 @@
    "jp": "ッぐあぅ！！　#nこんな石ころピヨが押し返して#nやるッ！！",
    "en": "Ngwaaah!! It's just one lousy#nrock! Piyo will push it back!!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "balloon": "right"
   },
   {
    "id": "ev74:190",
@@ -320,7 +340,8 @@
    "jp": "#Kn[1,9999]幻覚作用のあるものでも#n食べたんじゃない？　#nモグモグ…これ美味しいわね",
    "en": "#Kn[1,9999]Maybe she ate something that#nmakes you see things? *Munch,#nmunch*... Hey, this is tasty.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev74:194",
@@ -334,7 +355,8 @@
    "jp": "#Kn[1,9999]…？　どうしたの？",
    "en": "#Kn[1,9999]...? What's wrong?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev74:198",
@@ -348,7 +370,8 @@
    "jp": "#Kn[0,0]ええ！？　勿体無いわよ！　#n要らないなら頂戴？",
    "en": "#Kn[0,0]Whaaat!? What a waste! If you#ndon't want it, can I have it?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev74:202",
@@ -362,7 +385,8 @@
    "jp": "#Kn[1,9999]…？　ええ、別に？",
    "en": "#Kn[1,9999]...? No, not really. Why?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "balloon": "right"
   },
   {
    "id": "ev74:205",

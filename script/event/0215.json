@@ -5,7 +5,8 @@
    "jp": "#Kn[0,02]この風、この匂い……#nこれこそ戦闘よ！",
    "en": "#Kn[0,02]This wind, this smell...#nNow THIS is battle!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev215:79",
@@ -19,7 +20,8 @@
    "jp": "#Kn[1,9999]#Kn[0,04]ふふふん！大丈夫よ！#n私が戦闘で負けるはず#n無いじゃない！",
    "en": "#Kn[1,9999]#Kn[0,04]Hmhmhm! We'll be fine! There's#nno way I'd ever lose in battle!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev215:83",
@@ -33,7 +35,8 @@
    "jp": "そうよ！唯一の取り柄なんだ#nから…#Kn[0,14]ってこらぁ！！",
    "en": "Exactly! It's my one and#nonly good poi--#Kn[0,14] HEY!!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev215:88",
@@ -47,14 +50,16 @@
    "jp": "ふぅ、ふぅ、ふぅ……",
    "en": "Huff, huff, huff...",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   },
   {
    "id": "ev215:92",
    "jp": "#Kn[0,9999]さて、向こうでレッドランス#nの部隊が待ちくたびれてる#nみたいだし、行くわよ！",
    "en": "#Kn[0,9999]Now then, looks like the Red#nLance troops over there are#nsick of waiting, so let's go!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "balloon": "right"
   }
  ]
 }
