@@ -18,9 +18,15 @@ SKIP = (
     (0x398700, 0x398D00, "developer error messages"),
     (0x398D6C, 0x398DA0, "digit glyphs the number drawing code looks up"),
 )
+# slots the game copies into the save file's own title and details, which the PSP menu shows: no engine tokens there
+FIRMWARE = ((0x371AFC, 0x371E34), (0x373470, 0x373488), (0x392720, 0x392788))
 # kana, kanji, full-width letters and ？ (the unknown-speaker name); a lone space, digit or symbol is no text
 JAPANESE = re.compile("[぀-ヿ一-鿿Ａ-Ｚａ-ｚ？]")
 NOT_TEXT = re.compile("[\x00-\x08\x0b\x0c\x0e-\x1f\x7f｡-ﾟ\ue000-\uf8ff]")
+
+
+def firmware(at):
+    return any(a <= at < b for a, b in FIRMWARE)
 
 
 def slots(elf):

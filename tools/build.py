@@ -1,4 +1,4 @@
-"""Build the English ISO: python -X utf8 tools/build.py [--out FILE] [--identity]
+"""Build the English ISO: python -X utf8 tools/build.py [--out FILE] [--identity] [--text TSV]
 
 Reads the dump named in rom.sha1 (checked first), takes every archive and the EBOOT apart, writes them back with the
 edits and puts them in build/nugacel_en.iso.
@@ -73,6 +73,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--out")
     ap.add_argument("--identity", action="store_true")
+    ap.add_argument("--text", help="lines of id<TAB>text used instead of the English in script/ (QA builds)")
     args = ap.parse_args()
     if args.identity:
         path = build(args.out or ROOT / "work" / "identity.iso")
@@ -80,6 +81,10 @@ if __name__ == "__main__":
         path.unlink()
         sys.exit(print("identity build: byte-identical to the dump") if same else "identity build: DIFFERS from the dump")
     import text   # text.py imports this module, so only the command line pulls it in
-    english = text.english()
-    path = build(args.out or OUT, *(text.apply(english) if english else ()))
+    if args.text:
+        lines = Path(args.text).read_text(encoding="utf-8").splitlines()
+        english = dict(line.split("\t") for line in lines if line)
+    else:
+        english = text.english()
+    path = build(args.out or OUT, *text.apply(english, english=True))
     print(f"built {path} ({path.stat().st_size} bytes, {len(english)} strings in English)")

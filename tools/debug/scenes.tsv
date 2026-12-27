@@ -11,6 +11,8 @@ logos	boot	-	300 -	-
 title	boot	-	1500 -;6 start;300 -	-
 menu_main	warp 1 502	-	(6 circle,60 -)*46;300 -;6 cross;90 -;6 cross;200 -	menu_main_thread
 move	menu_main	-	$U;$U;$L;$C	menu_area_thread
+area_commands	move	-	6 circle;90 -;6 down;60 -	menu_area_thread
+area_invest	move	-	6 circle;90 -;(6 down,20 -)*3;$C;$C;$C	menu_area_thread
 shop	menu_main	-	$U;$L;$C	menu_bg menu_window
 shop_buy	shop	-	$C;$C	MkCostumeStatusList
 shop_try	shop	-	$D;$C;$C	MkCostumeStatusList
@@ -19,6 +21,7 @@ shop_craft	shop	-	$D;$D;$D;$C;$C	menu_bg
 shop_repair	shop	-	$D;$D;$D;$D;$C;$C	MkCostumeStatusList
 ally	menu_main	-	$U;$U;$C	menu_window
 ally_status	ally	-	$C;$C	MkCharacterStatusWin
+ally_skill_text	ally_status	-	6 triangle;100 -	MkCharacterStatusWin
 ally_equip	ally	-	$R;$C;$C	MkCostumeStatusList
 ally_recruit	ally	-	$D;$C;$C	menu_main_thread
 ally_dismiss	ally	-	$D;$R;$C;$C;$C	menu_main_thread
@@ -34,6 +37,9 @@ battle	battle_formation	-	6 start;60 -;6 left;30 -;6 circle;600 -	btl_unit
 battle_skill	battle	-	6 down;30 -;6 circle;100 -	btl_unit
 battle_item	battle	-	6 down;20 -;6 down;20 -;6 down;20 -;6 down;20 -;6 circle;100 -	btl_unit
 battle_detail	battle	-	6 square;100 -	btl_unit
+battle_change	battle	-	(6 down,20 -)*3;6 circle;100 -;6 circle;100 -	btl_unit
+battle_order	battle	-	$U;$U;6 circle;100 -;6 circle;100 -	btl_unit
+battle_lost	battle	-	$U;6 circle;100 -;6 circle;200 -	-
 dungeon_formation	menu_main	-	$U;$U;$L;$C;6 circle;90 -;6 down;30 -;6 circle;100 -;6 up;30 -;6 circle;200 -	menu_state_window
 dungeon_start	dungeon_formation	-	6 start;60 -;6 left;30 -;6 circle;600 -	-
 dungeon	dungeon_start	-	6 circle;300 -	-

@@ -1,5 +1,6 @@
 # pip install -r requirements.txt
 pyeboot==0.3.0    # decrypt and re-sign EBOOT.BIN (build)
+keystone-engine   # tools/engine.py assembles its code patches (build)
 numpy             # tools/art2.py
-pillow            # tools/art2.py
+pillow            # tools/art2.py, tools/engine.py (build)
 pytest            # tools/check.py

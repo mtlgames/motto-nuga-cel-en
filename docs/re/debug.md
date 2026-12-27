@@ -24,7 +24,16 @@ the gallery needs. 213 is the developers' costume and expression check.
 ## Text editing in RAM
 
 The engine draws a dialogue line from the loaded script, so overwriting the line's data block (NUL padded, same
-size) changes the box: `tools/debug/viewer.py`. ASCII draws in the system font at a wide, near fixed pitch (phase 5).
+size) changes the box: `tools/debug/viewer.py`. `tools/debug/textlog.py` logs every string a scene draws, with its window.
+
+`textlog.py --poke "*999ef3c+OFFSET=VALUE"` changes the running game's data (pointer at 0x999EF3C; verified in the
+game): characters are records from +0x68, with HP at +0xC4 and most HP at +0xC8 (`+12c=5` hurts the first one, which
+opens the clinic's menu); the building of area N is at +0x16868 + 20 x N (`+1687c=0` empties Minato, which opens the
+list of buildings); money is at +0x54; the bag is a list of item numbers from +0x12BF8 (-1 = free) with their count at
++0x13B94. An `OriginItem` record holds its mixing recipe: the two ingredients at +0x54 and +0x58; with 0 at +0x5C it
+also needs story flag 100 + [+0x68] (flags are bits from +0x17A54). The manual mixing tab lists an
+item only when the bag completes an open recipe with it: with 101, 75 and 98 in the bag, 101 + 75 is open and 101 + 98
+still locked.
 
 ## Developer menu
 

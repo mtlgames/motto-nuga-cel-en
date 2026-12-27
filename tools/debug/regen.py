@@ -1,5 +1,6 @@
 """Reach every scene from a cold boot, prove it, and keep a savestate and a proof shot of each.
 usage: python -X utf8 tools/debug/regen.py [tools/debug/scenes.tsv] [--iso ISO] [--only REGEX] [--jobs N] [--resume]
+                                           [--work DIR] [--log]
 
 scenes.tsv columns: name, from, saves, route, need.
   from   boot | warp CAT NUM (see warp.py) | the name of another scene, whose savestate this one starts from
@@ -25,6 +26,7 @@ sys.path.append(str(HERE.parent / "recon"))
 import gamemem
 import iso9660
 import stcmdis
+import textlog
 import uni
 import warp
 
@@ -131,8 +133,8 @@ def open_game(iso, out, state, memstick):
         return warp.Warp(iso, out, state=state, memstick=str(memstick))
 
 
-def run_scene(scene, iso):
-    """(name, failure or "", engine names found)."""
+def run_scene(scene, iso, log=False):
+    """(name, failure or "", engine names found). `log` writes the strings it draws to _run/NAME/text.tsv."""
     name, start = scene["name"], scene["start"]
     out = SCENES / "_run" / name
     shutil.rmtree(out, ignore_errors=True)
@@ -154,6 +156,8 @@ def run_scene(scene, iso):
                 g.warp(cat, num)
                 if scene["need"] == "script":
                     proof = script_proof(iso, cat, num)
+            if log:
+                texts = textlog.Log(g)
             for step in scene["route"].split(";") if scene["route"] else []:
                 g.play(step)
                 # a flow script may hand over and be unloaded before the route ends: look after each step
@@ -179,6 +183,9 @@ def run_scene(scene, iso):
             if psp.blank(png):
                 return name, "blank screen", found
             shutil.copyfile(png, shot)
+            if log:
+                (out / "text.tsv").write_text(texts.text(), encoding="utf-8")
+                g.run.ws.call("cpu.breakpoint.remove", address=textlog.TEXT_SET)
             g.run.save_state(str(target))
     except Exception as exc:   # one broken scene must not stop the other 250
         (out / "error.txt").write_text(traceback.format_exc(), encoding="utf-8")
@@ -193,7 +200,12 @@ def main():
     ap.add_argument("--only", help="run the scenes matching this regex, and what they start from")
     ap.add_argument("--jobs", type=int, default=8)
     ap.add_argument("--resume", action="store_true", help="skip scenes whose state is newer than the ISO")
+    ap.add_argument("--work", help="folder for states/ and scenes/ instead of work/ and work/qa/ (other builds)")
+    ap.add_argument("--log", action="store_true", help="log every string drawn: scenes/text.tsv (textlog.py)")
     args = ap.parse_args()
+    if args.work:
+        global STATES, SCENES
+        STATES, SCENES = Path(args.work) / "states", Path(args.work) / "scenes"
     iso = str(Path(args.iso).resolve())
     scenes = load_scenes(args.tsv, iso)
     wanted = [n for n in scenes if not args.only or re.search(args.only, n)]
@@ -221,7 +233,7 @@ def main():
                     results[name] = (f"needs {failed[0]}", "")
                     pending.remove(name)
                 elif all(d in done for d in deps):
-                    running[pool.submit(run_scene, scenes[name], iso)] = name
+                    running[pool.submit(run_scene, scenes[name], iso, args.log)] = name
                     pending.remove(name)
             if not running:
                 if pending:
@@ -243,6 +255,10 @@ def main():
 
     rows = [f"{n}\t{f or 'ok'}\t{found}\n" for n, (f, found) in sorted(results.items())]
     (SCENES / "results.tsv").write_text("".join(rows), encoding="utf-8")
+    if args.log:
+        logs = ((n, SCENES / "_run" / n / "text.tsv") for n in sorted(results))
+        (SCENES / "text.tsv").write_text("".join(f"{n}\t{line}" for n, p in logs if p.exists() for line in
+                                                 p.read_text(encoding="utf-8").splitlines(True)), encoding="utf-8")
     bad = {n: f for n, (f, _) in results.items() if f}
     print(f"{len(done)} of {len(wanted)} scenes reached, {len(bad)} failed: {bad if len(bad) < 30 else list(bad)[:30]}")
     return 1 if bad else 0

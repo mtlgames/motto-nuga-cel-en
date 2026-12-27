@@ -19,6 +19,8 @@ import build
 import containers
 import eboot
 import eboot_text
+import engine
+import fontgen
 import iso9660
 import sfo
 import stcm2l
@@ -29,20 +31,23 @@ SCRIPT = ROOT / "script"
 EVENT, FLOW, TABLES = "05_Event.uni", "01_Minku_gz.uni", "02_SD.uni"
 
 SPEAKER = 0xD1
-OPCODES = {0xCD: "dialogue", SPEAKER: "name", 0xD3: "choice", 0x0C: "notice", 0xF9: "tutorial"}
-STORY = {(FLOW, 13): 13, (FLOW, 14): 14, (FLOW, 15): 14, (FLOW, 16): 14, (FLOW, 17): 14, (FLOW, 18): 14,
-         (TABLES, 101): 101, (TABLES, 102): 102}   # member -> story file; 14-18 are one text five times
+OPCODES = {0xCD: "dialogue", SPEAKER: "name", 0xD3: "choice", 0xF9: "tutorial"}
+COMMENT = 0x0C   # the interpreter steps over it: its strings are the authors' notes (docs/re/text.md)
+STORY = {(TABLES, 101): 101, (TABLES, 102): 102}   # member -> story file. FLOW 13-18 are drafts nothing draws
+TLL_SKIP = range(373, 379)   # commas and comments of the list's source file that its converter took for strings
 NEW_PARAGRAPH = ("　", "「", "『", "（")   # what the first line of a paragraph starts with in the hard-wrapped stories
 # {table: {field offset in the record: field bytes, NUL included}}; the next used column bounds each field
 SDL_FIELDS = {
-    "OriginArea": {0: 32}, "OriginArmy": {0: 32, 36: 32}, "OriginChara": {0: 32}, "OriginClassified": {0: 64},
+    "OriginArea": {0: 32}, "OriginArmy": {0: 32, 36: 32}, "OriginChara": {0: 32},
     "OriginCostume": {0: 32, 32: 64}, "OriginDungeonPreset": {0: 32}, "OriginEvent": {0: 28},
-    "OriginFacilities": {0: 32, 32: 64}, "OriginHeroRandName": {0: 8, 8: 8}, "OriginItem": {0: 16, 16: 64, 176: 64},
-    "OriginItemRelease": {0: 256}, "OriginRandName": {0: 32}, "OriginRoulette": {0: 16},
+    "OriginFacilities": {0: 32, 32: 64}, "OriginHeroRandName": {0: 7, 8: 7},   # name entry has 3 cells of 2 bytes
+    "OriginItem": {0: 16, 16: 64, 176: 64}, "OriginItemRelease": {0: 256}, "OriginRandName": {0: 32}, "OriginRoulette": {0: 16},
     "OriginSkillAuto": {0: 16, 16: 128, 236: 128}, "OriginSkillBattle": {0: 16, 16: 136, 236: 128},
     "OriginWeapon": {0: 32},
 }
+SDL_UNSEEN = ("OriginClassified",)   # chances of finds: the game reads the numbers, never the labels (docs/re/text.md)
 CODES = (("\r", "[cr]"), ("\n", "[lf]"), ("\t", "[tab]"))
+CONVERSION = re.compile(rb"(%[-+0 ]*\d*(?:\.\d+)?l?[dsufxc])")
 
 
 def dec(raw):
@@ -173,11 +178,11 @@ def story_strings(leaf):
 
 
 def story_write(leaf, texts):
-    """texts: {paragraph index: text with #n line breaks}."""
+    """texts: {paragraph index: raw text with #n line breaks}."""
     lines, units, pad = _story_parts(leaf)
     for i in sorted(texts, reverse=True):
         a, b, prefix = units[i]
-        lines[a:b] = [part.encode("cp932") for part in (prefix + texts[i]).split("#n")]
+        lines[a:b] = (prefix.encode() + texts[i]).split(b"#n")
     body = b"\r\n".join(lines)
     return body + bytes(max(0, len(leaf) - len(body))) if pad else body
 
@@ -203,8 +208,7 @@ def kind(name, path, leaf):
 def sources():
     """Yield (archive, path, kind, leaf) of every leaf holding text, then the ELF and PARAM.SFO as
     ("elf"/"sfo", (), kind, bytes)."""
-    wanted = {EVENT: None, FLOW: {m for n, m in STORY if n == FLOW} | set(range(502, 554)),
-              TABLES: {m for n, m in STORY if n == TABLES} | {0, 1, 18}}
+    wanted = {EVENT: None, FLOW: set(range(502, 554)), TABLES: {m for _, m in STORY} | {0, 1, 18}}
     with open(build.ROM, "rb") as f:
         files = {path: (lba, size) for path, lba, size, _ in iso9660.listing(f)}
 
@@ -264,11 +268,11 @@ def catalog():
                 elif which == "event":
                     cat.add(f"event/{path[0]:04d}.json", f"ev{path[0]}:{i}", place(i), dec(raw), box=OPCODES[opcode],
                             **({"speaker": speakers.get(slot, "")} if opcode == 0xCD else {}))
-                elif opcode == 0xF9:   # the other flow strings are debug labels; 599 is an unreachable sample
-                    cat.add("flow.json", f"flow{path[0]}:{i}", place(i), dec(raw), box="notice")
+                else:   # 599 is an unreachable sample
+                    cat.add("flow.json", f"flow{path[0]}:{i}", place(i), dec(raw), box=OPCODES[opcode])
         elif which == "tll":
             for i, raw in enumerate(tll_strings(leaf)):
-                if raw:
+                if raw and i not in TLL_SKIP:
                     cat.add("tll.json", f"tll:{i}", place(i), dec(raw), group=raw, box="tll")
         elif which == "sdl":
             for table, record, offset, width, raw in sdl_strings(leaf):
@@ -276,14 +280,7 @@ def catalog():
         elif which == "story":
             story = STORY[name, path[0]]
             for i, text in enumerate(story_strings(leaf)):
-                ident = f"story{story}:{i}"
-                if ident in cat.where:   # members 15-18 repeat member 14
-                    if next(e["jp"] for e in cat.files[f"story/{story}.json"] if e["id"] == ident) != text:
-                        raise ValueError(f"member {path[0]} differs from the story it copies, at {ident}")
-                    cat.where[ident].append(place(i))
-                else:
-                    cat.add(f"story/{story}.json", ident, place(i), text,
-                            box="story14" if story == 14 else "story-wrapped")
+                cat.add(f"story/{story}.json", f"story{story}:{i}", place(i), text, box="story-wrapped")
         elif which == "elf":
             for off, size, raw in eboot_text.slots(leaf):
                 cat.add("system.json", f"elf:{off:x}", ("elf", (), off), dec(raw), box="system", max=size - 1)
@@ -301,9 +298,39 @@ def catalog():
 WRITERS = {"event": stcm_write, "flow": stcm_write, "tll": tll_write, "sdl": sdl_write, "story": story_write}
 
 
-def apply(texts, cat=None):
-    """(edit, patch_elf, patch_sfo) writing {entry id: text} into every place each entry came from."""
+class Tokens:
+    """Strings too long for their field: the field gets 3-byte tokens the text engine expands (engine.py)."""
+
+    def __init__(self):
+        self.index = {}   # raw string -> token number
+
+    def fit(self, raw, limit):
+        """`raw` if it fits in `limit` bytes, else tokens for it. printf conversions stay outside the tokens, since
+        the game formats the field before it draws it."""
+        if len(raw) <= limit:
+            return raw
+        out = b""
+        for part in CONVERSION.split(raw):
+            if len(part) > 3 and not CONVERSION.fullmatch(part):
+                part = engine.token(self.index.setdefault(part.replace(b"%%", b"%"), len(self.index)))
+            out += part
+        if len(out) > limit:
+            raise ValueError(f"{len(out)} bytes even as tokens, the field holds {limit}: {raw!r}")
+        return out
+
+
+def encode(text):
+    """English to the bytes of the patched font."""
+    for code, char in fontgen.LENT.items():
+        text = text.replace(char, chr(code))
+    return enc(text.replace("—", "―"))
+
+
+def apply(texts, cat=None, english=False):
+    """(edit, patch_elf, patch_sfo) writing {entry id: text} into every place each entry came from. `english` also
+    installs the English text engine, which lets a string outgrow its field."""
     cat = cat or catalog()
+    tokens, code = Tokens(), encode if english else enc
     places = {}
     for ident, text in texts.items():
         for archive, path, key in cat.where[ident]:
@@ -314,19 +341,25 @@ def apply(texts, cat=None):
         if not todo:
             return None
         which = kind(name, path, leaf)
-        return WRITERS[which](leaf, todo if which == "story" else {k: enc(t) for k, t in todo.items()})
+        raw = {k: code(t) for k, t in todo.items()}
+        if which == "sdl" and english:
+            table = sdl_records(leaf)[0]
+            raw = {k: tokens.fit(r, SDL_FIELDS[table][k[1]] - 1) for k, r in raw.items()}
+        return WRITERS[which](leaf, raw)
 
     def patch_elf(elf):
         out = bytearray(elf)
         slots = {off: (size, raw) for off, size, raw in eboot_text.slots(elf)}
         for off, text in places.get(("elf", ()), {}).items():
             size, old = slots[off]
-            raw = enc(text)
+            raw = code(text)
+            if english and not eboot_text.firmware(off):
+                raw = tokens.fit(raw, size - 1)
             if len(raw) >= size:
                 raise ValueError(f"elf:{off:x}: {len(raw)} bytes, the slot holds {size - 1}: needs relocating")
             end = off + max(len(raw), len(old)) + 1
             out[off:end] = raw.ljust(end - off, b"\0")
-        return bytes(out)
+        return engine.install(bytes(out), list(tokens.index))[0] if english else bytes(out)
 
     def patch_sfo(data):
         for key, text in places.get(("sfo", ()), {}).items():

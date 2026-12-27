@@ -1,0 +1,6 @@
+caps	ABCDEFGHIJKLM#nNOPQRSTUVWXYZ
+small	abcdefghijklmnopqr#nstuvwxyz
+digits	0123456789 1,234.5#n10% 3/4 50/50 a-b
+marks	!"$%&'()*+,-./:;#n<=>?@_~ A  B   C
+other	é ñ É ü ö ♥ — …#n‘one’ “two” It's
+kerned	AVATAR Waffle Type#nfiji ill Illinois WMWM

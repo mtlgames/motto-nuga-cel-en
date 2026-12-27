@@ -1,13 +1,8 @@
 # Text: encoding, control codes, where it lives, pointers
 
 Encoding is plain Shift-JIS (cp932) everywhere (verified by decoding every source below). NUL terminated or
-length prefixed. The font is the PSP system font through `sceLibFont` (verified: EBOOT imports; no font file or
-PGF on the disc), so there is no in-game glyph table to extend.
-
-## Inline tags (seen in the strings; arguments not yet proven on screen)
-
-`#n` line break, `#Scale[x]`, `#Speed[x]`, `#Color[n]`, `#Style[n]`, `#I[n]` (icon?), `#Kn[a,b]`, `#X[n]` (x offset),
-`#CG[id]` (in the plain story files). EBOOT also has `%d`/`%s` format strings.
+length prefixed. The font is the game's own, inside the EBOOT: see [engine.md](engine.md), which also lists the inline
+tags. The plain story files add `#CG[id]`, `#PAGE` and `#END`; EBOOT strings have `%d`/`%s` conversions.
 
 ## Sources
 
@@ -27,16 +22,15 @@ All verified by decoding. Which of the duplicated copies the game reads is unpro
 
 ## Extractor (verified: `tests/test_text.py`)
 
-`tools/text.py extract` writes `script/` (11,099 entries, 226k characters); `text.apply({id: text})` writes them
-back through `build.replacements`. An entry can have several places (repeated names, the two table copies, story
-members 14-18). `text.py` `catalog()` holds the places; the JSON only `id`, `jp`, `en` and what a translator needs.
+`tools/text.py extract` writes `script/` (9,106 entries, 181k characters); `text.apply({id: text})` writes them
+back through `build.replacements`. An entry can have several places (repeated names, the two table copies). `text.py` `catalog()` holds the places; the JSON only `id`, `jp`, `en` and what a translator needs.
 
 | Files | Entries | id |
 |---|---|---|
-| `script/event/NNNN.json` (member N) | dialogue (with `speaker`), choices, notices, tutorials | `evN:instruction` |
+| `script/event/NNNN.json` (member N) | dialogue (with `speaker`), choices, tutorials | `evN:instruction` |
 | `script/names.json` | each speaker name once, written to every name instruction | `name:n` |
 | `script/flow.json` | the one player line of the flow scripts (member 502) | `flowN:instruction` |
-| `script/story/13,14,101,102.json` | one paragraph each | `storyN:paragraph` |
+| `script/story/101,102.json` | one paragraph each | `storyN:paragraph` |
 | `script/tll.json`, `script/sdl/Origin*.json` | each string once per column (`max` = field bytes - 1) | first place |
 | `script/system.json` | EBOOT slots (`max` = slot bytes - 1) | `elf:offset` |
 | `script/title.json` | PARAM.SFO title | `sfo:title` |
@@ -48,11 +42,17 @@ parameter is a window slot, the dialogue's first parameter says which slot speak
 ### Story files (verified)
 
 CRLF text, paragraphs open with `　「『（`; blank lines, `#CG[n]`, `#END` and `#PAGE` are kept in place (`#PAGE` can
-have text after it on the same line). 101 and 102 are NUL padded to sectors; 13-18 are one gzip stream each.
+have text after it on the same line). 101 and 102 are NUL padded to sectors.
 
 ### Not extracted, on purpose
 
-- Developer strings: `01_Minku` members 1 and 9 (menus), debug labels of members 502-553, the sample script 599
+- `01_Minku` members 13-18, 44k characters of story drafts: the one place that draws story text (`SyusetuTxtWin`,
+  0x0884E374) reads the members its table names, `02_SD` 101 and 102; no script loads 13-18 and no loader call has
+  those numbers as constants. **Guess** as far as a number computed at run time goes.
+- Opcode 0x0C strings (166 in events): comments, the interpreter skips them ([engine.md](engine.md), verified).
+- `OriginClassified`, 82 labels of a table of chances ("HP回復（％）"): the two functions that read the table
+  (0x0885090C, 0x08850A34) take only the number at +0x40 (verified in the code).
+- `tll:373`-`378`: commas and `/*374*/` comments of the list's source file.- Developer strings: `01_Minku` members 1 and 9 (menus), debug labels of members 502-553, the sample script 599
   (**guess**: nothing loads it), effect labels in `11_Effect`, animation labels in `CO2R` members.
 - EBOOT: `tools/eboot_text.py` `SKIP` (error messages, an effect key, digit glyphs) and `.wav` names (UTF-8).
 - **Name-entry charsets** (EBOOT 0x392a48-0x3931bc, kanji grid from 0x383500): the game asks the player for the
@@ -75,7 +75,7 @@ first data block. The parser refuses non-zero bytes it cannot name, since an off
 | 0xCD (205) | dialogue line | 5287 |
 | 0xD1 (209) | speaker name | 737 |
 | 0xD3 (211) | choice | 244 |
-| 0x0C (12) | notice (affection change, tutorial start) | 154 |
+| 0x0C (12) | comment, never shown | 166 |
 | 0xF9 (249) | tutorial text | 148 |
 
 ### SDL tables (verified: size = 0x100 + count * stride for every table)
@@ -96,6 +96,6 @@ member start.
 relocations. Strings: `python -X utf8 tools/recon/elfscan.py work/re/EBOOT.ELF work/re/eboot_jp.tsv`; player
 text sits in three data ranges from 0x371a00 (`tools/eboot_text.py` `RANGES`, 260 strings, word aligned, some
 behind pointer or float words). About a third have a 32-bit pointer word; the rest are **guess**: `lui`/`addiu`.
-`text.apply` writes a string in its own slot and refuses a longer one: relocation is still to do.
+`text.apply(english=True)` writes a string in its own slot, or a token for it when it is longer (engine.md).
 Free space: the NUL padding after each string (verified layout); growing the ELF means enlarging the segment
 (`platform-psp.md`), not yet tried.

@@ -25,7 +25,8 @@ pytestmark = pytest.mark.skipif(not build.ROM.is_file(), reason="needs the dump 
 NOT_TEXT = (
     ("01_Minku_gz.uni", {1, 9}, "developer menus"),
     ("01_Minku_gz.uni", set(range(502, 554)), "debug labels of the flow scripts, texture data in a header"),
-    ("01_Minku_gz.uni", {599}, "sample script nothing loads (guess)"),
+    ("01_Minku_gz.uni", set(range(13, 19)), "story drafts: the only story viewer takes 02_SD 101 and 102"),
+    ("01_Minku_gz.uni", {599},"sample script nothing loads (guess)"),
     ("01_Minku_gz.uni", {10, 11}, "texture data in a script header"),
     ("01_Minku_gz.uni", {100}, "animation labels"),
     ("04_Model_gz.uni", None, "model data in script headers"),
@@ -83,9 +84,9 @@ def test_script_matches_the_dump(catalog):
 
 def test_longer_strings_are_read_back(catalog, disc):
     """One entry of each writer, grown where its format allows, lands where the catalog says."""
-    pick = ["ev1:78", "story14:2", "tll:1", "OriginCostume:1:0", "name:2", "elf:372408", "sfo:title"]
+    pick = ["ev1:78", "story102:2", "tll:1", "OriginCostume:1:0", "name:2", "elf:372408", "sfo:title"]
     new = {i: "Longer than before #n and marked" for i in pick}
-    new["story14:2"] = "　" + new["story14:2"]   # a paragraph's first line, so re-reading cuts it where it was
+    new["story102:2"] = "　" + new["story102:2"]   # a paragraph's first line, so re-reading cuts it where it was
     new.update({"name:2": "Maya-marked", "OriginCostume:1:0": "Blazer", "elf:372408": "Save?", "sfo:title": "NUGA"})
     edit, patch_elf, patch_sfo = text.apply(new, catalog)
     archives = {name for i in pick for name, _, _ in catalog.where[i] if name.endswith(".uni")}
@@ -138,14 +139,15 @@ def test_no_japanese_is_left_outside_the_catalog(catalog, disc):
                     a == name and p[0] == ident for places in catalog.where.values() for a, p, _ in places):
                 continue
             for path, leaf in containers.leaves(blob, (ident,)):
-                if leaf[:4] == b"ART2":
+                if leaf[:4] == b"ART2" or leaf[:4] == b"SDL " and text.sdl_records(leaf)[0] in text.SDL_UNSEEN:
                     continue
                 new = edit(name, path, leaf)
                 leaf = leaf if new is None else new
                 if leaf[:6] == b"STCM2L":
                     script = stcm2l.parse(leaf)
-                    parts = [script.head] + [b.data for ins in script.instructions for b in ins.blocks
-                                             if b.data[:4] != b"ART2"]
+                    parts = [script.head] + [
+                        b.data for ins in script.instructions for b in ins.blocks
+                        if b.data[:4] != b"ART2" and (ins.is_call or ins.opcode != text.COMMENT)]
                 else:
                     parts = [leaf]
                 if any(a == name and (ids is None or ident in ids) for a, ids, _ in NOT_TEXT):
@@ -164,7 +166,7 @@ def test_event_strings_of_every_opcode_are_in_the_catalog(catalog, disc):
                     raw = block.data.split(b"\0")[0]
                     if not raw or raw.isascii() or block.data[-1]:
                         continue
-                    if k or ins.is_call or ins.opcode not in text.OPCODES:
+                    if k or ins.is_call or ins.opcode not in (*text.OPCODES, text.COMMENT):
                         unknown[ins.opcode, k] += 1
     assert not unknown
 
@@ -184,4 +186,4 @@ def test_codes_roundtrip():
     assert text.enc(text.dec(raw)) == raw
     pages = "題\r\n\r\n#PAGE「一」\r\n二\r\n#END\r\n".encode("cp932").ljust(64, b"\0")
     assert text.story_strings(pages) == ["題", "「一」#n二"]
-    assert text.story_write(pages, dict(enumerate(text.story_strings(pages)))) == pages
+    assert text.story_write(pages, {i: s.encode("cp932") for i, s in enumerate(text.story_strings(pages))}) == pages

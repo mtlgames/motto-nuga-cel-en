@@ -1,0 +1,55 @@
+# Width gate (tools/fit.py): group	unit	widest line in screen pixels	proof shot	lines, scale without a #Scale tag, what the box is
+# Boxes were read off ruler and marker shots (tools/marker.py). Shots: work/qa/shots/boxes/, remade by those builds.
+dialogue	px	232	work/qa/shots/boxes/dialogue.png	lines=3 scale=0.8 speech balloon; the bar without a portrait is wider
+choice	px	230	work/qa/shots/boxes/choice.png	lines=1 scale=1.0 one answer, highlighted across 235 px
+bar	px	440	work/qa/shots/boxes/bar.png	lines=3 scale=0.8 message bar across the screen, as high as its text
+bar_answer	px	140	work/qa/shots/boxes/bar_answer.png	lines=1 scale=0.8 answers under a bar, centred, highlight 115-147 px
+name	px	84	work/qa/shots/boxes/name.png	lines=1 scale=0.77 name plate of the speaker
+story	px	440	work/qa/shots/boxes/story.png	lines=14 scale=0.7 page of a side story, 14 lines
+speech	px	236	work/qa/shots/boxes/shop.png	lines=2 scale=1.0 bubble of the shopkeeper, the nurse and the main menu
+question	px	220	work/qa/shots/boxes/question.png	lines=1 scale=0.75 question beside the area panel, starts at x 256
+answer	px	50	work/qa/shots/boxes/question.png	lines=2 scale=0.7 yes and no on the yellow column
+help	px	190	work/qa/shots/boxes/help.png	lines=4 scale=0.75 help box beside the area panel
+area_owner	px	103	work/qa/shots/boxes/area.png	lines=1 scale=0.9 owner line of the area panel, starts at x 145
+area_value	px	143	work/qa/shots/boxes/area.png	lines=1 scale=0.9 building and dungeon lines of the area panel
+area_menu	px	179	work/qa/shots/boxes/area.png	lines=1 scale=0.75 command rows of the area panel; a dungeon's name and elf:3933fc share one
+area_help	px	212	work/qa/shots/boxes/area_money.png	lines=2 scale=0.8 yellow field of the area commands
+area_money	px	138	work/qa/shots/boxes/area_money.png	lines=2 scale=0.9 rows with a price behind them; the two answers have 90 px each
+hero_name	px	53	work/qa/shots/boxes/area.png	lines=1 scale=0.9 half of the owner line: family and given name stand there together
+character	px	77	work/qa/shots/boxes/equip.png	lines=1 scale=0.75 name between the two arrows; sideways on a card 8-9 letters fit (docs/polish.md)
+equipment	px	106	work/qa/shots/boxes/battle_change.png	lines=1 scale=0.7 outfit list in battle, the tightest; status page 110 px at 0.68
+board	px	215	work/qa/shots/boxes/shop_items.png	lines=3 scale=0.8 green board: costumes, items, skills
+OriginItem.0	px	100	work/qa/shots/boxes/shop_items.png	lines=1 scale=0.72 shop list, up to the count
+OriginItem.176	px	120	work/qa/shots/boxes/item_effect.png	lines=3 scale=0.64 target and effect in the battle item window
+OriginSkillAuto.0	px	70	work/qa/shots/boxes/skill_text.png	lines=1 scale=0.8 one of three columns on the status page
+OriginSkillBattle.0	px	103	work/qa/shots/boxes/battle_skill.png	lines=1 scale=0.7 battle list, special skill behind the star; 118 px for the others
+OriginSkillBattle.236	px	118	work/qa/shots/boxes/skill_effect.png	lines=2 scale=0.8 target and power in the battle skill window
+OriginFacilities.32	px	180	work/qa/shots/boxes/facility.png	lines=4 scale=0.9 white box beside the list of buildings
+facility_name	px	98	work/qa/shots/boxes/facility.png	lines=1 scale=0.9 list of buildings, up to a price of five digits
+save_message	px	395	work/qa/shots/boxes/save_message.png	lines=3 scale=0.8 message box of the save and load screens
+save_slot	px	326	work/qa/shots/boxes/save_slot.png	lines=3 scale=0.8 digits=4 save slot, up to the portrait
+name_key	px	380	work/qa/shots/boxes/name_entry.png	lines=1 scale=0.9 key grid of the name entry; its pages change in phase 7 (docs/polish.md)
+name_question	px	460	work/qa/shots/boxes/name_question.png	lines=3 scale=1.0 bar over the name entry
+name_help	px	32	work/qa/shots/boxes/name_entry.png	lines=1 scale=0.75 first two button labels of the name entry
+name_help_wide	px	78	work/qa/shots/boxes/name_entry.png	lines=1 scale=0.75 the other button labels
+shop_menu	px	210	work/qa/shots/boxes/shop.png	lines=5 scale=1.0 menu of the shop, the workshop and the clinic
+yes_no	px	80	work/qa/shots/boxes/yes_no.png	lines=1 scale=0.7 two answers side by side
+heal_question	px	189	work/qa/shots/boxes/heal_question.png	lines=1 scale=0.8 question of the clinic
+recruit_menu	px	195	work/qa/shots/boxes/recruit.png	lines=1 scale=1.0 headline list of the recruiting page
+dungeon_menu	px	120	work/qa/shots/boxes/dungeon_menu.png	lines=1 scale=0.8 menu in a dungeon
+gallery_face	px	140	work/qa/shots/boxes/gallery.png	lines=1 scale=1.0 expression between the two arrows
+formation_help	px	205	work/qa/shots/boxes/formation.png	lines=2 scale=0.7 line left of the figures
+formation_menu	px	70	work/qa/shots/boxes/formation_menu.png	lines=1 scale=0.7 small menu over a card
+formation_answer	px	60	work/qa/shots/boxes/formation.png	lines=1 scale=0.7 yes and no under the help line
+card_stat	px	49	work/qa/shots/boxes/battle.png	lines=6 scale=0.7 labels on a battle card, left of the numbers
+card_hp	px	80	work/qa/shots/boxes/battle_detail.png	lines=1 scale=0.7 whole HP row of a card
+next_level	px	138	work/qa/shots/boxes/status.png	lines=6 scale=0.7 digits=3 yellow strip of the status page
+item_kind	px	46	work/qa/shots/boxes/skill_effect.png	lines=1 scale=0.75 range cell of the battle skill window; the item window has 52 px
+item_line	px	110	work/qa/shots/boxes/battle_item.png	lines=1 scale=0.8 digits=2 heading of the battle item window
+craft_value	px	114	work/qa/shots/boxes/craft_value.png	lines=1 scale=0.72 digits=5 result column of the costume workshop
+craft_recipe	px	186	work/qa/shots/boxes/craft_recipe.png	lines=1 scale=0.8 result column of the item workshop, manual tab
+craft_result	px	460	work/qa/shots/boxes/craft_result.png	lines=1 scale=0.8 line at the foot of the costume workshop
+battle_menu	px	87	work/qa/shots/boxes/battle.png	lines=7 scale=0.7 battle commands
+battle_title	px	91	work/qa/shots/boxes/battle_change.png	lines=1 scale=0.7 headings of the battle window
+battle_help	px	100	work/qa/shots/boxes/battle_skill.png	lines=1 scale=0.7 button help under the battle window
+battle_choice	px	118	work/qa/shots/boxes/battle_choice.png	lines=2 scale=0.7 messages inside the battle window

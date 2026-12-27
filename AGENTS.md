@@ -7,7 +7,9 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 tools/build.py`        -> build/nugacel_en.iso (checks the dump against `rom.sha1` first); `--identity` proves a no-edit build equals the dump
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python tools/skill.py emu.py build/nugacel_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke`
-- Scenes:   `python -X utf8 tools/debug/regen.py [--only REGEX]` (debug tool; `warp.py`, `viewer.py` beside it)
+- Fit:      `python -X utf8 tools/fit.py`  (width gate: every string's box in `docs/boxes.tsv`, English measured in pixels; `--groups` lists the groups)
+- QA text:  `python -X utf8 tools/marker.py marker|ruler OUT.tsv`, then `build.py --text OUT.tsv --out ISO` (ids or digits in every box)
+- Scenes:   `python -X utf8 tools/debug/regen.py [--only REGEX]` (debug tool; `warp.py`, `viewer.py` and `textlog.py`, which logs a scene's strings, beside it)
 - Release:  `python -X utf8 tools/release.py` (from phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 

@@ -5,6 +5,7 @@ ID is EVENT:LINE, line LINE (0 based) of dialogue in member EVENT of 05_Event.un
 "id<TAB>text" lines (any source: tables, lore, EBOOT); --text takes literal strings. #n breaks a line.
 The viewer warps to the host event, finds its script in RAM and overwrites its dialogue lines with the strings, in
 order. A host line holds under 100 bytes, so a longer string is cut at #n (or by bytes) into several boxes.
+tools/debug/torture.tsv holds every letter and sign of the English font: look at it after a font change.
 Writes DIR/NNN.png and DIR/shown.tsv (shot, id, text); tools/skill.py sheet.py makes a contact sheet."""
 import argparse
 import shutil
@@ -12,10 +13,11 @@ import struct
 import sys
 from pathlib import Path
 
-sys.path.append(str(Path(__file__).resolve().parent))
+sys.path += [str(Path(__file__).resolve().parent), str(Path(__file__).resolve().parents[1])]
 import regen
 import stcmdis
 import warp
+from text import encode
 
 DIALOGUE = 0xCD
 CURRENT_LINE = 0x09FFF250   # where the engine keeps its copy of the line being drawn
@@ -43,23 +45,23 @@ def lines(script):
 
 
 def chunks(text, limit):
-    """`text` as cp932 pieces of at most `limit` bytes, cut at #n where possible."""
+    """`text`, encoded as the build does it, in pieces of at most `limit` bytes, cut at #n where possible."""
     out, current = [], ""
     for i, part in enumerate(text.split("#n")):
         joined = part if not i or not current else current + "#n" + part
-        if len(joined.encode("cp932")) <= limit:
+        if len(encode(joined)) <= limit:
             current = joined
             continue
         if current:
             out.append(current)
         current = part
-        while len(current.encode("cp932")) > limit:
+        while len(encode(current)) > limit:
             cut = len(current)
-            while len(current[:cut].encode("cp932")) > limit:
+            while len(encode(current[:cut])) > limit:
                 cut -= 1
             out.append(current[:cut])
             current = current[cut:]
-    return [c.encode("cp932") for c in out + [current] if c]
+    return [encode(c) for c in out + [current] if c]
 
 
 def collect(args):
