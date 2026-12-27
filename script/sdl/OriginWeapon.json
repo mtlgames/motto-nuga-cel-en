@@ -1,0 +1,291 @@
+{
+ "entries": [
+  {
+   "id": "OriginWeapon:0:0",
+   "jp": "ダミー",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:1:0",
+   "jp": "ムラクモソード",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:2:0",
+   "jp": "リヴォルケイン",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:3:0",
+   "jp": "とんかち",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:4:0",
+   "jp": "いやしの杖",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:5:0",
+   "jp": "呪い杖",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:6:0",
+   "jp": "ぴこはん",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:7:0",
+   "jp": "デリンジャー（ルゥ）",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:8:0",
+   "jp": "バトルファン（ラミュウ）",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:9:0",
+   "jp": "草薙の剣（リール）",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:10:0",
+   "jp": "爪（クレットモンスター１用）",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:11:0",
+   "jp": "爪（クレットモンスター２用）",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:12:0",
+   "jp": "剛拳（ウェル）",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:13:0",
+   "jp": "魔道書（アン）",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:14:0",
+   "jp": "鉤爪（ザンビ）",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:15:0",
+   "jp": "ブレードウイップ（パレット）",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:16:0",
+   "jp": "鉄の剣",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:17:0",
+   "jp": "鉄拳",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:18:0",
+   "jp": "鉄の槍",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:19:0",
+   "jp": "金槌",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:20:0",
+   "jp": "千本",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:21:0",
+   "jp": "火の杖",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:22:0",
+   "jp": "水の杖",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:23:0",
+   "jp": "電気杖",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:24:0",
+   "jp": "ビリビリソード",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:25:0",
+   "jp": "火炎槍",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:26:0",
+   "jp": "まさかり",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:27:0",
+   "jp": "いやされない杖",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:28:0",
+   "jp": "祝い杖",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:29:0",
+   "jp": "うぉーぴっく",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:30:0",
+   "jp": "クチバシ",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:31:0",
+   "jp": "爪",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:32:0",
+   "jp": "肉球",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:33:0",
+   "jp": "火の息",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:34:0",
+   "jp": "氷の息",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:35:0",
+   "jp": "雷の息",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:36:0",
+   "jp": "ロンギヌス",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:37:0",
+   "jp": "グングニル",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:38:0",
+   "jp": "ゲイボルグ",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:39:0",
+   "jp": "ガ・ジャルグ",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  },
+  {
+   "id": "OriginWeapon:40:0",
+   "jp": "翼手杖",
+   "en": "",
+   "box": "OriginWeapon.0",
+   "max": 31
+  }
+ ]
+}

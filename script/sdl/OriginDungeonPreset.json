@@ -1,0 +1,67 @@
+{
+ "entries": [
+  {
+   "id": "OriginDungeonPreset:0:0",
+   "jp": "ダミー",
+   "en": "",
+   "box": "OriginDungeonPreset.0",
+   "max": 31
+  },
+  {
+   "id": "OriginDungeonPreset:1:0",
+   "jp": "ミナトタワー物置",
+   "en": "",
+   "box": "OriginDungeonPreset.0",
+   "max": 31
+  },
+  {
+   "id": "OriginDungeonPreset:2:0",
+   "jp": "セントラル街",
+   "en": "",
+   "box": "OriginDungeonPreset.0",
+   "max": 31
+  },
+  {
+   "id": "OriginDungeonPreset:3:0",
+   "jp": "太陽ビル地下街",
+   "en": "",
+   "box": "OriginDungeonPreset.0",
+   "max": 31
+  },
+  {
+   "id": "OriginDungeonPreset:4:0",
+   "jp": "大風車地下壕",
+   "en": "",
+   "box": "OriginDungeonPreset.0",
+   "max": 31
+  },
+  {
+   "id": "OriginDungeonPreset:5:0",
+   "jp": "王族用シェルター",
+   "en": "",
+   "box": "OriginDungeonPreset.0",
+   "max": 31
+  },
+  {
+   "id": "OriginDungeonPreset:6:0",
+   "jp": "大いなる金座",
+   "en": "",
+   "box": "OriginDungeonPreset.0",
+   "max": 31
+  },
+  {
+   "id": "OriginDungeonPreset:7:0",
+   "jp": "シンジュク駅",
+   "en": "",
+   "box": "OriginDungeonPreset.0",
+   "max": 31
+  },
+  {
+   "id": "OriginDungeonPreset:8:0",
+   "jp": "太古の迷宮",
+   "en": "",
+   "box": "OriginDungeonPreset.0",
+   "max": 31
+  }
+ ]
+}

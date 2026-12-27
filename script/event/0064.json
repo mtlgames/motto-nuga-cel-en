@@ -1,0 +1,210 @@
+{
+ "entries": [
+  {
+   "id": "ev64:76",
+   "jp": "そ、そんな！　#nマスター！　マスター！！",
+   "en": "",
+   "box": "dialogue",
+   "speaker": "クレット"
+  },
+  {
+   "id": "ev64:79",
+   "jp": "うう…こんな、こんな結末…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev64:81",
+   "jp": "な、なんで…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev64:85",
+   "jp": "うぐっえぐっ…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev64:87",
+   "jp": "アン、再度封印することは#n出来るのですか？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev64:90",
+   "jp": "…無理よ。　流石にそこまで#n調べられなかった…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev64:93",
+   "jp": "じゃ、じゃあ…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev64:97",
+   "jp": "滅ぼすしか…ありません",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev64:99",
+   "jp": "！？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev64:102",
+   "jp": "そ、そこまでしなくても！",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev64:103",
+   "jp": "マ…この男は今までの#n暮らしを、思いを、否定し#n魔王として私達と戦いました",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev64:104",
+   "jp": "もう…#n私達のマスターは居ないのです",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev64:107",
+   "jp": "そんな…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev64:111",
+   "jp": "セレナ、私の魔術で…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev64:113",
+   "jp": "いいえ、私が決着をつけます",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev64:114",
+   "jp": "そう…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev64:118",
+   "jp": "…マスター…さようなら…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": "クレット"
+  },
+  {
+   "id": "ev64:122",
+   "jp": "ぐっ、がはっ！！！",
+   "en": "",
+   "box": "dialogue",
+   "speaker": "クレット"
+  },
+  {
+   "id": "ev64:124",
+   "jp": "なっ！？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev64:127",
+   "jp": "#Kn[1,0]クレット！？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev64:128",
+   "jp": "#Kn[1,9999]マスター…もう独りは…#nお傍…に…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": "クレット"
+  },
+  {
+   "id": "ev64:131",
+   "jp": "こ、こんな…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev64:140",
+   "jp": "さようなら…#nミナト区のマスター。#nそして",
+   "en": "",
+   "box": "dialogue",
+   "speaker": "アン"
+  },
+  {
+   "id": "ev64:141",
+   "jp": "クレット…魔王の婚約者…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": "アン"
+  },
+  {
+   "id": "ev64:156",
+   "jp": "クリアデータのセーブを行いますか？#n（クリアデータをロードする事で#n２週目をプレイする事ができます）",
+   "en": "",
+   "box": "dialogue",
+   "speaker": "アン"
+  },
+  {
+   "id": "ev64:158",
+   "jp": "はい",
+   "en": "",
+   "box": "choice"
+  },
+  {
+   "id": "ev64:159",
+   "jp": "いいえ",
+   "en": "",
+   "box": "choice"
+  },
+  {
+   "id": "ev64:183",
+   "jp": "クリアデータはセーブされませんが#n本当によろしいですか？#nよろしければタイトルに戻ります。",
+   "en": "",
+   "box": "dialogue",
+   "speaker": "アン"
+  },
+  {
+   "id": "ev64:185",
+   "jp": "はい",
+   "en": "",
+   "box": "choice"
+  },
+  {
+   "id": "ev64:186",
+   "jp": "やっぱりセーブする",
+   "en": "",
+   "box": "choice"
+  }
+ ]
+}

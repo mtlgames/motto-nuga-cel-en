@@ -1,0 +1,158 @@
+{
+ "entries": [
+  {
+   "id": "ev55:76",
+   "jp": "#Kn[1,0]また敵がきたよ！　#n敵多すぎだよ！！",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev55:78",
+   "jp": "#Kn[1,9999]どうやら本気で私達を潰しに#nかかってきたようですね…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev55:81",
+   "jp": "返り討ちよ！",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev55:130",
+   "jp": "敵も息切れしてきた#nようですね…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev55:132",
+   "jp": "ん？　誰か来るよ！",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev55:137",
+   "jp": "はっ…はっ…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev55:139",
+   "jp": "#Kn[1,0]アン！　#nどうしたのその怪我！？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev55:141",
+   "jp": "#Kn[1,9999]そんな事はいい！　#nマスターは！？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev55:143",
+   "jp": "それが…消息がわからなくて…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev55:144",
+   "jp": "クレットは！？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev55:147",
+   "jp": "クレットもいないよ",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev55:148",
+   "jp": "しまった！　マスターと#nクレットを会わせては#nいけない！",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev55:151",
+   "jp": "どういうことですか？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev55:153",
+   "jp": "クレットの正体は…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev55:156",
+   "jp": "ルゥ様！",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev55:159",
+   "jp": "なに？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev55:160",
+   "jp": "目撃情報がありました！　#nマスターとムラサキ様は#nブンキョウ区の",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev55:161",
+   "jp": "ロストヴィレッジ方面に#n向かったとのことです！",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev55:165",
+   "jp": "#Kn[0,0]ロストヴィレッジ…そうか…#nあそこが封印の地だったのか！",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev55:167",
+   "jp": "#Kn[0,9999]封印の地？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev55:169",
+   "jp": "説明は後だ！　#nとにかくそこへ行く！",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev55:170",
+   "jp": "あ、うん…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  }
+ ]
+}

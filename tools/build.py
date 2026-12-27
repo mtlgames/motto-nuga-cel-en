@@ -21,13 +21,15 @@ ROOT = Path(__file__).resolve().parents[1]
 ROM = ROOT / "rom" / "Motto Nuga Cel.iso"
 OUT = ROOT / "build" / "nugacel_en.iso"
 EBOOT = "/PSP_GAME/SYSDIR/EBOOT.BIN"
+SFO = "/PSP_GAME/PARAM.SFO"
 
 
-def replacements(edit=None, patch_elf=None):
+def replacements(edit=None, patch_elf=None, patch_sfo=None):
     """{path on disc: new bytes} for every archive and the EBOOT, each one rebuilt from its parts.
 
     edit(archive name, path, leaf) returns new bytes for a leaf or None (path: member id, then CLC2 ids and
-    CL3L names); patch_elf(elf) returns the patched ELF. The ELF's member table follows the rebuilt archives."""
+    CL3L names); patch_elf(elf) returns the patched ELF; patch_sfo(data) the patched PARAM.SFO. The ELF's member
+    table follows the rebuilt archives."""
     out, layouts = {}, {}
     with open(ROM, "rb") as f:
         files = {path: (lba, size) for path, lba, size, _ in iso9660.listing(f)}
@@ -45,6 +47,8 @@ def replacements(edit=None, patch_elf=None):
                                            for i, blob in uni.split(data).items()})
             layouts[name] = [uni.table(d[:0xA000], 0xA000) for d in (data, out[path])]
         original = read(EBOOT)
+        if patch_sfo:
+            out[SFO] = patch_sfo(read(SFO))
     elf = eboot.decrypt(original)
     for name, (old, new) in layouts.items():
         elf = eboot.set_layout(elf, name, old, new)
@@ -52,11 +56,11 @@ def replacements(edit=None, patch_elf=None):
     return out
 
 
-def build(out=OUT, edit=None, patch_elf=None):
+def build(out=OUT, edit=None, patch_elf=None, patch_sfo=None):
     check_rom.check()
     out = Path(out)
     out.parent.mkdir(parents=True, exist_ok=True)
-    iso9660.patch(str(ROM), str(out), replacements(edit, patch_elf))
+    iso9660.patch(str(ROM), str(out), replacements(edit, patch_elf, patch_sfo))
     return out
 
 
@@ -75,5 +79,7 @@ if __name__ == "__main__":
         same = sha1(path) == sha1(ROM)
         path.unlink()
         sys.exit(print("identity build: byte-identical to the dump") if same else "identity build: DIFFERS from the dump")
-    path = build(args.out or OUT)
-    print(f"built {path} ({path.stat().st_size} bytes)")
+    import text   # text.py imports this module, so only the command line pulls it in
+    english = text.english()
+    path = build(args.out or OUT, *(text.apply(english) if english else ()))
+    print(f"built {path} ({path.stat().st_size} bytes, {len(english)} strings in English)")

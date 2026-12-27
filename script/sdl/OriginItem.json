@@ -1,0 +1,1593 @@
+{
+ "entries": [
+  {
+   "id": "OriginItem:0:0",
+   "jp": "ダミー",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:1:0",
+   "jp": "神皮縫合",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:1:16",
+   "jp": "コスチューム強化アイテム。#n全ステータス＋５",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:2:0",
+   "jp": "Ｒパッチ赤",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:2:16",
+   "jp": "コスチューム強化アイテム。#n攻撃＋７",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:3:0",
+   "jp": "Ｒパッチ橙",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:3:16",
+   "jp": "コスチューム強化アイテム。#n防御＋７",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:4:0",
+   "jp": "Ｒパッチ黄",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:4:16",
+   "jp": "コスチューム強化アイテム。#n魔攻＋７",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:5:0",
+   "jp": "Ｒパッチ緑",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:5:16",
+   "jp": "コスチューム強化アイテム。#n魔防＋７",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:6:0",
+   "jp": "Ｒパッチ藍",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:6:16",
+   "jp": "コスチューム強化アイテム。#n速度＋７",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:7:0",
+   "jp": "アップリケ赤",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:7:16",
+   "jp": "コスチューム強化アイテム。#n攻撃＋５",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:8:0",
+   "jp": "アップリケ橙",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:8:16",
+   "jp": "コスチューム強化アイテム。#n防御＋５",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:9:0",
+   "jp": "アップリケ黄",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:9:16",
+   "jp": "コスチューム強化アイテム。#n魔攻＋５",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:10:0",
+   "jp": "アップリケ緑",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:10:16",
+   "jp": "コスチューム強化アイテム。#n魔防＋５",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:11:0",
+   "jp": "アップリケ藍",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:11:16",
+   "jp": "コスチューム強化アイテム。#n速度＋５",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:12:0",
+   "jp": "ワッペン赤",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:12:16",
+   "jp": "コスチューム強化アイテム。#n攻撃＋３",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:13:0",
+   "jp": "ワッペン橙",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:13:16",
+   "jp": "コスチューム強化アイテム。#n防御＋３",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:14:0",
+   "jp": "ワッペン黄",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:14:16",
+   "jp": "コスチューム強化アイテム。#n魔攻＋３",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:15:0",
+   "jp": "ワッペン緑",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:15:16",
+   "jp": "コスチューム強化アイテム。#n魔防＋３",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:16:0",
+   "jp": "ワッペン藍",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:16:16",
+   "jp": "コスチューム強化アイテム。#n速度＋３",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:17:0",
+   "jp": "あて布赤",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:17:16",
+   "jp": "コスチューム強化アイテム。#n攻撃＋１",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:18:0",
+   "jp": "あて布橙",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:18:16",
+   "jp": "コスチューム強化アイテム。#n防御＋１",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:19:0",
+   "jp": "あて布黄",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:19:16",
+   "jp": "コスチューム強化アイテム。#n魔攻＋１",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:20:0",
+   "jp": "あて布緑",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:20:16",
+   "jp": "コスチューム強化アイテム。#n魔防＋１",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:21:0",
+   "jp": "あて布藍",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:21:16",
+   "jp": "コスチューム強化アイテム。#n速度＋１",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:22:0",
+   "jp": "特殊仕様布",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:22:16",
+   "jp": "服ランクＵＰ素材。#n巫女服＆新スク水用。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:23:0",
+   "jp": "高級帯",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:23:16",
+   "jp": "服ランクＵＰ素材。#nポリ混合浴衣＆素鎧＆#n下忍装束用。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:24:0",
+   "jp": "ガーター",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:24:16",
+   "jp": "服ランクＵＰ素材。#n質素メイド＆ドレス#n＆ナース用。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:25:0",
+   "jp": "襟付き服",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:25:16",
+   "jp": "服ランクＵＰ素材。#nセーラー夏＆一等兵#n＆ストＹシャツ用。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:26:0",
+   "jp": "ブーツ",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:26:16",
+   "jp": "服ランクＵＰ素材。#n黒ボンテージ＆カウボーイ用。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:27:0",
+   "jp": "ブラックＢＯＸ",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:27:16",
+   "jp": "服ランクＵＰ素材。#nイエロースーツ＆#nモンスター用。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:28:0",
+   "jp": "秘伝型紙",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:28:16",
+   "jp": "服ランクＵＰ素材。#n服の力を限界まで#n引き出せます！",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:29:0",
+   "jp": "型紙",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:29:16",
+   "jp": "『秘伝の型紙』を作る#n為に必要な素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:30:0",
+   "jp": "エイドバン",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:30:16",
+   "jp": "味方一人のＨＰ３０％回復。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:30:176",
+   "jp": "対象：味方単体#n効果：ＨＰ３０％回復",
+   "en": "",
+   "box": "OriginItem.176",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:31:0",
+   "jp": "赤キン",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:31:16",
+   "jp": "味方一人のＨＰ５０％回復。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:31:176",
+   "jp": "対象：味方単体#n効果：ＨＰ５０％回復",
+   "en": "",
+   "box": "OriginItem.176",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:32:0",
+   "jp": "オキシジェル",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:32:16",
+   "jp": "味方一人のＨＰ７０％回復。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:32:176",
+   "jp": "対象：味方単体#n効果：ＨＰ７０％回復",
+   "en": "",
+   "box": "OriginItem.176",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:33:0",
+   "jp": "ドーピン剤",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:33:16",
+   "jp": "味方一人の疲労度を３回復。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:33:176",
+   "jp": "対象：味方単体#n効果：疲労度３回復",
+   "en": "",
+   "box": "OriginItem.176",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:34:0",
+   "jp": "強化針",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:34:16",
+   "jp": "味方一人の疲労度を６回復。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:34:176",
+   "jp": "対象：味方単体#n効果：疲労度６回復",
+   "en": "",
+   "box": "OriginItem.176",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:35:0",
+   "jp": "激ヤバ草",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:35:16",
+   "jp": "味方一人の疲労度を９回復。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:35:176",
+   "jp": "対象：味方単体#n効果：疲労度９回復",
+   "en": "",
+   "box": "OriginItem.176",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:36:0",
+   "jp": "ＴＤＤ１",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:36:16",
+   "jp": "味方一人のＨＰ５０％回復＆#n戦闘中のみ攻撃力もＵＰ。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:36:176",
+   "jp": "対象：味方単体#n効果：ＨＰ５０％回復#n＆攻撃力ＵＰ",
+   "en": "",
+   "box": "OriginItem.176",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:37:0",
+   "jp": "ＴＤＤ２",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:37:16",
+   "jp": "味方一人のＨＰ５０％回復＆#n戦闘中のみ魔法攻撃力もＵＰ。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:37:176",
+   "jp": "対象：味方単体#n効果：ＨＰ５０％回復#n＆魔法攻撃力ＵＰ",
+   "en": "",
+   "box": "OriginItem.176",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:38:0",
+   "jp": "リュウバン",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:38:16",
+   "jp": "味方一人のＨＰ３０％#n＆疲労度３回復。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:38:176",
+   "jp": "対象：味方単体#n効果：ＨＰ３０％回復#n＆疲労度３回復",
+   "en": "",
+   "box": "OriginItem.176",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:39:0",
+   "jp": "毫鍼",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:39:16",
+   "jp": "味方一人のＨＰ５０％#n＆疲労度５回復。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:39:176",
+   "jp": "対象：味方単体#n効果：ＨＰ５０％回復#n＆疲労度５回復",
+   "en": "",
+   "box": "OriginItem.176",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:40:0",
+   "jp": "オロエイト",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:40:16",
+   "jp": "味方一人のＨＰ７０％#n＆疲労度７回復。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:40:176",
+   "jp": "対象：味方単体#n効果：ＨＰ７０％回復#n＆疲労度７回復",
+   "en": "",
+   "box": "OriginItem.176",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:41:0",
+   "jp": "朱カプセル",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:41:16",
+   "jp": "３ターンの間、攻撃力上昇。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:41:176",
+   "jp": "対象：味方単体#n効果：攻撃力ＵＰ",
+   "en": "",
+   "box": "OriginItem.176",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:42:0",
+   "jp": "藍カプセル",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:42:16",
+   "jp": "３ターンの間、防御力上昇。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:42:176",
+   "jp": "対象：味方単体#n効果：防御力ＵＰ",
+   "en": "",
+   "box": "OriginItem.176",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:43:0",
+   "jp": "黄カプセル",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:43:16",
+   "jp": "３ターンの間、魔法攻撃力#n上昇。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:43:176",
+   "jp": "対象：味方単体#n効果：魔法攻撃力ＵＰ",
+   "en": "",
+   "box": "OriginItem.176",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:44:0",
+   "jp": "紫カプセル",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:44:16",
+   "jp": "３ターンの間、魔法防御力#n上昇。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:44:176",
+   "jp": "対象：味方単体#n効果：魔法防御力ＵＰ",
+   "en": "",
+   "box": "OriginItem.176",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:45:0",
+   "jp": "緑カプセル",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:45:16",
+   "jp": "３ターンの間、速度上昇。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:45:176",
+   "jp": "対象：味方単体#n効果：速さＵＰ",
+   "en": "",
+   "box": "OriginItem.176",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:46:0",
+   "jp": "ビッグシザー",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:46:16",
+   "jp": "敵一体に斬属性のダメージを#n与える攻撃アイテム。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:46:176",
+   "jp": "対象：敵単体#n効果：#n固定ダメージ",
+   "en": "",
+   "box": "OriginItem.176",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:47:0",
+   "jp": "如意針",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:47:16",
+   "jp": "敵一体に突属性のダメージを#n与える攻撃アイテム。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:48:0",
+   "jp": "ピコハンマー",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:48:16",
+   "jp": "敵一体に殴属性のダメージを#n与える攻撃アイテム。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:49:0",
+   "jp": "炎弾",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:49:16",
+   "jp": "敵一体に炎属性のダメージを#n与える攻撃アイテム。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:50:0",
+   "jp": "水弾",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:50:16",
+   "jp": "敵一体に水属性のダメージを#n与える攻撃アイテム。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:51:0",
+   "jp": "雷弾",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:51:16",
+   "jp": "敵一体に雷属性のダメージを#n与える攻撃アイテム。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:52:0",
+   "jp": "裁断シザー",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:52:16",
+   "jp": "敵一体の服を攻撃する。#n格上の敵との戦闘には必須！",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:52:176",
+   "jp": "対象：敵単体#n効果：#n服直接攻撃",
+   "en": "",
+   "box": "OriginItem.176",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:53:0",
+   "jp": "裁断シザー２",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:53:16",
+   "jp": "敵一体の服を攻撃する。#n裁断シザーよりも強力！",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:54:0",
+   "jp": "裁断シザーＧ",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:54:16",
+   "jp": "敵一体の服を攻撃する。#nこれを量産できれば無敵？！",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:55:0",
+   "jp": "てぶくろ",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:55:16",
+   "jp": "冬場はこれが無いとね。#n売却用アイテム。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:56:0",
+   "jp": "ミルク",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:56:16",
+   "jp": "搾りたてはめちゃウマ！#n合成用アイテム。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:57:0",
+   "jp": "ムギワラ帽子",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:57:16",
+   "jp": "夏の必須アイテム。#n売却用アイテム。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:58:0",
+   "jp": "マフラー",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:58:16",
+   "jp": "首を厳重に保護します。#n売却用アイテム。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:59:0",
+   "jp": "ココア",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:59:16",
+   "jp": "子供に大人気！　#nおいしいよ。#合成用アイテム。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:60:0",
+   "jp": "サンダル",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:60:16",
+   "jp": "履きやすく脱ぎやすい。#n売却用アイテム。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:61:0",
+   "jp": "ミミアテ",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:61:16",
+   "jp": "雪国では必需品…かな？#n売却用アイテム。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:62:0",
+   "jp": "カルアココア",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:62:16",
+   "jp": "大人向けココア。#n飲み過ぎ注意。#n売却用アイテム。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:63:0",
+   "jp": "日焼け止め",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:63:16",
+   "jp": "女性には必須。#n小さいくせに高級品。#n売却用アイテム。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:64:0",
+   "jp": "紐",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:64:16",
+   "jp": "縛ったり、引っ張ったりと#n色々使える紐。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:65:0",
+   "jp": "鋼",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:65:16",
+   "jp": "純度の高い鋼。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:66:0",
+   "jp": "Ｗスノー",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:66:16",
+   "jp": "雪のように白い花。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:67:0",
+   "jp": "三角定規",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:67:16",
+   "jp": "きっちり測れます。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:68:0",
+   "jp": "竹",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:68:16",
+   "jp": "タケノコの未来の姿。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:69:0",
+   "jp": "玉",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:69:16",
+   "jp": "遊びにも武器にも使えます。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:70:0",
+   "jp": "染筆",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:70:16",
+   "jp": "鮮やかに色をつけれます。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:71:0",
+   "jp": "カラー",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:71:16",
+   "jp": "襟をきっちりします。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:72:0",
+   "jp": "牛革",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:72:16",
+   "jp": "本物ならすっごい高いかも？#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:73:0",
+   "jp": "善玉菌",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:73:16",
+   "jp": "色々なものを綺麗にする菌。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:74:0",
+   "jp": "悪玉菌",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:74:16",
+   "jp": "有害物質を作る邪魔な菌。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:75:0",
+   "jp": "ざくろの実",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:75:16",
+   "jp": "薬の材料にもなる木の実。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:76:0",
+   "jp": "しこんの実",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:77:0",
+   "jp": "すおうの実",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:78:0",
+   "jp": "えんじゅの実",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:79:0",
+   "jp": "やしゃの実",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:80:0",
+   "jp": "鉄",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:80:16",
+   "jp": "すごい硬い。#n色々なものに使えます。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:81:0",
+   "jp": "ろ過機",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:81:16",
+   "jp": "不純物をきっちり除去。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:82:0",
+   "jp": "ワラ",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:82:16",
+   "jp": "手軽に作れて丈夫です。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:83:0",
+   "jp": "針",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:83:16",
+   "jp": "意外と攻撃力高いかも？#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:84:0",
+   "jp": "フツウ布",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:84:16",
+   "jp": "安いけど結構綺麗。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:85:0",
+   "jp": "激辛草",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:85:16",
+   "jp": "食べると後悔しますよ？#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:86:0",
+   "jp": "殻",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:86:16",
+   "jp": "何かの抜け殻。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:87:0",
+   "jp": "ジョウロ",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:87:16",
+   "jp": "水やりに使うと楽だよね。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:88:0",
+   "jp": "魔法陣",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:88:16",
+   "jp": "いかにもな感じの魔法陣。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:89:0",
+   "jp": "はさみ",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:89:16",
+   "jp": "裁縫や料理にも使えます。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:90:0",
+   "jp": "かぎ針",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:90:16",
+   "jp": "編み物を作ってプレゼント。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:91:0",
+   "jp": "ハンマー",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:91:16",
+   "jp": "鈍器。#n下手な武器より強い。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:92:0",
+   "jp": "マッチ",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:92:16",
+   "jp": "遭難した時はこれ。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:93:0",
+   "jp": "電池",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:93:16",
+   "jp": "ちょっとビリッとするかも。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:94:0",
+   "jp": "毛糸",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:94:16",
+   "jp": "編み物を作りましょう。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:95:0",
+   "jp": "ビニール",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:95:16",
+   "jp": "雨もはじく優れもの。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:96:0",
+   "jp": "サテン",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:96:16",
+   "jp": "ちょっと高級な布。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:97:0",
+   "jp": "ゲル",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:97:16",
+   "jp": "ドロドロしてる不思議な水。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:98:0",
+   "jp": "不思議薬",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:98:16",
+   "jp": "使うと物質が変化する薬。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:99:0",
+   "jp": "抗菌剤",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:99:16",
+   "jp": "菌を完全シャットアウト。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:100:0",
+   "jp": "アコルール",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:100:16",
+   "jp": "飲むとテンションが上がる？#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:101:0",
+   "jp": "シルク",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:101:16",
+   "jp": "最高級の布。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:102:0",
+   "jp": "古代の菌",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:102:16",
+   "jp": "古代から生き抜いてきた菌。#n合成素材。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:103:0",
+   "jp": "愛の結晶",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:103:16",
+   "jp": "愛が具現化した結晶。#nある服に何かが起こる！？",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:104:0",
+   "jp": "補修糸",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:104:16",
+   "jp": "味方が着ている服の#n耐久度を５０％回復する。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:104:176",
+   "jp": "対象：味方単体#n効果：服耐久度を#n５０％回復",
+   "en": "",
+   "box": "OriginItem.176",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:105:0",
+   "jp": "補修テープ",
+   "en": "",
+   "box": "OriginItem.0",
+   "max": 15
+  },
+  {
+   "id": "OriginItem:105:16",
+   "jp": "味方が着ている服の#n耐久度を１００％回復する。",
+   "en": "",
+   "box": "OriginItem.16",
+   "max": 63
+  },
+  {
+   "id": "OriginItem:105:176",
+   "jp": "対象：味方単体#n効果：服耐久度を#n１００％回復",
+   "en": "",
+   "box": "OriginItem.176",
+   "max": 63
+  }
+ ]
+}

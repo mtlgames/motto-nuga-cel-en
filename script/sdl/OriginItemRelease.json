@@ -1,0 +1,116 @@
+{
+ "entries": [
+  {
+   "id": "OriginItemRelease:0:0",
+   "jp": "ショップが利用できるようになりました。",
+   "en": "",
+   "box": "OriginItemRelease.0",
+   "max": 255
+  },
+  {
+   "id": "OriginItemRelease:1:0",
+   "jp": "ショップに新アイテムが入荷されました。#nアイテムレシピが解放されました。",
+   "en": "",
+   "box": "OriginItemRelease.0",
+   "max": 255
+  },
+  {
+   "id": "OriginItemRelease:5:0",
+   "jp": "アイテムレシピが解放されました。",
+   "en": "",
+   "box": "OriginItemRelease.0",
+   "max": 255
+  },
+  {
+   "id": "OriginItemRelease:6:0",
+   "jp": "制圧した区が５区になりました。#nショップに新アイテムが入荷されました。",
+   "en": "",
+   "box": "OriginItemRelease.0",
+   "max": 255
+  },
+  {
+   "id": "OriginItemRelease:7:0",
+   "jp": "制圧した区が１０区になりました。#nショップに新アイテムが入荷されました。",
+   "en": "",
+   "box": "OriginItemRelease.0",
+   "max": 255
+  },
+  {
+   "id": "OriginItemRelease:8:0",
+   "jp": "制圧した区が１５区になりました。#nショップに新アイテムが入荷されました。",
+   "en": "",
+   "box": "OriginItemRelease.0",
+   "max": 255
+  },
+  {
+   "id": "OriginItemRelease:9:0",
+   "jp": "制圧した区が２０区になりました。#nショップに新アイテムが入荷されました。#nアイテムレシピが解放されました。",
+   "en": "",
+   "box": "OriginItemRelease.0",
+   "max": 255
+  },
+  {
+   "id": "OriginItemRelease:10:0",
+   "jp": "制圧区６以上＆建築済施設２種類以上達成。#nショップに新アイテムが入荷されました。#nアイテムレシピが解放されました。",
+   "en": "",
+   "box": "OriginItemRelease.0",
+   "max": 255
+  },
+  {
+   "id": "OriginItemRelease:11:0",
+   "jp": "制圧区９以上＆建築済施設５種類以上達成。#nショップに新アイテムが入荷されました。",
+   "en": "",
+   "box": "OriginItemRelease.0",
+   "max": 255
+  },
+  {
+   "id": "OriginItemRelease:12:0",
+   "jp": "制圧区１２以上＆建築済施設８種類以上達成。#nショップに新アイテムが入荷されました。",
+   "en": "",
+   "box": "OriginItemRelease.0",
+   "max": 255
+  },
+  {
+   "id": "OriginItemRelease:13:0",
+   "jp": "制圧区１６以上＆建築済施設１１種類以上達成。#nショップに新アイテムが入荷されました。",
+   "en": "",
+   "box": "OriginItemRelease.0",
+   "max": 255
+  },
+  {
+   "id": "OriginItemRelease:14:0",
+   "jp": "施設全種類制覇！#nショップに新アイテムが入荷されました。",
+   "en": "",
+   "box": "OriginItemRelease.0",
+   "max": 255
+  },
+  {
+   "id": "OriginItemRelease:15:0",
+   "jp": "２２区制覇！#nショップに新アイテムが入荷されました。",
+   "en": "",
+   "box": "OriginItemRelease.0",
+   "max": 255
+  },
+  {
+   "id": "OriginItemRelease:16:0",
+   "jp": "完全攻略！！#nショップに新アイテムが入荷されました。",
+   "en": "",
+   "box": "OriginItemRelease.0",
+   "max": 255
+  },
+  {
+   "id": "OriginItemRelease:17:0",
+   "jp": "ダミー",
+   "en": "",
+   "box": "OriginItemRelease.0",
+   "max": 255
+  },
+  {
+   "id": "OriginItemRelease:19:0",
+   "jp": "ショップに出さないアイテム用",
+   "en": "",
+   "box": "OriginItemRelease.0",
+   "max": 255
+  }
+ ]
+}

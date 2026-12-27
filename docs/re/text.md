@@ -25,6 +25,39 @@ PGF on the disc), so there is no in-game glyph table to extend.
 
 All verified by decoding. Which of the duplicated copies the game reads is unproven: translate every copy.
 
+## Extractor (verified: `tests/test_text.py`)
+
+`tools/text.py extract` writes `script/` (11,099 entries, 226k characters); `text.apply({id: text})` writes them
+back through `build.replacements`. An entry can have several places (repeated names, the two table copies, story
+members 14-18). `text.py` `catalog()` holds the places; the JSON only `id`, `jp`, `en` and what a translator needs.
+
+| Files | Entries | id |
+|---|---|---|
+| `script/event/NNNN.json` (member N) | dialogue (with `speaker`), choices, notices, tutorials | `evN:instruction` |
+| `script/names.json` | each speaker name once, written to every name instruction | `name:n` |
+| `script/flow.json` | the one player line of the flow scripts (member 502) | `flowN:instruction` |
+| `script/story/13,14,101,102.json` | one paragraph each | `storyN:paragraph` |
+| `script/tll.json`, `script/sdl/Origin*.json` | each string once per column (`max` = field bytes - 1) | first place |
+| `script/system.json` | EBOOT slots (`max` = slot bytes - 1) | `elf:offset` |
+| `script/title.json` | PARAM.SFO title | `sfo:title` |
+
+Codes in `jp`/`en`: the game's own, plus `[lf]`, `[tab]`, `[cr]` for those control bytes. In story files `#n` is a
+CRLF. Speaker of a dialogue line (verified on event 1 against the lines' content): the name instruction's first
+parameter is a window slot, the dialogue's first parameter says which slot speaks.
+
+### Story files (verified)
+
+CRLF text, paragraphs open with `　「『（`; blank lines, `#CG[n]`, `#END` and `#PAGE` are kept in place (`#PAGE` can
+have text after it on the same line). 101 and 102 are NUL padded to sectors; 13-18 are one gzip stream each.
+
+### Not extracted, on purpose
+
+- Developer strings: `01_Minku` members 1 and 9 (menus), debug labels of members 502-553, the sample script 599
+  (**guess**: nothing loads it), effect labels in `11_Effect`, animation labels in `CO2R` members.
+- EBOOT: `tools/eboot_text.py` `SKIP` (error messages, an effect key, digit glyphs) and `.wav` names (UTF-8).
+- **Name-entry charsets** (EBOOT 0x392a48-0x3931bc, kanji grid from 0x383500): the game asks the player for the
+  character's name on a kana/kanji grid. An English name needs Latin rows there: engine work for phase 5 or 7.
+
 ### STCM2L (verified: all 239 scripts walk to their export table with no desync)
 
 `"STCM2L " + build date`, u32 export offset at 0x20, `CODE_START_` marker (12 bytes), then instructions:
@@ -48,8 +81,9 @@ first data block. The parser refuses non-zero bytes it cannot name, since an off
 ### SDL tables (verified: size = 0x100 + count * stride for every table)
 
 Name `Origin*` at 0x20, u32 record count at 0x60, records from 0x100 with fixed stride
-(e.g. `OriginCostume` 160 x 232: name at +0, description at +32). Field widths are to be measured in phase 4;
-a translation must fit the field.
+(e.g. `OriginCostume` 160 x 232: name at +0, description at +32). Field widths are in `tools/text.py` `SDL_FIELDS`,
+each bounded by the next byte column any record uses (verified on disc; what the game copies them into is not yet);
+a translation must fit the field. Members 0 and 1 are two copies whose numbers differ.
 
 ### TLL (verified)
 
@@ -60,6 +94,8 @@ member start.
 
 `pyeboot.decrypt('EBOOT.BIN', out)` gives a static `ET_EXEC` ELF at 0x08804000 (verified), one segment, no
 relocations. Strings: `python -X utf8 tools/recon/elfscan.py work/re/EBOOT.ELF work/re/eboot_jp.tsv`; player
-text sits from file offset 0x372000. 65 of 225 have a 32-bit pointer word; the rest are **guess**: `lui`/`addiu`.
+text sits in three data ranges from 0x371a00 (`tools/eboot_text.py` `RANGES`, 260 strings, word aligned, some
+behind pointer or float words). About a third have a 32-bit pointer word; the rest are **guess**: `lui`/`addiu`.
+`text.apply` writes a string in its own slot and refuses a longer one: relocation is still to do.
 Free space: the NUL padding after each string (verified layout); growing the ELF means enlarging the segment
 (`platform-psp.md`), not yet tried.

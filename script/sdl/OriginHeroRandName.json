@@ -1,0 +1,1782 @@
+{
+ "entries": [
+  {
+   "id": "OriginHeroRandName:0:0",
+   "jp": "有田",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:0:8",
+   "jp": "愛斗",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:1:0",
+   "jp": "荒木",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:1:8",
+   "jp": "大胸筋",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:2:0",
+   "jp": "新井",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:2:8",
+   "jp": "居合",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:3:0",
+   "jp": "夏目",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:3:8",
+   "jp": "貴志",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:4:0",
+   "jp": "飯田",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:4:8",
+   "jp": "子持ち",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:5:0",
+   "jp": "下田",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:5:8",
+   "jp": "潮",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:6:0",
+   "jp": "池田",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:6:8",
+   "jp": "円鬼",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:7:0",
+   "jp": "伊集院",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:7:8",
+   "jp": "三世？",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:8:0",
+   "jp": "石田",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:8:8",
+   "jp": "鴎外",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:9:0",
+   "jp": "生駒",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:9:8",
+   "jp": "発見器",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:10:0",
+   "jp": "伊藤",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:10:8",
+   "jp": "脊瑠",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:11:0",
+   "jp": "井村",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:11:8",
+   "jp": "貴腐人",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:12:0",
+   "jp": "井口",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:12:8",
+   "jp": "ラブ",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:13:0",
+   "jp": "新谷",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:13:8",
+   "jp": "不思議",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:14:0",
+   "jp": "伊豆",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:14:8",
+   "jp": "木耳",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:15:0",
+   "jp": "内田",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:15:8",
+   "jp": "おまる",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:16:0",
+   "jp": "浮雲",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:16:8",
+   "jp": "九郎",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:17:0",
+   "jp": "河本",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:17:8",
+   "jp": "光輝",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:18:0",
+   "jp": "卯骨",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:18:8",
+   "jp": "賢治",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:19:0",
+   "jp": "ＣＫ",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:19:8",
+   "jp": "ＤＧ５",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:20:0",
+   "jp": "佐藤",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:20:8",
+   "jp": "草食系",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:21:0",
+   "jp": "高橋",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:21:8",
+   "jp": "越空",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:22:0",
+   "jp": "後藤",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:22:8",
+   "jp": "鍋奉行",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:23:0",
+   "jp": "浦路",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:23:8",
+   "jp": "吾郎",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:24:0",
+   "jp": "罵詈",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:24:8",
+   "jp": "雑言",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:25:0",
+   "jp": "榎木",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:25:8",
+   "jp": "スター",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:26:0",
+   "jp": "疫風",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:26:8",
+   "jp": "ピザ",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:27:0",
+   "jp": "堀江",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:27:8",
+   "jp": "宇宙",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:28:0",
+   "jp": "大城",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:28:8",
+   "jp": "汁粉",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:29:0",
+   "jp": "泥沼",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:29:8",
+   "jp": "大脱走",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:30:0",
+   "jp": "鞍馬",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:30:8",
+   "jp": "いぬ",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:31:0",
+   "jp": "阿国",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:31:8",
+   "jp": "修羅場",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:32:0",
+   "jp": "隠岐",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:32:8",
+   "jp": "巣立",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:33:0",
+   "jp": "大奥",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:33:8",
+   "jp": "星斗",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:34:0",
+   "jp": "桶屋",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:34:8",
+   "jp": "漆塗り",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:35:0",
+   "jp": "御塩",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:35:8",
+   "jp": "引篭",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:36:0",
+   "jp": "丸鍋",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:36:8",
+   "jp": "ねこ",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:37:0",
+   "jp": "四道丸",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:37:8",
+   "jp": "茶漬け",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:38:0",
+   "jp": "甲斐",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:38:8",
+   "jp": "総司",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:39:0",
+   "jp": "樫戸",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:39:8",
+   "jp": "渚",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:40:0",
+   "jp": "枯葉",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:40:8",
+   "jp": "コアラ",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:41:0",
+   "jp": "櫛灘",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:41:8",
+   "jp": "粗茶",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:42:0",
+   "jp": "一人",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:42:8",
+   "jp": "インパ",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:43:0",
+   "jp": "九頭龍",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:43:8",
+   "jp": "隆",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:44:0",
+   "jp": "葛葉",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:44:8",
+   "jp": "琢磨",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:45:0",
+   "jp": "桂木",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:45:8",
+   "jp": "タガメ",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:46:0",
+   "jp": "九鬼",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:46:8",
+   "jp": "百足",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:47:0",
+   "jp": "久々津",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:47:8",
+   "jp": "猛",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:48:0",
+   "jp": "近藤",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:48:8",
+   "jp": "昭和専",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:49:0",
+   "jp": "華厳",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:49:8",
+   "jp": "粽",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:50:0",
+   "jp": "剣聖",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:50:8",
+   "jp": "薫",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:51:0",
+   "jp": "喜多村",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:51:8",
+   "jp": "千草",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:52:0",
+   "jp": "小金持",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:52:8",
+   "jp": "知新",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:53:0",
+   "jp": "小倉",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:53:8",
+   "jp": "貧相",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:54:0",
+   "jp": "佐倉",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:54:8",
+   "jp": "師匠",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:55:0",
+   "jp": "桜井",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:55:8",
+   "jp": "天丸",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:56:0",
+   "jp": "頭頂部",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:56:8",
+   "jp": "カッパ",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:57:0",
+   "jp": "鰹節",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:57:8",
+   "jp": "提弦",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:58:0",
+   "jp": "藤堂",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:58:8",
+   "jp": "非天然",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:59:0",
+   "jp": "佐渡",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:59:8",
+   "jp": "照",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:60:0",
+   "jp": "猿顔",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:60:8",
+   "jp": "天叫太",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:61:0",
+   "jp": "東雲",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:61:8",
+   "jp": "悠一",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:62:0",
+   "jp": "紫生",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:62:8",
+   "jp": "大輔",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:63:0",
+   "jp": "縞村",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:63:8",
+   "jp": "徳麻",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:64:0",
+   "jp": "志木",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:64:8",
+   "jp": "寿命",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:65:0",
+   "jp": "止水",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:65:8",
+   "jp": "トグロ",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:66:0",
+   "jp": "宗雅",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:66:8",
+   "jp": "時計",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:67:0",
+   "jp": "獅子雄",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:67:8",
+   "jp": "ちくわ",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:68:0",
+   "jp": "皇",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:68:8",
+   "jp": "おしめ",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:69:0",
+   "jp": "寿司",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:69:8",
+   "jp": "鳴隆",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:70:0",
+   "jp": "肉村",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:70:8",
+   "jp": "ミート",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:71:0",
+   "jp": "須郷",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:71:8",
+   "jp": "奈留",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:72:0",
+   "jp": "駿河",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:72:8",
+   "jp": "美肌",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:73:0",
+   "jp": "石製",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:73:8",
+   "jp": "結婚",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:74:0",
+   "jp": "神谷",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:74:8",
+   "jp": "浩史",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:75:0",
+   "jp": "瀬戸",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:75:8",
+   "jp": "雅史",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:76:0",
+   "jp": "世界",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:76:8",
+   "jp": "薄命",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:77:0",
+   "jp": "名塚",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:77:8",
+   "jp": "会議",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:78:0",
+   "jp": "田代",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:78:8",
+   "jp": "トリオ",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:79:0",
+   "jp": "相馬",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:79:8",
+   "jp": "雑学王",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:80:0",
+   "jp": "伊豫",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:80:8",
+   "jp": "龍太",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:81:0",
+   "jp": "田口",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:81:8",
+   "jp": "条約",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:82:0",
+   "jp": "中村",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:82:8",
+   "jp": "駿",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:83:0",
+   "jp": "藤井",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:83:8",
+   "jp": "商店街",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:84:0",
+   "jp": "匠",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:84:8",
+   "jp": "孝弥",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:85:0",
+   "jp": "鎮守",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:85:8",
+   "jp": "慶",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:86:0",
+   "jp": "南雲",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:86:8",
+   "jp": "パンチ",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:87:0",
+   "jp": "秩父",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:87:8",
+   "jp": "貫丸",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:88:0",
+   "jp": "飛鳥",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:88:8",
+   "jp": "寝太郎",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:89:0",
+   "jp": "李",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:89:8",
+   "jp": "伯爵",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:90:0",
+   "jp": "橋本",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:90:8",
+   "jp": "泣挿",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:91:0",
+   "jp": "釣武",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:91:8",
+   "jp": "組合",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:92:0",
+   "jp": "獅子",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:92:8",
+   "jp": "教会",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:93:0",
+   "jp": "雪舟",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:93:8",
+   "jp": "大会",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:94:0",
+   "jp": "大継",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:94:8",
+   "jp": "ハマチ",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:95:0",
+   "jp": "松木",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:95:8",
+   "jp": "離婚",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:96:0",
+   "jp": "充電",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:96:8",
+   "jp": "大典",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:97:0",
+   "jp": "友兼",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:97:8",
+   "jp": "チタン",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:98:0",
+   "jp": "小野坂",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:98:8",
+   "jp": "メタボ",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:99:0",
+   "jp": "玄人",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:99:8",
+   "jp": "菱形",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:100:8",
+   "jp": "日暮",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:101:0",
+   "jp": "黒須",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:101:8",
+   "jp": "大王",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:102:0",
+   "jp": "大八木",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:102:8",
+   "jp": "ニート",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:103:0",
+   "jp": "森下",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:103:8",
+   "jp": "平社員",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:104:0",
+   "jp": "姉原",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:104:8",
+   "jp": "聡史郎",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:105:0",
+   "jp": "沼咲",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:105:8",
+   "jp": "和明",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:106:0",
+   "jp": "戸松",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:106:8",
+   "jp": "平治",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:107:0",
+   "jp": "濡雅",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:107:8",
+   "jp": "蛍",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:108:8",
+   "jp": "彫蔵",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:109:0",
+   "jp": "貫指",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:109:8",
+   "jp": "タコス",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:110:0",
+   "jp": "一ノ瀬",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:110:8",
+   "jp": "社長",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:111:0",
+   "jp": "春原",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:111:8",
+   "jp": "チョコ",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:112:0",
+   "jp": "阿澄",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:112:8",
+   "jp": "智和",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:113:0",
+   "jp": "灰羽",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:113:8",
+   "jp": "充",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:114:0",
+   "jp": "寺田",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:114:8",
+   "jp": "才蔵",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:115:0",
+   "jp": "谷井",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:115:8",
+   "jp": "専務",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:116:0",
+   "jp": "加藤",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:116:8",
+   "jp": "雫",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:117:0",
+   "jp": "日佐壁",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:117:8",
+   "jp": "一文無",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:118:0",
+   "jp": "本郷",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:118:8",
+   "jp": "剛毛",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:119:0",
+   "jp": "星影",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:119:8",
+   "jp": "骸",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:120:0",
+   "jp": "田村",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:120:8",
+   "jp": "自演乙",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:121:0",
+   "jp": "真鍋",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:121:8",
+   "jp": "盲腸",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:122:0",
+   "jp": "前田",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:122:8",
+   "jp": "肉食系",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:123:0",
+   "jp": "蒔田",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:123:8",
+   "jp": "肉すけ",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:124:0",
+   "jp": "陸奥",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:124:8",
+   "jp": "陽一郎",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:125:0",
+   "jp": "牧之瀬",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:125:8",
+   "jp": "部長",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:126:0",
+   "jp": "矢来",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:126:8",
+   "jp": "課長",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:127:0",
+   "jp": "明野",
+   "en": "",
+   "box": "OriginHeroRandName.0",
+   "max": 7
+  },
+  {
+   "id": "OriginHeroRandName:127:8",
+   "jp": "メイン",
+   "en": "",
+   "box": "OriginHeroRandName.8",
+   "max": 7
+  }
+ ]
+}

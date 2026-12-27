@@ -1,0 +1,1572 @@
+{
+ "entries": [
+  {
+   "id": "OriginChara:0:0",
+   "jp": "ダミー",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:1:0",
+   "jp": "マヤ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:2:0",
+   "jp": "レイア",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:3:0",
+   "jp": "ピヨ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:4:0",
+   "jp": "セレナ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:5:0",
+   "jp": "ムラサキ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:6:0",
+   "jp": "ルール",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:7:0",
+   "jp": "ルゥ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:8:0",
+   "jp": "ラミュウ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:9:0",
+   "jp": "リール",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:10:0",
+   "jp": "千代",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:11:0",
+   "jp": "メナ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:12:0",
+   "jp": "ウェル",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:13:0",
+   "jp": "アン",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:14:0",
+   "jp": "ザンビ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:15:0",
+   "jp": "パレット",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:19:0",
+   "jp": "クレット",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:27:0",
+   "jp": "パイモン",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:28:0",
+   "jp": "ボティス",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:29:0",
+   "jp": "ブネ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:30:0",
+   "jp": "ウィネ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:31:0",
+   "jp": "セーレ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:32:0",
+   "jp": "キマレス",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:33:0",
+   "jp": "プエル",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:34:0",
+   "jp": "ストラス",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:35:0",
+   "jp": "レイム",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:36:0",
+   "jp": "アミー",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:37:0",
+   "jp": "マスター",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:38:0",
+   "jp": "兵士",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:45:0",
+   "jp": "店員",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:46:0",
+   "jp": "透明",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:50:0",
+   "jp": "エマ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:51:0",
+   "jp": "シャーリー",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:52:0",
+   "jp": "アニー",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:53:0",
+   "jp": "アデーレ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:54:0",
+   "jp": "ターシャ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:55:0",
+   "jp": "ポリー",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:56:0",
+   "jp": "アルマ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:57:0",
+   "jp": "エピィ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:58:0",
+   "jp": "コレット",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:59:0",
+   "jp": "悦子",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:60:0",
+   "jp": "律子",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:61:0",
+   "jp": "規子",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:62:0",
+   "jp": "典子",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:63:0",
+   "jp": "法子",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:64:0",
+   "jp": "徳子",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:65:0",
+   "jp": "則子",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:66:0",
+   "jp": "範子",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:67:0",
+   "jp": "節子",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:68:0",
+   "jp": "和子",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:69:0",
+   "jp": "靖子",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:70:0",
+   "jp": "姫輝",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:71:0",
+   "jp": "美結",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:72:0",
+   "jp": "凛花",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:73:0",
+   "jp": "恋星",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:74:0",
+   "jp": "優美",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:75:0",
+   "jp": "二愛",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:76:0",
+   "jp": "アケミ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:77:0",
+   "jp": "キャサリン",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:78:0",
+   "jp": "ミレイ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:79:0",
+   "jp": "レイカ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:80:0",
+   "jp": "楓",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:81:0",
+   "jp": "紅葉",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:82:0",
+   "jp": "風音",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:83:0",
+   "jp": "桔梗",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:84:0",
+   "jp": "山椒",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:85:0",
+   "jp": "銀杏",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:86:0",
+   "jp": "松枝",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:87:0",
+   "jp": "小梅",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:88:0",
+   "jp": "竹",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:89:0",
+   "jp": "天照",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:90:0",
+   "jp": "ＤＸー４９",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:91:0",
+   "jp": "ＬＴＦ０８",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:92:0",
+   "jp": "ＳＡＭ１３",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:93:0",
+   "jp": "ＲＰＧ０７",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:94:0",
+   "jp": "ＥＲー７３",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:95:0",
+   "jp": "ＡＱー５９",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:96:0",
+   "jp": "ＫＹー０７",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:97:0",
+   "jp": "ＭＮー９１",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:98:0",
+   "jp": "ＰＳ２３３",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:99:0",
+   "jp": "ＸＹＺ００",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:100:0",
+   "jp": "ジェーン",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:101:0",
+   "jp": "キャシー",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:102:0",
+   "jp": "パワー",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:103:0",
+   "jp": "グレイス",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:104:0",
+   "jp": "ブラフ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:105:0",
+   "jp": "ドローン",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:106:0",
+   "jp": "ダイク",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:107:0",
+   "jp": "ザリア",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:108:0",
+   "jp": "銃子",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:109:0",
+   "jp": "ガリィ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:110:0",
+   "jp": "藍子",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:111:0",
+   "jp": "平子",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:112:0",
+   "jp": "ブリギット",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:113:0",
+   "jp": "フレイヤ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:114:0",
+   "jp": "リリ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:115:0",
+   "jp": "ララ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:116:0",
+   "jp": "吉味",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:117:0",
+   "jp": "一舟",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:118:0",
+   "jp": "華麗",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:119:0",
+   "jp": "緑淵",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:120:0",
+   "jp": "綱子",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:121:0",
+   "jp": "理沙",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:122:0",
+   "jp": "英子",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:123:0",
+   "jp": "まひる",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:124:0",
+   "jp": "真由子",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:125:0",
+   "jp": "パティ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:126:0",
+   "jp": "加奈",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:127:0",
+   "jp": "悠凪",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:128:0",
+   "jp": "ＢＡ０１",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:129:0",
+   "jp": "陽子",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:130:0",
+   "jp": "凶子",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:131:0",
+   "jp": "まりや",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:132:0",
+   "jp": "さなえ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:133:0",
+   "jp": "イリス",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:134:0",
+   "jp": "キャラ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:135:0",
+   "jp": "ジジ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:136:0",
+   "jp": "ＺＡ１９",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:137:0",
+   "jp": "鶺鴒",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:138:0",
+   "jp": "胡蝶",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:139:0",
+   "jp": "ノエル",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:140:0",
+   "jp": "クロム",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:141:0",
+   "jp": "アイン",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:142:0",
+   "jp": "アリス",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:143:0",
+   "jp": "ツヴァイ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:144:0",
+   "jp": "ドライ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:145:0",
+   "jp": "ミーナ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:146:0",
+   "jp": "サラ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:147:0",
+   "jp": "エリー",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:148:0",
+   "jp": "ミリア",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:149:0",
+   "jp": "フュリー",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:150:0",
+   "jp": "キャロ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:151:0",
+   "jp": "リドリー",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:152:0",
+   "jp": "リーリン",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:153:0",
+   "jp": "フェリ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:154:0",
+   "jp": "アンネ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:155:0",
+   "jp": "ミント",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:156:0",
+   "jp": "エリス",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:157:0",
+   "jp": "フィオ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:158:0",
+   "jp": "ピア",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:159:0",
+   "jp": "エステラ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:160:0",
+   "jp": "リオ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:161:0",
+   "jp": "ロア",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:162:0",
+   "jp": "レナ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:163:0",
+   "jp": "ルカ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:164:0",
+   "jp": "魔璃亜",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:165:0",
+   "jp": "リンドウ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:166:0",
+   "jp": "パンジー",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:167:0",
+   "jp": "ボタン",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:168:0",
+   "jp": "スイセン",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:169:0",
+   "jp": "タンポポ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:170:0",
+   "jp": "カスミ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:171:0",
+   "jp": "サクラ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:172:0",
+   "jp": "キキョウ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:173:0",
+   "jp": "クチナシ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:174:0",
+   "jp": "レンゲ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:175:0",
+   "jp": "ユリ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:176:0",
+   "jp": "アイダテ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:177:0",
+   "jp": "ポピー",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:178:0",
+   "jp": "アオイ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:179:0",
+   "jp": "ラン",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:180:0",
+   "jp": "カクタス",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:181:0",
+   "jp": "ガザニア",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:182:0",
+   "jp": "サカキ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:183:0",
+   "jp": "サフラン",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:184:0",
+   "jp": "シオン",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:185:0",
+   "jp": "ステビア",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:186:0",
+   "jp": "ゼフィ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:187:0",
+   "jp": "ガーベラ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:188:0",
+   "jp": "ソリア",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:189:0",
+   "jp": "カティナ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:190:0",
+   "jp": "ソレイヌ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:191:0",
+   "jp": "アマンダ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:192:0",
+   "jp": "メフィメラ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:193:0",
+   "jp": "リリス",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:194:0",
+   "jp": "イヴ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:200:0",
+   "jp": "突撃ひよこ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:201:0",
+   "jp": "逆三角さん",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:202:0",
+   "jp": "プリティ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:203:0",
+   "jp": "水女",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:204:0",
+   "jp": "水の妖精",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:205:0",
+   "jp": "みいら",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:206:0",
+   "jp": "ふてぶて犬",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:207:0",
+   "jp": "突貫ひよこ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:208:0",
+   "jp": "ホーセン",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:209:0",
+   "jp": "闇追い人",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:210:0",
+   "jp": "ウンディネ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:211:0",
+   "jp": "ザ・ハンド",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:212:0",
+   "jp": "棒ナス",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:213:0",
+   "jp": "Ｃフクロウ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:214:0",
+   "jp": "ダーティ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:215:0",
+   "jp": "火女",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:216:0",
+   "jp": "マッチ魔女",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:217:0",
+   "jp": "サラマンダ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:218:0",
+   "jp": "ねむパンダ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:219:0",
+   "jp": "オリヅル号",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:220:0",
+   "jp": "火の妖精",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:221:0",
+   "jp": "雷女",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:222:0",
+   "jp": "雷の妖精",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:223:0",
+   "jp": "かんおけ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:224:0",
+   "jp": "隊長ひよこ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:225:0",
+   "jp": "鉛筆ロケト",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:226:0",
+   "jp": "お椀ガッパ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:227:0",
+   "jp": "らいじゅー",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:228:0",
+   "jp": "ワン入道",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:229:0",
+   "jp": "棺オケ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:230:0",
+   "jp": "雪女",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:231:0",
+   "jp": "桃三郎",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:232:0",
+   "jp": "インドラ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:233:0",
+   "jp": "ポセイどん",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:234:0",
+   "jp": "ひよこ総統",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:235:0",
+   "jp": "草ダン号",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:236:0",
+   "jp": "妖精タン",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:237:0",
+   "jp": "雷わっぱ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:238:0",
+   "jp": "ちぇんそー",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:239:0",
+   "jp": "封印柱",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:240:0",
+   "jp": "番兵ひよこ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:241:0",
+   "jp": "キュー公",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:242:0",
+   "jp": "風車王",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:243:0",
+   "jp": "ブクロウ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:244:0",
+   "jp": "パリピリ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:245:0",
+   "jp": "ＸＹＸ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:246:0",
+   "jp": "ナンバβ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  },
+  {
+   "id": "OriginChara:247:0",
+   "jp": "ナンバγ",
+   "en": "",
+   "box": "OriginChara.0",
+   "max": 31
+  }
+ ]
+}

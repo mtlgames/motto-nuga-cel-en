@@ -10,6 +10,8 @@
   with every member of an archive grown in phase 3.
 - `references/graphics.md` §Survey: the texture sweep must open every container type on the disc (`CL3L` here), or
   whole images (game over) are missing from the list.
+- `references/pipeline.md` §Extract: scan coverage by replacing every extracted string with "@" and searching what
+  is left; it found `#PAGE`-prefixed story lines the parser had taken for directives.
 - `scripts/psp.py`: parallel `Run`s can pick the same debugger port ("debugger port never opened"); retry once.
 - `references/emulator-qa.md` §Debug tool: PSP warps need no Lua: `cpu.breakpoint.add` on the script loader and
   `cpu.setReg` over PPSSPP's WebSocket (`tools/debug/warp.py`); `scene_states.py` has a PSP-shaped sibling in

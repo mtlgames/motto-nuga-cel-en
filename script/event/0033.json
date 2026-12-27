@@ -1,0 +1,39 @@
+{
+ "entries": [
+  {
+   "id": "ev33:76",
+   "jp": "ザンビ軍が攻めて来ました！",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev33:79",
+   "jp": "ザンビ軍の猛威がここまで…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev33:81",
+   "jp": "ここは絶対に死守して#nみせるわ！",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev33:84",
+   "jp": "私達は負けるわけには#nいかないのですから！",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev33:87",
+   "jp": "うん！　負けない！",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  }
+ ]
+}

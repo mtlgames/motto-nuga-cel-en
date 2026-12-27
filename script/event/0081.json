@@ -1,0 +1,409 @@
+{
+ "entries": [
+  {
+   "id": "ev81:75",
+   "jp": "ふっふふんふ～ん♪",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:83",
+   "jp": "あれ？　#nレイアちゃん、そのお饅頭#nどうしたの？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:84",
+   "jp": "ちょっと貰いすぎちゃって…#n食べる？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:86",
+   "jp": "#Kn[1,4]え？　いいの！？　#n食べる食べる～うまうま…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:87",
+   "jp": "#Kn[1,9999]美味しそう…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:88",
+   "jp": "#Kn[1,4]ん？　レイアちゃんやっぱり#n食べたいの？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:89",
+   "jp": "#Kn[1,9999]私はいいわ、#nもう少ししてからで…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:90",
+   "jp": "？　そうなの？　#nん、ごちそうさま～",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:94",
+   "jp": "ピヨちゃん…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:96",
+   "jp": "どうしたのムラサキちゃん？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:97",
+   "jp": "このお饅頭…#nピヨちゃん食べる？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:99",
+   "jp": "わーーーい！　#nありがと～んん！　#n今日は良い日だ～",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:108",
+   "jp": "ピヨちゃん、よく食べてるね…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:110",
+   "jp": "#Kn[1,4]うん！　レイアちゃんと#nムラサキちゃんが沢山お饅頭#nくれたから～",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:111",
+   "jp": "#Kn[1,9999]まだ食べれる？　#nこれもあげようか？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:113",
+   "jp": "え？　うん、いただきま～す。#nむぐむぐ…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:114",
+   "jp": "そろそろかな…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:115",
+   "jp": "ん？　なにが？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:119",
+   "jp": "ああ、躓いてしまいました",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:121",
+   "jp": "#Kn[1,0]うわッ！？　#nなにこれベトベトする…#nソース？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:122",
+   "jp": "#Kn[1,9999]美味しそうになったわね…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:125",
+   "jp": "ピヨ…ここに寝て？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:127",
+   "jp": "な、なんで？　いつもは机に#n登ると怒るくせに…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:130",
+   "jp": "だって…立ったままだと#n食べにくいでしょ？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:134",
+   "jp": "え、ええっ！？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:137",
+   "jp": "面倒だわ、#n縛ってしまいましょう…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:140",
+   "jp": "はい…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:142",
+   "jp": "う、うわわわッ！　#n助けてーーーーー！！",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:155",
+   "jp": "ガクガク…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:158",
+   "jp": "ピヨ？　いるー？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": "マヤ"
+  },
+  {
+   "id": "ev81:161",
+   "jp": "#Kn[0,0]！？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:163",
+   "jp": "#Kn[0,9999]…返事がないわね。#nピヨの匂いはするのに…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": "レイア"
+  },
+  {
+   "id": "ev81:166",
+   "jp": "おなか…空きました",
+   "en": "",
+   "box": "dialogue",
+   "speaker": "ムラサキ"
+  },
+  {
+   "id": "ev81:167",
+   "jp": "ガクガクガクガク…！",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:170",
+   "jp": "居ないようですね…#n別の場所を探しましょうか",
+   "en": "",
+   "box": "dialogue",
+   "speaker": "セレナ"
+  },
+  {
+   "id": "ev81:173",
+   "jp": "はい…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": "マヤ"
+  },
+  {
+   "id": "ev81:179",
+   "jp": "…ふう",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:182",
+   "jp": "#Kn[0,0]ひぃッ！！",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:184",
+   "jp": "#Kn[0,9999]ピヨ？　いますの～？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": "ルゥ"
+  },
+  {
+   "id": "ev81:186",
+   "jp": "ルゥちゃん！？　#n今開けるね！",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:189",
+   "jp": "どうしましたの？　#n珍しくカギなんか…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": "ルゥ"
+  },
+  {
+   "id": "ev81:191",
+   "jp": "ルゥちゃーーーん！　#nみんながピヨを食べようと#nするんだよーーー！",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:192",
+   "jp": "あらあら、そんなに泣いたら#n折角のソースが流れてしまい#nますわ",
+   "en": "",
+   "box": "dialogue",
+   "speaker": "ルゥ"
+  },
+  {
+   "id": "ev81:194",
+   "jp": "え？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:202",
+   "jp": "あーーーん",
+   "en": "",
+   "box": "dialogue",
+   "speaker": "ルゥ"
+  },
+  {
+   "id": "ev81:209",
+   "jp": "#Kn[0,0]キャーーーーーー！！！",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:211",
+   "jp": "#Kn[0,9999]はあはあはぁ…ゆ、夢？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:214",
+   "jp": "そ、そうだよね…#nみんながそんな…",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:216",
+   "jp": "ピヨ～？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": "ルゥ"
+  },
+  {
+   "id": "ev81:218",
+   "jp": "#Kn[0,0]わわッ！　レイアちゃん！？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:220",
+   "jp": "#Kn[0,9999]どうしたのよ？　#nお昼寝でもしてたの？　#n食べてすぐ寝ると太るわよ？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": "ルゥ"
+  },
+  {
+   "id": "ev81:222",
+   "jp": "#Kn[0,6]う、うん！　気をつける！",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:223",
+   "jp": "#Kn[0,9999]？　えらく返事がいいわね…#nあ、ところでさ",
+   "en": "",
+   "box": "dialogue",
+   "speaker": "ルゥ"
+  },
+  {
+   "id": "ev81:225",
+   "jp": "なに？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:227",
+   "jp": "ピヨコ饅頭貰ったんだけど、#n良かったら食べない？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": "ルゥ"
+  },
+  {
+   "id": "ev81:231",
+   "jp": "いやぁぁぁぁぁぁぁぁ！！！",
+   "en": "",
+   "box": "dialogue",
+   "speaker": ""
+  },
+  {
+   "id": "ev81:235",
+   "jp": "な、なんなの…？",
+   "en": "",
+   "box": "dialogue",
+   "speaker": "ルゥ"
+  },
+  {
+   "id": "ev81:237",
+   "jp": "ピヨ好感度+3",
+   "en": "",
+   "box": "notice"
+  }
+ ]
+}
