@@ -75,14 +75,16 @@
    "en": "#Kn[0,00]Victory to us! Glory to Yellow Frau!",
    "box": "dialogue",
    "speaker": "ルカ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev229:97",
    "jp": "#Kn[0,9999]#Kn[1,00]勝利を～！",
    "en": "#Kn[0,9999]#Kn[1,00]To victoryyy!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "shout": true
   },
   {
    "id": "ev229:99",
@@ -90,7 +92,8 @@
    "en": "#Kn[1,9999]#Kn[0,00]To victoryyy~",
    "box": "dialogue",
    "speaker": "ロア",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev229:101",

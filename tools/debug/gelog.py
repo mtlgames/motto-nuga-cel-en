@@ -8,11 +8,16 @@ texture drawn in 3D only, which has no place of its own on the screen.
 video memory, both as they are on the disc. In an English build an id with "JP:" in front is a texture that should have
 been redrawn and was not."""
 import argparse
+import functools
 import hashlib
+import math
 import shutil
 import struct
 import sys
+import zlib
 from pathlib import Path
+
+import numpy as np
 
 HERE = Path(__file__).resolve().parent
 sys.path += [str(HERE), str(HERE.parent)]
@@ -25,6 +30,14 @@ MEMORY = ((0x04000000, 0x04200000), (0x08000000, 0x0A000000))       # video memo
 ROOT = HERE.parents[1]
 
 
+def marked_rows():
+    """gfx.rows() with a hash of the row's contents for its place: a row that was changed counts as another label, one
+    that only moved in its file as the same."""
+    def mark(where, *row):
+        return f"{where.split(':')[0]}~{zlib.crc32(repr(row).encode()):08x}"
+    return {key: [(mark(*row), *row[1:]) for row in rows] for key, rows in gfx.rows().items()}
+
+
 def pixels(raw):
     """The pixel bytes of an ART2, without header and palette."""
     bpp, w, h, _ = art2.header(raw)
@@ -35,7 +48,7 @@ class Names:
     """Texture ids of gfx/*.tsv by the pixels the build puts in RAM for them (English) or the dump has (`jp`)."""
 
     def __init__(self, jp=False):
-        self.rows = gfx.rows()                 # id -> [(place in gfx/, box, clear, text, style)]
+        self.rows = marked_rows()              # id -> [(mark, box, clear, text, style)]
         self.known = {}                        # length -> {md5 of the pixels: [ids]}: the same art can have two palettes
         built = {} if jp else gfx.redraws(self.rows)
         for key in self.rows:
@@ -43,6 +56,13 @@ class Names:
             self.add(key, original if jp else pixels(built[key][0]))
             if not jp and pixels(built[key][0]) != original:
                 self.add("JP:" + key, original)
+
+    @functools.lru_cache(None)
+    def ink(self, key, where):
+        """(x, y, w, h) of a label's letters in its texture."""
+        _, w, h, _ = art2.header(gfx.raw_of(key))
+        _, box, _, text, style = next(row for row in self.rows[key] if row[0] == where)
+        return gfx.ink((h, w), box, text, style)
 
     def add(self, key, data):
         if len(set(data)) == 1:
@@ -153,10 +173,18 @@ def walk(memory, start):
 
 
 def boxes(points, kind):
-    """The rectangles of a primitive as (u0, v0, u1, v1, x0, y0, x1, y1), u and v in the order of x and y."""
+    """The rectangles of a primitive as (u0, v0, u1, v1, x0, y0, x1, y1), u and v in the order of x and y. A piece drawn at
+    an angle is the texels' rectangle and a ninth item, the matrix that takes (u, v, 1) to (x, y)."""
     per = {6: 2, 3: 6}.get(kind) or max(1, len(points))      # sprites, triangles two by two; a strip is one piece
     for i in range(0, len(points), per):
         part = points[i:i + per]
+        if len(part) > 2:
+            grid = np.array(part, float)
+            matrix, _, rank, _ = np.linalg.lstsq(np.c_[grid[:, :2], np.ones(len(grid))], grid[:, 2:], rcond=None)
+            if rank == 3 and max(abs(matrix[0, 1]), abs(matrix[1, 0])) > 0.02:
+                (u0, v0), (u1, v1) = grid[:, :2].min(0), grid[:, :2].max(0)
+                yield u0, v0, u1, v1, *grid[:, 2:].min(0), *grid[:, 2:].max(0), tuple(map(tuple, matrix))
+                continue
         left, right = min(part, key=lambda p: p[2]), max(part, key=lambda p: p[2])
         top, low = min(part, key=lambda p: p[3]), max(part, key=lambda p: p[3])
         yield left[0], top[1], right[0], low[1], left[2], top[3], right[2], low[3]
@@ -164,10 +192,10 @@ def boxes(points, kind):
 
 def joined(pieces):
     """Pieces side by side in the texture and on the screen as one, whatever order they were drawn in."""
-    out = []
-    for piece in sorted(set(pieces), key=lambda b: (b[1], b[5], b[4])):
+    out = [piece for piece in set(pieces) if len(piece) == 9]
+    for piece in sorted({piece for piece in pieces if len(piece) == 8}, key=lambda b: (b[1], b[5], b[4])):
         last = out[-1] if out else None
-        if last and (last[1], last[3], last[5], last[7]) == (piece[1], piece[3], piece[5], piece[7]) \
+        if last and len(last) == 8 and (last[1], last[3], last[5], last[7]) == (piece[1], piece[3], piece[5], piece[7]) \
                 and abs(last[2] - piece[0]) <= 1 and abs(last[6] - piece[4]) <= 1:
             out[-1] = (*last[:2], *piece[2:4], *last[4:6], *piece[6:])
         else:
@@ -198,23 +226,43 @@ def drawn(game, names):
 
 
 def labels(names, found):
-    """[(texture, place in gfx/, text, screen box)] of the labels whose box was drawn whole, on the screen."""
+    """[(texture, place in gfx/, text, screen box)] of the labels whose letters were drawn whole, on the screen. The game
+    cuts its pictures as it likes, so the pieces that put a label at the same place count together."""
     out = []
     for key, places in found.items():
-        for where, (x, y, w, h), _, text, _ in names.rows.get(key, ()):
-            for u0, v0, u1, v1, x0, y0, x1, y1 in places:
-                if u0 == u1 or v0 == v1:
+        for where, _, _, text, _ in names.rows.get(key, ()):
+            if not text:
+                continue
+            x, y, w, h = names.ink(key, where)
+            slack = 2 if min(w, h) > 8 else 1            # an outline may lose its rim
+            spots = {}
+            for piece in places:
+                if piece[0] == piece[2] or piece[1] == piece[3]:
                     continue
-                if min(u0, u1) <= x + 1 and max(u0, u1) >= x + w - 1 and min(v0, v1) <= y + 1 \
-                        and max(v0, v1) >= y + h - 1:
-                    fx, fy = (x1 - x0) / (u1 - u0), (y1 - y0) / (v1 - v0)
-                    xs = sorted((x0 + (x - u0) * fx, x0 + (x + w - u0) * fx))
-                    ys = sorted((y0 + (y - v0) * fy, y0 + (y + h - v0) * fy))
-                    if xs[0] >= -4 and ys[0] >= -4 and xs[1] <= 484 and ys[1] <= 276:
-                        out.append((key, where, text, tuple(round(v) for v in (xs[0], ys[0], xs[1] - xs[0],
-                                                                              ys[1] - ys[0]))))
-                        break
+                box = on_screen(piece, (x, y, w, h))
+                if box[0] < -4 or box[1] < -4 or box[0] + box[2] > 484 or box[1] + box[3] > 276:
+                    continue
+                mask = next((m for b, m in spots.items() if max(abs(p - q) for p, q in zip(b, box)) <= 3), None)
+                if mask is None:
+                    mask = spots[box] = np.zeros((h, w), bool)
+                (u0, u1), (v0, v1) = sorted((piece[0] - x, piece[2] - x)), sorted((piece[1] - y, piece[3] - y))
+                mask[max(0, math.floor(v0)):max(0, math.ceil(v1)), max(0, math.floor(u0)):max(0, math.ceil(u1))] = True
+            whole = [box for box, mask in spots.items() if mask[slack:h - slack, slack:w - slack].all()]
+            if whole:
+                out.append((key, where, text, whole[0]))
     return out
+
+
+def on_screen(piece, box):
+    """The screen rectangle (x, y, w, h) where a piece's mapping puts a rectangle of the texture."""
+    x, y, w, h = box
+    u0, v0, u1, v1, x0, y0, x1, y1 = piece[:8]
+    matrix = np.array(piece[8]) if len(piece) == 9 else np.array(
+        [[(x1 - x0) / (u1 - u0), 0], [0, (y1 - y0) / (v1 - v0)],
+         [x0 - u0 * (x1 - x0) / (u1 - u0), y0 - v0 * (y1 - y0) / (v1 - v0)]])
+    corners = np.array([(u, v, 1) for u in (x, x + w) for v in (y, y + h)]) @ matrix
+    low, high = corners.min(0), corners.max(0)
+    return tuple(int(round(n)) for n in (*low, *(high - low)))
 
 
 def main():

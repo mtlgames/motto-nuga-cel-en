@@ -209,7 +209,8 @@
    "en": "Serena-san is so composed...#nI wonder if that's what they#ncall grown-up charm...",
    "box": "dialogue",
    "speaker": "マヤ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev79:177",
@@ -341,7 +342,8 @@
    "en": "#Kn[1,9999]#Kn[0,0]Wha--!? Hey!! Read the room, Piyo!",
    "box": "dialogue",
    "speaker": "レイア",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev79:224",

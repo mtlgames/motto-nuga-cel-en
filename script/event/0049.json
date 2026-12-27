@@ -381,7 +381,8 @@
    "en": "Haaaaaaaaah!!!",
    "box": "dialogue",
    "speaker": "ラミュウ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev49:280",

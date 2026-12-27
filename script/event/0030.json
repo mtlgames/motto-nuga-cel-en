@@ -3,10 +3,11 @@
   {
    "id": "ev30:76",
    "jp": "ここに絶対なにかあるはず…。#n『#Color[3]欠落たる異聞書#Color[0]』の秘密が…",
-   "en": "There must be something here... The#nsecret of the '#Color[3]Lost Apocrypha#Color[0]'...",
+   "en": "There must be something#nhere... The secret of#nthe '#Color[3]Lost Apocrypha#Color[0]'...",
    "box": "dialogue",
    "speaker": "アン",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev30:77",
@@ -14,7 +15,8 @@
    "en": "Found it!",
    "box": "dialogue",
    "speaker": "アン",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev30:80",
@@ -22,7 +24,8 @@
    "en": "#Kn[0,0]!? N-No... It can't be!!",
    "box": "dialogue",
    "speaker": "アン",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev30:82",
@@ -45,7 +48,8 @@
    "en": "#Kn[0,0]You're... Lamyu Belias!?",
    "box": "dialogue",
    "speaker": "アン",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev30:87",
@@ -59,7 +63,8 @@
    "jp": "残念だがあんたには#nここで死んでもらうよ！！",
    "en": "Sorry to say, but this#nis where you die!!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "shout": true
   },
   {
    "id": "ev30:90",
@@ -81,7 +86,8 @@
    "jp": "そうだよ！　#nアンタはジャマなんだよ！　#nザンビ軍にとってはな！！",
    "en": "That's right! You're the one in the#nway! In the way of the Zanbi Army!!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "shout": true
   },
   {
    "id": "ev30:94",

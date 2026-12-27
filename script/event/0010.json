@@ -163,7 +163,8 @@
    "en": "#Kn[1,9999]I suppose boiling a whole#nfairy tale down to 5 lines#nis clever, in a sense...?",
    "box": "dialogue",
    "speaker": "ルゥ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev10:109",

@@ -91,4 +91,7 @@ f06605e0a4	44,101,11,8	copy:44,91			align=c
 f06605e0a4	32,101,11,8	copy:29,93			align=c
 f06605e0a4	89,101,11,8	copy:91,93			align=c
 f06605e0a4	62,95,26,8	clear			align=c
-d0c2c17efd	32,98,70,72	inpaint	Crushing\nDefeat	result	at=4,80,120,108 size=33 gap=34 minx=0.5 fill=#4a2020>#a018b0 stroke=#f098c8:4,#3c1c10:2.5
+d0c2c17efd	33,86,26,18	fill:#e49ce4		result	align=c
+d0c2c17efd	67,86,26,18	fill:#e49ce4		result	align=c
+d0c2c17efd	59,96,8,8	fill:#e49ce4		result	align=c
+d0c2c17efd	27,100,75,60	inpaint	Crushing\nDefeat	result	at=4,75,120,108 size=33 gap=34 minx=0.5 fill=#4a2020>#a018b0 stroke=#f098c8:4,#3c1c10:2.5

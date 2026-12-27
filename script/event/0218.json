@@ -133,7 +133,8 @@
    "jp": "ストップ！ストーーップ！#n大丈夫！ルカ姉は#n上手くやってるよ！",
    "en": "Stop! Stooop! It's okay!#nYou're doing great, Luka-nee!",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "shout": true
   },
   {
    "id": "ev218:113",

@@ -85,8 +85,10 @@ the next instruction (0x088406EC): it is a comment, so its strings are never sho
 
 `docs/boxes.tsv` has one row per box, measured on the ruler build (`tools/marker.py ruler`), where every line is digits
 until past the edge. `tools/fit.py` knows which box each string is drawn in and checks the English against it.
-The dialogue box takes two shapes, a bar across the screen and an oval balloon; the row holds the balloon, the
-narrower one.
+A dialogue line (opcode 0xCD) says in parameter 0 where it goes: 0 the left speaker, whose balloon is on the right, 1 the
+right speaker with the balloon on the left, 2 the bar across the screen. Parameter 1 is the balloon's shape: 0 oval, 1
+thought cloud, 2 jagged. The rim leaves each shape another width, so `text.py` marks lines in clouds and jagged balloons
+`shout` and `docs/boxes.tsv` has a row for each: `dialogue`, `dialogue_right`, `dialogue_shout`, `dialogue_shout_right`.
 
 ## The rest of the ELF's data
 

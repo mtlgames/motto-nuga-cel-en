@@ -188,3 +188,11 @@ def test_codes_roundtrip():
     pages = "題\r\n\r\n#PAGE「一」\r\n二\r\n#END\r\n".encode("cp932").ljust(64, b"\0")
     assert text.story_strings(pages) == ["題", "「一」#n二"]
     assert text.story_write(pages, {i: s.encode("cp932") for i, s in enumerate(text.story_strings(pages))}) == pages
+
+
+def test_no_empty_story_page():
+    full = b"line\r\n" * 15
+    assert text.drop_empty_pages(full + b"#PAGE\r\nnext\r\n#END\r\n") == (full + b"\r\nnext\r\n#END\r\n").ljust(len(full) + 19, b"\0")
+    assert text.drop_empty_pages(full + b"#CG[3]\r\n#PAGEnext\r\n").rstrip(b"\0") == full + b"#CG[3]\r\nnext\r\n"
+    for kept in (full[6:] + b"#PAGE\r\nnext\r\n", full + b"one\r\n#PAGE\r\nnext\r\n"):
+        assert text.drop_empty_pages(kept) == kept

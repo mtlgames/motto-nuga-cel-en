@@ -259,9 +259,10 @@
   {
    "id": "ev94:170",
    "jp": "#Kn[1,14]んなッ！？　小さい！　#n人間が小さいですわ！　#n饅頭一つでなんですか！？",
-   "en": "#Kn[1,14]Wha--!? How petty! What a small man#nyou are! All of this over a single bun!?",
+   "en": "#Kn[1,14]Wha--!? How petty! What#na small man you are! All#nof this over a single bun!?",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "shout": true
   },
   {
    "id": "ev94:172",
@@ -291,21 +292,24 @@
    "jp": "#Kn[1,9999]やっぱりセレナにもそういう#n風に見えますのね…",
    "en": "#Kn[1,9999]So it does look that#nway to Serena, too...",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "shout": true
   },
   {
    "id": "ev94:183",
    "jp": "このままここに居ても良いの#nかしら…？　#nどうすればさり気なく…",
-   "en": "Is it really all right for me to stay here#nlike this...? How might I casually...",
+   "en": "Is it really all right for me#nto stay here like this...?#nHow might I casually...",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "shout": true
   },
   {
    "id": "ev94:185",
    "jp": "あら？　…なんで私は一生懸命#nミナトに居ようとしているの#nかしら…？",
    "en": "Hm? ...Why am I trying so#nvery hard to stay in Minato...?",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "shout": true
   },
   {
    "id": "ev94:187",
@@ -349,7 +353,8 @@
    "jp": "#Kn[1,0]な、なんですの！？　#nみんなして私の顔を見つめて！",
    "en": "#Kn[1,0]Wh-What is it!? Why is#neveryone staring at my face!?",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "shout": true
   },
   {
    "id": "ev94:205",

@@ -15,8 +15,8 @@ import fit
 CODE = r"#(?:n|[A-Z][A-Za-z]*(?:\[[^\]]*\])?)|\[(?:lf|cr|tab)\]"
 LEAD = re.compile(rf"(?:{CODE.replace('n|', '', 1)})+")   # codes before the first letter; a line break is no lead
 ROW = re.compile(r"#X\[-20\]")   # tutorials move the pen at the start of every row
-FLOWS = {"dialogue", "dialogue_right", "bar", "speech", "story", "help", "board", "area_help", "OriginFacilities.32", "save_message",
-         "shop_text", "formation_help"}   # groups whose text is prose: the others hold rows that must stay rows
+FLOWS = {"dialogue", "dialogue_right", "dialogue_shout", "dialogue_shout_right", "bar", "speech", "story", "help",
+         "board", "area_help", "OriginFacilities.32", "save_message", "shop_text", "formation_help"}   # groups whose text is prose: the others hold rows that must stay rows
 _boxes = None
 
 

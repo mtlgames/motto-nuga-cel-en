@@ -133,7 +133,8 @@
    "en": "Ngh... Gahk!!!",
    "box": "dialogue",
    "speaker": "クレット",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev203:124",

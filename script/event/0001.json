@@ -36,7 +36,8 @@
    "en": "Well, to put it bluntly, this#nisn't that kind of game!",
    "box": "dialogue",
    "speaker": "クレット",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev1:85",
@@ -88,7 +89,8 @@
    "en": "#Kn[0,14]Y-You idiot! What are you saying!?",
    "box": "dialogue",
    "speaker": "クレット",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev1:95",
@@ -96,7 +98,8 @@
    "en": "#Kn[0,9999]Don't go blurting things like that!#nWe've got it hard enough as it is!",
    "box": "dialogue",
    "speaker": "クレット",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev1:97",
@@ -253,7 +256,8 @@
    "en": "W-Well, I want no part of this#nclowning around! Don't#nlump me in with you lot!",
    "box": "dialogue",
    "speaker": "レイア",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev1:132",
@@ -563,7 +567,8 @@
    "en": "#Kn[0,0]Meow-what!?",
    "box": "dialogue",
    "speaker": "クレット",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev1:227",
@@ -575,7 +580,7 @@
   {
    "id": "ev1:229",
    "jp": "にゃるほど…#n『#Color[3]欠落たる異聞書#Color[0]』か",
-   "en": "I see-ow... The '#Color[3]Lost Apocrypha#Color[0]', huh?",
+   "en": "I see-ow...#nThe '#Color[3]Lost Apocrypha#Color[0]', huh?",
    "box": "dialogue",
    "speaker": "クレット",
    "balloon": "right"
@@ -748,7 +753,8 @@
    "en": "#Kn[0,0]Hey, Piyo! Wh-What are you saying!?",
    "box": "dialogue",
    "speaker": "レイア",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev1:285",
@@ -756,7 +762,8 @@
    "en": "#Kn[0,9999]#Kn[0,14]I never said anything of the#nsort! Don't go making things up!",
    "box": "dialogue",
    "speaker": "レイア",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev1:287",
@@ -771,7 +778,8 @@
    "en": "#Kn[0,10]Hey! Be quiet!",
    "box": "dialogue",
    "speaker": "レイア",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev1:290",
@@ -825,7 +833,8 @@
    "en": "Wait, Leia! Piyo-chan's eyes#nhave rolled back in her head!",
    "box": "dialogue",
    "speaker": "マヤ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev1:310",
@@ -841,7 +850,8 @@
    "en": "Piyo-chan!",
    "box": "dialogue",
    "speaker": "マヤ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev1:316",
@@ -849,7 +859,8 @@
    "en": "#Kn[0,0]Hey, Piyo! Pull yourself together!",
    "box": "dialogue",
    "speaker": "レイア",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev1:318",
@@ -997,7 +1008,8 @@
    "en": "Mrow! N-No, you can't!#nNot in your condition!",
    "box": "dialogue",
    "speaker": "クレット",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev1:364",
@@ -1091,7 +1103,8 @@
    "en": "With this girl, it's hard to say#nif she tripped because she's a#nklutz or because she's frail...",
    "box": "dialogue",
    "speaker": "クレット",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev1:401",
@@ -1165,7 +1178,8 @@
    "en": "And with that, every Master in#nthis world has risen up... All#naccording to plan... Heh heh heh.",
    "box": "dialogue",
    "speaker": "？？？",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   }
  ]
 }

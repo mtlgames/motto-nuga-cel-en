@@ -165,7 +165,8 @@
    "en": "Come and get me!",
    "box": "dialogue",
    "speaker": "クレット",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   }
  ]
 }

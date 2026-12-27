@@ -214,14 +214,16 @@
    "jp": "えぇっ！？",
    "en": "Whaaat!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "shout": true
   },
   {
    "id": "ev12:136",
    "jp": "#Kn[1,0]ムラサキ…あなたなんで#nそんなこと知ってるの！？",
    "en": "#Kn[1,0]Murasaki... How do you#nknow something like that!?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "shout": true
   },
   {
    "id": "ev12:137",
@@ -709,7 +711,8 @@
    "en": "Heh heh... Serena... Let's#nenjoy ourselves, shall#nwe... Heh heh heh...",
    "box": "dialogue",
    "speaker": "ラミュウ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   }
  ]
 }

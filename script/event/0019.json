@@ -38,7 +38,8 @@
    "en": "To be frank, the only major powers#nleft are Chiyoda and Shinjuku...",
    "box": "dialogue",
    "speaker": "クレット",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev19:81",
@@ -46,7 +47,8 @@
    "en": "...so it was partly just a#nprocess of elimination.",
    "box": "dialogue",
    "speaker": "クレット",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev19:83",
@@ -221,7 +223,8 @@
    "jp": "ククク…バケモノめ…#nその力…利用してやる…",
    "en": "Heh heh heh... Monster...#nI'll be making good use#nof that power of yours...",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "ラミュウ",
+   "shout": true
   },
   {
    "id": "ev19:158",

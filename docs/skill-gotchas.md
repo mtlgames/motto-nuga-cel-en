@@ -83,3 +83,5 @@
 - `scripts/jp_left.py`: 1.7 s for a 4.7 MB file; the same runs as one `re` pattern take 20 ms (`verify.RUN`).
 - `scripts/romdiff.py`: 20 s on a disc image whose files moved (it bisects byte by byte inside allowed ranges); comparing
   the gaps between writes as blocks takes under a second.
+- `references/platform-psp.md`: keystone 0.9.2 once returned `(None, 0)` without an error for good MIPS code (1 test run; 0 of 20,000 calls when repeated): check the length of what it gives and ask again.
+- `references/pipeline.md` (Checks): `git commit ...; echo $?; git log` in a background job ends with exit code 0 although the hook refused the commit: read `git log` before pushing or reporting it.

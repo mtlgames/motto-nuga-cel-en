@@ -50,9 +50,13 @@ def assemble(code, addr):
     """Machine words of `code` (one instruction per line, noreorder)."""
     lines = [line.split("//")[0].strip() for line in code.strip().splitlines()]
     lines = [line for line in lines if line]
-    ks = keystone.Ks(keystone.KS_ARCH_MIPS, keystone.KS_MODE_MIPS32 + keystone.KS_MODE_LITTLE_ENDIAN)
-    out, _ = ks.asm(".set noreorder\n.set noat\n" + "\n".join(lines), addr)
     count = sum(not line.endswith(":") for line in lines)
+    for _ in range(3):           # seen once: keystone 0.9.2 read no statement in good code and reported no error
+        ks = keystone.Ks(keystone.KS_ARCH_MIPS, keystone.KS_MODE_MIPS32 + keystone.KS_MODE_LITTLE_ENDIAN)
+        out, _ = ks.asm(".set noreorder\n.set noat\n" + "\n".join(lines), addr)
+        if out or not count:
+            break
+    out = out or []
     if len(out) != 4 * count:
         raise ValueError(f"{len(out) // 4} instructions from {count} lines at {addr:x}")
     return bytes(out)

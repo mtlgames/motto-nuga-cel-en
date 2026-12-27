@@ -21,21 +21,24 @@
    "en": "#Kn[0,14]You lot! How dare you gang up and#nbeat me to a pulp in the tutorial!",
    "box": "dialogue",
    "speaker": "クレット",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev212:82",
    "jp": "#Kn[0,9999]#Kn[1,0]ええ！？",
    "en": "#Kn[0,9999]#Kn[1,0]Whaaat!?",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "shout": true
   },
   {
    "id": "ev212:84",
    "jp": "#Kn[1,9999]#Kn[1,6]い、意外に執念深いのね…",
    "en": "#Kn[1,9999]#Kn[1,6]Y-You really know how#nto hold a grudge...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "shout": true
   },
   {
    "id": "ev212:85",
@@ -43,7 +46,8 @@
    "en": "#Kn[1,9999]This time I'll take you on for real!",
    "box": "dialogue",
    "speaker": "クレット",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev212:89",
@@ -51,14 +55,16 @@
    "en": "Heh heh heh. Once I'm in this#nform, I can't go easy on you.",
    "box": "dialogue",
    "speaker": "クレット",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev212:91",
    "jp": "#Kn[1,0]えー！？#nちょっと待ってクレット！！",
    "en": "#Kn[1,0]Whaaat!? Wait a second, Crett!!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "shout": true
   },
   {
    "id": "ev212:93",
@@ -66,7 +72,8 @@
    "en": "#Kn[1,9999]No more talk! And by the way,#nlose and it's GAME OVER!",
    "box": "dialogue",
    "speaker": "クレット",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev212:140",
@@ -89,7 +96,8 @@
    "en": "#Kn[0,10]Mrow!? Th-This was... Right!#nIt was just a little surprise!",
    "box": "dialogue",
    "speaker": "クレット",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev212:145",
@@ -118,7 +126,8 @@
    "jp": "ちょまっ、いやーーーー！！",
    "en": "Wai--! Noooooooo!!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "shout": true
   },
   {
    "id": "ev212:153",

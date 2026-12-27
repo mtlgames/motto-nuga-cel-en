@@ -51,7 +51,8 @@
    "en": "Aaaaaah! I am not Ruu!",
    "box": "dialogue",
    "speaker": "ルール",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev15:94",
@@ -59,7 +60,8 @@
    "en": "I am the magical girl! Mutel#nRuru! And do not forget it!",
    "box": "dialogue",
    "speaker": "ルール",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev15:98",

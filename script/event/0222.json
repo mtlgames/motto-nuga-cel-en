@@ -140,7 +140,8 @@
    "jp": "#Kn[0,9999]待った！ちょっと待った！",
    "en": "#Kn[0,9999]Wait! Wait just a second!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "shout": true
   },
   {
    "id": "ev222:115",
@@ -177,7 +178,8 @@
    "jp": "#Kn[0,9999]ああああぁぁ！#nゴメン！悪かった！全部私が#n悪いって説明するから！",
    "en": "#Kn[0,9999]Aaaaaaargh! Sorry! My bad!#nI'll tell them it was all my fault!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "shout": true
   },
   {
    "id": "ev222:125",
@@ -237,7 +239,8 @@
    "jp": "#Kn[1,9999]ロ、ロア！！あんた#nあたしを騙したなぁ！！！#nこら、待て～～～！！",
    "en": "#Kn[1,9999]R-Roa!! You tricked me!!!#nHey, get back heeere!!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "shout": true
   }
  ]
 }

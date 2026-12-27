@@ -295,7 +295,8 @@
    "en": "#Kn[0,0]Leia!?",
    "box": "dialogue",
    "speaker": "マヤ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev86:189",
@@ -310,7 +311,8 @@
    "en": "#Kn[0,0]Murasaki!!",
    "box": "dialogue",
    "speaker": "マヤ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev86:194",

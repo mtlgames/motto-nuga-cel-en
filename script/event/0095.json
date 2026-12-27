@@ -48,7 +48,8 @@
    "jp": "#Kn[1,0]うわぁあ！！",
    "en": "#Kn[1,0]Uwaaah!!",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "shout": true
   },
   {
    "id": "ev95:88",
@@ -56,7 +57,8 @@
    "en": "#Kn[1,9999]#Kn[0,0]Hyaaaah!!",
    "box": "dialogue",
    "speaker": "ピヨ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev95:90",
@@ -123,7 +125,8 @@
    "jp": "#Kn[0,9999]待ちなさいピヨ～～ッ！！",
    "en": "#Kn[0,9999]Piyooooo! Come back heeeere!!",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "shout": true
   },
   {
    "id": "ev95:111",
@@ -212,7 +215,8 @@
    "jp": "#Kn[1,0]襲われた！？",
    "en": "#Kn[1,0]He got ATTACKED!?",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "shout": true
   },
   {
    "id": "ev95:136",
@@ -314,7 +318,7 @@
   {
    "id": "ev95:156",
    "jp": "#Kn[1,9999]あ、ピヨちゃん！　#n待って～…はぁ…私の分…#n残ってるといいなぁ",
-   "en": "#Kn[1,9999]Ah, Piyo-chan! Wait for meee... Hah...#nI hope there's some left for me...",
+   "en": "#Kn[1,9999]Ah, Piyo-chan! Wait for#nmeee... Hah... I hope#nthere's some left for me...",
    "box": "dialogue",
    "speaker": "マヤ",
    "balloon": "right"
@@ -440,16 +444,18 @@
   {
    "id": "ev95:212",
    "jp": "なんでこんなに必死になったの#nかしら…ってもう流石に#nわかりましたわ",
-   "en": "Why was I so desperate, I wonder...?#nNo, by now even I can see why.",
+   "en": "Why was I so desperate,#nI wonder...? No, by now#neven I can see why.",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "shout": true
   },
   {
    "id": "ev95:213",
    "jp": "私、ミナトのマスターの#nことが…",
    "en": "I... The Master of Minato... I...",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "shout": true
   },
   {
    "id": "ev95:214",

@@ -109,7 +109,7 @@
   {
    "id": "ev62:107",
    "jp": "第１問。#nザンビ軍はなぜ人々を#n戦わせたのでしょうか？",
-   "en": "Question one. Why did the Zanbi Army#nmake people fight each other?",
+   "en": "Question one. Why did#nthe Zanbi Army make#npeople fight each other?",
    "box": "dialogue",
    "speaker": "クレット",
    "balloon": "right"
@@ -172,7 +172,8 @@
    "jp": "えっ！？　#nクレットはザンビじゃない！？",
    "en": "What!? Crett isn't Zanbi!?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "shout": true
   },
   {
    "id": "ev62:126",
@@ -210,7 +211,8 @@
    "jp": "ザンビの正体…#nそれはレッドランス軍マスター#n#Swap[0]！",
    "en": "Zanbi's true identity... is the Master#nof the Red Lance army, #Swap[0]!",
    "box": "dialogue",
-   "speaker": "アン"
+   "speaker": "アン",
+   "shout": true
   },
   {
    "id": "ev62:144",
@@ -531,10 +533,11 @@
   {
    "id": "ev62:244",
    "jp": "#Kn[0,14]お黙りなさい人間！　#nあなた達人間のしてきたこと#n…わかりますか！",
-   "en": "#Kn[0,14]Silence, human! Do you understand...#nwhat you humans have done!?",
+   "en": "#Kn[0,14]Silence, human! Do you#nunderstand... what you#nhumans have done!?",
    "box": "dialogue",
    "speaker": "クレット",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev62:246",

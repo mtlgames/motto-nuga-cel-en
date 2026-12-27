@@ -162,7 +162,8 @@
    "jp": "覚悟！",
    "en": "Get ready!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "shout": true
   },
   {
    "id": "ev22:138",
@@ -207,7 +208,8 @@
    "jp": "にゃっ！？",
    "en": "Mrow!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "shout": true
   },
   {
    "id": "ev22:210",

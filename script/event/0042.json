@@ -208,7 +208,8 @@
    "en": "Master, Piyo, Crett...#nPlease be safe...",
    "box": "dialogue",
    "speaker": "レイア",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev42:158",

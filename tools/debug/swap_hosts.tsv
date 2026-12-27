@@ -7,7 +7,7 @@ speech	menu_main	6 up;40 -	menu_text_window	speech	0,160,300,86
 area_owner	move	6 down;60 -;6 circle;60 -	menu_state_sub_window	area_owner	0,40,240,40
 area_menu	move	6 circle;60 -	menu_window	area_menu	0,140,240,132
 area_value	move	6 circle;60 -	menu_state_window	area_value	0,100,240,50
-help	area_commands	6 down;100 -	message_window	help	210,190,270,82
+help	move	6 circle;90 -;6 down;160 -	message_window	help	210,190,270,82
 question	move	6 down;60 -;6 circle;90 -;6 down;30 -;6 down;30 -;6 circle;100 -	menu_q_window	question	240,160,240,60
 skill_auto	ally	6 circle;120 -;6 circle;120 -	StatusAutoSkillTxt	OriginSkillAuto.0	0,180,240,92
 skill_battle	ally	6 circle;120 -;6 circle;120 -	MkCharacterStatusWin	OriginSkillBattle.0	0,180,240,92
@@ -17,6 +17,23 @@ skill_effect	battle_skill	6 triangle;60 -	WinBtItemTxt	OriginSkillBattle.236	150
 facility	move	poke *999ef3c+1687c=0;6 circle;90 -;(6 down,20 -)*5;6 circle;150 -;6 circle;150 -;6 circle;150 -	menu_other_sel_window	facility_name	0,140,480,132
 facility_text	move	poke *999ef3c+1687c=0;6 circle;90 -;(6 down,20 -)*5;6 circle;150 -;6 circle;150 -;6 circle;150 -	menu_other_tuto_window	OriginFacilities.32	0,140,480,132
 save_message	system	6 circle;120 -;6 circle;120 -	mcMessWin04	save_message	0,200,480,72
-bar	new_difficulty	8 circle;240 -	MW_DefiMessage	bar	0,90,480,90
+battle_title	battle	6 down;30 -;6 circle;100 -	taka_font_data	battle_title	0,100,480,172
+battle_choice	battle	6 up;30 -;6 circle;100 -	t_mj_(cha|skill)_syou	battle_choice	0,100,480,172
+battle_help	battle_skill	6 cross;60 -;6 square;100 -	.*	battle_help	0,100,480,172
+item_kind	battle_bag	6 triangle;60 -	.*	item_kind	150,130,180,142
+yes_no	shop_items	6 circle;120 -;6 circle;120 -	.*	yes_no	0,180,240,92
+heal_question	ally	poke *999ef3c+12c=5;6 down;20 -;6 down;20 -;6 circle;200 -;6 down;30 -;6 circle;200 -	WinStatusL.*	heal_question	0,0,480,272
+craft_recipe	craft_menu	poke *999ef3c+54=1869f;poke *999ef3c+12bf8=4b,4b,65,65;poke *999ef3c+13b94=4;6 circle;200 -;6 down;30 -;6 circle;200 -	ItemComList1	OriginItem.0>craft_recipe	0,30,480,240
+shop_menu	menu_main	6 up;20 -;6 left;20 -;6 circle;160 -	menu_window	shop_menu	0,40,260,120
+area_help	move	poke *999ef3c+1687c=0;6 circle;90 -;(6 down,20 -)*5;6 circle;150 -;6 circle;150 -;6 circle;150 -	menu_other_window	area_help	0,20,480,252
+area_money	move	poke *999ef3c+1687c=0;6 circle;90 -;(6 down,20 -)*5;6 circle;150 -;6 circle;150 -;6 circle;150 -	menu_other_window	area_money	0,20,480,252
+formation_help	battle_formation	6 circle;90 -	HenseiHelpTxt.*	formation_help	0,0,480,272
+formation_menu	battle_formation	6 circle;90 -;6 circle;90 -;6 circle;90 -	MkHenCmdSelect	formation_menu	0,0,480,272
+name_question	name_random	8 start;90 -	.*	name_question	0,80,480,130
+bar	title	8 left;60 -;8 circle;180 -	MW_DefiMessage	bar	0,90,480,90
 craft_value	craft_menu	poke *999ef3c+54=1869f;poke *999ef3c+12bf8=4b,4b,65,65;poke *999ef3c+13b94=4;6 circle;200 -;6 circle;200 -;6 circle;200 -	ItemComList2	craft_value	0,30,480,200
 gallery_face	gallery	6 circle;300 -	WinStatusL2	gallery_face	0,0,240,272
+name	brief_549	6 circle;200 -	EventKaoWin.*	name	0,120,480,152
+name_help_wide	new_options	8 circle;180 -	name_help_text	name_help_wide	0,200,480,72
+save_slot	system	6 circle;120 -;6 circle;120 -	mcMessWin00	save_slot	0,0,480,120
+bar_answer	dungeon_formation	6 start;60 -;6 left;30 -;6 circle;600 -	MkDunStartSelect	bar_answer	0,90,480,90

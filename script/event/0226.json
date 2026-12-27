@@ -125,7 +125,8 @@
    "jp": "#Kn[1,00]レナ姉！おかしいぞ！#nお前偽物だな！？",
    "en": "#Kn[1,00]Rena-nee! You're acting weird!#nYou're an impostor, aren't you!?",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "shout": true
   },
   {
    "id": "ev226:110",
@@ -133,7 +134,8 @@
    "en": "#Kn[1,9999]#Kn[0,14]I-I ain't acting weird! And like#nhell I'm an impostor, you idiot!!",
    "box": "dialogue",
    "speaker": "レナ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev226:113",
@@ -162,7 +164,8 @@
    "jp": "#Kn[0,9999]#Kn[1,00]な、なんだってーーーー！！",
    "en": "#Kn[0,9999]#Kn[1,00]Wh-Whaaaaaaat!!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "shout": true
   },
   {
    "id": "ev226:123",
@@ -170,7 +173,8 @@
    "en": "#Kn[1,9999]#Kn[0,10]L-L-L-Like hell they did! Don't#ngo imagining weird stuff!!",
    "box": "dialogue",
    "speaker": "レナ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev226:125",
@@ -207,7 +211,8 @@
    "jp": "#Kn[0,9999]ぐべらばぁッ！！？#nああ、なんか安心するッ！",
    "en": "#Kn[0,9999]Gblarghaaah!!? Aah, somehow#nthat puts me at ease!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "shout": true
   },
   {
    "id": "ev226:138",
@@ -264,7 +269,7 @@
   {
    "id": "ev226:152",
    "jp": "#Kn[1,9999]#Kn[0,00]今こそ！四姉妹の力を#n集めて戦う時です！",
-   "en": "#Kn[1,9999]#Kn[0,00]Now is the time! The four of us sisters#nmust join our strength and fight!",
+   "en": "#Kn[1,9999]#Kn[0,00]Now is the time! The four#nof us sisters must join#nour strength and fight!",
    "box": "dialogue",
    "speaker": "ルカ",
    "balloon": "right"
@@ -320,7 +325,8 @@
    "en": "#Kn[0,00]#Kn[0,00]Hip, hip! Hooraaay!",
    "box": "dialogue",
    "speaker": "ルカ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev226:171",

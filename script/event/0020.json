@@ -180,7 +180,8 @@
    "en": "All who bar my path... shall perish!",
    "box": "dialogue",
    "speaker": "マスター",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev20:120",
@@ -216,7 +217,8 @@
    "en": "Grooooh...",
    "box": "dialogue",
    "speaker": "マスター",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev20:178",
@@ -414,7 +416,8 @@
    "jp": "たああああああ！",
    "en": "Haaaaaaaah!",
    "box": "dialogue",
-   "speaker": "千代"
+   "speaker": "千代",
+   "shout": true
   },
   {
    "id": "ev20:252",
@@ -422,7 +425,8 @@
    "en": "GRAAAAAAAAH!",
    "box": "dialogue",
    "speaker": "マスター",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev20:260",
@@ -482,7 +486,8 @@
    "jp": "あなただけは…#n絶対に許さないッ！",
    "en": "You... I'll never forgive you!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "shout": true
   },
   {
    "id": "ev20:277",
@@ -521,7 +526,8 @@
    "en": "I'll be the one showing#nyou mercy! You just wait!",
    "box": "dialogue",
    "speaker": "ラミュウ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev20:333",
@@ -626,7 +632,8 @@
    "jp": "千代さん！　千代さん！！！",
    "en": "Chiyo-san! Chiyo-san!!!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "shout": true
   },
   {
    "id": "ev20:368",
@@ -663,7 +670,8 @@
    "jp": "#Kn[1,0]早くその子とそのモンスター#nをミナト区へ連れて行け！",
    "en": "#Kn[1,0]Hurry and get that girl and#nthat monster to Minato Ward!",
    "box": "dialogue",
-   "speaker": "リール"
+   "speaker": "リール",
+   "shout": true
   },
   {
    "id": "ev20:381",
@@ -814,7 +822,8 @@
    "jp": "よかった…千代さん…",
    "en": "Thank goodness... Chiyo-san...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "shout": true
   }
  ]
 }

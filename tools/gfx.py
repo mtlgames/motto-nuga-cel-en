@@ -426,22 +426,33 @@ def redraw(raw, labels):
         if not text:
             continue
         try:
-            at = tuple(int(v) for v in style["at"].split(",")) if "at" in style else box
-            turn = float(style.get("rotate", 0))
-            art, middle = letters(text, style, at[3] if abs(turn) == 90 else at[2])
-            if turn:
-                art = np.array(Image.fromarray(art.round().clip(0, 255).astype(np.uint8), "RGBA")
-                               .rotate(-turn, expand=True, resample=Image.BICUBIC), float)
-                middle = art.shape[0] / 2
-            if "mirror" in style:
-                layer = place(np.zeros_like(image), art, middle, at, style)
-                layer[:, at[0]:at[0] + at[2]] = layer[:, at[0]:at[0] + at[2]][:, ::-1].copy()
-                image = over(image.astype(float), layer.astype(float)).round().clip(0, 255).astype(np.uint8)
-            else:
-                image = place(image, art, middle, at, style)
+            image = write(image, box, text, style)
         except ValueError as e:
             bad.append(f"{where}: {e}")
     return store(raw, image), bad
+
+
+def write(image, box, text, style):
+    """The image with one label's lettering on it."""
+    at = tuple(int(v) for v in style["at"].split(",")) if "at" in style else box
+    turn = float(style.get("rotate", 0))
+    art, middle = letters(text, style, at[3] if abs(turn) == 90 else at[2])
+    if turn:
+        art = np.array(Image.fromarray(art.round().clip(0, 255).astype(np.uint8), "RGBA")
+                       .rotate(-turn, expand=True, resample=Image.BICUBIC), float)
+        middle = art.shape[0] / 2
+    if "mirror" not in style:
+        return place(image, art, middle, at, style)
+    layer = place(np.zeros_like(image), art, middle, at, style)
+    layer[:, at[0]:at[0] + at[2]] = layer[:, at[0]:at[0] + at[2]][:, ::-1].copy()
+    return over(image.astype(float), layer.astype(float)).round().clip(0, 255).astype(np.uint8)
+
+
+def ink(size, box, text, style):
+    """(x, y, w, h) of a label's letters with their outline, in a texture of `size` (height, width)."""
+    alpha = write(np.zeros((*size, 4), np.uint8), box, text, style)[..., 3] > 60
+    ys, xs = np.flatnonzero(alpha.any(1)), np.flatnonzero(alpha.any(0))
+    return int(xs[0]), int(ys[0]), int(xs[-1] - xs[0] + 1), int(ys[-1] - ys[0] + 1)
 
 
 def _job(key, labels):

@@ -185,7 +185,8 @@
    "jp": "え、ええっ！？",
    "en": "Wh-Whaaat!?",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "shout": true
   },
   {
    "id": "ev81:137",
@@ -208,7 +209,8 @@
    "jp": "う、うわわわッ！　#n助けてーーーーー！！",
    "en": "W-Waaaaah! Somebody heeeeelp!!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "shout": true
   },
   {
    "id": "ev81:155",
@@ -343,7 +345,8 @@
    "en": "#Kn[0,0]KYAAAAAAAH!!!",
    "box": "dialogue",
    "speaker": "ピヨ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev81:211",

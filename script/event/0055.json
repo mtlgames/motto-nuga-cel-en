@@ -110,7 +110,8 @@
    "jp": "ルゥ様！",
    "en": "Ruu-sama!",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "shout": true
   },
   {
    "id": "ev55:159",

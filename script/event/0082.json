@@ -90,7 +90,7 @@
   {
    "id": "ev82:110",
    "jp": "#Kn[1,9999]予想ですけどね…好きな人と#n買い物に行くからあんなに#nニコニコしてたのでは？",
-   "en": "#Kn[1,9999]It's just a guess... But maybe she was#nsmiling because she's shopping#nwith someone she likes?",
+   "en": "#Kn[1,9999]Just a guess... But maybe she was#nsmiling because she's shopping#nwith someone she likes?",
    "box": "dialogue",
    "speaker": "ムラサキ",
    "balloon": "right"
@@ -203,7 +203,7 @@
   {
    "id": "ev82:130",
    "jp": "ええ、でも大丈夫ですよ？　#nピヨちゃんだって…あれ？",
-   "en": "Yes, but don't worry, okay? Piyo-chan,#nyou're also very... Huh?",
+   "en": "Yes, but don't worry, okay?#nPiyo-chan, you're#nalso very... Huh?",
    "box": "dialogue",
    "speaker": "ムラサキ",
    "balloon": "right"
@@ -221,7 +221,8 @@
    "en": "#Kn[0,0]Eek!",
    "box": "dialogue",
    "speaker": "ムラサキ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev82:135",

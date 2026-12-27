@@ -12,7 +12,8 @@
    "jp": "まず！　ミナトタワーを砲撃#nする、なんて暴挙に出た理由は#nなんですか",
    "en": "First! What reason could#nyou have for an outrage#nlike shelling Minato Tower?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "shout": true
   },
   {
    "id": "ev29:82",
@@ -155,7 +156,8 @@
    "en": "#Kn[0,14]Leia! Let me go! She has to know#nwhat a terrible thing she did!",
    "box": "dialogue",
    "speaker": "マヤ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev29:119",

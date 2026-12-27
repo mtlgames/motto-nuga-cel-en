@@ -282,7 +282,8 @@
    "jp": "たかッ！！　#nどこの王族の服よ！",
    "en": "That's a fortune!! What royal#nfamily were these made for!?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "shout": true
   },
   {
    "id": "ev2:275",
@@ -312,7 +313,8 @@
    "jp": "ええッ！？　#nピヨコ饅頭の方がいい～！",
    "en": "Whaaat!? I'd rather#nhave the Piyoko Buns!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "shout": true
   },
   {
    "id": "ev2:290",
@@ -320,7 +322,8 @@
    "en": "#Kn[0,14]Oh, hush! Hush, hush, huuush!",
    "box": "dialogue",
    "speaker": "クレット",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev2:291",
@@ -410,7 +413,8 @@
    "en": "Wh-What? What's that hand#nfor? H-Hey, wait, mrooooow!",
    "box": "dialogue",
    "speaker": "クレット",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev2:311",

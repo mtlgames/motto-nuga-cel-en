@@ -1,0 +1,13 @@
+# Redrawn labels the game can't be made to draw (tools/debug/pictures.py --report): texture id, label (* = all of them), reason
+261d3afab9	*	07_Fuzzy member 104: no code or script asks for this member number (every loader call of the EBOOT and every script read)
+e2fe33979e	*	07_Fuzzy member 102: no code or script asks for this member number (every loader call of the EBOOT and every script read)
+c3d7ecd731	Choco	dungeon 9 to 15: the number comes from the ward table (0x08845C70), where all 24 wards have 0 to 8, and maps 209 to 220 are copies of map 1
+c3d7ecd731	Screw	dungeon 9 to 15: the number comes from the ward table (0x08845C70), where all 24 wards have 0 to 8, and maps 209 to 220 are copies of map 1
+c3d7ecd731	Diamond	dungeon 9 to 15: the number comes from the ward table (0x08845C70), where all 24 wards have 0 to 8, and maps 209 to 220 are copies of map 1
+c3d7ecd731	X	dungeon 9 to 15: the number comes from the ward table (0x08845C70), where all 24 wards have 0 to 8, and maps 209 to 220 are copies of map 1
+c3d7ecd731	Ramen	dungeon 9 to 15: the number comes from the ward table (0x08845C70), where all 24 wards have 0 to 8, and maps 209 to 220 are copies of map 1
+c3d7ecd731	Question	dungeon 9 to 15: the number comes from the ward table (0x08845C70), where all 24 wards have 0 to 8, and maps 209 to 220 are copies of map 1
+c3d7ecd731	Super Labyrinth	dungeon 9 to 15: the number comes from the ward table (0x08845C70), where all 24 wards have 0 to 8, and maps 209 to 220 are copies of map 1
+4040ed284b	Try and Buy	the sheet is in the status, sell, buy and two crafting members only (103, 109, 120, 122, 137), each with its own title; this screen has a title texture of its own
+4040ed284b	Mend Costumes	the sheet is in the status, sell, buy and two crafting members only (103, 109, 120, 122, 137), each with its own title; this screen has a title texture of its own
+12a04e9988	Zanbi Army	the card screen (0x088631C4) turns army 8 and up into army 6, which has no name plate

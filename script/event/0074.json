@@ -59,7 +59,8 @@
    "en": "This'll knock him off#nhis feet... Hehehe...",
    "box": "dialogue",
    "speaker": "マヤ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev74:96",

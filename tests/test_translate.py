@@ -35,9 +35,17 @@ def test_the_page_heart_covers_no_letter_of_the_right_balloon():
     once = wrap.finish(e, "They snatch people from Ota Ward and areas nearby, so nobody ever notices.")
     _, box = wrap.box_of(e)
     first, *low = once.split("#n")
-    assert low and wrap.pixels(first, box) <= 232 and all(wrap.pixels(line, box) <= 204 for line in low)
-    wide = "Weird or not, it cannot be helped! This"      # 231 px
+    assert low and wrap.pixels(first, box) <= 228 and all(wrap.pixels(line, box) <= 204 for line in low)
+    wide = "Weird or not, it cannot be helped! Yes"      # 227 px
     assert not fit.too_big(wide, box) and "under the first line" in fit.too_big(f"Yes.#n{wide}", box)
+
+
+def test_the_rim_of_a_shout_leaves_its_first_line_less_room():
+    wide = "Weird or not, it cannot be helped! Yes"      # 227 px
+    for side in ({}, {"balloon": "right"}):
+        _, oval = wrap.box_of(entry("", **side))
+        _, shout = wrap.box_of(entry("", shout=True, **side))
+        assert not fit.too_big(wide, oval) and fit.too_big(wide, shout)
 
 
 def test_every_stored_line_is_in_its_final_form():

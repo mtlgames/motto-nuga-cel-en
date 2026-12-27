@@ -1634,7 +1634,7 @@
   {
    "id": "elf:4794f4",
    "jp": "#Speed[0]#Color[7]体　　/#n攻#n魔#n防#n魔防#n速",
-   "en": "#Speed[0]#Color[7]HP        /#nAttack#nMagic#nDefense#nResist#nSpeed",
+   "en": "#Speed[0]#Color[7]HP         /#nAttack#nMagic#nDefense#nResist#nSpeed",
    "box": "system",
    "max": 47
   },

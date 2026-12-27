@@ -43,14 +43,16 @@
    "en": "#Kn[0,08]It's all over#nnowwwaaaAAaaaOOOooohhh!!!!",
    "box": "dialogue",
    "speaker": "ルカ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev230:89",
    "jp": "#Kn[0,9999]う、うわッ！？",
    "en": "#Kn[0,9999]Wh-Whoa!?",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "shout": true
   },
   {
    "id": "ev230:91",
@@ -65,7 +67,8 @@
    "jp": "#Kn[1,09]もう駄目世界は闇に閉ざされ#nるのバッドエンドなのタイト#nルに戻るの",
    "en": "#Kn[1,09]It's over the world is swallowed#nby darkness it's the bad ending#nit's back to the title screen",
    "box": "dialogue",
-   "speaker": "ルカ"
+   "speaker": "ルカ",
+   "shout": true
   },
   {
    "id": "ev230:95",

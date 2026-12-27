@@ -43,7 +43,8 @@
    "en": "Hmmm...",
    "box": "dialogue",
    "speaker": "クレット",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev7:85",
@@ -229,7 +230,8 @@
    "en": "...Leia...",
    "box": "dialogue",
    "speaker": "ムラサキ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev7:143",
@@ -346,7 +348,7 @@
   {
    "id": "ev7:178",
    "jp": "しかし、リールはその世界平和#nという名目の為、力を欲した#nのよ…",
-   "en": "But Riel craved power, all in the name#nof that \"world peace\" of hers...",
+   "en": "But Riel craved power, all#nin the name of that#n\"world peace\" of hers...",
    "box": "dialogue",
    "speaker": "レイア",
    "balloon": "right"
@@ -665,7 +667,8 @@
    "jp": "#Kn[1,9999]シブヤ戦では凄く感動したのに#n本当に昔のままなんですから#n…まったく",
    "en": "#Kn[1,9999]You moved me so deeply in the#nbattle for Shibuya, and yet you have#nnot changed one bit... Honestly...",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "ルゥ",
+   "shout": true
   }
  ]
 }

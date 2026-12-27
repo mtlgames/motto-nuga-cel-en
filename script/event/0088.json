@@ -212,7 +212,8 @@
    "en": "#Kn[0,0]Oof!!",
    "box": "dialogue",
    "speaker": "ムラサキ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev88:168",

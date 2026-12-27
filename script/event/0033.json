@@ -5,7 +5,8 @@
    "jp": "ザンビ軍が攻めて来ました！",
    "en": "The Zanbi Army is attacking!",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "shout": true
   },
   {
    "id": "ev33:79",

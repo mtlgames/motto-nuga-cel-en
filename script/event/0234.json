@@ -103,7 +103,8 @@
    "en": "#Kn[0,00]Hey, you! What're you doing!?",
    "box": "dialogue",
    "speaker": "レナ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev234:117",
@@ -230,7 +231,8 @@
    "jp": "#Kn[0,9999]あ、ああああぁぁぁ！",
    "en": "#Kn[0,9999]A-Aaaaaaaaah!",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "shout": true
   },
   {
    "id": "ev234:151",
@@ -365,7 +367,8 @@
    "en": "#Kn[1,9999]#Kn[0,10]L-L-L-L-L-L-L-Like#nhell I could do that!",
    "box": "dialogue",
    "speaker": "レナ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev234:189",

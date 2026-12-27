@@ -5,7 +5,8 @@
    "jp": "ウェル！",
    "en": "Wel!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "shout": true
   },
   {
    "id": "ev23:78",
@@ -34,7 +35,8 @@
    "jp": "#Kn[1,6]さ、最初からドロボウ#nっていうか、強盗？",
    "en": "#Kn[1,6]W-Well, she was a thief from#nthe start. Or more like a robber?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "shout": true
   },
   {
    "id": "ev23:87",
@@ -72,14 +74,16 @@
    "jp": "な、なにそれ！？",
    "en": "Wh-What kind of logic is that!?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "shout": true
   },
   {
    "id": "ev23:102",
    "jp": "…この人が色々と裏で糸を#n引いていたとは思えない…#nどういうこと？",
-   "en": "...I cannot believe that this person#nwas pulling all those strings from the#nshadows... What does this mean?",
+   "en": "...I cannot believe this person was#npulling all those strings from the#nshadows... What does this mean?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "shout": true
   }
  ]
 }

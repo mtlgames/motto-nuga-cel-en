@@ -118,7 +118,8 @@
    "jp": "ええッ！？",
    "en": "Whaaat!?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "shout": true
   },
   {
    "id": "ev76:103",
@@ -265,7 +266,8 @@
    "jp": "#Kn[0,9999]#Kn[1,0]え？　いいの！？",
    "en": "#Kn[0,9999]#Kn[1,0]Huh? Really!?",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "shout": true
   },
   {
    "id": "ev76:153",

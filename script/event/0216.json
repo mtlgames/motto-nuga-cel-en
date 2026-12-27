@@ -31,7 +31,7 @@
   {
    "id": "ev216:86",
    "jp": "#Kn[0,14]そんなみっともないマネは#nできないわ！",
-   "en": "#Kn[0,14]I can't do anything that embarrassing!",
+   "en": "#Kn[0,14]I can't do anything#nthat embarrassing!",
    "box": "dialogue",
    "speaker": "リオ",
    "balloon": "right"

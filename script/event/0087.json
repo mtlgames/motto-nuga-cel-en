@@ -40,7 +40,7 @@
   {
    "id": "ev87:84",
    "jp": "#Kn[1,9999]それは、その…つい",
-   "en": "#Kn[1,9999]Well, that is... I simply couldn't help...",
+   "en": "#Kn[1,9999]Well, that is... I simply#ncouldn't help...",
    "box": "dialogue",
    "speaker": "セレナ",
    "balloon": "right"
@@ -252,49 +252,56 @@
    "jp": "ふう、緊張した…#nまだドキドキしてる…#n思ったより上手く話せたけど…",
    "en": "Phew, I was so nervous... My#nheart's still pounding... It went#nbetter than I expected, but...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "shout": true
   },
   {
    "id": "ev87:162",
    "jp": "やり過ぎて、押し付けがましい#n女って思われてないかしら…",
    "en": "What if I went too far, and he#nthinks I'm a pushy woman...?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "shout": true
   },
   {
    "id": "ev87:163",
    "jp": "こっち方面は駄目だな…#n予想外の事があると頭が#n真っ白になっちゃって…",
    "en": "I'm hopeless at this sort of thing...#nWhen something unexpected#nhappens, my mind just goes blank...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "shout": true
   },
   {
    "id": "ev87:164",
    "jp": "さっきは動揺して昔読んだ#n小説にあったセリフをそのまま#n話してしまったし…",
    "en": "I was so rattled just now#nthat I used a line straight#nout of a novel I once read...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "shout": true
   },
   {
    "id": "ev87:165",
    "jp": "先の先まで考えるから良く#nないのかもしれませんね",
    "en": "Perhaps my trouble is that I always#nthink too many moves ahead.",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "shout": true
   },
   {
    "id": "ev87:166",
    "jp": "いつか自然な自分のままで#nマスターにちゃんと気持ちを#n伝えよう…",
    "en": "Someday, I'll be myself and tell#nthe Master how I really feel...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "shout": true
   },
   {
    "id": "ev87:167",
    "jp": "必ず…",
    "en": "I promise...",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "shout": true
   }
  ]
 }

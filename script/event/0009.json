@@ -33,7 +33,7 @@
   {
    "id": "ev9:82",
    "jp": "この地を平和にする覚悟をな…",
-   "en": "Prepared to bring peace to this land...",
+   "en": "Prepared to bring peace#nto this land...",
    "box": "dialogue",
    "speaker": "リール",
    "balloon": "right"
@@ -74,7 +74,8 @@
    "en": "#Kn[0,9999]But I'm not one of them!#nI fight for my own ideals!",
    "box": "dialogue",
    "speaker": "リール",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev9:91",

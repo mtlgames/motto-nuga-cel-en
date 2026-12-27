@@ -198,8 +198,8 @@
 45792e68e5	112,12,187,21	none	Chuo	plate	at=112,5,188,36 size=23 xscale=1.2 fill=#2e2a6c stroke=#ffffff:2,#383458:1
 0e77310a22	112,12,187,21	none	Shinjuku	plate	at=112,5,188,36 size=23 xscale=1.2 fill=#2e2a6c stroke=#ffffff:2,#383458:1
 514925624c	112,12,187,21	none	Saitama	plate	at=112,5,188,36 size=23 xscale=1.2 fill=#2e2a6c stroke=#ffffff:2,#383458:1
-2d54057977	112,12,187,21	none	Setagaya	plate	at=112,5,188,36 size=23 xscale=1.2 fill=#2e2a6c stroke=#ffffff:2,#383458:1
-c2feffcc37	112,12,187,21	none	Suginami	plate	at=112,5,188,36 size=23 xscale=1.2 fill=#2e2a6c stroke=#ffffff:2,#383458:1
+2d54057977	112,12,187,21	none	Setagaya	plate	at=112,3,188,36 size=21 xscale=1.2 fill=#2e2a6c stroke=#ffffff:2,#383458:1
+c2feffcc37	112,12,187,21	none	Suginami	plate	at=112,3,188,36 size=21 xscale=1.2 fill=#2e2a6c stroke=#ffffff:2,#383458:1
 e3399b2a8e	112,12,187,21	none	Nerima	plate	at=112,5,188,36 size=23 xscale=1.2 fill=#2e2a6c stroke=#ffffff:2,#383458:1
 4e9e68ceaa	112,12,187,21	none	Itabashi	plate	at=112,5,188,36 size=23 xscale=1.2 fill=#2e2a6c stroke=#ffffff:2,#383458:1
 6315778474	112,12,187,21	none	Adachi	plate	at=112,5,188,36 size=23 xscale=1.2 fill=#2e2a6c stroke=#ffffff:2,#383458:1
@@ -213,4 +213,4 @@ d73c5c6923	112,12,187,21	none	Edogawa	plate	at=112,5,188,36 size=23 xscale=1.2 f
 f9219a6d4f	112,12,187,21	none	Bunkyo	plate	at=112,5,188,36 size=23 xscale=1.2 fill=#2e2a6c stroke=#ffffff:2,#383458:1
 ffb9713aed	112,12,187,21	none	Nakano	plate	at=112,5,188,36 size=23 xscale=1.2 fill=#2e2a6c stroke=#ffffff:2,#383458:1
 fa6d8dbc1d	112,12,187,21	none	Meguro	plate	at=112,5,188,36 size=23 xscale=1.2 fill=#2e2a6c stroke=#ffffff:2,#383458:1
-aa9c2d9a98	112,12,187,21	none	Shinagawa	plate	at=112,5,188,36 size=23 xscale=1.2 fill=#2e2a6c stroke=#ffffff:2,#383458:1
+aa9c2d9a98	112,12,187,21	none	Shinagawa	plate	at=112,3,188,36 size=21 xscale=1.2 fill=#2e2a6c stroke=#ffffff:2,#383458:1

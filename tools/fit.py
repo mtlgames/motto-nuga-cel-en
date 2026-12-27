@@ -79,8 +79,8 @@ def group(entry):
     ident, box = entry["id"], entry["box"]
     if box == "system":
         return SYSTEM[bisect.bisect_right(SYSTEM, int(ident[4:], 16), key=lambda run: run[0]) - 1][1]
-    if box == "dialogue" and entry.get("balloon") == "right":
-        return "dialogue_right"
+    if box == "dialogue":
+        return "dialogue" + "_shout" * ("shout" in entry) + "_right" * (entry.get("balloon") == "right")
     if box == "tll":
         if "#Scale[1.0]" in entry["jp"]:
             return "speech"

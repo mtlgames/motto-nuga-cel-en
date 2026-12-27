@@ -34,6 +34,7 @@ EVENT, FLOW, TABLES = "05_Event.uni", "01_Minku_gz.uni", "02_SD.uni"
 SPEAKER = 0xD1
 PORTRAIT = 0xCE   # slot, OriginChara record (9999 = nobody), expression; the plate shows that record's name
 LEFT_SLOT = 0xFF000000   # window slot 0: the speaker stands left, the balloon right, with the page heart in its corner
+RIGHT_SLOT = 0xFF000001  # slot 2 is the bar. A line's second parameter is the balloon: 0 oval, 1 thought cloud, 2 jagged
 OPCODES = {0xCD: "dialogue", SPEAKER: "name", 0xD3: "choice", 0xF9: "tutorial"}
 COMMENT = 0x0C   # the interpreter steps over it: its strings are the authors' notes (docs/re/text.md)
 STORY = {(TABLES, 101): 101, (TABLES, 102): 102}   # member -> story file. FLOW 13-18 are drafts nothing draws
@@ -190,6 +191,25 @@ def story_write(leaf, texts):
     return body + bytes(max(0, len(leaf) - len(body))) if pad else body
 
 
+def drop_empty_pages(member):
+    """The story without each #PAGE that would turn a page with nothing on it. The game itself turns the page after 15
+    lines (0x0884EC90), so English that fills a page to the last line before a #PAGE left the reader an empty one."""
+    out, lines, seen = b"", 0, False
+    for part in re.split(rb"(\r\n|#PAGE|#CG\[\d+\])", member):
+        if part == b"#PAGE":
+            if not seen:
+                continue
+            lines, seen = 0, False
+        elif part == b"\r\n":
+            lines += 1
+            if lines == 15:
+                lines, seen = 0, False
+        elif not part.startswith(b"#CG") and part.strip(b" \0"):
+            seen = True
+        out += part
+    return out.ljust(len(member), b"\0")
+
+
 # ---- where the strings are ----
 
 def kind(name, path, leaf):
@@ -276,7 +296,9 @@ def catalog():
                 elif which == "event":
                     cat.add(f"event/{path[0]:04d}.json", f"ev{path[0]}:{i}", place(i), dec(raw), box=OPCODES[opcode],
                             **({"speaker": speakers.get(slot, "")} if opcode == 0xCD else {}),
-                            **({"balloon": "right"} if opcode == 0xCD and slot == LEFT_SLOT else {}))
+                            **({"balloon": "right"} if opcode == 0xCD and slot == LEFT_SLOT else {}),
+                            **({"shout": True} if opcode == 0xCD and slot in (LEFT_SLOT, RIGHT_SLOT)
+                               and script.instructions[i].params[1][0] & 0xFFFFFF else {}))
                 else:   # 599 is an unreachable sample
                     cat.add("flow.json", f"flow{path[0]}:{i}", place(i), dec(raw), box=OPCODES[opcode])
         elif which == "tll":
@@ -361,7 +383,8 @@ def apply(texts, cat=None, english=False):
         if which == "sdl" and english:
             table = sdl_records(leaf)[0]
             raw = {k: tokens.fit(r, SDL_FIELDS[table][k[1]] - 1) for k, r in raw.items()}
-        return WRITERS[which](leaf, raw)
+        new = WRITERS[which](leaf, raw)
+        return drop_empty_pages(new) if which == "story" and english else new
 
     def patch_elf(image):
         slots = {off: (size, raw) for off, size, raw in eboot_text.slots(image.original)}

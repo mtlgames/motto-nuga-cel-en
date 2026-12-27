@@ -80,7 +80,8 @@
    "jp": "泳げないのね",
    "en": "You can't swim, can you.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "shout": true
   },
   {
    "id": "ev16:103",
@@ -88,7 +89,8 @@
    "en": "You can't swim, can you.",
    "box": "dialogue",
    "speaker": "セレナ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev16:111",
@@ -140,7 +142,8 @@
    "jp": "私の胸は…うぅ…セレナさんと#n比べると…",
    "en": "My chest is... uuu...#nnext to Serena-san's...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "shout": true
   },
   {
    "id": "ev16:134",
@@ -201,7 +204,8 @@
    "en": "#Kn[1,9999]#Kn[0,14]...Go and play over theeere!",
    "box": "dialogue",
    "speaker": "レイア",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev16:150",
@@ -215,7 +219,8 @@
    "jp": "#Kn[1,6]そりゃ怒るわよ…",
    "en": "#Kn[1,6]Well, of course she got mad...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "shout": true
   },
   {
    "id": "ev16:156",
@@ -223,7 +228,8 @@
    "en": "#Kn[1,9999]Well, of course she got mad...",
    "box": "dialogue",
    "speaker": "ムラサキ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev16:159",
@@ -363,16 +369,18 @@
   {
    "id": "ev16:193",
    "jp": "あんただってまだ若いでしょ",
-   "en": "You're still young yourself, you know.",
+   "en": "You're still young#nyourself, you know.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "shout": true
   },
   {
    "id": "ev16:196",
    "jp": "好きな…人か…#n私もマスターのような…",
    "en": "Someone special... For me,#ntoo... someone like the Master...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "shout": true
   },
   {
    "id": "ev16:198",
@@ -647,7 +655,8 @@
    "jp": "#Kn[0,9999]#Kn[1,0]怒られるって…誰に？",
    "en": "#Kn[0,9999]#Kn[1,0]In trouble... with who?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "shout": true
   },
   {
    "id": "ev16:285",
@@ -728,7 +737,8 @@
    "jp": "さっきからどうしたんだろう…",
    "en": "I wonder what's been wrong#nwith her this whole time...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "shout": true
   },
   {
    "id": "ev16:314",
@@ -930,7 +940,8 @@
    "jp": "ああ、なぜかわからないけど、#n凄い問題発言な気がするわ…",
    "en": "Aah, I don't know why, but I#nget the feeling that was a very#nproblematic thing to say...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "shout": true
   },
   {
    "id": "ev16:381",
@@ -945,7 +956,8 @@
    "jp": "ほんとよ！！　#nだからそのペタンコな胸に#n自信を持つのよ！",
    "en": "Really!! So you've gotta be#nproud of that flat chest of yours!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "shout": true
   },
   {
    "id": "ev16:384",
@@ -992,7 +1004,8 @@
    "en": "#Kn[0,14]GRAAAAAAAAH!!! Don't you#nbrats think a single damn one#nof you is getting home alive!!",
    "box": "dialogue",
    "speaker": "パレット",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev16:394",
@@ -1007,14 +1020,16 @@
    "en": "#Kn[1,9999]Every last pair of big boobs#ncan just DISAPPEEEEAR!!",
    "box": "dialogue",
    "speaker": "パレット",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev16:398",
    "jp": "ああ、なんか違うノリの#nゲームになってきたわ…",
    "en": "Aah, I feel like this is turning into#na whole different sort of game...",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "shout": true
   },
   {
    "id": "ev16:445",
@@ -1034,10 +1049,11 @@
   {
    "id": "ev16:450",
    "jp": "あんたもぺたんこだろ…",
-   "en": "You're pretty flat yourself, you know...",
+   "en": "You're pretty flat#nyourself, you know...",
    "box": "dialogue",
    "speaker": "レイア",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev16:453",
@@ -1053,7 +1069,8 @@
    "en": "#Kn[0,9999]#Kn[0,14]I'll show you my Flat Power!",
    "box": "dialogue",
    "speaker": "パレット",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev16:456",
@@ -1090,7 +1107,8 @@
    "en": "I-I feel like we just fought#nan awfully pointless battle...",
    "box": "dialogue",
    "speaker": "マヤ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev16:510",

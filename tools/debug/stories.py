@@ -27,20 +27,24 @@ def read(story, args):
     with regen.open_game(str(Path(args.iso).resolve()), out, state, out / "memstick") as game:
         log = textlog.Log(game)
         game.play("6 right;30 -;" * story + "6 circle;400 -")
-        for _ in range(600):
+        before = None
+        for _ in range(1200):
             for _, _, window, raw in log.rows:
                 if window == "SyusetuTxtWin":
                     now = PAGE.search(raw)
                     lines += re.sub(rb"#[A-Z][A-Za-z]*\[[^\]]*\]", b"", raw).split(b"#n")
-                    if now and int(now[1]) != page:
+                    if now:
                         page, last = int(now[1]), int(now[2])
-                        game.play("20 -")
-                        game.shot(f"{page:03d}.png")
             log.rows.clear()
             log.seen.clear()
-            if last and page == last:
+            shot = Path(game.shot(f"{page:03d}.png")).read_bytes()      # the last one of a page stays: whole by then
+            if shot != before:
+                before = shot
+                game.play("40 -")        # still typing, or a new page
+            elif page == last:
                 break
-            game.play("6 circle;24 -")
+            else:
+                game.play("6 circle;24 -")
     (out / "lines.txt").write_text("".join(f"{line.decode('cp932', 'replace')}\n" for line in dict.fromkeys(lines)),
                                    encoding="utf-8")
     print(f"story {story}: {len(list(out.glob('[0-9]*.png')))} shots, page {page} of {last}", flush=True)

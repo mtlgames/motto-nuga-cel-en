@@ -6,7 +6,8 @@
    "en": "Gyiiiiiiiiiiiiii! Yeeeeeeeeeeeek!",
    "box": "dialogue",
    "speaker": "リオ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev223:80",
@@ -14,14 +15,16 @@
    "en": "Ow!! Owww!! Rena-nee! My#nknee! My knee's bending#nin a weird direction!",
    "box": "dialogue",
    "speaker": "リオ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev223:82",
    "jp": "#Kn[1,14]まだまだこんなもんじゃ#nね～ぞ！ごらあ！",
    "en": "#Kn[1,14]This ain't nothin' yet! Take THAT!",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "shout": true
   },
   {
    "id": "ev223:85",
@@ -29,7 +32,8 @@
    "en": "#Kn[1,9999]Agyaaaaaaah!!",
    "box": "dialogue",
    "speaker": "リオ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev223:90",
@@ -52,7 +56,8 @@
    "en": "Rena-nee! This is seriously#nbad! My joints are making a#nnoise I've never heard before!",
    "box": "dialogue",
    "speaker": "リオ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev223:103",
@@ -75,7 +80,8 @@
    "en": "Ugyaaaaaaaaaaaaaah!#nAaaaaaaaaaaaaaaaah!#nAaaaaaaaaaaaaaaaah!!!",
    "box": "dialogue",
    "speaker": "リオ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev223:113",
@@ -90,7 +96,8 @@
    "jp": "#Kn[1,15]こいつのせいで！#nこの馬鹿のせいで領土が#n半分になったんだぜ！？",
    "en": "#Kn[1,15]It's all 'cause of her! 'Cause of this#nidiot, we lost half our territory!",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "shout": true
   },
   {
    "id": "ev223:117",
@@ -103,9 +110,10 @@
   {
    "id": "ev223:119",
    "jp": "#Kn[0,9999]自分の領地だけならまだしも#nロアの領地までッ！！！#nなに！考えて！んだ！",
-   "en": "#Kn[0,9999]Her own land'd be one thing, but Roa's#nland too!!! What! Were ya! Thinking!",
+   "en": "#Kn[0,9999]Her own land'd be one#nthing, but Roa's land too!!!#nWhat! Were ya! Thinking!",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "shout": true
   },
   {
    "id": "ev223:122",
@@ -113,7 +121,8 @@
    "en": "Owww!!! I'm dyin'!! I'm gonna diiie!!",
    "box": "dialogue",
    "speaker": "リオ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev223:124",
@@ -180,7 +189,8 @@
    "jp": "なんで勝てないって#n決めつけるんだよ！？",
    "en": "Why'd you go and#ndecide we can't win!?",
    "box": "dialogue",
-   "speaker": "レナ"
+   "speaker": "レナ",
+   "shout": true
   },
   {
    "id": "ev223:144",
@@ -218,7 +228,8 @@
    "en": "#Kn[1,9999]Gblargh!!!",
    "box": "dialogue",
    "speaker": "リオ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev223:157",
@@ -263,7 +274,8 @@
    "en": "#Kn[1,9999]Gyaff!!!!",
    "box": "dialogue",
    "speaker": "リオ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   }
  ]
 }

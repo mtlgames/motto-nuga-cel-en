@@ -1,11 +1,31 @@
 # Hosts of tools/debug/pictures.py (format there): host, scene, route, archive, members it loads, members to show instead
-ward	move	(6 right,90 -,look)*2;(6 up,90 -,look)*3;(6 left,90 -,look)*3;(6 down,90 -,look)*3	3	36\d\d	36([01]\d|2[0-4])
+ward	move	(6 right,90 -,look)*2;(6 up,90 -,look)*3;(6 left,90 -,look)*3;(6 down,90 -,look)*3	3	36\d\d	36([01]\d|2[0-4]|28)
 sign_shop	menu_main	6 up;20 -;6 left;20 -;6 circle;160 -;look;(6 down,30 -,look)*4;6 cross;100 -;6 right;30 -;look
 plate	menu_main	6 up;20 -;6 up;20 -;6 left;20 -;6 circle;120 -;6 down;60 -;6 circle;90 -;6 down;30 -;6 down;30 -;6 circle;100 -;6 up;30 -;6 circle;200 -	1	2[5-9]\d	2[5-9]\d
 effect	battle	(6 circle,60 -)*8;(look,6 circle,look,8 -)*80	11	\d+	.*
-army	battle_formation	6 start;60 -;6 left;30 -;6 circle;60 -;(look,30 -)*18	7	2\d\d	2\d\d
+army	end_day	6 circle;60 -;6 circle;30 -;poke *999ef3c+16590=13;poke *999ef3c+16598=1;poke *999ef3c+165a0=2;300 -;6 circle;200 -	7	2\d\d	2\d\d
 result	battle	6 up;30 -;6 circle;100 -;6 circle;30 -;(look,40 -)*8	6	2[0-4]	2[0-4]
 soldier	battle_formation	6 start;60 -;6 left;30 -;6 circle;600 -;look;6 circle;60 -;(look,6 down,40 -)*3	3	[45]\d\d	[3-9]\d\d
 soldier_status	ally	6 circle;120 -;6 circle;120 -	3	2\d\d\d	2\d\d\d
 sheet	gallery_cg	6 down;30 -;6 down;30 -;6 circle;200 -	3	\d\d\d\d	(33|39|40)\d\d
 soldier_small	battle_formation	6 start;60 -;6 left;30 -;6 circle;600 -;look	3	1[45]\d\d	1\d\d\d
+ward_tag	battle	[1-18:reload,poke *999ef3c+16a6c=~,6 up,30 -,6 circle,100 -,6 circle,200 -,look]			
+army_tag	battle_army	[2-8:reload,poke *999ef3c+16b20=~,6 square,100 -,look]			
+weekday	end_day	[1-7:reload,poke *999ef3c+60=~,6 circle,60 -,6 circle,60 -,6 circle,400 -,look]			
+wheel	craft_made	poke *999ef3c+13bb8=3;6 circle;180 -;look;6 circle;60 -;look;6 circle;60 -;look;200 -;look;6 circle;200 -;look			
+gauge	sys_options	(6 down,30 -,[1-b:6 left,20 -,look],[1-b:6 right,20 -,look])*3			
+ads	ally	6 down;20 -;6 circle;200 -;6 circle;150 -;look;reload;6 down;20 -;6 circle;200 -;6 down;40 -;6 circle;150 -;look;reload;6 down;20 -;6 circle;200 -;6 down;40 -;6 down;40 -;6 circle;150 -;look			
+dungeon_place	dungeon_formation	[1-f:reload,poke *999ef3c+16a6c=~,6 start,60 -,6 left,30 -,6 circle,600 -,look,6 circle,300 -,look,6 square,90 -,look,6 square,90 -,look]			
+dungeon_use	dungeon_menu	(6 circle,120 -,look)*2;reload;6 down;30 -;(6 circle,120 -,look)*3;reload;6 down;30 -;6 down;30 -;(6 circle,120 -,look)*3			
+costume_kind	ally	6 right;20 -;6 circle;120 -;6 circle;120 -;(6 start,60 -,look)*6			
+sprite	visit	6 circle;600 -;(look,6 circle,120 -)*8	8	\d+	2793
+level_up	battle_formation	poke *999ef3c+154=63;poke *999ef3c+278=63;poke *999ef3c+39c=63;6 start;60 -;6 left;30 -;6 circle;600 -;(6 circle,50 -)*101;6 circle;30 -;look;30 -;look			
+showdown	defend_formation	poke 99aa010=3;30 -;look			
+ranges	shop_try_who	(6 down,40 -,look)*4			
+wheel_stop	craft_wheel	look;[2-c:reload,6 circle,~0 -,6 circle,60 -,look,60 -,look]			
+clinic	ally	poke *999ef3c+12c=5;poke *999ef3c+134=1;6 down;20 -;6 down;20 -;6 circle;200 -;look;6 circle;200 -;look;6 cross;90 -;6 down;30 -;6 circle;120 -;look;6 cross;90 -;6 down;30 -;6 circle;120 -;look;6 cross;90 -;6 down;30 -;6 circle;120 -;look			
+try_on	shop_try_who	6 circle;120 -;look;6 start;90 -;look;6 square;90 -;look;6 circle;120 -;look;6 circle;120 -;look			
+mend	shop_repair	look;6 cross;90 -;look;6 cross;90 -;look;6 circle;120 -;look			
+craft_who	craft_menu	poke *999ef3c+54=1869f;poke *999ef3c+12bf8=4b,4b,65,65;poke *999ef3c+13b94=4;look;6 circle;200 -;look;6 circle;200 -;look;6 circle;200 -;look			
+station	dungeon_formation	[2-9:reload,poke *999ef3c+16a6c=7,6 start,60 -,6 left,~7 -,6 circle,600 -,6 circle,300 -,look,6 square,90 -,look,6 square,90 -,look]			
+sunshine	dungeon_formation	[2-9:reload,poke *999ef3c+16a6c=3,6 start,60 -,6 left,~7 -,6 circle,600 -,6 circle,300 -,look,6 square,90 -,look,6 square,90 -,look]			

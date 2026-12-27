@@ -1,7 +1,8 @@
 """Contact sheets for the visual review (qa_gate.py, vqa.py), every tile with its id above it.
 usage: python -X utf8 tools/qa_sheets.py [GROUP..]     into work/qa/sheets/GROUP/
 
-dialogue   the text box of every line of the event tour (work/qa/tour), 2x, one or more sheets per event
+dialogue   the text box of every line of the event tour (work/qa/tour), 2x, one or more sheets per event; whole frames
+           for the tutorials' lessons
 choice     the choices of the tour, whole frames
 menu       every other scene of regen.py (work/qa/scenes), 2x: English left, the original (work/qa/jp) right
 table      every string of the menu tables in the game's own window (work/qa/swap), 2x
@@ -16,6 +17,8 @@ from PIL import Image, ImageDraw
 
 HERE = Path(__file__).resolve().parent
 sys.path += [str(HERE), str(HERE / "debug")]
+import gfx
+import pictures
 
 ROOT = HERE.parent
 QA = ROOT / "work" / "qa"
@@ -78,11 +81,13 @@ def tour_frames(kinds):
 
 
 def dialogue():
-    events = {}
-    for event, line, frame in tour_frames({"line", "lesson"}):
-        events.setdefault(event, []).append((f"ev{int(event)}:{line}", frame))
-    for event, frames in events.items():
-        yield event, [(caption, crop(shot(frame), TEXT_BOX, 2)) for caption, frame in frames]
+    for kind, box in ("line", TEXT_BOX), ("lesson", None):       # a lesson's bar has no fixed place on the screen
+        events = {}
+        for event, line, frame in tour_frames({kind}):
+            events.setdefault(event, []).append((f"ev{int(event)}:{line}", frame))
+        for event, frames in events.items():
+            yield event + "_lesson" * (kind == "lesson"), \
+                [(caption, crop(shot(frame), box, 2)) for caption, frame in frames]
 
 
 def choice():
@@ -135,16 +140,20 @@ def label():
         for row in log.read_text(encoding="utf-8").splitlines():
             texture, _, _, frame, box = row.split("\t")
             places.setdefault((frame, texture), []).append(tuple(map(int, box.split(","))))
-        tiles = []
+        parts, whole = {}, {}            # (frame, part of it): textures; texture: how many whole frames show it
         for (frame, texture), boxes in places.items():
             left, top = (max(0, min(b[i] for b in boxes) - 28) for i in (0, 1))
             right = min(480, max(b[0] + b[2] for b in boxes) + 28)
             bottom = min(272, max(b[1] + b[3] for b in boxes) + 28)
-            if right > left and bottom > top:
-                zoom = 3 if right - left < 320 else 2
-                tiles.append((f"{texture} {frame[:-4]}", crop(shot(log.parent / frame),
-                                                              (left, top, right - left, bottom - top), zoom)))
-        yield log.parent.name, tiles
+            if (right - left, bottom - top) == (480, 272):       # a battle effect: two of its frames will do
+                whole[texture] = whole.get(texture, 0) + 1
+            if right > left and bottom > top and whole.get(texture, 0) < 3:
+                parts.setdefault((frame, (left, top, right - left, bottom - top)), []).append(texture)
+        yield log.parent.name, [(f"{' '.join(textures)} {frame[:-4]}",
+                                 crop(shot(log.parent / frame), box, 3 if box[2] < 320 else 2))
+                                for (frame, box), textures in parts.items()]
+    yield "events", [(f"{texture} ev{int(frame.parent.name)}:{int(frame.stem)}", crop(shot(frame), None, 2))
+                     for texture, frame in pictures.in_events(gfx.rows()).items()]
 
 
 GROUPS = {"dialogue": dialogue, "choice": choice, "menu": menu, "table": table, "story": story, "label": label}

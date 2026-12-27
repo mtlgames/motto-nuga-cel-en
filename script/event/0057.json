@@ -85,7 +85,7 @@
   {
    "id": "ev57:108",
    "jp": "#Kn[0,0]セレナ…さん…、っ！！　#nこ、ここは！？",
-   "en": "#Kn[0,0]Serena-san... Ah!! Wh-Where are we!?",
+   "en": "#Kn[0,0]Serena-san... Ah!!#nWh-Where are we!?",
    "box": "dialogue",
    "speaker": "マヤ",
    "balloon": "right"
@@ -204,10 +204,11 @@
   {
    "id": "ev57:146",
    "jp": "マスター、ルゥ、クレット…#n無事でいてね…",
-   "en": "Master, Ruu, Crett... Please be safe...",
+   "en": "Master, Ruu, Crett...#nPlease be safe...",
    "box": "dialogue",
    "speaker": "レイア",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev57:155",

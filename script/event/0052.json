@@ -215,7 +215,8 @@
    "en": "Master, Murasaki,#nCrett... Please be safe...",
    "box": "dialogue",
    "speaker": "レイア",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev52:154",

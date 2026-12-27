@@ -58,7 +58,8 @@
    "en": "Attack, attack, and attack again!!",
    "box": "dialogue",
    "speaker": "ザンビ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev32:98",
@@ -208,7 +209,8 @@
    "en": "Master, Maya, Crett...#nPlease be safe...",
    "box": "dialogue",
    "speaker": "レイア",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev32:160",

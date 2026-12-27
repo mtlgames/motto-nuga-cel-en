@@ -877,7 +877,7 @@ e2fe33979e	128,96,128,24	clear	Change Equipment	menu	size=18 dy=-2 stroke= fill=
 21586d7bc8	0,96,96,16	clear	Random	help	at=18,96,59,16 minx=0.55
 21586d7bc8	0,112,96,16	clear	End Setup	help	at=18,112,60,16 minx=0.55
 21586d7bc8	0,128,96,16	clear	Next Page	help	at=18,128,73,16 minx=0.55
-21586d7bc8	0,144,96,16	clear	Previous Page	help	at=18,144,74,16 minx=0.55
+21586d7bc8	0,144,96,16	clear	Previous Page	help	minx=0.55 at=20,144,70,16
 21586d7bc8	0,160,96,16	clear	Undress	help	at=25,160,46,16 minx=0.55
 21586d7bc8	0,176,96,16	clear	Attack	help	at=32,176,31,16 minx=0.55
 21586d7bc8	97,0,95,16	clear	Skill Details	help	at=107,0,75,16 minx=0.55
@@ -885,7 +885,7 @@ e2fe33979e	128,96,128,24	clear	Change Equipment	menu	size=18 dy=-2 stroke= fill=
 21586d7bc8	97,32,95,16	clear	Delete	help	at=107,32,76,16 minx=0.55
 21586d7bc8	97,48,95,16	clear	Item Details	help	at=102,48,87,16 minx=0.55
 21586d7bc8	97,64,95,16	clear	Hide Help	help	at=99,64,91,16 minx=0.55
-21586d7bc8	97,80,95,16	clear	Show Character	help	at=111,80,79,16 minx=0.55
+21586d7bc8	97,80,95,16	clear	Show Character	help	minx=0.55 at=109,80,71,16
 21586d7bc8	97,96,95,16	clear	Sort	help	at=121,96,44,16 minx=0.55
 21586d7bc8	97,160,95,16	clear	Dress	help	at=128,160,30,16 minx=0.55
 21586d7bc8	97,176,95,16	clear	Restore	help	at=128,176,31,16 minx=0.55
@@ -898,7 +898,7 @@ e2fe33979e	128,96,128,24	clear	Change Equipment	menu	size=18 dy=-2 stroke= fill=
 3534f269a9	0,100,43,20	clear	Speed	menu	size=13 dy=-1 align=l fill=#1860a8 stroke=#ffffff:2 minx=0.6
 # Ward stat labels
 40b9d4c2bc	0,0,69,28	clear	Ruler	menu	size=17 fill=#101010 stroke=#ffffff:2.5,#402828:1.8
-40b9d4c2bc	0,28,69,28	clear	Control	menu	size=17 fill=#101010 stroke=#ffffff:2.5,#402828:1.8
+40b9d4c2bc	0,28,69,28	clear	Control	menu	size=17 fill=#101010 stroke=#ffffff:2.5,#402828:1.8 at=0,28,64,28
 40b9d4c2bc	0,56,69,28	clear	Spoils	menu	size=17 fill=#101010 stroke=#ffffff:2.5,#402828:1.8
 40b9d4c2bc	0,84,69,28	clear	Income	menu	size=17 fill=#101010 stroke=#ffffff:2.5,#402828:1.8 at=2,84,46,28 minx=0.55
 40b9d4c2bc	69,0,71,28	clear	Building	menu	size=17 fill=#101010 stroke=#ffffff:2.5,#402828:1.8 at=70,0,54,28 size=13 minx=0.55
@@ -906,7 +906,7 @@ e2fe33979e	128,96,128,24	clear	Change Equipment	menu	size=18 dy=-2 stroke= fill=
 # the result cards draw this one only up to x 128 (seen in the game)
 40b9d4c2bc	69,56,71,28	clear	Experience	menu	size=17 fill=#101010 stroke=#ffffff:2.5,#402828:1.8 at=70,56,58,28 minx=0.4
 40b9d4c2bc	69,84,71,28	clear	Bonus	menu	size=17 fill=#101010 stroke=#ffffff:2.5,#402828:1.8
-40b9d4c2bc	140,28,52,28	clear	Strength	menu	size=14 fill=#101010 stroke=#ffffff:2.5,#402828:1.8 minx=0.55
+40b9d4c2bc	140,28,52,28	clear	Strength	menu	size=14 fill=#101010 stroke=#ffffff:2.5,#402828:1.8 minx=0.55 at=140,28,48,28
 # Range icons: C(lose) M(iddle) L(ong) SP(ecial), black disc of the icon
 # (three rectangles make the disc without touching its ring; the last row puts back a ring pixel under a stroke)
 f07292deed	202,198,15,15	fill:#000000		menu

@@ -69,14 +69,16 @@
    "en": "Eep!?",
    "box": "dialogue",
    "speaker": "ムラサキ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev210:130",
    "jp": "ちょっ！？#n大丈夫ムラサキ？",
    "en": "Wha--!? Murasaki, are you okay?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "shout": true
   },
   {
    "id": "ev210:132",
@@ -91,7 +93,8 @@
    "jp": "そういう問題じゃないでしょ…",
    "en": "That's really not the point...",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "shout": true
   },
   {
    "id": "ev210:136",

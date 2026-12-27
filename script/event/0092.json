@@ -110,7 +110,8 @@
    "jp": "な、なんですって！？",
    "en": "Wh-What did you say!?",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "shout": true
   },
   {
    "id": "ev92:112",
@@ -118,14 +119,16 @@
    "en": "Independence for Shibuya Ward!",
    "box": "dialogue",
    "speaker": "兵士",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev92:114",
    "jp": "独立を！",
    "en": "Independence!",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "shout": true
   },
   {
    "id": "ev92:118",
@@ -133,7 +136,8 @@
    "en": "#Kn[0,14]Stop thaaat! You lot! Do not go#nmaking waves when everything#nhas settled down so nicely!",
    "box": "dialogue",
    "speaker": "ルゥ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev92:119",
@@ -202,7 +206,8 @@
    "en": "Raaaaagh! Why are you all so#nslow to understand!? That does#nit, everybody step outside!!",
    "box": "dialogue",
    "speaker": "ルゥ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev92:143",

@@ -1,1 +1,10 @@
 # Strings no QA run can show: id, reason (read by textcover.py, tools/cover.py)
+ev210:99	other branch of the event: the same words in the same balloon as ev210:78, which the tour shows
+ev210:101	other branch of the event: the same words in the same balloon as ev210:80, which the tour shows
+ev213:1241	menu of the developers' costume and expression check (docs/re/debug.md); the same choice window as every other answer
+ev213:1242	menu of the developers' costume and expression check (docs/re/debug.md); the same choice window as every other answer
+ev213:1243	menu of the developers' costume and expression check (docs/re/debug.md); the same choice window as every other answer
+ev213:1244	menu of the developers' costume and expression check (docs/re/debug.md); the same choice window as every other answer
+ev213:1245	menu of the developers' costume and expression check (docs/re/debug.md); the same choice window as every other answer
+elf:3929fc	label of the level-2 kanji page: the key that leads there now leads to the Latin page (D23, name_entry.LEVEL2)
+elf:393068	key of the level-2 kanji page: its place shows the Latin page's key instead (name_entry.REPLACED)

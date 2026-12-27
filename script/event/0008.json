@@ -198,7 +198,8 @@
    "en": "#Kn[0,14]The root of all evil, the lot of you!",
    "box": "dialogue",
    "speaker": "リール",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev8:112",
@@ -206,7 +207,8 @@
    "en": "#Kn[0,9999]The moment I finish stealing your#ntechnique will be your last...",
    "box": "dialogue",
    "speaker": "リール",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev8:113",
@@ -214,14 +216,16 @@
    "en": "And when I've solved#nthe riddle of that book...",
    "box": "dialogue",
    "speaker": "リール",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev8:115",
    "jp": "#Kn[1,0]ん？　なんだきさまは！　#nいつの間にここへ！",
    "en": "#Kn[1,0]Hm? Who are you!? When#ndid you get in here!?",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "shout": true
   },
   {
    "id": "ev8:117",
@@ -229,7 +233,8 @@
    "en": "#Kn[1,9999]You there! Who are you!?",
    "box": "dialogue",
    "speaker": "リール",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev8:120",

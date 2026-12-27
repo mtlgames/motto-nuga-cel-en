@@ -131,7 +131,8 @@
    "jp": "ま、魔族！？",
    "en": "D-Demons!?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "shout": true
   },
   {
    "id": "ev31:116",
@@ -182,7 +183,8 @@
    "jp": "！？",
    "en": "!?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "shout": true
   },
   {
    "id": "ev31:134",
@@ -204,7 +206,8 @@
    "jp": "なっ！？",
    "en": "What!?",
    "box": "dialogue",
-   "speaker": "セレナ"
+   "speaker": "セレナ",
+   "shout": true
   },
   {
    "id": "ev31:143",
@@ -226,7 +229,8 @@
    "jp": "#Kn[1,0]にげっ！！",
    "en": "#Kn[1,0]Run--!!",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "shout": true
   },
   {
    "id": "ev31:149",

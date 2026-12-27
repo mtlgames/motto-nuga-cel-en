@@ -370,7 +370,8 @@
    "en": "#Kn[0,14]Seeeeee!? It wasn't Piyo!",
    "box": "dialogue",
    "speaker": "ピヨ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev80:217",
@@ -485,7 +486,8 @@
    "jp": "な、なによ！　#n謝ったじゃない！　#nちょ、ま、ニャーーー！",
    "en": "Wh-What!? I said I was sorry!#nHey, w-wait, MROOOW!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "shout": true
   },
   {
    "id": "ev80:260",

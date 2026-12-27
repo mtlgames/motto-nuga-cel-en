@@ -49,7 +49,8 @@
    "en": "Red Lance... Piyo... So#nyou are coming, too...",
    "box": "dialogue",
    "speaker": "ルゥ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev4:103",
@@ -61,7 +62,7 @@
   {
    "id": "ev4:104",
    "jp": "…うん…#n実は今日は大切なお話が#nあるのですわ…",
-   "en": "...Um... The truth is, I have something#nimportant to tell you today...",
+   "en": "...Um... The truth is, I have#nsomething important#nto tell you today...",
    "box": "dialogue",
    "speaker": "ルゥ",
    "balloon": "right"
@@ -116,7 +117,8 @@
    "jp": "#Kn[1,0]んえええええ～！　#nほんとぉ～！",
    "en": "#Kn[1,0]Whaaaaaat! For reeeal!?",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "shout": true
   },
   {
    "id": "ev4:113",
@@ -139,7 +141,8 @@
    "en": "#Kn[0,14]Oh, why, thank you! Eh heh#nheh... No, not that! Do you#neven get what this means!?",
    "box": "dialogue",
    "speaker": "ルゥ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev4:119",
@@ -169,7 +172,8 @@
    "en": "I am saying that I can#nnever see you again!!",
    "box": "dialogue",
    "speaker": "ルゥ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev4:125",
@@ -222,7 +226,8 @@
    "jp": "#Kn[1,0]えー！　なんでー！#nおかしいよそれ！",
    "en": "#Kn[1,0]Whaaat! Whyyy!? That's just weird!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "shout": true
   },
   {
    "id": "ev4:134",
@@ -273,7 +278,8 @@
    "jp": "て、敵になっても…#n私達はお友達なんだよ！",
    "en": "E-Even if we're enemies...#nwe're still friends, okay!?",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "shout": true
   },
   {
    "id": "ev4:153",
@@ -311,7 +317,8 @@
    "en": "Piyo...",
    "box": "dialogue",
    "speaker": "ルゥ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev4:180",
@@ -409,7 +416,8 @@
    "en": "That isn't a proverb, though...",
    "box": "dialogue",
    "speaker": "ムラサキ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev4:215",
@@ -417,14 +425,16 @@
    "en": "#Kn[0,14]I shall turn the tables on you!",
    "box": "dialogue",
    "speaker": "ルゥ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev4:216",
    "jp": "#Kn[0,9999]行くよ！",
    "en": "#Kn[0,9999]Here we go!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "shout": true
   }
  ]
 }

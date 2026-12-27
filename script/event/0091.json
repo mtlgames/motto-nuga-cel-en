@@ -170,7 +170,8 @@
    "en": "#Kn[0,0]What!?",
    "box": "dialogue",
    "speaker": "ムラサキ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev91:124",
@@ -291,7 +292,8 @@
    "jp": "とても萌える。#Kn[1,0]#nってなにこれ！？",
    "en": "\"Extremely moe.\"#Kn[1,0]#nWait, what IS this!?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "shout": true
   },
   {
    "id": "ev91:149",
@@ -299,7 +301,8 @@
    "en": "#Kn[1,9999]Huh... WHAAAT!?",
    "box": "dialogue",
    "speaker": "マヤ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev91:154",
@@ -328,7 +331,8 @@
    "jp": "#Kn[1,0]ちょ、これ…ええ！？",
    "en": "#Kn[1,0]Hold on, this is... WHAAAT!?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "shout": true
   },
   {
    "id": "ev91:164",
@@ -373,7 +377,8 @@
    "jp": "#Kn[1,14]ああ、なんか腹立ってきた！　#n一発叩かせなさい！",
    "en": "#Kn[1,14]Argh, now I'm getting mad!#nLet me smack you, just once!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "shout": true
   },
   {
    "id": "ev91:177",
@@ -381,7 +386,8 @@
    "en": "#Kn[1,9999]Whaaat!? No! I didn't do anything...!#nMaster, please help me!",
    "box": "dialogue",
    "speaker": "ムラサキ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev91:179",
@@ -460,7 +466,8 @@
    "jp": "#Kn[1,14]うるさーーい！",
    "en": "#Kn[1,14]Shut uuuup!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "shout": true
   },
   {
    "id": "ev91:203",
@@ -468,7 +475,8 @@
    "en": "#Kn[1,9999]Eeeeeek!",
    "box": "dialogue",
    "speaker": "ムラサキ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev91:209",

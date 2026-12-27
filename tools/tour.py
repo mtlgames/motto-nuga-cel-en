@@ -33,11 +33,12 @@ SPOKEN, CHOICE, LESSON = 0xCD, 0xD3, 0xF9
 KINDS = {SPOKEN: "line", CHOICE: "choice", LESSON: "lesson"}
 COMMENT = 0x0C              # an instruction the interpreter steps over (docs/re/engine.md, Scripts)
 # What straighten() keeps: lines, names, portraits, pictures, fades, the event screen itself, choices and their wait
-STAGE = {SPOKEN, CHOICE, LESSON, 0xD4, 0xD1, 0xCE, 0xD0, 0xA2, 0xA0, 0xB5, 0x9E, 0xCB, 0xCC, 0xC8, 0xC9, COMMENT}
+STAGE = {SPOKEN, CHOICE, LESSON, 0xFE, 0xD4, 0xD1, 0xCE, 0xD0, 0xA2, 0xA0, 0xB5, 0x9E, 0xCB, 0xCC, 0xC8, 0xC9, COMMENT}
 TAGS = re.compile(rb"#(?:Kn|Scale|Speed|Pos|Color|Style|X|Y|LineH|Width|Effect)\[[^\]]*\]")
 # frames without a new string before an event counts as over: before its first line (event 1 opens with a movie of 52 s),
 # between lines, after its last line
 IDLE_AT_START, IDLE, IDLE_AT_END = 4200, 1200, 240
+STALE = 12                  # known lines in a row: a lesson that waits for a move this tour does not make (event 2)
 ART = {1: "01_Minku_gz.uni", 3: "03_cg_gz.uni", 6: "06_Taka_gz.uni", 7: "07_Fuzzy_gz.uni", 8: "08_cg_stand_gz.uni"}
 VERSION = b"3"                # change it when walk() changes what a shot shows: every event is played again
 FLOW_FIRST = 500            # members of 01_Minku from here on are flow scripts; the lower ones are resources
@@ -126,14 +127,22 @@ def straighten(game, iso, event):
     names = {name: at for at, name in stcmdis.exports(script).items()}
     steps = [(o, call, op) for o, call, op, *_ in stcmdis.walk(script) if o >= names["main"]]
     edits = [o + 4 for o, call, op in steps[:-1] if not call and op not in STAGE]
-    anchor_at, _, anchor = max(viewer.lines(script), key=lambda h: len(h[2]))
+    texts = []                  # (offset of its bytes in the script, text) of everything the event shows
+    for o, call, op, params, data in stcmdis.walk(script):
+        if not call and op in KINDS:
+            at = o + 16 + 12 * len(params)
+            for _, raw in stcmdis.blocks(data):
+                texts.append((at + 16, raw.split(b"\0")[0]))
+                at += 16 + len(raw)
+    anchor_at, anchor = max(texts, key=lambda t: len(t[1]))
     ram, copies = regen.heap(game), 0
     at = ram.find(anchor)
     while at >= 0:
-        base = regen.HEAP[0] + at - anchor_at
-        for o in edits:
-            game.poke32(base + o, COMMENT)
-        copies += 1
+        # a line can stand twice in a script: only where all the others are in their places is this the start
+        if all(ram.startswith(text, at - anchor_at + o) for o, text in texts):
+            for o in edits:
+                game.poke32(regen.HEAP[0] + at - anchor_at + o, COMMENT)
+            copies += 1
         at = ram.find(anchor, at + 1)
     return copies
 
@@ -141,7 +150,8 @@ def straighten(game, iso, event):
 def walk(game, event, lines, out, shown, rows, branches=True):
     """Play from where the game stands to the event's end, or to a line already shown after a choice. Without
     `branches` the script is a straight one: the first answer of a choice will do."""
-    pending, last, idle = [], -1, 0       # pending: (state, instruction index of the choice, option)
+    pending, last, idle, stale = [], -1, 0, 0       # pending: (state, instruction index of the choice, option)
+    here = set()                                    # lines of this walk (`shown` also has those of the walk before)
     by_text = {}
     for i, (_, text) in lines.items():
         by_text.setdefault(plain(text), []).append(i)
@@ -187,6 +197,8 @@ def walk(game, event, lines, out, shown, rows, branches=True):
             if not choices and any(match(raw) for *_, raw in game.log.rows):
                 continue                # the press came a frame late and turned the page: the line counts as missed
             fresh = [i for i, _, _ in new if i not in shown]
+            stale = 0 if {i for i, *_ in new} - here else stale + 1
+            here.update(i for i, *_ in new)
             for i, window, raw in new:
                 if i not in shown:
                     rows.append(f"{i}\t{lines[i][0]}\t{window}\t{raw.decode('cp932', 'replace')}\n")
@@ -203,6 +215,7 @@ def walk(game, event, lines, out, shown, rows, branches=True):
                 pending += [(state, last, k) for k in range(1, len(choices))]
             elif branches and not fresh and (branch or choices):
                 over = True           # the branch has joined lines already seen, or the script asks again
+            over = over or stale > STALE
             if not over:
                 game.play("6 circle")
         else:

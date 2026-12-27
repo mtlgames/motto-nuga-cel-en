@@ -75,7 +75,8 @@
    "jp": "#Kn[1,14]こらーーー！！",
    "en": "#Kn[1,14]Heeeey!!",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "shout": true
   },
   {
    "id": "ev63:97",

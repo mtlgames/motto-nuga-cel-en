@@ -28,6 +28,7 @@ ally_dismiss	ally	-	$D;$R;$C;$C;$C	menu_main_thread
 ally_heal	ally	-	$D;$D;$C;$C	menu_area_thread
 info	menu_main	-	$U;$C	menu_state_window
 end_day	menu_main	-	$C	WorldMapDraw
+defend	end_day	-	6 circle;60 -;6 circle;30 -;poke *999ef3c+16590=13;poke *999ef3c+16598=1;poke *999ef3c+165a0=2;300 -;6 circle;200 -	menu_area_thread
 system	menu_main	-	$L;$C	menu_window
 sys_save	system	-	$C;$C	menu_main_thread
 sys_load	system	-	$R;$C;$C	menu_main_thread
@@ -71,12 +72,17 @@ new_options	new_difficulty	-	8 circle;180 -	-
 name_entry	new_options	-	8 circle;180 -	-
 name_random	name_entry	-	8 select;60 -	-
 name_confirm	name_random	-	8 start;90 -	-
+name_kana	name_entry	-	8 cross;90 -	-
+name_digits	name_kana	-	8 left;40 -;8 down;30 -;8 down;30 -;8 circle;90 -	-
+name_symbols	name_kana	-	8 left;40 -;8 down;30 -;8 down;30 -;8 left;30 -;8 down;30 -;8 down;30 -;8 circle;90 -	-
+name_kanji	name_kana	-	8 circle;90 -	-
 # Every command of the ward panel, answered yes
 area_explore	move	-	6 circle;90 -;$D;$C;$C;$C	-
 area_restore	move	-	6 circle;90 -;(6 down,20 -)*4;$C;$C;$C	-
 area_demolish	move	-	6 circle;90 -;(6 down,20 -)*5;$C;$C;$C	-
 area_build	move	-	poke *999ef3c+1687c=0;6 circle;90 -;(6 down,20 -)*5;6 circle;150 -;6 circle;150 -;6 circle;150 -	-
 recruit_result	ally_recruit	-	6 circle;120 -;6 circle;200 -;6 circle;200 -;6 circle;200 -	-
+recruit_name	recruit_result	-	6 left;30 -;6 circle;200 -	-
 clinic_list	ally	-	poke *999ef3c+12c=5;$D;$D;6 circle;200 -;6 circle;200 -	-
 clinic_question	ally	-	poke *999ef3c+12c=5;$D;$D;6 circle;200 -;6 down;30 -;6 circle;200 -	-
 # Money and a bag with one of everything: items in the shop, in battle and in the workshop
@@ -101,3 +107,14 @@ craft_manual_pick	craft_manual	-	6 circle;150 -;6 circle;150 -	-
 craft_mixed	craft_manual_pick	-	6 circle;150 -;6 circle;200 -	-
 story_page	gallery_sidestory	clear_save	6 circle;300 -;200 -	-
 clinic_hurt	ally	-	poke *999ef3c+12c=5;poke *999ef3c+250=5;poke *999ef3c+374=5;poke *999ef3c+498=5;poke *999ef3c+5bc=5;$D;$D	-
+story_back	story_page	clear_save	6 circle;300 -;6 cross;200 -	-
+battle_army	battle_formation	-	poke *999ef3c+16a40=2;6 start;60 -;6 left;30 -;6 circle;600 -;(8 circle,30 -)*165;300 -;(6 cross,60 -)*4	btl_unit
+visit	recruit_name	-	poke *999ef3c+60=6;8 start;150 -;6 up;30 -;6 circle;620 -	-
+recruited	recruit_name	-	8 start;150 -;6 up;30 -;6 circle;420 -;6 circle;400 -	-
+craft_wheel	craft_made	-	poke *999ef3c+13bb8=3;6 circle;300 -	-
+shop_try_who	shop	-	$D;$C	-
+defend_formation	defend	-	6 up;30 -;6 circle;300 -	-
+part_ways	recruited	-	$R;$C;$D;$R;$C;$C	-
+part_ways_ask	part_ways	-	$C	-
+formation_pick	battle_formation	-	6 circle;90 -;6 circle;90 -;(6 down,40 -)*3	-
+battle_staff	formation_pick	-	6 circle;90 -;6 circle;120 -;6 start;60 -;6 left;30 -;6 circle;600 -	btl_unit

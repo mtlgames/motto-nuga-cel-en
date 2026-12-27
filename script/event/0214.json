@@ -178,14 +178,16 @@
    "en": "#Kn[0,14]Aaargh! Honestly! That girl!",
    "box": "dialogue",
    "speaker": "リオ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev214:127",
    "jp": "#Kn[0,9999]#Kn[1,00]わっ！？",
    "en": "#Kn[0,9999]#Kn[1,00]Wah!?",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "shout": true
   },
   {
    "id": "ev214:129",
@@ -268,7 +270,8 @@
    "en": "#Kn[0,14]Are you trying to pick#na fight with meee!?",
    "box": "dialogue",
    "speaker": "リオ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev214:152",

@@ -28,7 +28,8 @@
    "jp": "#Kn[1,0]…えっ！？",
    "en": "#Kn[1,0]...Huh!?",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "shout": true
   },
   {
    "id": "ev84:82",
@@ -43,7 +44,8 @@
    "jp": "#Kn[1,6]な、何を編んでるんだろう…#nほつれた毛玉を解いてるのかと#n思ってた…",
    "en": "#Kn[1,6]Wh-What is she knitting...? I#nthought she was untangling#na frayed ball of yarn...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "shout": true
   },
   {
    "id": "ev84:85",
@@ -73,7 +75,8 @@
    "jp": "編み終わりの伏せ止めを#nしてるように見えなかった…#nって、そうじゃなくて",
    "en": "It didn't look at all like she#nwas binding off the last row...#nNo, wait, that's not the point.",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "shout": true
   },
   {
    "id": "ev84:91",
@@ -110,7 +113,8 @@
    "jp": "#Kn[0,9999]#Kn[1,6]な、何がなんだかわからない#nです…",
    "en": "#Kn[0,9999]#Kn[1,6]I-I have absolutely#nno idea what it is...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "shout": true
   },
   {
    "id": "ev84:98",
@@ -195,44 +199,50 @@
   {
    "id": "ev84:121",
    "jp": "なるほど、確かにあの毛糸の#n塊は帽子に見えないことも#nないです",
-   "en": "I see! It's true, that lump of yarn does#nnot entirely fail to look like a hat.",
+   "en": "I see! It's true, that lump#nof yarn does not entirely#nfail to look like a hat.",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "shout": true
   },
   {
    "id": "ev84:122",
    "jp": "流石です、マスター！",
    "en": "Brilliant as ever, Master!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "shout": true
   },
   {
    "id": "ev84:126",
    "jp": "一見無茶に見えますが、#n広げて無理やり袖を通すと#nデザイン重視の服にも…",
    "en": "It looks impossible at first, but if#nyou stretch it out and force your#narms in, it could be a designer top...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "shout": true
   },
   {
    "id": "ev84:127",
    "jp": "凄いです、マスター！",
    "en": "Simply amazing, Master!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "shout": true
   },
   {
    "id": "ev84:131",
    "jp": "あ、そうか…ブチブチ音が#nしてますが、広げて羽織れば#nショールっぽいです",
-   "en": "Oh, of course... I can hear it#nsnapping, but spread out and draped#nlike that, it's rather like a shawl.",
+   "en": "Oh, of course... I can hear it#nsnapping, but spread out and#ndraped like that, it's like a shawl.",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "shout": true
   },
   {
    "id": "ev84:132",
    "jp": "納得です、マスター！",
    "en": "I'm fully convinced, Master!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "shout": true
   },
   {
    "id": "ev84:136",
@@ -277,7 +287,8 @@
    "jp": "#Kn[0,9999]セレナさんが幸せそうに#nしてるんだし、ここは黙って#nおこう…",
    "en": "#Kn[0,9999]Serena-san looks so happy, so#nI'd better keep quiet about it...",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "shout": true
   },
   {
    "id": "ev84:144",
@@ -292,7 +303,8 @@
    "jp": "#Kn[0,9999]#Kn[1,0]じ、自信作…！",
    "en": "#Kn[0,9999]#Kn[1,0]M-Masterpiece...!",
    "box": "dialogue",
-   "speaker": "ムラサキ"
+   "speaker": "ムラサキ",
+   "shout": true
   },
   {
    "id": "ev84:147",

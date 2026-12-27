@@ -208,7 +208,8 @@
    "en": "Master, Leia, Crett...#nPlease be safe...",
    "box": "dialogue",
    "speaker": "マヤ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev37:157",

@@ -3,7 +3,7 @@ usage: python -X utf8 tools/debug/swap.py [HOST..] [--iso ISO] [--out DIR] [--st
 
 swap_hosts.tsv: host, scene, route, window, groups, crop. A host is a scene (its savestate) and the presses that make the
 game draw `window`; wherever the game then hands the engine a string of one of `groups` (tools/fit.py) for that window,
-the hook at TextSet gives it the next string of the group nobody has seen yet. So the frame, the tags, the scale and
+the hook at TextSet gives it the next string of the group nobody has seen yet (`A>B`: where strings of A stand, strings of B are shown). So the frame, the tags, the scale and
 the place are the game's, and only the words are chosen here. The state is loaded again until the group is through.
 Out (work/qa/swap): HOST/NNN.png, HOST/shown.tsv (shot, id, text as drawn), HOST/log.txt (TEXT <key of id and English>,
 for textcover.py; see tools/cover.py). --probe draws a host once, unchanged, and prints what its windows were given."""
@@ -31,8 +31,11 @@ class Swapper:
     """Hands out the strings of `groups`, one per place of the window, the same one again until next() is called."""
 
     def __init__(self, groups, language="en"):
-        entries = [e for e in cover.entries() if cover.fit.group(e) in groups]
-        known = {cover.pattern(e[language]) for e in entries if len(e[language]) > 1}
+        here, _, give = groups.partition(">")
+        groups, give = here.split(","), (give or here).split(",")
+        entries = [e for e in cover.entries() if cover.fit.group(e) in give]
+        known = {cover.pattern(e[language]) for e in cover.entries()
+                 if cover.fit.group(e) in groups and len(e[language]) > 1}
         whole = b"|".join(sorted(known, key=len, reverse=True))      # the longest first; found between tags only
         edge = rb"(?=#|$|\x81\x40|\s)" if "hero_name" in groups else rb"(?=#|$|\x81\x40)"
         front = rb"(^|\]|#n|\x81\x40|\s)" if "hero_name" in groups else rb"(^|\]|#n|\x81\x40)"
@@ -79,7 +82,7 @@ def play_host(host, args):
     shutil.rmtree(out, ignore_errors=True)
     out.mkdir(parents=True, exist_ok=True)
     state = str((Path(args.states) / f"{scene}.ppst").resolve())
-    swapper = Swapper(groups.split(","))
+    swapper = Swapper(groups)
     total, rows, seen, calls = len(swapper.queue), [], [], []
     with regen.open_game(str(Path(args.iso).resolve()), out, state, out / "memstick") as game:
         buffer = buffer_address(game)

@@ -252,7 +252,8 @@
    "jp": "ム、ムラサキ？　#nムラサキーーーー！？",
    "en": "M-Murasaki? MURASAKIIIII!?",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "shout": true
   },
   {
    "id": "ev90:159",

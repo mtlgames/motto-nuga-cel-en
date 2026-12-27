@@ -103,7 +103,7 @@
   {
    "id": "ev201:105",
    "jp": "#Kn[1,9999]あなた…前言撤回ですわ",
-   "en": "#Kn[1,9999]Darling... I take back what I just said.",
+   "en": "#Kn[1,9999]Darling... I take back#nwhat I just said.",
    "box": "dialogue",
    "speaker": "ルゥ",
    "balloon": "right"

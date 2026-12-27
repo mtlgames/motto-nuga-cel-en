@@ -2,13 +2,17 @@
 usage: python -X utf8 tools/debug/pictures.py [HOST..] [--iso ISO] [--jp] [--out DIR] [--states DIR] [--jobs N] [--probe]
 
 picture_hosts.tsv: host, scene, route, archive, members, instead. A host plays `route` from the scene's state; `members`
-is a regex of the member numbers of `archive` (3 = 03_cg) whose loading (0x08824E08) is answered with the redrawn
+is a regex of the member numbers of `archive` (3 = 03_cg) whose loading (0x08824C34) is answered with the redrawn
 members of the same archive that `instead` (a regex) allows. Each number the game asks for gets another one, and the
-state is loaded again until all were handed out. Without an archive the host is just a scene to look at. After the
+state is loaded again until all were handed out. Without an archive the host is just a scene to look at (a "reload" step
+starts it over, `[1-7:poke X=~,look]` goes through the hex values 1 to 7); --scenes does that with every scene of
+scenes.tsv and presses each button once. After the
 route, and at every "look" step in it, the display lists of a frame tell which redrawn textures are on the screen and
 where (gelog.py).
-Out (work/qa/pictures): HOST/NNN.png the frames, HOST/seen.tsv (texture, place in gfx/, text, frame, x,y,w,h).
-`--probe` prints what the route loads. pictures.py --report lists the labels no host has shown yet."""
+Out (work/qa/pictures): HOST/NNN.png the frames, HOST/seen.tsv (texture, place in gfx/, text, frame, x,y,w,h),
+HOST/loads.tsv (archive, member the game asked for).
+`--probe` prints what the route loads. pictures.py --report lists the labels no host has shown yet; a picture that an
+event of the tour loads (work/qa/tour/ev/*/loads.tsv) counts as seen there."""
 import argparse
 import re
 import shutil
@@ -27,7 +31,10 @@ import warp
 ROOT = HERE.parents[1]
 ARCHIVES = {1: "01_Minku_gz", 3: "03_cg_gz", 6: "06_Taka_gz", 7: "07_Fuzzy_gz", 8: "08_cg_stand_gz",
             11: "11_Effect_gz", 13: "13_memory_gz"}
-SOLID_SHOTS = 5              # frames kept of a texture drawn in 3D: an effect grows and fades
+UNSHOWN = ROOT / "docs" / "labels_unshown.tsv"       # texture id, label (* = all), why nothing can draw it
+PRESSES = "look;" + ";".join(f"reload;6 {button};90 -;look" for button in (     # a scene, and what each button brings up
+    "circle", "triangle", "square", "start", "select", "ltrigger", "rtrigger", "up", "down", "left", "right"))
+SOLID_SHOTS = 5           # frames kept of a texture drawn in 3D: an effect grows and fades
 
 
 def members(archive):
@@ -39,6 +46,14 @@ def members(archive):
         if key in rows:
             out.setdefault(int(member), []).append(key)
     return out
+
+
+def sweep(route):
+    """`[2-a:poke X=~,look]` written out for every value from 2 to a (hex) in the place of `~`."""
+    def one(m):
+        steps = ",".join(m[4].replace("~", f"{n:x}") for n in range(int(m[2], 16), int(m[3], 16) + 1))
+        return m[1] + (steps if m[1] in ("(", ",") else steps.replace(",", ";"))
+    return re.sub(r"(^|[;,(])\[(\w+)-(\w+):([^\]]*)\]", one, route)
 
 
 def play_host(host, names, args):
@@ -53,13 +68,13 @@ def play_host(host, names, args):
 
     def request(g):
         """Answer the game's wish for a member with the next one of the queue."""
-        asked = g.regs()["a0"], g.regs()["a1"]
+        asked = g.regs()["a1"], g.regs()["a2"]
         loads.append(asked)
         if archive and asked[0] == int(archive) and re.fullmatch(wanted, str(asked[1])):
             if asked not in given and queue:
                 given[asked] = queue.pop(0)
             if asked in given:
-                g.set_reg("a1", given[asked])
+                g.set_reg("a2", given[asked])
 
     with regen.open_game(str(Path(args.iso).resolve()), out, state, out / "memstick") as game:
         frame = 0
@@ -84,12 +99,14 @@ def play_host(host, names, args):
                 (out / "seen.tsv").write_text("".join(rows), encoding="utf-8")   # a run that breaks off keeps its part
             return set(found)
 
-        game.breakpoint(warp.LOAD, request)
+        game.breakpoint(warp.LOADER, request)
         while True:
             found = set()
-            for step in regen.expand(route, {}).split(";"):
+            for step in regen.expand(sweep(route), {}).split(";"):
                 if step.strip() == "look":
                     found |= look()
+                elif step.strip() == "reload":
+                    game.reload(state)
                 elif step.strip():
                     game.step(step)
             found |= look(always=bool(art) and "look" not in route)
@@ -100,19 +117,37 @@ def play_host(host, names, args):
                 raise RuntimeError(f"the route loads none of {wanted}: {list(dict.fromkeys(loads))}")
             given.clear()
             game.reload(state)
+    (out / "loads.tsv").write_text("".join(f"{a}\t{m}\n" for a, m in dict.fromkeys(loads)), encoding="utf-8")
     if args.probe:
         print(name, "loads", list(dict.fromkeys(loads)), flush=True)
     return f"{len(seen)} labels in {frame} frames" + (f"; never drawn: {never}" if never else "")
 
 
+def in_events(rows, tour=ROOT / "work" / "qa" / "tour" / "ev"):
+    """{texture id: frame} of the redrawn pictures that events load, with the first frame after the load."""
+    of = {(archive, member): keys for archive in ARCHIVES for member, keys in members(archive).items()}
+    found = {}
+    for log in sorted(Path(tour).glob("*/loads.tsv")):
+        for line in log.read_text(encoding="utf-8").splitlines():
+            shot, archive, member = line.split("\t")
+            for key in of.get((int(archive), int(member)), ()):
+                frame = log.parent / f"{shot}.png"
+                if key in rows and int(archive) in (3, 8) and frame.is_file():
+                    found.setdefault(key, frame)
+    return found
+
+
 def report(args):
-    rows = gfx.rows()
+    rows = gelog.marked_rows()
     seen = {line.split("\t")[1] for p in Path(args.out).glob("*/seen.tsv")
             for line in p.read_text(encoding="utf-8").splitlines()}
+    waived = {tuple(line.split("\t")[:2]) for line in UNSHOWN.read_text(encoding="utf-8").splitlines()
+              if line and line[0] != "#"}
+    events = in_events(rows)
     left = {}
     for key, labels in rows.items():
         for where, _, _, text, _ in labels:
-            if text and where not in seen:
+            if text and where not in seen and key not in events and not waived & {(key, "*"), (key, text)}:
                 left.setdefault(key, []).append(f"{where} {text}")
     for key, labels in sorted(left.items(), key=lambda kv: kv[1][0]):
         print(key, len(labels), "of", sum(bool(r[3]) for r in rows[key]), "|", " | ".join(labels)[:150])
@@ -140,7 +175,7 @@ def main():
              if line and line[0] != "#"]
     if args.scenes:
         rows = (HERE / "scenes.tsv").read_text(encoding="utf-8").splitlines()
-        table = [[f"scene_{name}", name, "-", "", "", ""] for name in (row.split("\t")[0] for row in rows)
+        table = [[f"scene_{name}", name, PRESSES, "", "", ""] for name in (row.split("\t")[0] for row in rows)
                  if name and name[0] not in "#@" and (Path(args.states) / f"{name}.ppst").is_file()]
     if unknown := set(args.hosts) - {row[0] for row in table}:
         ap.error(f"no host {sorted(unknown)}")

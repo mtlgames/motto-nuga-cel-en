@@ -20,7 +20,8 @@
    "jp": "ま、待ったッ！#nその手紙！待った！！",
    "en": "W-Wait! That letter! Hold it!!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "shout": true
   },
   {
    "id": "ev221:83",
@@ -50,7 +51,8 @@
    "jp": "あああああぁぁああ！#nそういう訳じゃなくて！#nえっと、なんていうかぁ…",
    "en": "Aaaaaaaaargh! That's not what I#nmean! It's, um, how do I put this...",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "shout": true
   },
   {
    "id": "ev221:91",
@@ -65,12 +67,13 @@
    "jp": "そ、そうそう！そうよ！#nなんか凄い作戦で一発逆転！#nみたいな！",
    "en": "Y-Yeah, yeah! Exactly! Like#nsome amazing plan that turns#nit all around in one shot!",
    "box": "dialogue",
-   "speaker": "リオ"
+   "speaker": "リオ",
+   "shout": true
   },
   {
    "id": "ev221:95",
    "jp": "#Kn[0,12]とりあえず、レナ姉さん#nに援軍要請ですかねぇ",
-   "en": "#Kn[0,12]For a start, we could ask Rena-neesan#nfor reinforcements, I suppose...",
+   "en": "#Kn[0,12]For a start, we could#nask Rena-neesan for#nreinforcements, I suppose...",
    "box": "dialogue",
    "speaker": "ロア",
    "balloon": "right"

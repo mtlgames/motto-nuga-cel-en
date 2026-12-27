@@ -36,7 +36,8 @@
    "en": "Hmhmhm... Ahahahahahahaha!!",
    "box": "dialogue",
    "speaker": "クレット",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev36:84",
@@ -112,7 +113,8 @@
    "jp": "#Kn[1,0]あっ！　#n『#Color[3]欠落たる異聞書#Color[0]』！！#Kn[1,9999]",
    "en": "#Kn[1,0]Ah! The '#Color[3]Lost Apocrypha#Color[0]'!!#Kn[1,9999]",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "shout": true
   },
   {
    "id": "ev36:107",
@@ -165,7 +167,8 @@
    "en": "Come and get me!",
    "box": "dialogue",
    "speaker": "クレット",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   }
  ]
 }

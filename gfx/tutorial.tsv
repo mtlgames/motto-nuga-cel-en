@@ -65,7 +65,7 @@ edf08e994f	434,188,56,24	inpaint	Crushing Defeat	result	at=412,187,99,28 size=16
 0bc432daf9	64,154,80,15	col:150	Get Ready, Get Ready!	help	at=66,152,190,19 align=l size=13 fill=#101010
 0bc432daf9	64,172,190,15	col:256	Minato Tower Depot: explore	help	at=66,170,192,19 align=l size=13 fill=#101010
 0bc432daf9	64,208,130,15	col:250	Invest in this ward	help	at=66,206,192,19 align=l size=13 fill=#101010
-0bc432daf9	64,226,190,16	col:258	Restore this ward's control	help	at=66,224,192,19 align=l size=13 fill=#101010
+0bc432daf9	64,226,190,16	col:258	Restore control of this ward	help	at=66,224,192,19 align=l size=13 fill=#101010
 0bc432daf9	64,244,150,16	col:250	Demolish this ward's building	help	at=66,242,192,19 align=l size=13 fill=#101010
 56f35a251c	64,172,160,15	col:250	Central Street: explore	help	at=66,170,192,19 align=l size=13 fill=#807870
 56f35a251c	64,189,140,16	col:250	Attack this ward	help	at=66,188,192,19 align=l size=13 fill=#101010
@@ -143,8 +143,8 @@ e0aa25caad,16879b52c7	226,21,88,14	inpaint:0	Costume Crafting	window_title	at=20
 87a4724da8,34eeb2a57d	414,120,77,15	col:492	Battle Skill	tag	at=413,117,80,21 size=13 fill=#fffce8 stroke=#402818:2
 87a4724da8	355,138,40,13	col:450	Rock Solid	help	at=325,136,100,18 size=13 fill=#101010
 87a4724da8	341,248,25,12	fill:#ebe8e7	OK	help	at=342,245,28,19 align=l size=12 fill=#101010
-87a4724da8	389,248,26,12	fill:#ebe8e7	Back	help	at=389,245,32,19 align=l size=12 fill=#101010
-87a4724da8	438,248,59,12	fill:#ebe8e7	Skill Details	help	at=438,244,60,21 align=l size=12 fill=#101010 xscale=0.8
+87a4724da8	389,248,26,12	fill:#ebe8e7	Back	help	at=388,245,26,19 align=l size=11 xscale=0.92 fill=#101010
+87a4724da8	436,248,61,12	fill:#ebe8e7	Skill Details	help	at=438,244,60,21 align=l size=12 fill=#101010 xscale=0.8
 
 # --- Costume Crafting, confirm (34eeb2a57d) ---
 34eeb2a57d	71,43,66,15	col:138	Confirm	tag	at=70,40,70,21 size=14 fill=#fffce8 stroke=#481838:2
@@ -155,7 +155,7 @@ e0aa25caad,16879b52c7	226,21,88,14	inpaint:0	Costume Crafting	window_title	at=20
 34eeb2a57d	355,137,40,13	col:450	Rock Solid	help	at=325,135,100,18 size=13 fill=#101010
 34eeb2a57d	355,167,40,13	col:450	Rock Solid	help	at=325,165,100,18 size=13 fill=#101010
 34eeb2a57d	266,192,224,40	col:492	Made for Maya alone,\nand it cost plenty. It has\nhidden power... maybe?	help	at=268,192,220,41 align=l size=12 gap=13 fill=#ffffff stroke=#203028:1
-34eeb2a57d	297,248,25,12	fill:#ebe8e7	Back	help	at=298,245,26,19 align=l size=11 fill=#101010
+34eeb2a57d	297,248,25,12	fill:#ebe8e7	Back	help	at=297,245,24,19 align=l size=11 xscale=0.9 fill=#101010
 34eeb2a57d	345,248,59,12	fill:#ebe8e7	Skill Details	help	at=345,245,60,19 align=l size=11 fill=#101010 xscale=0.8
 34eeb2a57d	439,248,58,12	fill:#ebe8e7	Show Character	help	at=437,244,62,21 align=l size=11 fill=#101010 xscale=0.67
 

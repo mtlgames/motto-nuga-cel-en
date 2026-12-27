@@ -66,14 +66,16 @@
    "en": "#Kn[1,9999]*Gulp*... Heh, heh heh. Now,#nhere I come! LEIAAAAA!!",
    "box": "dialogue",
    "speaker": "リール",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev11:139",
    "jp": "勝負あったわねリール！",
    "en": "It's over, Riel!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "shout": true
   },
   {
    "id": "ev11:143",
@@ -716,7 +718,8 @@
    "en": "Yes... For that ideal nation.#nAnd for the Master... That's#nhow I want to use my time...",
    "box": "dialogue",
    "speaker": "ムラサキ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev11:373",

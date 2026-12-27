@@ -181,7 +181,7 @@
   {
    "id": "ev6:126",
    "jp": "#Kn[0,0]な！　何を言うんですか！　#n我が軍だってそれほど#n裕福ではないんですよ！",
-   "en": "#Kn[0,0]Wha--! What are you saying!? Our own#narmy isn't all that wealthy, either!",
+   "en": "#Kn[0,0]Wha--! What are you saying!?#nOur own army isn't all#nthat wealthy, either!",
    "box": "dialogue",
    "speaker": "クレット",
    "balloon": "right"
@@ -393,10 +393,11 @@
   {
    "id": "ev6:208",
    "jp": "ウニャーー！　#n昔の事を蒸し返さないで！",
-   "en": "Mrooow! Don't go digging up the past!",
+   "en": "Mrooow! Don't go#ndigging up the past!",
    "box": "dialogue",
    "speaker": "クレット",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev6:211",

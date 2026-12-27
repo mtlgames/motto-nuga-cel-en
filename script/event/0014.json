@@ -28,14 +28,16 @@
    "jp": "待ってみんな！",
    "en": "Wait, everyone!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "shout": true
   },
   {
    "id": "ev14:98",
    "jp": "#Kn[1,0]ひゃああ！　#n周りかこまれたよぉ！",
    "en": "#Kn[1,0]Eeeek! We're surrounded!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "shout": true
   },
   {
    "id": "ev14:100",
@@ -43,7 +45,8 @@
    "en": "#Kn[1,9999]This is... Serena-san!?",
    "box": "dialogue",
    "speaker": "マヤ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev14:106",
@@ -73,7 +76,8 @@
    "jp": "ラミュウ・ベリアス！！　",
    "en": "Lamyu Belias!!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "shout": true
   },
   {
    "id": "ev14:116",
@@ -186,7 +190,8 @@
    "jp": "セレナさん！！",
    "en": "Serena-san!!",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "shout": true
   },
   {
    "id": "ev14:169",
@@ -450,7 +455,8 @@
    "en": "I-In any case! I shall#nopen the lock at once!",
    "box": "dialogue",
    "speaker": "ルール",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev14:263",
@@ -562,10 +568,11 @@
   {
    "id": "ev14:289",
    "jp": "なかなか頑丈ねぇ…ハァハァ#nこうなったら！　#nうぉおおおおおりゃああ！",
-   "en": "Quite the sturdy one... *pant, pant* In#nthat case! Uoooooh... RAAAGH!!",
+   "en": "Quite the sturdy one...#n*pant, pant* In that case!#nUoooooh... RAAAGH!!",
    "box": "dialogue",
    "speaker": "ルール",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev14:292",
@@ -588,7 +595,8 @@
    "en": "Eeek! I have been#nspotted! I must run! Ah!?",
    "box": "dialogue",
    "speaker": "ルール",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev14:301",
@@ -603,7 +611,8 @@
    "jp": "あー！　私の水着！！",
    "en": "Aaah! My swimsuit!!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "shout": true
   },
   {
    "id": "ev14:307",
@@ -648,7 +657,8 @@
    "jp": "まてー！　怪しいやつー！",
    "en": "You there! Halt!",
    "box": "dialogue",
-   "speaker": "兵士"
+   "speaker": "兵士",
+   "shout": true
   },
   {
    "id": "ev14:321",
@@ -755,14 +765,16 @@
    "en": "That's as far as you go, you lot!",
    "box": "dialogue",
    "speaker": "ラミュウ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev14:373",
    "jp": "#Kn[1,0]ラミュウ・ベリアス！",
    "en": "#Kn[1,0]Lamyu Belias!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "クレット",
+   "shout": true
   },
   {
    "id": "ev14:374",
@@ -770,7 +782,8 @@
    "en": "#Kn[1,9999]I'll take care of you#nmyself! Step outside!",
    "box": "dialogue",
    "speaker": "ラミュウ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev14:424",
@@ -824,7 +837,8 @@
    "jp": "ええ！？",
    "en": "Whaaat!?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "shout": true
   },
   {
    "id": "ev14:437",
@@ -901,7 +915,8 @@
    "en": "!? Serena! What's the#nmeaning of this sword--!?",
    "box": "dialogue",
    "speaker": "ラミュウ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev14:458",
@@ -955,7 +970,8 @@
    "en": "#Kn[0,0]You're... Annglet!",
    "box": "dialogue",
    "speaker": "マヤ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev14:476",
@@ -990,9 +1006,10 @@
   {
    "id": "ev14:487",
    "jp": "ちょっとピヨ！　#n著作権に引っかかる様な事#n言っちゃダメよ！",
-   "en": "Hey, Piyo! You can't go saying things#nthat'll get us in trouble over copyright!",
+   "en": "Hey, Piyo! You can't go#nsaying things that'll get us#nin trouble over copyright!",
    "box": "dialogue",
-   "speaker": "レイア"
+   "speaker": "レイア",
+   "shout": true
   },
   {
    "id": "ev14:491",
@@ -1023,7 +1040,8 @@
    "en": "Why, you!? Give me back#nmy '#Color[3]Lost Apocrypha#Color[0]'!!",
    "box": "dialogue",
    "speaker": "ラミュウ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev14:507",
@@ -1188,7 +1206,8 @@
    "en": "!!",
    "box": "dialogue",
    "speaker": "セレナ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev14:547",
@@ -1384,7 +1403,8 @@
    "en": "But this ain't over! Farewell!",
    "box": "dialogue",
    "speaker": "ラミュウ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev14:601",
@@ -1407,7 +1427,8 @@
    "en": "Dear sister...",
    "box": "dialogue",
    "speaker": "セレナ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev14:611",
@@ -1534,14 +1555,16 @@
    "en": "#Kn[0,0]She vanished!?",
    "box": "dialogue",
    "speaker": "ピヨ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev14:647",
    "jp": "#Kn[0,9999]アン…あなたは何を考えて#nいるの？",
    "en": "#Kn[0,9999]Ann... What are you thinking?",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": "マヤ",
+   "shout": true
   },
   {
    "id": "ev14:651",
@@ -1584,7 +1607,8 @@
    "jp": "#Kn[1,0]きゃっ！？　ざ、ザンビ様！　#n失礼致しました！",
    "en": "#Kn[1,0]Eek!? L-Lord Zanbi! Do#nforgive my rudeness!",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "パレット",
+   "shout": true
   },
   {
    "id": "ev14:669",

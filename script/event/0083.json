@@ -267,7 +267,8 @@
    "jp": "#Kn[1,0]ちょっ！？　ピヨ！！",
    "en": "#Kn[1,0]Wha--!? Piyo!!",
    "box": "dialogue",
-   "speaker": "ルール"
+   "speaker": "ルール",
+   "shout": true
   },
   {
    "id": "ev83:160",
@@ -275,7 +276,8 @@
    "en": "#Kn[1,9999]Piyo-chan!?",
    "box": "dialogue",
    "speaker": "マヤ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev83:169",

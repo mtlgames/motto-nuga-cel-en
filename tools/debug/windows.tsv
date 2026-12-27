@@ -4,7 +4,7 @@
 0882d180	name_help_text	name_help,name_help_wide
 0882e0cc	name_input_window	hero_name
 0882effc	name_key_window	name_key
-08880d80	EventTalkWin	dialogue,dialogue_right,bar
+08880d80	EventTalkWin	dialogue,dialogue_right,dialogue_shout,dialogue_shout_right,bar
 0889d338	MkScListWindow	choice,bar_answer
 0889e2c8	Tu_Print	bar
 08834748	message_window	help
@@ -70,7 +70,7 @@
 0889e2c8	MW_CharacterStatus	board
 0889e2c8	MW_DefiMessage	bar
 0889e2c8	MW_ItemHelp	board
-0889e2c8	MW_Recipe	OriginItem.0
+0889e2c8	MW_Recipe	OriginItem.0,craft_result
 0889e2c8	MkDunStartSelectBak	bar
 0889e46c	AllRecYesNoWin	yes_no
 0889e46c	ShopYesNoWin	yes_no
@@ -95,3 +95,5 @@
 088cd8fc	taka_font_data	battle_title
 088cdbdc	t_mj_cha_syou	battle_choice
 088cdc14	t_mj_skill_syou	battle_choice
+0889e2c8	MW_EncountMessage	bar
+0882f22c	name_key_window	name_key

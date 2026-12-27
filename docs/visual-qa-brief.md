@@ -12,7 +12,9 @@ except your one verdict file: no edits to the repo, no git, no subagents.
 (`vqa.py` sends the reviewer this part.)
 
 What the sheets show (made by `tools/qa_sheets.py`; every tile has its id above it):
-- `dialogue`: the text box of every line of an event, 2x. Tile id = event:line. `choice`: whole frames with a choice.
+- `dialogue`: the text box of every line of an event, 2x. Tile id = event:line. Sheets named `_lesson` show whole
+  frames of a tutorial: a bar of text over a picture of a menu, with a red arrow or frame blinking on it; the bar covers
+  parts of the menu by design. `choice`: whole frames with a choice.
 - `menu`: whole screens, 2x. Left the translation, right the original at the same moment. A screen the original could
   not be brought to the same way has no right half, or another one (it says the save is missing): judge the left half.
 - `table`: names, items, skills and messages put into the game's own window one after another, 2x.
@@ -46,9 +48,12 @@ Standing non-bugs, `ok`:
 - `table` sheets fill every row of a window with unrelated strings, repeat the last ones, and may pair a name with a
   picture, a number or a description that isn't its own. Only fit, spelling and glyphs count there;
 - a page of a side story can end in the middle of a sentence: the original breaks its pages the same way;
+- the name plate in events 238 (line 192, Rio) and 239 (line 143, Maria) names the wrong speaker in the original too;
 - on a sideways battle card the name reads from top to bottom;
 - enemy portraits and their lettering are mirrored by the game itself; some battle effects are drawn mirrored, tilted or
-  half faded in;
+  half faded in. The game draws several copies of an effect over each other, and battle cards, damage numbers and the
+  yellow count badge over effects and portraits: such overlaps are ok, wrong or cut letters inside one copy are not;
+- the small black SELECT key in the tutorial pictures of the workshop is blurred in the original too;
 - the name-entry screen puts two Latin letters in one cell;
 - the save slot, date and money use wide digits: the game prints them so;
 - Japanese that stays on purpose: the game's logo with もっと, and signs and graffiti painted into backgrounds and event

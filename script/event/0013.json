@@ -47,7 +47,7 @@
   {
    "id": "ev13:83",
    "jp": "ですが、実はトシマ区に限らず#nブンキョウ区に隣接する区は#n全てそちら側が手薄なのです",
-   "en": "However, it is not only Toshima. Every#nward that borders on Bunkyo#nWard is thinly held on that side.",
+   "en": "However, it is not only Toshima.#nEvery ward that borders Bunkyo#nWard is thinly held on that side.",
    "box": "dialogue",
    "speaker": "セレナ",
    "balloon": "right"
@@ -210,14 +210,16 @@
    "en": "Hey! Piyo! Everyone#nelse is awake! Get up!",
    "box": "dialogue",
    "speaker": "レイア",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev13:130",
    "jp": "#Kn[1,0]うわわッ！！　じ、地震！？　#n隠れなきゃ！！",
    "en": "#Kn[1,0]Waaah!! A-An#nearthquake!? Gotta hide!!",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "shout": true
   },
   {
    "id": "ev13:131",

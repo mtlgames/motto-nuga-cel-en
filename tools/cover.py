@@ -28,7 +28,7 @@ ROOT = Path(__file__).resolve().parents[1]
 QA = ROOT / "work" / "qa"
 CONVERSION = re.compile(rb"%([-+0 ]*)(\d*)(?:\.\d+)?l?([dsufxc])")
 BLANK = rb"\x81\x40"            # the fullwidth space the game puts between two strings of a list
-FRONT, EDGE = rb"(?:^|(?<=\])|(?<=#n)|(?<=\x81\x40)|(?<=[\s0-9]))", rb"(?=#|$|\x81\x40|[\s0-9])"
+FRONT, EDGE = rb"(?:^|(?<=\])|(?<=#n)|(?<=\x81\x40)|(?<=[\s0-9]))", rb"(?=#|$|\x81\x40|\x82[\x4f-\x58]|[\s0-9])"
 
 
 @functools.cache
@@ -65,7 +65,9 @@ class Finder:
         for e in entries():
             if fit.group(e) in groups and e[language].strip():
                 self.found[pattern(e[language])].append(e)
-        self.rules = [(re.compile(FRONT + p + EDGE, re.S), es) for p, es in self.found.items()]
+        # a string that ends in a line break needs no edge after it
+        self.rules = [(re.compile(FRONT + p + (b"" if p.endswith(re.escape(b"#n")) else EDGE), re.S), es)
+                      for p, es in self.found.items()]
 
     def ids(self, raw):
         return [e for rule, es in self.rules if rule.search(raw) for e in es]

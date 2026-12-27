@@ -12,6 +12,7 @@ sys.path.append(str(Path(__file__).resolve().parent))
 import gamemem
 
 LOAD = 0x08824E08         # load(category a0, number a1, ...)
+LOADER = 0x08824C34       # what LOAD calls, and other callers too: archive in a1, member in a2
 EVENT, FLOW = 5, 1
 # boot, skip the opening movie, New Game, difficulty, options, random name, finish, confirm
 NEW_GAME = ("1500 -;6 start;300 -;8 left;60 -;8 circle;180 -;8 circle;180 -;8 circle;180 -;"

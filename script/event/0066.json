@@ -90,14 +90,16 @@
    "en": "#Kn[1,9999]#Kn[0,0]Kyaaaaaaaaah!",
    "box": "dialogue",
    "speaker": "マヤ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev66:103",
    "jp": "#Kn[0,9999]う、うわわわっ！？",
    "en": "#Kn[0,9999]Wh-Whoooa!?",
    "box": "dialogue",
-   "speaker": "ピヨ"
+   "speaker": "ピヨ",
+   "shout": true
   },
   {
    "id": "ev66:106",
@@ -112,7 +114,8 @@
    "en": "#Kn[0,9999]Nooooo!",
    "box": "dialogue",
    "speaker": "マヤ",
-   "balloon": "right"
+   "balloon": "right",
+   "shout": true
   },
   {
    "id": "ev66:111",
