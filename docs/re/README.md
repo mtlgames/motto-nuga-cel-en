@@ -16,3 +16,4 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [uni.md](uni.md) | `.uni` archives, `CLC2`, `ART2`, inventory | verified unless marked |
 | [text.md](text.md) | Encoding, tags, every text source, pointer formats | verified unless marked |
 | [graphics.md](graphics.md) | Every Japanese element drawn as graphics | survey |
+| [debug.md](debug.md) | Script loading, flow state, warps, the string viewer | verified |

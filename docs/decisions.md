@@ -16,3 +16,4 @@ D1-D8 are the owner's standing answers from the harness prompt.
 | D6 | 2026-12-27 | Specs and plans | need approval, pre-approved | Pre-approved; pass every checkpoint without asking |
 | D7 | 2026-12-27 | Review agent | claude, codex, opencode, antigravity | codex |
 | D8 | 2026-12-27 | Publishing | - | Commit and push to main; never `gh release create`, never change repo visibility. The run ends at a verified release zip |
+| D9 | 2026-12-27 | Debug tool: save editor | write one now, or later if needed | Later, if phase 8 needs it (agent's call under D6): warps and routes reach every scene, saves are encrypted by the firmware, and stress values can be poked into RAM before an in-game save. Game-written saves are tested (`save_done`, `load_done`, `clear_save`, gallery) |

@@ -1,0 +1,59 @@
+# Scenes of the debug tool (format: tools/debug/regen.py). event_NNN scenes are generated from 05_Event.uni.
+# Main-menu cursor: cross leaves it on the bottom right entry (end the day), so submenu routes start from there.
+# A scene without a need name is proven by its shot alone (not blank): look at it after changing its route.
+@U	6 up;20 -
+@L	6 left;20 -
+@R	6 right;20 -
+@D	6 down;20 -
+@C	6 circle;120 -
+# name	from	saves	route	need
+logos	boot	-	300 -	-
+title	boot	-	1500 -;6 start;300 -	-
+menu_main	warp 1 502	-	(6 circle,60 -)*46;300 -;6 cross;90 -;6 cross;200 -	menu_main_thread
+move	menu_main	-	$U;$U;$L;$C	menu_area_thread
+shop	menu_main	-	$U;$L;$C	menu_bg menu_window
+shop_buy	shop	-	$C;$C	MkCostumeStatusList
+shop_try	shop	-	$D;$C;$C	MkCostumeStatusList
+shop_sell	shop	-	$D;$D;$C;$C	MkCostumeStatusList
+shop_craft	shop	-	$D;$D;$D;$C;$C	menu_bg
+shop_repair	shop	-	$D;$D;$D;$D;$C;$C	MkCostumeStatusList
+ally	menu_main	-	$U;$U;$C	menu_window
+ally_status	ally	-	$C;$C	MkCharacterStatusWin
+ally_equip	ally	-	$R;$C;$C	MkCostumeStatusList
+ally_recruit	ally	-	$D;$C;$C	menu_main_thread
+ally_dismiss	ally	-	$D;$R;$C;$C;$C	menu_main_thread
+ally_heal	ally	-	$D;$D;$C;$C	menu_area_thread
+info	menu_main	-	$U;$C	menu_state_window
+end_day	menu_main	-	$C	WorldMapDraw
+system	menu_main	-	$L;$C	menu_window
+sys_save	system	-	$C;$C	menu_main_thread
+sys_load	system	-	$R;$C;$C	menu_main_thread
+sys_options	system	-	$D;$C;$C;$C	-
+battle_formation	menu_main	-	$U;$U;$L;$C;6 down;60 -;6 circle;90 -;6 down;30 -;6 down;30 -;6 circle;100 -;6 up;30 -;6 circle;200 -	menu_state_window
+battle	battle_formation	-	6 start;60 -;6 left;30 -;6 circle;600 -	btl_unit
+battle_skill	battle	-	6 down;30 -;6 circle;100 -	btl_unit
+battle_item	battle	-	6 down;20 -;6 down;20 -;6 down;20 -;6 down;20 -;6 circle;100 -	btl_unit
+battle_detail	battle	-	6 square;100 -	btl_unit
+dungeon_formation	menu_main	-	$U;$U;$L;$C;6 circle;90 -;6 down;30 -;6 circle;100 -;6 up;30 -;6 circle;200 -	menu_state_window
+dungeon_start	dungeon_formation	-	6 start;60 -;6 left;30 -;6 circle;600 -	-
+dungeon	dungeon_start	-	6 circle;300 -	-
+dungeon_menu	dungeon	-	6 triangle;100 -	-
+save_done	sys_save	-	6 circle;120 -;8 left;60 -;6 circle;600 -	menu_main_thread
+load_screen	boot	save_done	1500 -;6 start;300 -;8 circle;300 -	-
+load_done	load_screen	save_done	6 circle;200 -;8 left;60 -;6 circle;300 -;6 circle;400 -	menu_main_thread
+staff_roll	warp 5 63	-	(55 -,6 circle)*80	-
+clear_prompt	warp 5 63	-	(55 -,6 circle)*300;60 -	-
+clear_save	clear_prompt	-	6 circle;150 -;8 left;60 -;6 circle;400 -;6 circle;400 -	-
+gallery	boot	clear_save	1500 -;6 start;300 -;8 right;60 -;8 circle;600 -;6 circle;400 -	-
+gallery_costume	gallery	clear_save	6 circle;300 -	-
+gallery_cg	gallery	clear_save	6 down;30 -;6 circle;300 -	-
+gallery_ending	gallery	clear_save	6 down;30 -;6 down;30 -;6 circle;300 -	-
+gallery_sidestory	gallery	clear_save	6 down;30 -;6 down;30 -;6 down;30 -;6 circle;300 -	-
+day_end	warp 1 503	-	(200 -,6 circle)*2;500 -	script
+meet_504	warp 1 504	-	(200 -,6 circle)*2;200 -	script
+meet_505	warp 1 505	-	(200 -,6 circle)*2;200 -	script
+brief_548	warp 1 548	-	(200 -,6 circle)*2;200 -	-
+brief_549	warp 1 549	-	(200 -,6 circle)*2;200 -	-
+brief_550	warp 1 550	-	(200 -,6 circle)*2;200 -	-
+game_over	warp 1 553	-	200 -	script
+tutorial	warp 1 599	-	(200 -,6 circle)*2;200 -	script

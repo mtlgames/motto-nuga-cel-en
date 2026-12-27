@@ -29,6 +29,30 @@ def members(path):
             off += n * SECTOR
 
 
+def rebuild(data, repl):
+    """A copy of the archive bytes `data` with the members in {id: stored bytes} swapped in. Members are padded to
+    whole sectors and the header table is rewritten; with no replacements the result is byte-identical."""
+    t = table(data[:0xA000], 0xA000)
+    head = bytearray(data[:0xA000])
+    out, off = [], 0xA000
+    seen = set()
+    for i, (ident, n) in enumerate(t):
+        blob = data[off:off + n * SECTOR]
+        off += n * SECTOR
+        if ident in repl:
+            seen.add(ident)
+            new = repl[ident]
+            count = max(1, -(-len(new) // SECTOR))
+            if count > 0xFFFF:
+                raise ValueError(f"member {ident}: {len(new)} bytes is over 65535 sectors")
+            blob = new + bytes(count * SECTOR - len(new))
+            struct.pack_into("<H", head, 4 * i + 2, count)
+        out.append(blob)
+    if set(repl) - seen:
+        raise ValueError(f"no such member: {sorted(set(repl) - seen)}")
+    return bytes(head) + b"".join(out) + data[off:]
+
+
 def probe(path):
     d = open(path, "rb").read()
     total = len(d) // SECTOR
