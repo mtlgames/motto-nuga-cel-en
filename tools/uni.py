@@ -29,6 +29,15 @@ def members(path):
             off += n * SECTOR
 
 
+def split(data):
+    """{id: stored bytes} of the archive bytes `data`."""
+    out, off = {}, 0xA000
+    for ident, n in table(data[:0xA000], 0xA000):
+        out[ident] = data[off:off + n * SECTOR]
+        off += n * SECTOR
+    return out
+
+
 def rebuild(data, repl):
     """A copy of the archive bytes `data` with the members in {id: stored bytes} swapped in. Members are padded to
     whole sectors and the header table is rewritten; with no replacements the result is byte-identical."""

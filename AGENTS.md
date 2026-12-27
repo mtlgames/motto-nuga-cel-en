@@ -3,8 +3,8 @@
 Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: SKILL.md in the folder `python tools/skill.py` prints; `python tools/skill.py <script.py> ...` runs one of its scripts). Read it before ROM, text or QA work.
 
 ## Commands (run from repo root)
-- Fresh clone: `git config core.hooksPath tools/hooks`, then `python tools/skill.py fetch_emu.py <ppsspp|ppsspp-headless|xdelta3>`
-- Build:    `python -X utf8 tools/build.py`        -> build/nugacel_en.iso (checks the dump against `rom.sha1` first)
+- Fresh clone: `git config core.hooksPath tools/hooks`, `pip install -r requirements.txt`, then `python tools/skill.py fetch_emu.py <ppsspp|ppsspp-headless|xdelta3>`
+- Build:    `python -X utf8 tools/build.py`        -> build/nugacel_en.iso (checks the dump against `rom.sha1` first); `--identity` proves a no-edit build equals the dump
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python tools/skill.py emu.py build/nugacel_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Scenes:   `python -X utf8 tools/debug/regen.py [--only REGEX]` (debug tool; `warp.py`, `viewer.py` beside it)

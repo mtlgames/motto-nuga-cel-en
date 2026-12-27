@@ -8,9 +8,8 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 sys.path.append(str(Path(__file__).resolve().parents[1]))
-sys.path.append(str(Path(__file__).resolve().parent))
 import art2
-import scan_uni
+import containers
 import uni
 
 W, H = 1600, 1600
@@ -22,24 +21,23 @@ def main(name, thumb="512"):
     out.mkdir(parents=True, exist_ok=True)
     seen, rows, errors = {}, [], 0
     for ident, _, b in uni.members("work/disc/PSP_GAME/USRDIR/Data/" + name):
-        blobs = scan_uni.gunzip_all(b) if b[:2] == b"\x1f\x8b" else [b]
-        for gi, blob in enumerate(blobs):
-            for path, leaf in scan_uni.leaves(blob, f"{gi}"):
-                if leaf[:4] != b"ART2":
-                    continue
-                key = hashlib.md5(leaf).hexdigest()[:10]
-                bpp, w, h, label = art2.header(leaf)
-                rows.append(f"{key}\t{ident}\t{path}\t{bpp}\t{w}\t{h}\t{label}\n")
-                if key in seen:
-                    continue
-                try:
-                    img = art2.decode(leaf)
-                except ValueError as e:
-                    errors += 1
-                    print(ident, path, e)
-                    continue
-                img.save(out / f"{key}.png")
-                seen[key] = img.size
+        for parts, leaf in containers.leaves(b):
+            if leaf[:4] != b"ART2":
+                continue
+            path = "/".join(p.decode("cp932") if isinstance(p, bytes) else str(p) for p in ("0",) + parts)
+            key = hashlib.md5(leaf).hexdigest()[:10]
+            bpp, w, h, label = art2.header(leaf)
+            rows.append(f"{key}\t{ident}\t{path}\t{bpp}\t{w}\t{h}\t{label}\n")
+            if key in seen:
+                continue
+            try:
+                img = art2.decode(leaf)
+            except ValueError as e:
+                errors += 1
+                print(ident, path, e)
+                continue
+            img.save(out / f"{key}.png")
+            seen[key] = img.size
     (out / "index.tsv").write_text("".join(rows), encoding="utf-8")
     sheet, x, y, line, n = Image.new("RGB", (W, H), (60, 90, 60)), 0, 0, 0, 0
     draw = ImageDraw.Draw(sheet)

@@ -6,10 +6,23 @@
 - Members follow in table order on 2048-byte sectors; `0xA000 + 2048 * sum(sectors)` = file size.
 - Ids can start at 0 and are not consecutive. `tools/uni.py` `members()` reads them one at a time.
 - `_gz` members are one gzip member each (some may hold several, zero padded: `scan_uni.gunzip_all`).
-- **Guess:** the game reads the header at run time, so a member can grow if the table is rewritten.
-  Why: offsets are implicit. Prove it in phase 3/5 with a resized member before relying on it.
+- **The EBOOT holds every member's position** (verified: rows match all 11 headers, `tests/test_identity.py`;
+  with stale rows a boot of an ISO whose `01_Minku` members had grown gave a black screen). The game does not
+  go by the header. ELF file offsets: archive directory at `0x373F50` (name[0x40], u32 members, u32 3, u32 first
+  row; found by name, records are 0x50 bytes with one blank one), rows at `0x374400`, 16 bytes per member of all
+  archives: `u32 start sector (from the file start), u32 sectors, u32, u32`. `eboot.set_layout` rewrites them and
+  `build.py` calls it for every archive, so any resize means a re-signed EBOOT.
+- A recompressed (zlib) gzip stream loads (verified: every `01_Minku` member recompressed at its sector count
+  boots to the title). The game's own compressor is not zlib, so unchanged members keep their original streams.
 - Free space: none needed inside an archive; a rebuilt, larger file is moved to the end of the ISO by
   `iso9660.patch`. A member is limited to 65535 sectors.
+
+## `CL3L` (verified: identity and a grown file)
+
+`"CL3L", u32 0, u32 1, u32 sections (1), u32 section offset`; section `FILE_COLLECTION`: name[0x20], u32 files,
+u32 data size, u32 data offset. At the data offset, 0x230-byte entries (name[0x200], u32 index, u32 offset from the
+data offset, u32 size), then the files on 0x40 boundaries. `main.DAT` is an STCM2L script (some carry `ART2`
+images in their data blocks); the `.ar2` files are `ART2`.
 
 ## `CLC2` (verified by walking every member)
 

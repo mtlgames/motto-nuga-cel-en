@@ -9,8 +9,12 @@ readings marked uncertain, and small signs, need a zoomed look before redrawing.
 
 | List | Covers |
 |---|---|
-| [graphics_ui.tsv](graphics_ui.tsv) | 199 UI, battle, menu, map and effect textures (`01_Minku`, `06_Taka`, `07_Fuzzy`, `11_Effect`, `13_memory`) |
+| [graphics_ui.tsv](graphics_ui.tsv) | 201 UI, battle, menu, map and effect textures (`01_Minku`, `06_Taka`, `07_Fuzzy`, `11_Effect`, `13_memory`) |
 | [graphics_cg.tsv](graphics_cg.tsv) | CG and sprite textures with lettering (`03_cg`, `08_cg_stand`) |
+
+The first sweep did not open `CL3L` archives (`01_Minku` members). Their 12 `.ar2` images were added in phase 3
+(verified: every `ART2` leaf and STCM2L data block on the disc compared against the sweep): a dungeon name list
+and the Japanese game over lettering carry text.
 
 Notes by kind:
 

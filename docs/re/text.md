@@ -32,6 +32,10 @@ All verified by decoding. Which of the duplicated copies the game reads is unpro
 `u32 type, u32 words, u32 one, u32 bytes, bytes[...]` (`words * 4 == bytes`). Parameters below the
 `0xff000000` range are **absolute offsets** from the STCM2L start (to data blocks or instructions), so a longer
 line means moving everything after it and fixing those offsets, call targets and the export table.
+`tools/stcm2l.py` does that (verified: all 340 scripts on the disc rebuild byte-identical and keep every reference
+when every block grows; a grown event runs in PPSSPP). Two cases the event scripts hardly show: a jump may point
+at the end of the code, and some instructions (effect scripts) have 12 zero bytes between the parameters and the
+first data block. The parser refuses non-zero bytes it cannot name, since an offset there would not move.
 
 | Opcode | Meaning (from its strings) | Strings |
 |---|---|---|
