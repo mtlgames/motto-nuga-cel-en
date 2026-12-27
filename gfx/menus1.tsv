@@ -830,7 +830,7 @@ b95d4e2948	57,154,60,12	copy:4310752061@121,211	Character	tag	at=54,143,69,25 si
 3a70695890	0,0,128,24	clear	Move	menu	size=18 dy=-2
 3a70695890	0,24,128,24	clear	Shop	menu	size=18 dy=-2
 3a70695890	0,48,128,24	clear	Party	menu	size=18 dy=-2
-3a70695890	0,72,128,24	clear	Info	menu	size=18 dy=-2
+3a70695890	0,72,128,24	clear	Information	menu	size=18 dy=-2
 3a70695890	0,96,128,24	clear	Quit	menu	size=18 dy=-2
 3a70695890	0,120,128,24	clear	Back	menu	size=18 dy=-2
 3a70695890	0,144,128,24	clear	Save	menu	size=18 dy=-2
@@ -845,7 +845,7 @@ b95d4e2948	57,154,60,12	copy:4310752061@121,211	Character	tag	at=54,143,69,25 si
 e2fe33979e	0,0,128,24	clear	Move	menu	size=18 dy=-2 stroke= fill=#080808
 e2fe33979e	0,24,128,24	clear	Shop	menu	size=18 dy=-2 stroke= fill=#080808
 e2fe33979e	0,48,128,24	clear	Party	menu	size=18 dy=-2 stroke= fill=#080808
-e2fe33979e	0,72,128,24	clear	Info	menu	size=18 dy=-2 stroke= fill=#080808
+e2fe33979e	0,72,128,24	clear	Information	menu	size=18 dy=-2 stroke= fill=#080808
 e2fe33979e	0,96,128,24	clear	Quit	menu	size=18 dy=-2 stroke= fill=#080808
 e2fe33979e	0,120,128,24	clear	Back	menu	size=18 dy=-2 stroke= fill=#080808
 e2fe33979e	0,144,128,24	clear	Save	menu	size=18 dy=-2 stroke= fill=#080808
@@ -904,12 +904,23 @@ e2fe33979e	128,96,128,24	clear	Change Equipment	menu	size=18 dy=-2 stroke= fill=
 40b9d4c2bc	69,56,71,28	clear	EXP	menu	size=17 fill=#101010 stroke=#ffffff:2.5,#402828:1.8
 40b9d4c2bc	69,84,71,28	clear	Bonus	menu	size=17 fill=#101010 stroke=#ffffff:2.5,#402828:1.8
 40b9d4c2bc	140,28,52,28	clear	Strength	menu	size=14 fill=#101010 stroke=#ffffff:2.5,#402828:1.8 minx=0.55
-# Range icons: S(hort) M(iddle) L(ong) SP(ecial), black disc of the icon
-f07292deed	203,197,16,17	fill:#000000	S	menu	size=14 fill=#f8907c stroke=
-f07292deed	231,197,16,17	fill:#000000	M	menu	size=14 fill=#f8907c stroke=
-f07292deed	146,224,17,17	fill:#000000	L	menu	size=14 fill=#f8907c stroke=
-f07292deed	174,224,17,17	fill:#000000	SP	menu	size=11 fill=#f8907c stroke=
-841dddfbb0	192,32,32,32	clear	S	menu	size=30 fill=#ff9828 stroke=
+# Range icons: C(lose) M(iddle) L(ong) SP(ecial), black disc of the icon
+# (three rectangles make the disc without touching its ring; the last row puts back a ring pixel under a stroke)
+f07292deed	202,198,15,15	fill:#000000		menu
+f07292deed	204,197,11,17	fill:#000000		menu
+f07292deed	201,200,17,11	fill:#000000	C	menu	size=14 fill=#ff9a27 stroke= at=201,197,17,17
+f07292deed	217,211,1,1	copy:201,211		menu
+f07292deed	230,198,15,15	fill:#000000		menu
+f07292deed	232,197,11,17	fill:#000000		menu
+f07292deed	229,200,17,11	fill:#000000	M	menu	size=14 fill=#ff9a27 stroke= at=229,197,17,17
+f07292deed	146,226,15,15	fill:#000000		menu
+f07292deed	148,225,11,17	fill:#000000		menu
+f07292deed	145,228,17,11	fill:#000000	L	menu	size=14 fill=#ff9a27 stroke= at=145,225,17,17
+f07292deed	161,239,1,1	copy:145,239		menu
+f07292deed	174,226,15,15	fill:#000000		menu
+f07292deed	176,225,11,17	fill:#000000		menu
+f07292deed	173,228,17,11	fill:#000000	SP	menu	size=11 fill=#ff9a27 stroke= at=173,225,17,17
+841dddfbb0	192,32,32,32	clear	C	menu	size=30 fill=#ff9828 stroke=
 841dddfbb0	224,32,32,32	clear	M	menu	size=30 fill=#ff9828 stroke=
 841dddfbb0	0,64,32,32	clear	L	menu	size=30 fill=#ff9828 stroke=
 841dddfbb0	32,64,32,32	clear	SP	menu	size=22 fill=#ff9828 stroke=

@@ -8,6 +8,9 @@ its Japanese is cleared label by label, and English is set in the fonts of fonts
                                                      (--zoom N, --crop x,y,w,h)
     python -X utf8 tools/gfx.py check [GROUP ...]    every row renders and fits; with no group also: every texture of the
                                                      survey (docs/re/graphics_*.tsv) is redrawn or in gfx/kept.tsv
+    python -X utf8 tools/gfx.py edges [--accept]     boxes whose edge cuts original ink: leftover strokes, or art that
+                                                     touches the lettering. Fails on any that is not in
+                                                     docs/re/graphics_edges_ok.tsv; look at the redraw, then --accept
 
 gfx/<group>.tsv, tab separated, one row per label, `#` starts a comment line:
 
@@ -540,6 +543,49 @@ def extract():
         sys.exit(f"not found: {left}")
 
 
+def cuts(key, labels, far=90, near=60):
+    """{box: pixels}: original ink just outside every cleared box that goes on from ink cleared inside this one, so
+    either a stroke the box missed or art that touches the lettering (a frame, a shade)."""
+    original = load(raw_of(key))
+    image, covered, out = original.copy(), np.zeros(original.shape[:2], bool), {}
+    boxes = [label[1] for label in labels if label[2] != "none"]
+    for _, box, how, *_ in labels:
+        image = clean(image, original, box, how)
+    for x, y, w, h in boxes:
+        covered[y:y + h, x:x + w] = True
+    alpha = lambda a: np.concatenate([a[..., :3] * (a[..., 3:] / 255), a[..., 3:]], axis=2)     # colour as it shows
+    old, new = alpha(original.astype(float)), alpha(image.astype(float))
+    gone, found = covered & (np.abs(old - new).max(axis=2) > far), np.zeros_like(covered)
+    high, wide = covered.shape
+    for dy, dx in ((a, b) for a in (-1, 0, 1) for b in (-1, 0, 1) if a or b):
+        here = slice(max(0, dy), high + min(0, dy)), slice(max(0, dx), wide + min(0, dx))
+        inside = slice(max(0, -dy), high + min(0, -dy)), slice(max(0, -dx), wide + min(0, -dx))
+        found[here] |= (~covered[here] & gone[inside] & (np.abs(old[here] - old[inside]).max(axis=2) < near)
+                        & (np.abs(old[here] - new[inside]).max(axis=2) > far))
+    for y, x in np.argwhere(found):
+        box = next(b for b in boxes if b[0] - 1 <= x <= b[0] + b[2] and b[1] - 1 <= y <= b[1] + b[3])
+        out[box] = out.get(box, 0) + 1
+    return out
+
+
+def edges(accept):
+    """Every cut of cuts() must be in the list of the ones somebody has looked at; `accept` writes that list."""
+    path, todo = GFX.parent / "docs/re/graphics_edges_ok.tsv", rows()
+    for key in {*todo, *(d for labels in todo.values() for label in labels for d in DONOR.findall(label[2]))}:
+        raw_of(key)
+    with ProcessPoolExecutor(max(1, min(8, (os.cpu_count() or 2) // 2))) as pool:
+        found = dict(zip(todo, pool.map(cuts, todo, todo.values(), chunksize=4)))
+    now = [f"{key}\t{','.join(map(str, box))}\t{n}" for key in sorted(found) for box, n in sorted(found[key].items())]
+    if accept:
+        path.write_text("# Box edges where art touches the lettering, looked at in the redraw (`gfx.py edges`): "
+                        "texture<TAB>box<TAB>pixels\n" + "".join(f"{line}\n" for line in now), encoding="utf-8",
+                        newline="\n")
+    seen = set(path.read_text(encoding="utf-8").splitlines()) if path.exists() else set()
+    fresh = [line for line in now if line not in seen]
+    print("\n".join(fresh + [f"{len(now)} box edges cut ink, {len(fresh)} not looked at"]))
+    return not fresh
+
+
 def board(image):
     """RGBA array on a checkerboard, so white, black and transparent all show."""
     h, w = image.shape[:2]
@@ -686,6 +732,8 @@ def main(argv):
         render(argv, crop, zoom or 1)
     elif command == "check":
         sys.exit(not check(argv))
+    elif command == "edges":
+        sys.exit(not edges("--accept" in argv))
     else:
         sys.exit(__doc__)
 

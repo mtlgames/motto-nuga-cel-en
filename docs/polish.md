@@ -21,6 +21,10 @@ Engine and layout work to finish before phase 8 reviews final text. Tick a line 
       `platform-psp.md`); sibling repos did this in `weiss-schwarz-portable-second-turn-en/tools/pmf.py` and
       `seitokai-no-ichizon-lv-2-portable-en/tools/opmovie.py`. Frame-check the caption times first: they were read at
       2 frames a second.
+- [ ] Movie 0003 (voiced): name the speaker of every line in `movies/0003.tsv` (the voices and cuts decide, not the
+      place column) before the encode. At least 1 second a line, about 15 letters a second.
+- [ ] Wording: apply the open notes of `docs/notes/review-minors.md` in one round, then `batches.py chapters` and
+      `review.py story` on the chapters they touch.
 - [ ] Battle effects in the game: are the mirrored ones the right way round, and does anything miss the two cleared
       strokes `a407ca31f5`, `a9576ca743`?
 - [ ] Redrawn textures were looked at in the game on the main menu, party, shop, system, dungeon and formation screens

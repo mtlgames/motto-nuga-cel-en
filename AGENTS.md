@@ -7,8 +7,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 tools/build.py`        -> build/nugacel_en.iso (checks the dump against `rom.sha1` first); `--identity` proves a no-edit build equals the dump
 - Check:    `python -X utf8 tools/check.py`  (tests, text lint, width gate, graphics; the pre-commit hook runs this)
 - Text:     change lines with `python -X utf8 tools/batches.py fix FILE.tsv --since none` (id, new English; breaks lines and checks them), then `lint`; compare a reviewer's suggestion with the whole old line first
-- Graphics: rows in `gfx/<group>.tsv` (format: docstring of `tools/gfx.py`), then `gfx.py check` and `gfx.py render GROUP` (before/after sheets in `work/gfx/out/`; look for leftover strokes). Movie text: `movies/`
-- Review:   `python -X utf8 tools/review.py story|batch ...` (codex); phase 6 gate: `python -X utf8 tools/check_phase6.py`
+- Graphics: rows in `gfx/<group>.tsv` (format: docstring of `tools/gfx.py`), then `gfx.py check`, `gfx.py edges` (leftover strokes) and `gfx.py render GROUP` (before/after sheets in `work/gfx/out/`; look at them). Movie text: `movies/`
+- Review:   `python -X utf8 tools/review.py story|batch ...` (codex; `story` writes the verdict and the hash of the text it judged, never write one by hand); phase 6 gate: `python -X utf8 tools/check_phase6.py`
 - Smoke:    `python tools/skill.py emu.py build/nugacel_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Fit:      `python -X utf8 tools/fit.py`  (width gate: every string's box in `docs/boxes.tsv`, English measured in pixels; `--groups` lists the groups)
 - QA text:  `python -X utf8 tools/marker.py marker|ruler OUT.tsv`, then `build.py --text OUT.tsv --out ISO` (ids or digits in every box)

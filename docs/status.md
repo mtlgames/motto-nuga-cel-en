@@ -12,6 +12,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   two faults that before/after sheets hid, both fixed: the EBOOT holds its own copy of 129 members, which the build now
   rewrites (`eboot.set_copies`, `docs/re/uni.md`), and 256-colour palettes are in the PS2's order (`tools/art2.py`),
   so every redraw got a second look with the right colours (`docs/notes/gfx-recolour.md`).
+- **Done (phase 6 review, 2026-12-27):** the harness's review found gaps, all closed: `b037` and `b039` have their line
+  reviews; all 18 chapters were reviewed again as they read now, each with nothing Critical or Important; the info menu
+  says "Information"; the range icons are C, M, L, SP. `check_phase6.py` now also checks the batches, that every line
+  was in a line review, that each story report judged today's text, and leftover strokes (`gfx.py edges`, which found
+  and led to fixing two). Minor notes: `docs/notes/review-minors.md` (open ones are on the polish list).
 - **Done (phase 5):** `tools/engine.py` puts a proportional Latin font into the game's own font, expands long EBOOT
   strings from tokens and writes card names sideways (`docs/re/engine.md`, D10-D13). Marker and ruler builds toured:
   every box shows its id. Strings nothing draws are out of `script/` (D14). Every group of strings has a measured box
@@ -29,7 +34,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   re-encoded with the English of `movies/`, long names on battle cards, then the redrawn textures and menus looked at
   in the game. Replace the placeholder `check` of phase 7 in `status.json`, and add a `romdiff.py` pass for writes
   outside the allowed ranges. After a text change run `batches.py fix`, `lint`, and re-review the chapter it touched
-  (`batches.py chapters`, `review.py story`, a verdict line), or `check_phase6.py` fails.
+  (`batches.py chapters`, then `review.py story`, which writes the verdict itself), or `check_phase6.py` fails.
 - **Open bugs:** none. (`check.py` and `check_phase6.py` crashed when started without a usable stdin; fixed 2026-12-27.)
 - **Debug tool limits:** scenes with no heap name in `scenes.tsv` are proven by a non-blank shot only; no save
   editor yet (D9). Flow 551 (dungeon without a map) shows black and is not a scene.

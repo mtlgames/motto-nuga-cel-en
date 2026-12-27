@@ -46,5 +46,11 @@
 - `references/platform-psp.md`: a PSP game can keep PS2 texture habits: 256-colour palettes with entries 8-15 and 16-23
   of every 32 swapped, and 0x80 as opaque. Read plain, a sheet looks almost right (noisy edges, odd outlines), so
   compare one decoded texture with the emulator's picture, colour by colour, before any redraw.
+- `references/translation.md` §Review: a story verdict of `fixed` written by hand passes `qa_gate.py` with no second
+  reading. Keep the hash of the text each report judged and compare it (`tools/review.py`, `tools/check_phase6.py`).
+- `assets/batches.py`: nothing notices a batch that never got a line review. Compare the ids of `work/tl/b*.tsv` with
+  those of the pairs files that have a report.
+- `scripts/rectcover.py`: on many small boxes side by side it reports each neighbour. Take all boxes of a texture as
+  one mask and look only for ink that goes on past it (`tools/gfx.py edges`, with a list of the inspected ones).
 - `references/pipeline.md` §Checks: a harness on Windows can start a check with an invalid stdin handle; then
   `subprocess.run` with captured output dies with `WinError 6`. Pass `stdin=subprocess.DEVNULL` in every check script.

@@ -1585,7 +1585,7 @@
   {
    "id": "elf:397ae4",
    "jp": "#Color[9]#Scale[0.8]#Width[0.9]#Style[1]%s と %s を %s に#Scale[1.0]#Width[1.0]#I[17]#Width[0.9]#Scale[0.8]合成して使用します。",
-   "en": "#Color[9]#Scale[0.8]#Width[0.9]#Style[1]Craft %s and %s into %s#Scale[1.0]#Width[1.0]#I[17]#Width[0.9]#Scale[0.8]",
+   "en": "#Color[9]#Scale[0.8]#Width[0.9]#Style[1]Craft %s + %s into %s#Scale[1.0]#Width[1.0]#I[17]#Width[0.9]#Scale[0.8]to use.",
    "box": "system",
    "max": 127
   },

@@ -33,7 +33,11 @@ Notes by kind:
 the docstring of `tools/gfx.py`, the working rules in `docs/graphics-brief.md`. `tools/build.py` redraws from the
 original at build time and puts the result into every copy, also those inside STCM2L data blocks.
 `tools/gfx.py check` proves every texture of the two lists is redrawn or has a reason in `gfx/kept.tsv`;
-`tools/gfx.py render GROUP` makes before/after sheets. It cannot see leftover strokes: look at the sheets zoomed.
+`tools/gfx.py render GROUP` makes before/after sheets: look at them zoomed. `tools/gfx.py edges` lists every box whose
+edge cuts original ink, which is a leftover stroke or art that touches the lettering. All of them were looked at
+(two real faults: the range discs of `f07292deed`, 本 on `af66d144ac`); the ones that are art are in
+`graphics_edges_ok.tsv`, and a new one fails the command until it is looked at and accepted. It does not see a separate
+stroke that touches no box: only the sheets show that.
 
 Survey corrections found while redrawing: `89f25ebba7` is ミューテル, `580994fa59` マリア, `5281279f7b` most likely アン.
 Several sound effects are drawn mirrored (`mirror=1` in `gfx/sfx.tsv`): flipped, `df6b4ff5cf` reads ド, `7594f50290` ガ,

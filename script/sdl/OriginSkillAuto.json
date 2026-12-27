@@ -136,7 +136,7 @@
   {
    "id": "OriginSkillAuto:9:16",
    "jp": "防御を捨てて攻撃のみを#n強化する。",
-   "en": "Throws away defense to#nstrengthen attack alone.",
+   "en": "Sacrifices Defense to#nboost Attack alone.",
    "box": "OriginSkillAuto.16",
    "max": 127
   },

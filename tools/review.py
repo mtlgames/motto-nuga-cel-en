@@ -2,10 +2,13 @@
 
     python -X utf8 tools/review.py batch NAME b001,b002 [NAME b003,b004 ...]   per-batch review of merged batches:
                                               work/review/NAME.txt (pairs) -> work/review/NAME.md (report)
-    python -X utf8 tools/review.py story FILE...   story pass of chapter files -> work/qa/story/reports/<chapter>.md
+    python -X utf8 tools/review.py story FILE...   story pass of chapter files -> work/qa/story/reports/<chapter>.md,
+                                              the reviewed text's hash in <chapter>.sha1, and the verdict. Run
+                                              `batches.py chapters` first; never write a verdict by hand
 
 The whole brief, glossary, voices, synopsis, the notes for the events and the text go into the prompt: the reviewer runs
 nothing. --agent SPEC overrides codex; --jobs N (default 4)."""
+import hashlib
 import re
 import subprocess
 import sys
@@ -13,7 +16,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-REVIEW, REPORTS = ROOT / "work/review", ROOT / "work/qa/story/reports"
+REVIEW, REPORTS, VERDICTS = ROOT / "work/review", ROOT / "work/qa/story/reports", ROOT / "work/qa/story/verdicts"
 NOTES = (("A", 1, 24), ("B", 25, 75), ("C", 75, 205), ("D", 205, 239))
 
 
@@ -34,10 +37,16 @@ def prompt(brief, text):
 def run(job):
     brief, source, out, agent = job
     out.parent.mkdir(parents=True, exist_ok=True)
+    text = source.read_text(encoding="utf-8")
     done = subprocess.run([sys.executable, str(ROOT / "tools/skill.py"), "review_agent.py", agent, "--out", str(out)],
-                          input=prompt(brief, source.read_text(encoding="utf-8")), text=True, encoding="utf-8",
-                          capture_output=True, cwd=ROOT)
+                          input=prompt(brief, text), text=True, encoding="utf-8", capture_output=True, cwd=ROOT)
     ok = done.returncode == 0 and out.exists()
+    if ok and out.parent == REPORTS:    # which text the report judged, for check_phase6.py; and its verdict
+        out.with_suffix(".sha1").write_text(hashlib.sha1(text.encode("utf-8")).hexdigest() + "\n", encoding="utf-8")
+        gate = subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools/skill.py"), "qa_gate.py", "verdict",
+                               str(out), str(VERDICTS / f"{out.stem}.tsv")], cwd=ROOT, stdin=subprocess.DEVNULL,
+                              capture_output=True, text=True, encoding="utf-8")
+        ok, done = gate.returncode == 0, gate
     verdict = out.read_text(encoding="utf-8").split("### Assessment")[-1].strip()[:200] if ok else done.stderr[-400:]
     return f"{'done' if ok else 'FAILED'} {out.relative_to(ROOT).as_posix()}: {verdict}", ok
 

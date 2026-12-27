@@ -46,13 +46,13 @@ run the build or an emulator, don't commit. If you need a change to a shared fil
 
 ## Words
 体力 HP; 疲労 Fatigue; 攻 / 攻撃力 Attack (ATK); 防 / 防御力 Defense (DEF); 魔 / 魔法攻撃力 Magic (MAG); 魔防 / 魔法防御力
-Resist (RES); 速 / 速度 Speed (SPD); 近 Short, 中 Middle, 遠 Long, 特 Special; 武器 Weapon; 装備 Equipment (on a character:
+Resist (RES); 速 / 速度 Speed (SPD); 近 Close, 中 Middle, 遠 Long, 特 Special (C, M, L, SP in the round icons); 武器 Weapon; 装備 Equipment (on a character:
 Costume where it holds the costume); コスチューム Costume; キャラ Character; 素材 Materials; 資金 Funds; 必要資金 Cost;
 個数 Quantity; 支配者 Ruler; 支配力 Control; 強さ Strength; 戦利品 Spoils; 収入 Income; 建物 Building; 迷宮 Dungeon;
 自動スキル Auto Skill; 戦闘スキル Battle Skill; 服スキル Costume Skill; 固有スキル Unique Skill; アイテム合成 Item Crafting;
 服の合成 Costume Crafting; レシピ合成 Recipe; 手動合成 Manual; 合成結果 Result; 合成確認 Confirm; 試着 Try On; 試着して買う Try and
 Buy; 装備を整える Change Equipment; 服を繕う Mend Costumes; これでOK! All Set!; 決定 OK; 戻る / もどる Back; 終了 Quit (menu) /
-Done (input); 移動 Move; お店 Shop; 仲間 Party; 情報 Info; システム System; セーブ Save; ロード Load; 探索！ Explore!; 侵攻！
+Done (input); 移動 Move; お店 Shop; 仲間 Party; 情報 Information; システム System; セーブ Save; ロード Load; 探索！ Explore!; 侵攻！
 Invade!; 防衛！ Defend!; 決戦！ Showdown!; 圧勝 Total Victory; 勝利 Victory; 引き分け Draw; 敗北 Defeat; 惨敗 Crushing Defeat;
 命中 Hit; レベルアップ Level Up; 達成率 Completion; ぎゃらりー Gallery; おぷしょん Options; 〜軍 "... Army"; 〜区 "... Ward".
 Dates: the game draws 年 月 日 between digits as separate pieces: 3000年7月28日 becomes `3000/7/28`: 年 and 月 turn into `/`,

@@ -24,7 +24,7 @@
   {
    "id": "ev74:81",
    "jp": "ん？　なになに…#n『貴女の隠し味で彼も#nイチコロ』…なにこれ？",
-   "en": "Hm? Let's see... \"Your secret#ningredient will knock him#noff his feet!\" What's this?",
+   "en": "Hm? Let's see... 'Your secret#ningredient will knock him#noff his feet!' What's this?",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
@@ -150,7 +150,7 @@
   {
    "id": "ev74:122",
    "jp": "#Kn[2,9999]でも…惚れ薬の力で、なんて#n卑怯だよね…？　#nや、やっぱり、やめ",
-   "en": "#Kn[2,9999]But... using the power of a#nlove potion is just unfair,#nisn't it...? I-I'd better not aft--",
+   "en": "#Kn[2,9999]But... using the power of a#nlove potion is just unfair,#nisn't it...? I-I'd better n--",
    "box": "dialogue",
    "speaker": "マヤ"
   },

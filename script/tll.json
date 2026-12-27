@@ -69,7 +69,7 @@
   {
    "id": "tll:12",
    "jp": "#Scale[1.0]#Speed[3.0]ちょっと！#n何もしないつもり！？",
-   "en": "#Scale[1.0]#Speed[3.0]Hey! You're not planning#nto do nothing, are you!?",
+   "en": "#Scale[1.0]#Speed[3.0]Hey! You're not going to#njust do nothing, are you!?",
    "box": "tll"
   },
   {
@@ -111,7 +111,7 @@
   {
    "id": "tll:19",
    "jp": "#Scale[1.0]#Speed[4.0]各地区の事件の解決#n内政を行います",
-   "en": "#Scale[1.0]#Speed[4.0]We settle incidents in each#nward and see to its affairs.",
+   "en": "#Scale[1.0]#Speed[4.0]We resolve incidents in each#nward and see to its affairs.",
    "box": "tll"
   },
   {
@@ -297,7 +297,7 @@
   {
    "id": "tll:50",
    "jp": "#Scale[1.0]#Speed[4.0]おっ着替え～♪#nおっ着替え～♪",
-   "en": "#Scale[1.0]#Speed[4.0]Dress-up time, yay~ ♪#nDress-up time, yay~ ♪",
+   "en": "#Scale[1.0]#Speed[4.0]Dress-up time, yay! ♪#nDress-up time, yay~ ♪",
    "box": "tll"
   },
   {
@@ -1059,7 +1059,7 @@
   {
    "id": "tll:200",
    "jp": "#Scale[1.0]#Speed[4.0]性能を確かめてから#nお買い上げ頂けます",
-   "en": "#Scale[1.0]#Speed[4.0]Try it on and see what it#ndoes before you buy.",
+   "en": "#Scale[1.0]#Speed[4.0]You may check how well it#nperforms before you buy.",
    "box": "tll"
   },
   {
@@ -1071,7 +1071,7 @@
   {
    "id": "tll:202",
    "jp": "#Scale[1.0]#Speed[4.0]お客さん自身が#nコスチュームを作ります",
-   "en": "#Scale[1.0]#Speed[4.0]Here our customers craft#ncostumes for themselves.",
+   "en": "#Scale[1.0]#Speed[4.0]Here our customers craft#nthe costumes themselves.",
    "box": "tll"
   },
   {
@@ -1347,7 +1347,7 @@
   {
    "id": "tll:254",
    "jp": "#Scale[1.0]#Speed[4.0]服を強化します#n私得意なんですよ♪",
-   "en": "#Scale[1.0]#Speed[4.0]I strengthen our clothes.#nIt is a talent of mine. ♪",
+   "en": "#Scale[1.0]#Speed[4.0]I upgrade our costumes.#nIt is a talent of mine. ♪",
    "box": "tll"
   },
   {
@@ -1623,7 +1623,7 @@
   {
    "id": "tll:314",
    "jp": "#Scale[1.0]#Speed[4.0]服を強化します",
-   "en": "#Scale[1.0]#Speed[4.0]I strengthen our clothes.",
+   "en": "#Scale[1.0]#Speed[4.0]I upgrade our costumes.",
    "box": "tll"
   },
   {
@@ -1785,7 +1785,7 @@
   {
    "id": "tll:352",
    "jp": "#Scale[0.75]#Speed[0]お金の力で支配力を#n回復できるんだよ！#nピヨ達の区だけで#nできる必殺技なんだよ！",
-   "en": "#Scale[0.75]#Speed[0]We can restore control with#nthe power of money! It's a#nspecial move just for wards#nof Piyo and friends!",
+   "en": "#Scale[0.75]#Speed[0]We can restore control with#nthe power of money! It's a#nspecial move just for wards#nPiyo and friends control!",
    "box": "tll"
   },
   {
@@ -1905,7 +1905,7 @@
   {
    "id": "tll:372",
    "jp": "#Scale[1.0]#Speed[4.0]最近布が足りなくて#n直せないんです……},[cr][cr][lf]/*373*/{",
-   "en": "#Scale[1.0]#Speed[4.0]We've been short on cloth#nlately, so I can't mend...",
+   "en": "#Scale[1.0]#Speed[4.0]We've been short on cloth#nlately, so I can't mend it...",
    "box": "tll"
   }
  ]

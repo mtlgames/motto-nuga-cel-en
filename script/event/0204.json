@@ -87,7 +87,7 @@
   {
    "id": "ev204:104",
    "jp": "#X[-20]コスチュームを買ったり、#n#X[-20]合成で強化したりできます。#n#X[-20]あと服の修理はここで出来ます。",
-   "en": "#X[-20]You can buy costumes, power them up by crafting,#n#X[-20]and so on. This is also where you get clothes mended.",
+   "en": "#X[-20]You can buy costumes, power them up by crafting,#n#X[-20]and so on. This is also where you get costumes mended.",
    "box": "tutorial"
   },
   {

@@ -2,7 +2,7 @@
 # (menubars, menus1, menus2); list text is set in `help` (no Roboto Condensed TrueType in fonts/)
 
 # --- Battle (7ad3a91bbe) and battle results (edf08e994f) ---
-7ad3a91bbe,edf08e994f	196,144,23,20	ink:#fd9b29/130/2	S	menu	size=15 fill=#fd9b29 stroke= at=197,143,22,19
+7ad3a91bbe,edf08e994f	196,144,23,20	ink:#fd9b29/130/2	C	menu	size=15 fill=#fd9b29 stroke= at=197,143,22,19
 7ad3a91bbe,edf08e994f	228,147,63,12	col:227	Attack	help	at=227,144,66,18 size=14 fill=#101010
 7ad3a91bbe	218,213,31,9	col:214	Hit	help	at=219,210,30,17 size=12 fill=#ffffff stroke=#040404:2
 # stat labels of the two cards
@@ -44,7 +44,7 @@ edf08e994f	434,188,56,24	inpaint	Crushing Defeat	result	at=412,187,99,28 size=16
 2daa4d3a1f	59,115,36,13	col:130	Shop	help	at=45,112,64,21 size=14 fill=#101010 stroke=#ffffff:1.5
 2daa4d3a1f	43,129,66,15	col:125	System	help	at=43,127,66,21 size=14 fill=#101010 stroke=#ffffff:1.5
 2daa4d3a1f	187,99,37,15	col:175	Party	help	at=180,97,52,21 size=14 fill=#101010 stroke=#ffffff:1.5
-2daa4d3a1f	187,114,37,14	col:175	Info	help	at=180,112,52,21 size=14 fill=#101010 stroke=#ffffff:1.5
+2daa4d3a1f	187,114,37,14	col:175	Information	help	at=180,112,52,21 size=13 fill=#101010 stroke=#ffffff:1.5
 2daa4d3a1f	187,129,37,15	col:175	Quit	help	at=180,127,52,21 size=14 fill=#101010 stroke=#ffffff:1.5
 
 # --- District menus (0bc432daf9 Minato, 56f35a251c Shibuya) ---
