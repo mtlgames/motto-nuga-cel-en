@@ -26,8 +26,9 @@ JAPANESE = re.compile(r"[\u3040-\u30ff\u4e00-\u9fff\uff01-\uff9f]")
 def chain(steps):
     said = ""
     for step in steps:
-        run = subprocess.run([sys.executable, "-X", "utf8", *step], cwd=ROOT, capture_output=True, text=True,
-                             encoding="utf-8")
+        # DEVNULL: under a harness our own stdin can be an invalid handle, which a child cannot inherit
+        run = subprocess.run([sys.executable, "-X", "utf8", *step], cwd=ROOT, stdin=subprocess.DEVNULL,
+                             capture_output=True, text=True, encoding="utf-8")
         said += run.stdout + run.stderr
         if run.returncode:
             return False, said

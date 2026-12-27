@@ -46,3 +46,5 @@
 - `references/platform-psp.md`: a PSP game can keep PS2 texture habits: 256-colour palettes with entries 8-15 and 16-23
   of every 32 swapped, and 0x80 as opaque. Read plain, a sheet looks almost right (noisy edges, odd outlines), so
   compare one decoded texture with the emulator's picture, colour by colour, before any redraw.
+- `references/pipeline.md` §Checks: a harness on Windows can start a check with an invalid stdin handle; then
+  `subprocess.run` with captured output dies with `WinError 6`. Pass `stdin=subprocess.DEVNULL` in every check script.

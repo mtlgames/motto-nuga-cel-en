@@ -10,8 +10,10 @@ STEPS = [["-m", "pytest", "-q", "-p", "no:cacheprovider", "tests"],
 
 
 def run(step):
-    return subprocess.run([sys.executable, "-X", "utf8", *step], cwd=ROOT, stdout=subprocess.PIPE,
-                          stderr=subprocess.STDOUT, text=True, encoding="utf-8", errors="replace")
+    # DEVNULL: under a harness our own stdin can be an invalid handle, which a child cannot inherit
+    return subprocess.run([sys.executable, "-X", "utf8", *step], cwd=ROOT, stdin=subprocess.DEVNULL,
+                          stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, encoding="utf-8",
+                          errors="replace")
 
 
 if __name__ == "__main__":

@@ -30,7 +30,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   in the game. Replace the placeholder `check` of phase 7 in `status.json`, and add a `romdiff.py` pass for writes
   outside the allowed ranges. After a text change run `batches.py fix`, `lint`, and re-review the chapter it touched
   (`batches.py chapters`, `review.py story`, a verdict line), or `check_phase6.py` fails.
-- **Open bugs:** none.
+- **Open bugs:** none. (`check.py` and `check_phase6.py` crashed when started without a usable stdin; fixed 2026-12-27.)
 - **Debug tool limits:** scenes with no heap name in `scenes.tsv` are proven by a non-blank shot only; no save
   editor yet (D9). Flow 551 (dungeon without a map) shows black and is not a scene.
 - **Not verified:** keyboard input in the PPSSPP window. The GUI runs the build, but an unattended session could not
