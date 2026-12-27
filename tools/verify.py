@@ -1,15 +1,19 @@
 """Read the English image back and hold it to the intended edits: python -X utf8 tools/verify.py [ISO]
 
-- disc: the same files; no byte outside the replaced files, their directory records and the volume size differs from
-  the dump (romdiff.py, with those as its writes); a sector's unused tail is zero;
+- disc: every write the build logged as it made it (ISO.disc-writes: file with its padding, directory record, volume
+  size) has the bytes it was given, on the dump's bytes; none overlap and no other byte differs from the dump;
 - archives: the same members and leaves; a member with nothing to edit keeps its stored bytes, every leaf is the
-  dump's leaf with the text and graphics edits and nothing else, and every redraw is in some leaf;
-- ELF: no byte differs that no writer logged (ISO.writes, romdiff.py --writes); the member table matches the built
+  dump's leaf with the text and graphics edits and nothing else, the containers around them are the dump's with zeros
+  in gaps and padding, and every redraw is in some leaf;
+- ELF: the same for the writes in it (ISO.elf-writes, romdiff.py --writes); the member table matches the built
   archive headers and the ELF's own copies are the built members;
 - text: every string of script/ is read at its own place on the built disc, tokens expanded, and counted per file;
-- Japanese: jp_left.py's scan of the built ELF and of the decoded text leaves, every hit with its reason.
+- Japanese: a scan of the decoded text leaves, each kind of hit with its reason, and of the whole built ELF:
+  a hit is inside code, a picture or the like (elf_map.py reads their extents from their own format) or stands in
+  jp_known.tsv with its offset, its bytes and a reason.
 
 The movies' pictures are movies.py check's."""
+import bisect
 import mmap
 import re
 import struct
@@ -22,20 +26,21 @@ import build
 import containers
 import eboot
 import eboot_text
+import elf_map
 import gfx
 import iso9660
 import name_entry
 import pic1
 import romdiff
 import sfo
-import skill
 import stcm2l
 import text
 import uni
 
-sys.path.append(str(Path(skill.SKILL) / "scripts"))
-import jp_left
-
+# A run of kana (829F-82F1, 8340-8396) and kanji (889F-9FFC, E040-EAA4): what jp_left.py --sjis --kanji-runs of the
+# skill finds, in a hundredth of its time (tests/test_verify.py holds the two together).
+RUN = re.compile(rb"(?:\x82[\x9f-\xf1]|\x83[\x40-\x96]|\x88[\x9f-\xfc]|[\x89-\x9f\xe0-\xe9][\x40-\x7e\x80-\xfc]"
+                 rb"|\xea[\x40-\x7e\x80-\xa4])+")
 KNOWN = Path(__file__).resolve().parent / "jp_known.tsv"
 CHANGES = [re.escape(build.EBOOT), re.escape(build.SFO), re.escape(build.PIC1), r"/PSP_GAME/USRDIR/Data/\w+\.uni",
            r"/PSP_GAME/USRDIR/Data/Movie/000[2-5]\.pmf"]
@@ -45,39 +50,66 @@ UNPLAYED = {                # flow members no player sees (docs/re/text.md, text
     **{member: "drafts of the stories that nothing draws" for member in range(13, 19)},
 }
 SECTOR = 2048
-# name entry's level-2 kanji key is the Latin key (name_entry.py): {its label's slot: the slot it now shows}
-LABEL = name_entry.KEYS + 4 - eboot.BASE      # file offset of the first key's label; a key's record is 32 bytes
-REPLACED = {LABEL + 32 * name_entry.LEVEL2: LABEL + 32 * name_entry.TO_LATIN}
 
 
 # ---- the disc
 
-def disc_writes(orig, new, was, now):
-    """The only bytes of the image that may differ, as romdiff.check takes its writes. was, now: listings."""
-    def both(value):
-        return struct.pack("<I", value) + struct.pack(">I", value)
-
-    def original(lo, size):
-        return orig[lo:lo + size] + b"\xff" * max(0, lo + size - max(lo, len(orig)))
-
-    volume = 16 * SECTOR + 80
-    writes = [(volume, orig[volume:volume + 8], both(len(new) // SECTOR), "volume-size")]
-    for (path, lba, size, record), (_, new_lba, new_size, _) in zip(was, now):
-        if not any(re.fullmatch(p, path) for p in CHANGES):
-            continue
-        writes.append((record + 2, orig[record + 2:record + 18], both(new_lba) + both(new_size), f"record {path}"))
-        room = -(-new_size // SECTOR) * SECTOR
-        if new_lba == lba:
-            room = max(room, -(-size // SECTOR) * SECTOR)     # a shorter file leaves zeros behind it
-        data = new[new_lba * SECTOR:new_lba * SECTOR + new_size]
-        writes.append((new_lba * SECTOR, original(new_lba * SECTOR, room), data.ljust(room, b"\0"), f"file {path}"))
-    return writes
+def load_disc_writes(path):
+    """[(offset, size, SHA-1 of the dump's bytes, SHA-1 of the new bytes, what)] as iso9660.patch() logged them."""
+    lines = [line.split(None, 4) for line in path.read_text(encoding="utf-8").splitlines() if line[:1] != "#"]
+    return [(int(at, 16), int(size, 16), was, new, what) for at, size, was, new, what in lines]
 
 
-def check_disc(orig, new, was, now):
+def check_writes(orig, new, writes):
+    """The image is the dump with these writes and nothing else, each on the bytes and with the bytes it was logged
+    with, none over another."""
+    errors, end, last = [], 0, None
+
+    def untouched(lo, hi):
+        """Between two writes the image is the dump."""
+        for at in range(lo, hi, 1 << 20):
+            old, new_ = orig[at:min(at + (1 << 20), hi)], new[at:min(at + (1 << 20), hi)]
+            if old != new_:
+                first = next((i for i, (a, b) in enumerate(zip(old, new_)) if a != b), min(len(old), len(new_)))
+                errors.append(f"{at + first:X}: differs from the dump, and nothing was written there")
+                return
+
+    for at, size, was, now, what in sorted(writes):
+        if at < end:
+            errors.append(f"{at:X}: {what} overlaps {last}")
+        untouched(end, at)
+        if at + size > end:
+            end, last = at + size, what
+        if iso9660.sha1(orig[at:at + size].ljust(size, b"\xff")) != was:
+            errors.append(f"{at:X}: {what} was written over other bytes than the dump's")
+        if iso9660.sha1(new[at:at + size]) != now:
+            errors.append(f"{at:X}: {what} is not what the build wrote")
+    untouched(end, len(orig))
+    if len(new) != max(end, len(orig)):
+        errors.append(f"the image is {len(new)} bytes, dump and writes end at {max(end, len(orig))}")
+    return errors
+
+
+def check_disc(orig, new, was, now, writes):
+    """was, now: listings of the dump and the image; writes: load_disc_writes()."""
     if [f[0] for f in was] != [f[0] for f in now]:
         return ["the files on the disc are not the dump's"]
-    errors, _ = romdiff.check(orig, new, [], disc_writes(orig, new, was, now))
+    errors = check_writes(orig, new, writes)
+    place = {what: (at, size) for at, size, _, _, what in writes}
+    expected = {"volume-size": (16 * SECTOR + 80, 8)}
+    for old, (path, lba, size, record) in zip(was, now):
+        if f"file {path}" not in place:
+            if old != (path, lba, size, record):
+                errors.append(f"{path}: moved or resized, and nothing replaces it")
+            continue
+        if not any(re.fullmatch(p, path) for p in CHANGES):
+            errors.append(f"{path}: replaced, and it is not a file the build changes")
+        sectors = -(-size // SECTOR)
+        if lba == old[1]:
+            sectors = max(sectors, -(-old[2] // SECTOR))      # a shorter file leaves zeros behind it
+        expected[f"file {path}"], expected[f"record {path}"] = (lba * SECTOR, sectors * SECTOR), (record + 2, 16)
+    if len(place) != len(writes) or place != expected:
+        errors.append("the writes are not one per replaced file, its directory record and the volume size")
     return [f"disc: {e}" for e in errors]
 
 
@@ -117,11 +149,17 @@ def check_archive(name, old, new, edit):
         if [p for p, _ in found] != [p for p, _ in expected]:
             errors.append(f"{name} member {ident}: other leaves")
             continue
-        if blob[:2] != b"\x1f\x8b" and blob[:3] != b"CLC" and blob[:3] != b"CL3":
-            # a member that is one bare file fills its sectors, so zeros follow it
+        bare = blob[:2] != b"\x1f\x8b" and blob[:3] != b"CLC" and blob[:3] != b"CL3"
+        if bare:     # a member that is one file fills its sectors, so zeros follow it
             expected = [(expected[0][0], expected[0][1].ljust(len(got), b"\0"))]
         errors += [f"{name} {p}: the leaf is not the intended one" for (p, leaf), (_, want) in zip(found, expected)
                    if leaf != want]
+        # what lies around the leaves, which their readers never look at: the dump's own containers rebuilt around the
+        # intended leaves, then zeros to the end of the last sector
+        intended = iter(expected)
+        whole = containers.repack(blob, lambda _path, _leaf: next(intended)[1], (ident,))
+        if got != whole.ljust(-(-len(whole) // SECTOR) * SECTOR, b"\0"):
+            errors.append(f"{name} member {ident}: headers, gaps or padding are not the intended ones")
     return errors, after, leaves
 
 
@@ -198,8 +236,8 @@ def check_strings(cat, english, strings):
     for ident, english_text in english.items():
         for archive, path, key in cat.where[ident]:
             shown = english_text
-            if archive == "elf" and key in REPLACED:     # name_entry.py gives this key another key's label
-                shown = english[f"elf:{REPLACED[key]:x}"]
+            if archive == "elf" and key in name_entry.REPLACED:     # this key shows another key's label
+                shown = english[f"elf:{name_entry.REPLACED[key]:x}"]
             want = shown.encode("utf-8") if archive == "sfo" else text.encode(shown)
             try:
                 got = strings.at(archive, path, key, want)
@@ -217,32 +255,53 @@ def check_strings(cat, english, strings):
 
 # ---- Japanese left
 
-def known_ranges():
-    out = list(eboot_text.SKIP)
+def scan(data):
+    """[(start, end)] of the runs of two or more Japanese characters."""
+    return [m.span() for m in RUN.finditer(data) if m.end() - m.start() >= 4]
+
+
+def known_runs():
+    """{offset: (bytes, reason)} of jp_known.tsv."""
+    out = {}
     for line in KNOWN.read_text(encoding="utf-8").splitlines():
         if line and not line.startswith("#"):
-            first, last, reason = line.split("\t")
-            out.append((int(first, 16), int(last, 16) + 1, reason))
+            at, raw, shown, reason = line.split("\t")
+            raw = bytes.fromhex(raw)
+            if raw.decode("cp932", "replace") != shown or not reason.strip():
+                raise ValueError(f"{KNOWN.name}: the text of {at} is not its bytes, or it has no reason")
+            out[int(at, 16)] = raw, reason
     return out
 
 
-def japanese_in_elf(elf, known=None):
-    """[(offset, run)] with no reason: in the text ranges any run of two or more Japanese characters, kanji alone
-    too; elsewhere runs of four or more that read like text (the rest is numbers and pixels that happen to decode)."""
-    known = known_ranges() if known is None else known
-    out = []
-    for a, b in jp_left.scan(elf, jp_left.sjis_char, 0, len(elf), 2):
-        run = elf[a:b].decode("cp932", "replace")
-        in_text = any(lo <= a < hi for lo, hi in eboot_text.RANGES)
-        if not in_text and not (len(run) >= 4 and jp_left.KANA.search(run) and jp_left.text_like(run)):
+def unexplained(elf, original, spans):
+    """[(start, end)] of the runs of two or more Japanese characters, kanji alone too, that no format accounts for.
+    A run counts as code, a picture or a sound only where it lies whole inside one and its bytes are the dump's own;
+    the build writes the member copies (verify() compares them with the archives) and glyphs, so those may differ."""
+    starts, out = [lo for lo, _, _ in spans], []
+    for a, b in scan(elf):
+        k = bisect.bisect_right(starts, a) - 1
+        if k >= 0 and b <= spans[k][1] and (spans[k][2] in elf_map.REWRITTEN or elf[a:b] == original[a:b]):
             continue
-        if not any(lo <= a < hi for lo, hi, _ in known):
-            out.append((a, run))
+        out.append((a, b))
     return out
+
+
+def japanese_in_elf(elf, original, stubs=()):
+    """(errors, runs kept for a reason): every run outside the known formats must stand in jp_known.tsv, at that
+    offset with those bytes; `stubs` are the spans (start, end) of the code the build adds."""
+    known, errors, met = known_runs(), [], set()
+    spans = sorted(elf_map.spans(elf) + [(lo, hi, elf_map.STUB) for lo, hi in stubs])
+    for a, b in unexplained(elf, original, spans):
+        if a in known and known[a][0] == elf[a:b]:
+            met.add(a)
+        else:
+            errors.append(f"Japanese in the ELF at {a:x}: {elf[a:b].decode('cp932', 'replace')}")
+    errors += [f"{KNOWN.name}: {at:X} is not in the ELF any more" for at in sorted(set(known) - met)]
+    return errors, len(met)
 
 
 def runs_of(data):
-    return [data[a:b].decode("cp932", "replace") for a, b in jp_left.scan(data, jp_left.sjis_char, 0, len(data), 2)]
+    return [data[a:b].decode("cp932", "replace") for a, b in scan(data)]
 
 
 def japanese_in_leaf(archive, path, leaf):
@@ -271,6 +330,12 @@ def japanese_in_leaf(archive, path, leaf):
                 left += found
     elif leaf[:4] == b"SDL " or (archive == text.TABLES and (archive, path[0]) in text.STORY):
         left += runs_of(leaf)
+    elif archive == text.FLOW and path[0] in UNPLAYED:
+        why[UNPLAYED[path[0]]] += len(runs_of(leaf))
+    elif leaf[4:8] == b"CO2R":
+        why["the authors' labels of animations"] += len(runs_of(leaf))
+    elif leaf[:4] != b"ART2":       # pixels; gfx.py has the pictures with text
+        left += runs_of(leaf)
     return left, why
 
 
@@ -285,7 +350,10 @@ def verify(iso):
         orig = mmap.mmap(f.fileno(), 0, access=mmap.ACCESS_READ)
         new = mmap.mmap(g.fileno(), 0, access=mmap.ACCESS_READ)
         was, now = iso9660.listing(f), iso9660.listing(g)
-        errors = check_disc(orig, new, was, now)
+        elf_log, disc_log = build.logs_of(iso)
+        if missing := [str(log) for log in (elf_log, disc_log) if not log.is_file()]:
+            return [f"no write log {', '.join(missing)}: tools/build.py leaves it beside the image"]
+        errors = check_disc(orig, new, was, now, load_disc_writes(disc_log))
         if errors and errors[0].startswith("the files"):
             return errors
         old_at = {p: (lba * SECTOR, size) for p, lba, size, _ in was}
@@ -312,7 +380,7 @@ def verify(iso):
             errors += found
             members[int(name[:2])] = after
             try:
-                eboot.set_layout(elf, name, uni.table(data[:0xA000], 0xA000), uni.table(data[:0xA000], 0xA000))
+                eboot.set_layout(eboot.Image(elf), name,uni.table(data[:0xA000], 0xA000), uni.table(data[:0xA000], 0xA000))
             except ValueError as error:
                 errors.append(f"ELF member table: {error}")
             for leaf_path, leaf in inside:
@@ -328,20 +396,22 @@ def verify(iso):
             stream = stored[:containers.gunzip(stored)[1]]
             if elf[at:at + len(stream)] != stream:
                 errors.append(f"ELF copy of archive {number} member {ident} is not the built member")
-        writes = build.writes_of(iso)
-        if not writes.is_file():
-            errors.append(f"no write log {writes}")
-            return errors
-        found, _ = romdiff.check(original_elf, elf, [], romdiff.load_writes(writes))
+        if len(elf) != len(original_elf):
+            errors.append("ELF: not as long as the dump's")
+        found, _ = romdiff.check(original_elf, elf, [], romdiff.load_writes(elf_log))
         errors += [f"ELF: {e}" for e in found]
-        table = int(re.search(r"^# tokens ([0-9A-F]+)$", writes.read_text(encoding="utf-8"), re.M)[1], 16)
+        notes = [line.split()[1:] for line in elf_log.read_text(encoding="utf-8").splitlines() if line[:1] == "#"]
+        table = next(int(at, 16) for what, at, *_ in notes if what == "tokens")
+        stubs = [(int(note[1], 16), int(note[2], 16)) for note in notes if note[0] == "stub"]
         if new_file(build.SFO) != patch_sfo(old_file(build.SFO)):
             errors.append("PARAM.SFO is not the intended one")
         if new_file(build.PIC1) != pic1.redraw(old_file(build.PIC1)):
             errors.append("PIC1.PNG is not the intended one")
         found, read = check_strings(cat, english, Strings(leaves, elf, table, new_file(build.SFO)))
         errors += found
-        errors += [f"Japanese in the ELF at {at:x}: {run}" for at, run in japanese_in_elf(elf)]
+        found, kept = japanese_in_elf(elf, original_elf, stubs)
+        errors += found
+        scanned[f"in the ELF, each in {KNOWN.name}"] = kept
         for file_group, count in sorted(Counter({re.sub(r"/.*", "/*", f): 0 for f in read}).items()):
             count = sum(n for f, n in read.items() if re.sub(r"/.*", "/*", f) == file_group)
             print(f"verify: {file_group}: {count} strings read at their places")

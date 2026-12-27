@@ -47,7 +47,7 @@ cd <repo>
 #   (<size> bytes, SHA-1 <sha1>; the build refuses any other dump, see rom.sha1)
 pip install -r requirements.txt
 python -X utf8 tools/build.py                          # -> build/<game>_en.<ext>
-python -X utf8 tools/check.py                          # tests + text lint
+python -X utf8 tools/check.py                          # tests, text lint, then the built ISO read back
 ```
 
 ## Support

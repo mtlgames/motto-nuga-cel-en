@@ -43,26 +43,35 @@ def _convert(data, call):
         return dst.read_bytes()
 
 
-class Log:
-    """Where the build writes in the decrypted ELF: every writer says so at the site, and tools/verify.py fails on a
-    changed byte no writer declared. `tokens`: file offset of the engine's string table."""
+class Image:
+    """The decrypted ELF being patched. Every write goes through put(), which keeps it as it was asked for, beside the
+    clean ELF's bytes: tools/verify.py holds the list to the finished disc and fails on a changed byte nothing wrote
+    and on two writes to one byte. An edit made of several parts is put together first and put once.
+    `tokens`: file offset of the engine's string table; `stubs`: spans of the code it adds."""
 
-    def __init__(self):
-        self.spans, self.tokens = [], None
+    def __init__(self, elf):
+        self.original, self.data = bytes(elf), bytearray(elf)
+        self.writes, self.tokens, self.stubs = [], None, []
 
-    def add(self, at, size, by):
-        self.spans.append((at, at + size, by))
+    def put(self, at, new, by, expected=None):
+        """`new` over the bytes at file offset `at`, which must be `expected` in the clean ELF."""
+        was = self.original[at:at + len(new)]
+        if len(was) != len(new):
+            raise ValueError(f"{by}: {len(new)} bytes at {at:x} run past the end of the ELF")
+        if expected is not None and was != expected:
+            raise ValueError(f"the ELF does not hold the expected bytes at {at:x}")
+        self.writes.append((at, was, bytes(new), by))
+        self.data[at:at + len(new)] = new
 
-    def text(self, original, built):
-        """The log as romdiff.py --writes reads it: OFFSET ORIG_HEX NEW_HEX writer, overlapping spans as one."""
-        merged = []
-        for lo, hi, by in sorted(self.spans):
-            if merged and lo < merged[-1][1]:
-                merged[-1][1] = max(merged[-1][1], hi)
-            else:
-                merged.append([lo, hi, by])
-        lines = [f"{lo:X} {original[lo:hi].hex()} {built[lo:hi].hex()} {by}" for lo, hi, by in merged if hi > lo]
-        return "".join(line + "\n" for line in ([f"# tokens {self.tokens:X}"] if self.tokens else []) + lines)
+    def code(self, addr, original, new):
+        self.put(addr - BASE, new, "engine-patch", struct.pack(f"<{len(original)}I", *original))
+
+    def log(self):
+        """The writes as romdiff.py --writes reads them: OFFSET ORIG_HEX NEW_HEX writer."""
+        lines = [f"# tokens {self.tokens:X}"] if self.tokens else []
+        lines += [f"# stub {lo:X} {hi:X}" for lo, hi in self.stubs]
+        return "".join(line + "\n" for line in lines + [f"{at:X} {was.hex()} {new.hex()} {by}"
+                                                        for at, was, new, by in self.writes if new])
 
 
 def decrypt(data):
@@ -73,23 +82,20 @@ def sign(elf):
     return _convert(elf, lambda src, dst: pyeboot.sign(src, dst, "1"))
 
 
-def set_layout(elf, name, old, new, log=None):
-    """`elf` with archive `name`'s member rows moved from the header table `old` [(id, sectors)] to `new`."""
+def set_layout(image, name, old, new):
+    """Archive `name`'s member rows moved from the header table `old` [(id, sectors)] to `new`."""
+    elf = image.original
     at = elf.index(name.encode() + b"\0", DIRECTORY)
     count, _, first = struct.unpack_from("<III", elf, at + 0x40)
     if not count == len(old) == len(new):
         raise ValueError(f"{name}: the EBOOT lists {count} members, the header {len(old)} and {len(new)}")
-    out = bytearray(elf)
     was, start = HEADER_SECTORS, HEADER_SECTORS
     for k, ((ident, sectors), (_, grown)) in enumerate(zip(old, new)):
         row = ROWS + 16 * (first + k)
         if struct.unpack_from("<II", elf, row) != (was, sectors):
             raise ValueError(f"{name}: the EBOOT row of member {ident} does not match the archive header")
-        struct.pack_into("<II", out, row, start, grown)
-        if log:
-            log.add(row, 8, f"row-{name}")
+        image.put(row, struct.pack("<II", start, grown), f"row-{name}")
         was, start = was + sectors, start + grown
-    return bytes(out)
 
 
 def embedded(elf):
@@ -102,11 +108,12 @@ def embedded(elf):
     return out
 
 
-def set_copies(elf, old, new, log=None):
-    """`elf` with its own copies of archive members following the archives. `old` and `new` are {(archive number,
+def set_copies(image, old, new):
+    """The ELF's own copies of archive members made to follow the archives. `old` and `new` are {(archive number,
     member id): gzip stream}; the copies are packed again into the block they had, and their pointers moved."""
+    elf = image.original
     rows = embedded(elf)
-    out, block, moved = bytearray(elf), bytearray(), {}
+    block, moved = bytearray(), {}
     for _, number, ident, at in sorted(rows, key=lambda r: r[3]):
         stream = old[number, ident]
         if elf[at:at + len(stream)] != stream:
@@ -119,14 +126,9 @@ def set_copies(elf, old, new, log=None):
             raise ValueError(f"archive {number} member {ident} shares its copy with a member that is now different")
     if len(block) > COPIES_END - COPIES:
         raise ValueError(f"the EBOOT's member copies take {len(block)} bytes, {COPIES_END - COPIES} fit")
-    out[COPIES:COPIES_END] = block + bytes(COPIES_END - COPIES - len(block))
+    image.put(COPIES, block + bytes(COPIES_END - COPIES - len(block)), "copies")
     for row, _, _, at in rows:
-        struct.pack_into("<I", out, row + 4, COPIES + moved[at] + BASE)
-        if log:
-            log.add(row + 4, 4, "copy-pointer")
-    if log:
-        log.add(COPIES, COPIES_END - COPIES, "copies")
-    return bytes(out)
+        image.put(row + 4, struct.pack("<I", COPIES + moved[at] + BASE), "copy-pointer")
 
 
 def pack(original, elf):

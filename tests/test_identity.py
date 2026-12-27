@@ -26,7 +26,7 @@ def test_identity_build():
         build.build(out)
         assert build.sha1(out) == build.sha1(build.ROM)
     finally:
-        out.unlink(missing_ok=True)
+        build.unlink(out)
 
 
 def references(script):
@@ -70,7 +70,7 @@ def test_a_grown_member_moves_the_eboot_rows():
     def grow(name, path, leaf):
         return leaf + bytes(5000) if (name, path) == ("02_SD.uni", (18,)) else None
 
-    out = build.replacements(edit=grow)
+    out, _ = build.replacements(edit=grow)
     elf = eboot.decrypt(out[build.EBOOT])
     archives = {path.rsplit("/", 1)[1]: data for path, data in out.items() if path != build.EBOOT}
     assert len(archives) == 11
@@ -91,7 +91,7 @@ def test_the_eboots_own_copies_follow_the_archives():
         return leaf[:32] + b"MARK" + leaf[36:] if (name, path[0]) in (("01_Minku_gz.uni", 101), ("03_cg_gz.uni", 3601)) \
             and leaf[:4] == b"ART2" else None
 
-    out = build.replacements(edit=mark)
+    out, _ = build.replacements(edit=mark)
     elf = eboot.decrypt(out[build.EBOOT])
     archives = {int(path.rsplit("/", 1)[1][:2]): uni.split(data) for path, data in out.items() if path.endswith(".uni")}
     rows = eboot.embedded(elf)

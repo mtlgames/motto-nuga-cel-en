@@ -87,3 +87,20 @@ the next instruction (0x088406EC): it is a comment, so its strings are never sho
 until past the edge. `tools/fit.py` knows which box each string is drawn in and checks the English against it.
 The dialogue box takes two shapes, a bar across the screen and an oval balloon; the row holds the balloon, the
 narrower one.
+
+## The rest of the ELF's data
+
+`tools/elf_map.py` reads these from their own headers and sizes (**verified**: each PNG's checksums hold, every VAG size
+ends on the next object, the character table's 6,900-odd rows agree with Shift-JIS but one):
+
+| File offset | What |
+|---|---|
+| 0x54-0xCACF8 | machine code (`.text`, `.sceStub.text`) |
+| 0xCD0A0-0x21F420 | gzip streams of 129 archive members, then their table ([uni.md](uni.md)) |
+| 0x220BEC-0x27CDBB | five PNG pictures: three save icons, two 480x272 ([graphics.md](graphics.md): no text but the logo) |
+| 0x286AD4-0x36AAE4 | `VAGp` sounds, 48-byte header with the source file's name in UTF-8 (定音.wav), then samples |
+| 0x36ACE0-0x371958 | Shift-JIS to Unicode, u16 pairs |
+| 0x399ED8-0x476D9A | the font (above) |
+
+Outside them 88 runs of bytes read as Japanese: name entry's kana, developer messages, numbers. `tools/jp_known.tsv`
+lists each with its offset, bytes and reason, and `tools/verify.py` fails on any other.

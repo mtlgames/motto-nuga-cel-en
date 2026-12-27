@@ -5,7 +5,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 ## Commands (run from repo root)
 - Fresh clone: `git config core.hooksPath tools/hooks`, `pip install -r requirements.txt`, FFmpeg with libx264 on PATH (the build re-encodes movies), then `python tools/skill.py fetch_emu.py <ppsspp|ppsspp-headless|xdelta3>`
 - Build:    `python -X utf8 tools/build.py`        -> build/nugacel_en.iso (checks the dump against `rom.sha1` first); `--identity` proves a no-edit build equals the dump
-- Check:    `python -X utf8 tools/check.py`  (tests, text lint, width gate, graphics; the pre-commit hook runs this)
+- Check:    `python -X utf8 tools/check.py`  (tests, text lint, width gate, graphics; then builds the ISO and reads it back: `verify.py`, `movies.py check`). `--quick` skips the image; the pre-commit hook skips it when nothing staged goes into it
 - Text:     change lines with `python -X utf8 tools/batches.py fix FILE.tsv --since none` (id, new English; breaks lines and checks them), then `lint`; compare a reviewer's suggestion with the whole old line first
 - Graphics: rows in `gfx/<group>.tsv` (format: docstring of `tools/gfx.py`), then `gfx.py check`, `gfx.py edges` (leftover strokes) and `gfx.py render GROUP` (before/after sheets in `work/gfx/out/`; look at them). Movie text: `movies/`
 - Review:   `python -X utf8 tools/review.py story|batch|pairs ...` (`batches.py rest NAME` writes pairs of lines no review covers; codex; `story` writes the verdict and the hash of the text it judged, never write one by hand); phase 6 gate: `python -X utf8 tools/check_phase6.py`

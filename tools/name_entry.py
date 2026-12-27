@@ -5,8 +5,10 @@ these patches a full-width letter, digit or . ' @ key puts its one-byte letter i
 6 letters: a key fills the second half of a half-filled cell, else it starts the cell; backspace takes one letter
 off; the finished name is the letters that are there; and the entry opens on the Latin page.
 
-    install(image, stub)     image: engine.Image1; stub(asm) -> address of the assembled code
+    install(image, stub)     image: eboot.Image; stub(asm) -> address of the assembled code
 """
+import eboot
+
 CELLS, CURSOR = 0x3E90, 0x3E88      # offsets from 0x99A0000
 
 KEY = """
@@ -159,11 +161,21 @@ RULER = 0x393DD0                                # file offset of the ward panel'
 TO_LATIN, LEVEL2 = 38, 49                       # the keys 英 and 難
 
 
+def record(key):
+    """File offset of a key's record; its label is 4 bytes in."""
+    return KEYS + 32 * key - eboot.BASE
+
+
+# {file offset of a label install() writes itself: of the label it copies there}
+REPLACED = {record(LEVEL2) + 4: record(TO_LATIN) + 4}
+
+
 def wide(text):
     return "".join(chr(ord(c) - 0x20 + 0xFF00) if "!" <= c <= "~" else c for c in text).encode("cp932")
 
 
-def install(image, stub, offset):
+def install(image, stub):
+    by = "name-entry"
     jump = lambda addr: [0x08000000 | (addr >> 2 & 0x3FFFFFF), 0]
     for at, original, code in (
             (0x882D41C, [0x3082FF00, 0x00023203], KEY),
@@ -178,18 +190,16 @@ def install(image, stub, offset):
     image.code(0x882E648, [0x3C02099A, 0xA4403EBC], bytes.fromhex("02000432") + bytes.fromhex("bc3e64a4"))
     # capitals first: each row of ten then holds one kind of letter but the third
     small, marks, capitals = "abcdefghijklmnopqrstuvwxyz", "．・’＠", "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
-    image.put(PAGE_LATIN, wide(small) + marks.encode("cp932") + wide(capitals),
-              wide(capitals) + marks.encode("cp932") + wide(small))
+    image.put(PAGE_LATIN, wide(capitals) + marks.encode("cp932") + wide(small), by,
+              wide(small) + marks.encode("cp932") + wide(capitals))
     # the selectors on the kana page, in letters; the level-2 kanji are gone (their bitmaps hold the English), so
     # that key leads to the Latin page too
-    kana = bytes(image.data[PAGE_KANA:PAGE_LATIN - 4])
+    kana = image.original[PAGE_KANA:PAGE_LATIN - 4]
     for old, new in (("英", "Ａ"), ("数", "１"), ("記", "☆"), ("難", "　")):
-        at = PAGE_KANA + kana.index(old.encode("cp932"))
-        image.put(at, old.encode("cp932"), new.encode("cp932"))
+        image.put(PAGE_KANA + kana.index(old.encode("cp932")), new.encode("cp932"), by)
     # the ruler of a ward the hero holds: the two names, which the Japanese joins with nothing between
     # Byte 3 (engine.FIT) before them narrows the pair to the panel when it is wider.
     old = b"#Speed[0]#Scale[0.9]#Style[1]%s%s"
-    image.put(RULER, old + b"\0\0\0", old.replace(b"%s%s", b"\x03%s %s") + b"\0")
-    record = lambda i: offset(KEYS + 32 * i)
-    image.put(record(LEVEL2), bytes(image.data[record(LEVEL2):record(LEVEL2) + 32]),
-              bytes(image.data[record(TO_LATIN):record(TO_LATIN) + 32]))
+    image.put(RULER, old.replace(b"%s%s", b"\x03%s %s") + b"\0", by, old + b"\0\0\0")
+    # the key's record with the English label text.py gave it, so text.py leaves the label it replaces alone
+    image.put(record(LEVEL2), bytes(image.data[record(TO_LATIN):record(TO_LATIN) + 32]), by)

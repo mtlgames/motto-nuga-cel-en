@@ -3,8 +3,9 @@
     python -X utf8 tools/movies.py build [NAME ...]      work/movies/<hash>.pmf (cached; build.py takes them from here)
     python -X utf8 tools/movies.py sheet NAME OUT.png T [T ...]   frames at T seconds, original left, English right
     python -X utf8 tools/movies.py strip OUT.png          the staff roll in Japanese beside English, as one long picture
-    python -X utf8 tools/movies.py check [ISO]            every movie (those in ISO, else the built ones) keeps its
-                                                          size, packs and audio, and its pictures are the English ones
+    python -X utf8 tools/movies.py check [ISO] [--fresh]  every movie (those in ISO, else the built ones) keeps its
+                                                          size, packs and audio, and its pictures are the English ones;
+                                                          one that passed with the same inputs is skipped, unless --fresh
 
 A movie is a 0x800 byte PSMF header and MPEG-PS packs of 2048 bytes: H.264 Main@2.1, 480x272, 29.97 fps, in groups of
 pictures that open with an index packet (0xBF), and ATRAC3plus audio. Only the groups with a changed frame are encoded
@@ -373,10 +374,10 @@ class Caption(Fixed):
             drawn = over(clean, layer, alpha)
             if covered.any():
                 # the bubbles are a little see-through: inside one, paint out the Japanese from the bubble's own
-                # colour (nothing from outside it) and let the English show through as faintly
+                # colour (nothing from outside it). The English stays out of it: its upper line would touch the bubble's
                 inner = cv2.erode(covered.astype(np.uint8), np.ones((7, 7), np.uint8))
                 flat = np.where(covered[..., None], new[i], np.median(frames[i][covered], axis=0).astype(np.uint8))
-                under = over(cv2.inpaint(flat, erase & inner, 3, cv2.INPAINT_TELEA), layer, alpha * 0.2)
+                under = cv2.inpaint(flat, erase & inner, 3, cv2.INPAINT_TELEA)
                 drawn = np.where(inner[..., None] > 0, under, np.where(covered[..., None], new[i], drawn))
             new[i] = drawn
             changed[i] = True
@@ -571,8 +572,19 @@ class Text:
         return places
 
 
-def caption(english, y=253, size=15):
-    return lambda layer: lay(layer, label(english, size, WHITE, BLACK, 2, limit=W - 8), W / 2, y)
+CAPTION, CAPTION_LAST, CAPTION_STEP = 19, 253, 22    # font size, middle of the last line, from line to line
+
+
+def caption(english):
+    """A caption of one line, or of two broken at the " / " of the table. Never narrowed: too wide is an error."""
+    lines = [label(line, CAPTION, WHITE, BLACK, 2) for line in english.split(" / ")]
+    if len(lines) > 2 or any(line.shape[1] > W - 16 for line in lines):
+        raise ValueError(f"the caption does not fit in two lines: {english}")
+
+    def draw(layer):
+        for i, line in enumerate(reversed(lines)):
+            lay(layer, line, W / 2, CAPTION_LAST - i * CAPTION_STEP)
+    return draw
 
 
 def spoken(english, x, y, size=13, limit=None):
@@ -876,13 +888,17 @@ def render(name, pmf=None):
 
 # ---- build
 
-def build(name):
-    """The English movie as bytes (cached on the movie, this file, the text and the fonts)."""
-    pmf = original(name)
-    parts = [pmf, Path(__file__).read_bytes(), FONT.read_bytes(), ROLL_FONT.read_bytes()]
+def key(name, *more):
+    """A hash of what the English movie is made from: the movie, this file, the text and the fonts; and of `more`."""
+    parts = [original(name), Path(__file__).read_bytes(), FONT.read_bytes(), ROLL_FONT.read_bytes()]
     parts += [(ROOT / "movies" / f"{n}.tsv").read_bytes() for n in ([name] if name < "0004" else ["0004"])]
-    key = hashlib.sha1(b"".join(hashlib.sha1(p).digest() for p in parts)).hexdigest()
-    path = CACHE / f"{name}-{key[:16]}.pmf"
+    return hashlib.sha1(b"".join(hashlib.sha1(p).digest() for p in [*parts, *more])).hexdigest()
+
+
+def build(name):
+    """The English movie as bytes (cached under its key)."""
+    pmf = original(name)
+    path = CACHE / f"{name}-{key(name)[:16]}.pmf"
     if path.is_file():
         return path.read_bytes()
     _, new, changed = render(name, pmf)
@@ -970,6 +986,22 @@ def problems(name, candidate=None):
     return bad
 
 
+def check(name, candidate=None, fresh=False):
+    """(problems(), whether they were looked for now). A movie that passed is not decoded and drawn again while its
+    bytes, what it is made from, this file and OpenCV are the same: work/movies/NAME-<hash>.passed says so."""
+    candidate = build(name) if candidate is None else candidate
+    passed = CACHE / f"{name}-{key(name, candidate, cv2.__version__.encode())}.passed"
+    if passed.is_file() and not fresh:
+        return [], False
+    passed.unlink(missing_ok=True)
+    if not (bad := problems(name, candidate)):
+        CACHE.mkdir(parents=True, exist_ok=True)
+        for old in CACHE.glob(f"{name}-*.passed"):
+            old.unlink()
+        passed.touch()
+    return bad, True
+
+
 def main(argv):
     cmd, args = argv[0], argv[1:]
     if cmd == "build":
@@ -977,8 +1009,15 @@ def main(argv):
             print(name, len(build(name)), "bytes")
         return 0
     if cmd == "check":
-        bad = [f"{name}: {p}" for name in NAMES for p in problems(name, on_iso(args[0], name) if args else None)]
-        print("\n".join(bad + [f"movies: {len(NAMES)}, {len(bad)} problems"]))
+        fresh = "--fresh" in args
+        iso = next((a for a in args if a != "--fresh"), None)
+        bad, looked = [], 0
+        for name in NAMES:
+            found, now = check(name, on_iso(iso, name) if iso else None, fresh)
+            bad += [f"{name}: {p}" for p in found]
+            looked += now
+        print("\n".join(bad + [f"movies: {len(NAMES)}, {len(bad)} problems ({looked} decoded now, "
+                               f"{len(NAMES) - looked} passed before with the same bytes)"]))
         return bool(bad)
     if cmd == "sheet":
         name, out, times = args[0], args[1], [float(t) for t in args[2:]]

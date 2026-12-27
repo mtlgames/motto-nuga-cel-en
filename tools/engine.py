@@ -1,7 +1,7 @@
 """The English text engine: patches the decrypted EBOOT so one-byte letters draw in a proportional font and any string
 can stand for a longer one (docs/re/engine.md).
 
-    elf, bytes_left = install(elf, [b"a long string", ...])     token(i) then stands for strings[i]
+    bytes_left = install(eboot.Image(elf), [b"a long string", ...])     token(i) then stands for strings[i]
 
 What install() writes, every byte range asserted against the original first:
 - fonts/latin.png + latin.tsv into the game's own font, records 0x20-0x7E and a few punctuation marks;
@@ -336,40 +336,23 @@ one:
 """
 
 
-class Image1:
-    """The ELF being patched. put() takes the bytes it expects to replace."""
-
-    def __init__(self, elf, log=None):
-        self.data = bytearray(elf)
-        self.log = log or eboot.Log()
-
-    def put(self, at, expected, new):
-        if bytes(self.data[at:at + len(expected)]) != expected or len(expected) != len(new):
-            raise ValueError(f"the ELF does not hold the expected bytes at {at:x}")
-        self.data[at:at + len(new)] = new
-        self.log.add(at, len(new), "engine-patch")
-
-    def code(self, addr, original, new):
-        self.put(offset(addr), struct.pack(f"<{len(original)}I", *original), new)
-
-
 class Pool:
-    """Room for new data in the freed kanji bitmaps."""
+    """Room for new data in the freed kanji bitmaps, put together here (`blob`, zeros where nothing was added) and
+    written to `start` in one go."""
 
     def __init__(self, data):
-        self.data = data
         first, = struct.unpack_from("<I", data, RECORDS + 8 * FREED_GLYPH + 4)
         last, = struct.unpack_from("<I", data, RECORDS + 8 * (GLYPHS - 1) + 4)
-        self.at = BITMAPS + first + -(BITMAPS + first + BASE) % 16
+        self.start = self.at = BITMAPS + first + -(BITMAPS + first + BASE) % 16
         self.end = BITMAPS + last + 120
-        self.data[self.at:self.end] = bytes(self.end - self.at)
+        self.blob = bytearray(self.end - self.start)
 
     def add(self, blob, align=1):
         """File offset of a copy of `blob`."""
         at = self.at + -(self.at + BASE) % align
         if at + len(blob) > self.end:
             raise ValueError(f"the freed kanji are full: {len(blob)} bytes do not fit")
-        self.data[at:at + len(blob)] = blob
+        self.blob[at - self.start:at - self.start + len(blob)] = blob
         self.at = at + len(blob)
         return at
 
@@ -412,12 +395,29 @@ def glyph_index(data, code):
     raise ValueError(f"no glyph for {code:x}")
 
 
-def install_font(image, pool):
-    data = image.data
-    image.log.add(RECORDS + 8 * FREED_GLYPH, 8 * (GLYPHS - FREED_GLYPH), "freed-kanji-records")
-    geta = bytes(data[RECORDS + 8 * glyph_index(data, GETA):][:8])
-    for i in range(FREED_GLYPH, GLYPHS):
-        data[RECORDS + 8 * i:RECORDS + 8 * i + 8] = geta
+class Records:
+    """The font records to write, one per glyph: width, height, u16 bytes, u32 offset of the bitmap. The freed kanji
+    show 〓 unless a glyph takes their place."""
+
+    def __init__(self, elf):
+        self.elf, self.new = elf, {}
+
+    def set(self, code, *fields):
+        index = glyph_index(self.elf, code)
+        if index in self.new:
+            raise ValueError(f"two glyphs for {code:x}")
+        self.new[index] = struct.pack("<BBHI", *fields)
+
+    def write(self, image):
+        geta = self.elf[RECORDS + 8 * glyph_index(self.elf, GETA):][:8]
+        image.put(RECORDS + 8 * FREED_GLYPH, b"".join(self.new.get(i, geta) for i in range(FREED_GLYPH, GLYPHS)),
+                  "freed-kanji-records")
+        for i, record in sorted(self.new.items()):
+            if i < FREED_GLYPH:
+                image.put(RECORDS + 8 * i, record, "letter-record")
+
+
+def install_font(records, pool):
     for code, width, advance, rows in latin():
         stride = (width + 7) // 8
         bitmap = b"".join(int("".join("01"[bit] for bit in row[:stride * 8]), 2).to_bytes(stride, "big")
@@ -425,19 +425,16 @@ def install_font(image, pool):
         at = pool.add(bitmap)
         if code > 0xFF:
             width = advance + 4      # the game moves the pen by width - 4 after a two-byte character
-        record = RECORDS + 8 * glyph_index(data, code)
-        struct.pack_into("<BBHI", data, record, width, 30, len(bitmap), at - BITMAPS)
-        image.log.add(record, 8, "letter-record")
+        records.set(code, width, 30, len(bitmap), at - BITMAPS)
 
 
-def install_spine(image, pool):
+def install_spine(records, pool):
     """The sideways glyphs of the battle cards, and the text each letter expands to: 16 bytes per letter from space."""
-    data, text, small = image.data, bytearray(), bytearray()
+    text, small = bytearray(), bytearray()
     for code, _, advance, rows in latin("spine"):
         bitmap = b"".join(int("".join("01"[bit] for bit in row[:32]), 2).to_bytes(4, "big") for row in rows)
         kanji = SPINE_CODE + code - 0x20
-        struct.pack_into("<BBHI", data, RECORDS + 8 * glyph_index(data, kanji), 30, 30, len(bitmap),
-                         pool.add(bitmap) - BITMAPS)
+        records.set(kanji, 30, 30, len(bitmap), pool.add(bitmap) - BITMAPS)
         height = round(advance * SPINE_SCALE)
         for table, h in ((text, height), (small, round(advance * SPINE_SCALE * SPINE_SMALL))):
             table += (kanji.to_bytes(2, "big") + b"#LineH[%02d]#n" % h).ljust(16, b"\0")
@@ -450,30 +447,31 @@ def token(index):
     return bytes((TOKEN, DIGIT + index // DIGITS, DIGIT + index % DIGITS))
 
 
-def install(elf, strings=(), moved=None, log=None):
-    """(patched ELF, pool bytes left). token(i) in any string the game draws then reads as strings[i] (raw bytes).
-    `moved` {file offset in eboot_text.MOVED: raw}: strings the code reads from a longer copy instead."""
+def install(image, strings=(), moved=None):
+    """Patches an eboot.Image and returns the pool bytes left. token(i) in any string the game draws then reads as
+    strings[i] (raw bytes). `moved` {file offset in eboot_text.MOVED: raw}: strings the code reads from a longer copy
+    instead."""
+    elf = image.original
     if len(elf) != 0x47A7C4:
         raise ValueError("not the decrypted EBOOT of this game")
-    image = Image1(elf, log)
-    pool = Pool(image.data)
-    image.log.add(pool.at, pool.end - pool.at, "pool")
-    if glyph_index(image.data, FREED_CODE) != FREED_GLYPH:
+    pool, records = Pool(elf), Records(elf)
+    if glyph_index(elf, FREED_CODE) != FREED_GLYPH:
         raise ValueError("the font is not laid out as expected")
-    install_font(image, pool)
+    install_font(records, pool)
 
     at = {}
     table = bytearray(b"\x0e" * 256)       # what TextSet used for every one-byte character: 14 units
     for code, advance in advances().items():
         if code < 0x100:
             table[code] = advance
-    at["spine"], at["small"] = install_spine(image, pool)
+    at["spine"], at["small"] = install_spine(records, pool)
+    records.write(image)
     at["shrink"] = pool.add(b"#Scale[0.44]\0", 16)
     at["advance"] = pool.add(bytes(table), 16)
     at["buffer"] = pool.add(bytes(EXPANDED + 16), 64)
     addresses = [pool.add(raw + b"\0") + BASE for raw in strings]
     at["table"] = pool.add(struct.pack(f"<{len(addresses)}I", *addresses), 16)
-    image.log.tokens = at["table"]
+    image.tokens = at["table"]
     names = {"room": EXPANDED - 1, "limit": SPINE_ROOM + 1, "fit": FIT_UNITS, "over": FIT_UNITS + 1,
              "numerator": 100 * FIT_UNITS}
     for name, off in at.items():
@@ -484,10 +482,11 @@ def install(elf, strings=(), moved=None, log=None):
         words = assemble(code.format(**names), addr)
         if pool.add(words, 16) + BASE != addr:
             raise ValueError("stub moved")
+        image.stubs.append((offset(addr), offset(addr) + len(words)))
         return addr
 
     expand, advance, spine = stub(EXPAND), stub(ADVANCE), stub(SPINE)
-    name_entry.install(image, stub, offset)
+    name_entry.install(image, stub)
     image.code(0x889B4E8,[0xA08F0000, 0x24840001], assemble(f"j {spine}\nnop", 0x889B4E8))
     image.code(0x88A1B5C, [0x0E22907B], assemble(f"jal {expand}", 0x88A1B5C))
     image.code(0x88A285C, [0x14800041], b"\0\0\0\0")   # one-byte letters no longer branch to the HalfFont path
@@ -501,6 +500,7 @@ def install(elf, strings=(), moved=None, log=None):
         image.code(addiu, [0x24A50000 | old_lo & 0xFFFF], struct.pack("<I", 0x24A50000 | lo & 0xFFFF))
     half = offset(HALF_TABLE)
     for code in range(0x21, 0x7F):    # letters HalfFont lacks (& @ ;...) were never drawn; [ and ] still are not,
-        if image.data[half + code] == 0xFF and chr(code) not in "[]":     # since the story pages end in a stray ]
-            image.put(half + code, b"\xff", b"\0")
-    return bytes(image.data), pool.left()
+        if elf[half + code] == 0xFF and chr(code) not in "[]":     # since the story pages end in a stray ]
+            image.put(half + code, b"\0", "engine-patch")
+    image.put(pool.start, pool.blob, "pool")
+    return pool.left()

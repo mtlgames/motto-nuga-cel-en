@@ -25,12 +25,13 @@ SFO = "/PSP_GAME/PARAM.SFO"
 PIC1 = "/PSP_GAME/PIC1.PNG"
 
 
-def replacements(edit=None, patch_elf=None, patch_sfo=None, patch_pic=None, log=None):
-    """{path on disc: new bytes} for every archive and the EBOOT, each one rebuilt from its parts.
+def replacements(edit=None, patch_elf=None, patch_sfo=None, patch_pic=None):
+    """({path on disc: new bytes} for every archive and the EBOOT, each one rebuilt from its parts; the eboot.Image
+    with the writes made in the ELF).
 
     edit(archive name, path, leaf) returns new bytes for a leaf or None (path: member id, then CLC2 ids and
-    CL3L names); patch_elf(elf) returns the patched ELF; patch_sfo(data) the patched PARAM.SFO; patch_pic(data) the
-    patched PIC1.PNG. The ELF's member table follows the rebuilt archives."""
+    CL3L names); patch_elf(image) writes into the ELF; patch_sfo(data) returns the patched PARAM.SFO; patch_pic(data)
+    the patched PIC1.PNG. The ELF's member table follows the rebuilt archives."""
     out, layouts = {}, {}
     was, now = {}, {}   # (archive number, member id): gzip stream, for the ELF's own copies
     with open(ROM, "rb") as f:
@@ -42,9 +43,9 @@ def replacements(edit=None, patch_elf=None, patch_sfo=None, patch_pic=None, log=
             return f.read(size)
 
         original = read(EBOOT)
-        elf = eboot.decrypt(original)
+        image = eboot.Image(eboot.decrypt(original))
         copied = {}
-        for _, number, ident, _ in eboot.embedded(elf):
+        for _, number, ident, _ in eboot.embedded(image.original):
             copied.setdefault(number, set()).add(ident)
         for path in sorted(p for p in files if p.endswith(".uni")):
             data = read(path)
@@ -62,29 +63,38 @@ def replacements(edit=None, patch_elf=None, patch_sfo=None, patch_pic=None, log=
         if patch_pic:
             out[PIC1] = patch_pic(read(PIC1))
     for name, (old, new) in layouts.items():
-        elf = eboot.set_layout(elf, name, old, new, log)
-    elf = eboot.set_copies(elf, was, now, log)
-    elf = patch_elf(elf) if patch_elf else elf
-    out[EBOOT] = eboot.pack(original, elf)
-    if log:
-        log.built = log.text(eboot.decrypt(original), elf)
-    return out
+        eboot.set_layout(image, name, old, new)
+    eboot.set_copies(image, was, now)
+    if patch_elf:
+        patch_elf(image)
+    out[EBOOT] = eboot.pack(original, bytes(image.data))
+    return out, image
 
 
-def writes_of(iso):
-    """Where build() leaves the ELF writes of the image `iso`."""
-    return Path(f"{iso}.writes")
+def logs_of(iso):
+    """Where build() leaves what it wrote for tools/verify.py: (the ELF's writes, the disc's)."""
+    return Path(f"{iso}.elf-writes"), Path(f"{iso}.disc-writes")
 
 
-def build(out=OUT, edit=None, patch_elf=None, patch_sfo=None, patch_pic=None, files=None, log=None):
+def build(out=OUT, edit=None, patch_elf=None, patch_sfo=None, patch_pic=None, files=None):
     """`files` {path on disc: bytes}: whole files that change beside the archives (the movies)."""
     check_rom.check()
     out = Path(out)
     out.parent.mkdir(parents=True, exist_ok=True)
-    iso9660.patch(str(ROM), str(out), replacements(edit, patch_elf, patch_sfo, patch_pic, log) | (files or {}))
-    if log:
-        writes_of(out).write_text(log.built, encoding="utf-8", newline="\n")
+    replaced, image = replacements(edit, patch_elf, patch_sfo, patch_pic)
+    disc = []
+    iso9660.patch(str(ROM), str(out), replaced | (files or {}), disc)
+    lines = [f"{at:X} {size:X} {was} {new} {by}\n" for at, size, was, new, by in disc]
+    header = "# OFFSET SIZE SHA1_OF_THE_DUMP'S_BYTES SHA1_OF_THE_NEW_BYTES what (offset, size in hex)\n"
+    for path, log in zip(logs_of(out), (image.log(), header + "".join(lines))):
+        path.write_text(log, encoding="utf-8", newline="\n")
     return out
+
+
+def unlink(iso):
+    """Deletes an image build() made, with its logs."""
+    for path in (Path(iso), *logs_of(iso)):
+        path.unlink(missing_ok=True)
 
 
 def both(first, second):
@@ -109,7 +119,7 @@ if __name__ == "__main__":
     if args.identity:
         path = build(args.out or ROOT / "work" / "identity.iso")
         same = sha1(path) == sha1(ROM)
-        path.unlink()
+        unlink(path)
         sys.exit(print("identity build: byte-identical to the dump") if same else "identity build: DIFFERS from the dump")
     import text   # text.py imports this module, so only the command line pulls it in
     if args.text:
@@ -120,10 +130,9 @@ if __name__ == "__main__":
     import gfx
     import movies
     import pic1
-    log = eboot.Log()
-    edit, patch_elf, patch_sfo = text.apply(english, english=True, log=log)
+    edit, patch_elf, patch_sfo = text.apply(english, english=True)
     draw, todo, done = gfx.editor()
-    path = build(args.out or OUT, both(edit, draw), patch_elf, patch_sfo, pic1.redraw, movies.patches(), log)
+    path = build(args.out or OUT, both(edit, draw), patch_elf, patch_sfo, pic1.redraw, movies.patches())
     if left := sorted(set(todo) - set(done)):
         sys.exit(f"graphics in gfx/ that are in no archive: {left}")
     print(f"built {path} ({path.stat().st_size} bytes, {len(english)} strings and {len(done)} textures in English)")

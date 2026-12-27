@@ -67,7 +67,7 @@ def test_every_string_written_back_as_japanese_is_the_dump(catalog, disc):
             written.add((name, path))
         return new
 
-    out = build.replacements(seen, patch_elf, patch_sfo)
+    out, _ = build.replacements(seen, patch_elf, patch_sfo)
     wanted = {(a, p) for places in catalog.where.values() for a, p, _ in places if a not in ("elf", "sfo")}
     assert written == wanted   # a writer that was never reached would pass the byte check below
     for path, data in out.items():
@@ -110,11 +110,12 @@ def test_longer_strings_are_read_back(catalog, disc):
                         else:
                             got = text.story_strings(leaf)[key]
                         assert got == new[i], (i, path)
-    elf = patch_elf(eboot.decrypt(disc(build.EBOOT)))
-    assert elf[0x372408:0x372408 + 8] == b"Save?\0\0\0"
+    image = eboot.Image(eboot.decrypt(disc(build.EBOOT)))
+    patch_elf(image)
+    assert image.data[0x372408:0x372408 + 8] == b"Save?\0\0\0"
     assert sfo.read(patch_sfo(disc(build.SFO)))["TITLE"][4] == "NUGA"
     with pytest.raises(ValueError, match="needs relocating"):
-        text.apply({"elf:372408": "x" * 40}, catalog)[1](eboot.decrypt(disc(build.EBOOT)))
+        text.apply({"elf:372408": "x" * 40}, catalog)[1](eboot.Image(image.original))
 
 
 def _all_fields(leaf):

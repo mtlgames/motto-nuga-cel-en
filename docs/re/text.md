@@ -55,7 +55,8 @@ have text after it on the same line). 101 and 102 are NUL padded to sectors.
 - `tll:373`-`378`: commas and `/*374*/` comments of the list's source file.
 - Developer strings: `01_Minku` members 1 and 9 (menus), debug labels of members 502-553, the sample script 599
   (**guess**: no 599 in the code or data, and its lines are filler: ご～にょごにょ, 合成できますＹＯ), effect labels in `11_Effect`, animation labels in `CO2R` members.
-- EBOOT: `tools/eboot_text.py` `SKIP` (error messages, an effect key, digit glyphs) and `.wav` names (UTF-8).
+- EBOOT: `tools/eboot_text.py` `SKIP` (error messages, an effect key, digit glyphs) and `.wav` names (UTF-8). `SKIP`
+  only steers the extractor: `tools/verify.py` still reports every run in there that `tools/jp_known.tsv` does not list.
 - **Name-entry charsets** (EBOOT 0x392a48-0x3931bc, kanji grid from 0x383500): the game asks the player for the
   character's name on a kana/kanji grid. An English name needs Latin rows there: engine work for phase 5 or 7.
 

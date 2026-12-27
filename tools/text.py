@@ -22,6 +22,7 @@ import eboot_text
 import engine
 import fontgen
 import iso9660
+import name_entry
 import sfo
 import stcm2l
 import uni
@@ -338,9 +339,10 @@ def encode(text):
     return enc(text.replace("—", "―"))
 
 
-def apply(texts, cat=None, english=False, log=None):
-    """(edit, patch_elf, patch_sfo) writing {entry id: text} into every place each entry came from. `english` also
-    installs the English text engine, which lets a string outgrow its field."""
+def apply(texts, cat=None, english=False):
+    """(edit, patch_elf, patch_sfo) writing {entry id: text} into every place each entry came from: edit() and
+    patch_sfo() return the new bytes, patch_elf() writes into an eboot.Image. `english` also installs the English text
+    engine, which lets a string outgrow its field."""
     cat = cat or catalog()
     tokens, code = Tokens(), encode if english else enc
     places = {}
@@ -359,11 +361,12 @@ def apply(texts, cat=None, english=False, log=None):
             raw = {k: tokens.fit(r, SDL_FIELDS[table][k[1]] - 1) for k, r in raw.items()}
         return WRITERS[which](leaf, raw)
 
-    def patch_elf(elf):
-        out = bytearray(elf)
-        slots = {off: (size, raw) for off, size, raw in eboot_text.slots(elf)}
+    def patch_elf(image):
+        slots = {off: (size, raw) for off, size, raw in eboot_text.slots(image.original)}
         moved = {}
         for off, text in places.get(("elf", ()), {}).items():
+            if english and off in name_entry.REPLACED:   # name_entry.install() writes this label's whole record
+                continue
             size, old = slots[off]
             raw = code(text)
             if english and off in eboot_text.MOVED and size <= len(raw) <= eboot_text.MOVED_ROOM:
@@ -373,11 +376,10 @@ def apply(texts, cat=None, english=False, log=None):
                 raw = tokens.fit(raw, size - 1)
             if len(raw) >= size:
                 raise ValueError(f"elf:{off:x}: {len(raw)} bytes, the slot holds {size - 1}: needs relocating")
-            end = off + max(len(raw), len(old)) + 1
-            out[off:end] = raw.ljust(end - off, b"\0")
-            if log:
-                log.add(off, end - off, "text")
-        return engine.install(bytes(out), list(tokens.index), moved, log)[0] if english else bytes(out)
+            room = max(len(raw), len(old)) + 1
+            image.put(off, raw.ljust(room, b"\0"), "text", old.ljust(room, b"\0"))
+        if english:
+            engine.install(image, list(tokens.index), moved)
 
     def patch_sfo(data):
         for key, text in places.get(("sfo", ()), {}).items():

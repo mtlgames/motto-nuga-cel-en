@@ -1,16 +1,91 @@
-# Japanese-looking bytes tools/verify.py may find in the built ELF, each with why it is there.
-# first	last (file offsets of the decrypted ELF, inclusive)	reason
-287794	3689FF	names of the sound effects' source files, in UTF-8: a developer's list the game never draws
-D957B	D957B	compressed pixels of the ELF's copies of menu textures that happen to decode
-100233	100233	compressed pixels of the ELF's copies of menu textures that happen to decode
-10B39B	10B39B	compressed pixels of the ELF's copies of menu textures that happen to decode
-130042	130042	compressed pixels of the ELF's copies of menu textures that happen to decode
-158156	158156	compressed pixels of the ELF's copies of menu textures that happen to decode
-16755F	16755F	compressed pixels of the ELF's copies of menu textures that happen to decode
-229231	229231	binary data that happens to decode
-23B22A	23B22A	binary data that happens to decode
-263E52	263E52	binary data that happens to decode
-36B555	36E11C	binary tables between the sound list and the font that happen to decode
-398180	398180	a table of floating-point numbers
-478D0A	478DD4	a table of floating-point numbers
-479848	479848	floating-point numbers beside the battle bar's names
+# Japanese-looking bytes tools/verify.py may find in the built ELF outside the formats tools/elf_map.py knows. A run is
+# accepted only at its offset with exactly these bytes; a new one is read first and added by hand with its reason.
+# file offset in the decrypted ELF, the run's bytes, the same as text, why it is there
+CB125	99aa89c2	飭可	import hashes (.rodata.sceNid) that happen to decode
+CB1A5	8e74ea70	師麪	import hashes (.rodata.sceNid) that happen to decode
+CB28C	89409499	院漠	import hashes (.rodata.sceNid) that happen to decode
+CB2CD	8ff08e47	条雑	import hashes (.rodata.sceNid) that happen to decode
+CC5A4	95879dbd	芙攷	arctangent coefficients (floats)
+CC600	95879dbd	芙攷	arctangent coefficients (floats)
+CC976	9160e458e143	疏膵瓩	powers of ten (doubles)
+CC9CD	89d897b2	華隆	powers of ten (doubles)
+CC9E4	9d978ccf	摎狐	powers of ten (doubles)
+392804	82aa836a838382a2	がニャい	developer error message: no texture at this address
+392A48	82a0829f83418340	あぁアァ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392A68	82a282a18343834282ee8390	いぃイィゐヰ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392A88	82a482a3834583448394	うぅウゥヴ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392AA8	82a682a58347834682ef8391	えぇエェゑヱ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392AC8	82a882a783498348	おぉオォ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392AE8	82a982aa834a834b8395	かがカガヵ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392B08	82ab82ac834c834d	きぎキギ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392B28	82ad82ae834e834f	くぐクグ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392B48	82af82b0835083518396	けげケゲヶ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392B68	82b182b283528353	こごコゴ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392B88	82b382b483548355	さざサザ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392BA8	82b582b683568357	しじシジ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392BC8	82b782b883588359	すずスズ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392BE8	82b982ba835a835b	せぜセゼ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392C08	82bb82bc835c835d	そぞソゾ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392C28	82bd82be835e835f	ただタダ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392C48	82bf82c083608361	ちぢチヂ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392C68	82c282c382c1836383648362	つづっツヅッ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392C88	82c482c583658366	てでテデ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392CA8	82c682c783678368	とどトド	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392CC8	82c88369	なナ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392CE8	82c9836a	にニ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392D08	82ca836b	ぬヌ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392D28	82cb836c	ねネ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392D48	82cc836d	のノ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392D68	82cd82ce82cf836e836f8370	はばぱハバパ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392D88	82d082d182d2837183728373	ひびぴヒビピ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392DA8	82d382d482d5837483758376	ふぶぷフブプ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392DC8	82d682d782d8837783788379	へべぺヘベペ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392DE8	82d982da82db837a837b837c	ほぼぽホボポ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392E08	82dc837d	まマ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392E28	82dd837e	みミ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392E48	82de8380	むム	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392E68	82df8381	めメ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392E88	82e08382	もモ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392EA8	82e282e183848383	やゃヤャ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392EC8	82e482e383868385	ゆゅユュ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392EE8	82e682e583888387	よょヨョ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392F48	82e78389	らラ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392F68	82e8838a	りリ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392F88	82e9838b	るル	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392FA8	82ea838c	れレ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392FC8	82eb838d	ろロ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+392FE8	82ed82ec838f838e	わゎワヮ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+393008	82f08392	をヲ	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+393028	82f18393	んン	name entry: the kana one key of the reading page stands for; a kana name can still be typed
+393084	82a082a282a482a682a882a982ab82ad82af82b182b382b582b782b982bb82bd82bf82c282c482c682c882c982ca82cb82cc82cd82d082d382d682d982dc82dd82de82df82e082e282e482e6	あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよ	name entry: the kana page
+3930D4	82e782e882e982ea82eb82ed82f082f1	らりるれろわをん	name entry: the kana page
+393139	89828a828b828c828d828e828f829082918292829382948295829682978298829982	奄鰍汲撃高獅盾垂曹窒唐狽浮魔翌�ｙ�	name entry: full-width a-z of the Latin page, read one byte out of step
+39319C	88eb93f38e51e3e68cde97a48ebd8e4a8be88f4598cfe894e4dd97eb	壱弐参肆伍陸漆捌玖拾佰阡萬零	name entry: the formal numerals of the number page
+3942BD	837d8384	マヤ	developer list of the endings, tab separated
+3942C9	838c83438341	レイア	developer list of the endings, tab separated
+3942D5	83738388	ピヨ	developer list of the endings, tab separated
+3942E1	835a838c8369	セレナ	developer list of the endings, tab separated
+3942ED	838083898354834c	ムラサキ	developer list of the endings, tab separated
+394309	8ee393f78bad9048	弱肉強食	developer list of the endings, tab separated
+394319	836f83628368	バッド	developer list of the endings, tab separated
+394324	8f49925b8b4c8d86	終端記号	developer list of the endings, tab separated
+397FF8	8de98bca	埼玉	key in a table of effect file names, between shinjuku-fx and setagaya (guess)
+398180	89419840	陰蓮	table of floats
+398793	82b382ea82c482dc82b982f1	されてません	developer error message of the image code
+3987BF	82c882a2	ない	developer error message of the image code
+3987E3	82c882a2	ない	developer error message of the image code
+39880A	82b382ea82c482dc82b982f1	されてません	developer error message of the image code
+398832	94d48d8682aa82a882a982b582a2	番号がおかしい	developer error message: image number out of range
+3988B0	82bb82f182c8837c83438393836782c982e1829f82a2	そんなポイントにゃぁい	developer error message: no such pivot point
+398A87	837483408343838b82c982c882a28341836a838194d48d8682f094ad8d7382b382ea82dc82b582bd	ファイルにないアニメ番号を発行されました	developer error message: no such animation number in the file
+398BB4	82b582c482c882a2	してない	developer error message: not set
+398C92	8378834e8367838b8e7792e883478389	ベクトル指定エラ	developer error message: wrong vector
+398CB4	94cd88cd8a4f	範囲外	developer error message: out of range
+39A0B1	9873985e	�s録	the font's table of code ranges, read one byte out of step
+478D0A	e1c1e17a	眞痙	table of floats
+478D46	e4c18fc295bf	菽渉柄	table of floats
+478D5E	e6c19a99	戝囮	table of floats
+478DBC	e17ae6c1	痙戝	table of floats
+478DC8	e17ae6c1	痙戝	table of floats
+478DD4	e17ae6c1	痙戝	table of floats
+479848	9a9999be	囮卆	table of floats

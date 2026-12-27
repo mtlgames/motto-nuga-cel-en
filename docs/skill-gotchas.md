@@ -72,3 +72,14 @@
   `review.py story`, or a fresh verdict is thrown away.
 - `references/graphics.md` §Voiced FMV: text behind a see-through speech bubble shows faintly through it: paint it out
   inside the bubble too, and check every frame of each slide-in and fade, not one frame per line.
+- `references/pipeline.md` §ROM-level checks: a write log made from the finished buffer proves nothing: it takes its
+  "intended" bytes from what it should check, and merging overlapping spans hides a write over a write. Log the bytes at
+  the write itself (`eboot.Image.put`, `iso9660.patch(log=)`; SHA-1s where a file is hundreds of MB).
+- `references/pipeline.md` §ROM-level checks: comparing decoded leaves misses gaps, headers and sector padding inside a
+  translated container. Also rebuild the dump's container around the intended leaves and compare whole members.
+- `references/pipeline.md` §Leftover Japanese: do not exempt address ranges in a program file. Map code, pictures, sounds
+  and fonts by their own headers (`tools/elf_map.py`); here 14,900 hits came down to 88, few enough to read and list by
+  offset, bytes and reason.
+- `scripts/jp_left.py`: 1.7 s for a 4.7 MB file; the same runs as one `re` pattern take 20 ms (`verify.RUN`).
+- `scripts/romdiff.py`: 20 s on a disc image whose files moved (it bisects byte by byte inside allowed ranges); comparing
+  the gaps between writes as blocks takes under a second.
