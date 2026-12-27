@@ -1,0 +1,45 @@
+# Battle-effect lettering of 11_Effect (sound effects and big kanji). One whole word per texture.
+# "\n WORD \n" with gap=0: the blank rows keep the two spaces, so the slanted Bangers capitals are not cut at the ends.
+# Dark spiky slashes and blows
+1d966141ce,858e9de908	0,0,128,128	clear	\n SLICE \n	sfx	gap=0 size=77 xscale=0.72 minx=0.4 rotate=-14 dy=-3 fill=#080c38>#4c1440 stroke=#ffffff:2.5,#181018:0.8 mirror=1
+0139a0b343,53ae7e131f	0,0,128,128	clear	\n STAB \n	sfx	gap=0 size=86 xscale=0.72 minx=0.4 rotate=-18 dy=-2 fill=#080c38>#4c1440 stroke=#ffffff:2.5,#181018:0.8 mirror=1
+8e86ca07d5,a48739b450,b8b0ff17ad	0,0,128,128	clear	\n CRACK \n	sfx	gap=0 size=76 xscale=0.64 minx=0.4 rotate=-14 dx=-2 dy=-4 fill=#080c38>#4c1440 stroke=#ffffff:2.5,#181018:0.8 mirror=1
+4440e62807,a6a6df7546	0,0,128,128	clear	\n STAB \n	sfx	gap=0 size=78 xscale=0.72 minx=0.4 rotate=-22 dx=1 dy=-2 fill=#080c38>#4c1440 stroke=#ffffff:2.5,#181018:0.8
+2f24d02e34	0,0,128,128	clear	\n SLICE \n	sfx	gap=0 size=77 xscale=0.72 minx=0.4 rotate=-14 dx=1 dy=-4 fill=#080c38>#4c1440 stroke=#ffffff:2.5,#181018:0.8
+234dfd293d	0,0,128,128	clear	\n SLASH \n	sfx	gap=0 size=78 xscale=0.64 minx=0.4 rotate=-14 fill=#080c38>#4c1440 stroke=#ffffff:2.5,#181018:0.8 mirror=1
+86375b6186,a5ac3c8985	0,0,128,128	clear	\n SLAM \n	sfx	gap=0 size=76 xscale=0.68 minx=0.4 rotate=-20 dx=1 dy=-2 fill=#080c38>#4c1440 stroke=#ffffff:2.5,#181018:0.8
+8f98d32a32	0,0,128,128	clear	\n SLAM \n	sfx	gap=0 size=76 xscale=0.68 minx=0.4 rotate=-20 dx=3 dy=-5 fill=#08103c>#5c1c48 stroke=#ffffff:2,#202020:1
+# the two cracked pieces of the small kana that goes with 8f98d32a32
+a407ca31f5,a9576ca743	0,0,128,64	clear
+# single kana: thin blows
+79f2a2b764	0,0,128,128	clear	\n CLANG \n	sfx	gap=0 size=56 xscale=0.72 minx=0.4 rotate=-10 dx=1 dy=2 fill=#080c38>#4c1440 stroke=#ffffff:2,#181018:0.8
+5c87de88e2	0,0,128,128	clear	\n BAM \n	sfx	gap=0 size=58 xscale=0.84 minx=0.4 rotate=-12 dx=-1 dy=-7 fill=#080c38>#4c1440 stroke=#ffffff:2,#181018:0.8
+e8ac6de978,927633698e	0,0,128,128	clear	\n BANG \n	sfx	gap=0 size=58 xscale=0.72 minx=0.4 rotate=-12 dx=-3 dy=3 fill=#080c38>#4c1440 stroke=#ffffff:2,#181018:0.8
+# red kana
+df6b4ff5cf,141affbbc1	0,0,64,64	clear	\n BAM \n	sfx	gap=0 size=50 xscale=0.7 minx=0.4 rotate=-10 fill=#a80420>#481448 stroke=#ffffff:2,#201018:1 mirror=1
+7594f50290	0,0,64,64	clear	\n CLANG \n	sfx	gap=0 size=40 xscale=0.6 minx=0.4 rotate=-10 dx=0 dy=-1 fill=#980828>#501448 stroke=#f8f0f4:1.8,#201018:1 mirror=1
+# thin handwriting
+85627a3056	0,0,64,64	clear	smack	hand	size=21 xscale=1.0 rotate=8 at=3,0,58,64 fill=#200828>#481038 stroke=#ffffff:1.8 mirror=1
+7b2344255b	0,0,64,64	clear	whap	hand	size=21 xscale=1.0 rotate=8 at=3,0,58,64 fill=#a80828>#600c38 stroke=#ffffff:1.8 mirror=1
+# rumble (5c5cc9f8a2 and e4dae78c0b are the mirrored side)
+5c5cc9f8a2,e4dae78c0b	0,0,64,64	clear	\n BOOM \n	sfx	gap=0 size=42 xscale=0.56 minx=0.4 rotate=-8 fill=#0c0838>#481038 stroke=#b09ca8:1.8,#201028:1 mirror=1
+2037b11073	0,0,64,64	clear	\n BOOM \n	sfx	gap=0 size=42 xscale=0.56 minx=0.4 rotate=8 fill=#0c0838>#481038 stroke=#b09ca8:1.8,#201028:1
+# flames (the 128x128 frames lean the other way)
+2ca61303be,2469a7f6da	0,0,128,128	clear	\n FWOOSH \n	sfx	gap=0 size=62 xscale=0.55 minx=0.4 rotate=-22 fill=#ffe030>#ff9c18 stroke=#a82040:3,#400818:1 mirror=1
+d748778814	0,0,128,128	clear	\n FWOOSH \n	sfx	gap=0 size=62 xscale=0.55 minx=0.4 rotate=-22 fill=#f8d440e0>#f49828e0 stroke=#a82848d8:3 mirror=1
+a1e0302786,4a2234ecd4	0,0,64,64	clear	\n FWOOSH \n	sfx	gap=0 size=31 xscale=0.52 minx=0.4 rotate=-22 fill=#ffe030>#ff9c18 stroke=#a82040:2,#400818:1
+88a68ddabe	0,0,128,128	clear	\n WHOOSH \n	sfx	gap=0 size=64 xscale=0.53 minx=0.4 rotate=30 dx=-2 fill=#ffe428>#ff9800 stroke=#ff5800:2,#c00800:2,#300000:1
+# lightning
+7d1483936d	0,0,128,128	clear	\n ZAP \n	sfx	gap=0 size=92 xscale=0.9 minx=0.4 rotate=-24 dx=0 dy=-1 fill=#b4b400>#d8d838 stroke=#fffff0:3,#908c00:1.5
+bfa773de91	0,0,64,64	clear	\n ZAP \n	sfx	gap=0 size=46 xscale=0.86 minx=0.4 rotate=-24 dx=-1 fill=#344414>#709020 stroke=#e8e880:2,#181800:1
+fa8103d2ec	0,0,64,64	clear	\n ZZT \n	sfx	gap=0 size=46 xscale=0.72 minx=0.4 rotate=-14 fill=#204808>#5a761e stroke=#e8e020:1.6,#181400:1
+41d358d160	0,0,128,128	clear	\n ZAP \n	sfx	gap=0 size=92 xscale=0.86 minx=0.4 rotate=-24 dx=0 fill=#344410>#6c9418 stroke=#f8e880:2.5,#b89830:1 mirror=1
+# water
+dc1647bb6b	0,0,128,128	clear	\n SPLASH \n	sfx	gap=0 size=72 xscale=0.58 minx=0.4 rotate=-18 dy=-1 fill=#70d8ff>#1c30b0 stroke=#d0f4ff:2.5,#185078:1
+82e18b9050	0,0,128,128	clear	\n SPLASH \n	sfx	gap=0 size=72 xscale=0.58 minx=0.4 rotate=-18 dx=-2 fill=#70d8ff>#1c30b0 stroke=#d0f4ff:2.5,#185078:1 mirror=1
+2b6c939cd6	0,0,128,128	clear	\n GUSH \n	sfx	gap=0 size=77 xscale=0.72 minx=0.4 rotate=18 dx=-6 fill=#0808a8>#48b0ff stroke=#d0f8ff:2,#002030:1.5
+# big kanji
+a8b41b2a17	0,0,128,128	clear	\n SLASH \n	sfx	gap=0 size=100 xscale=0.54 minx=0.4 rotate=-10 dx=-2 fill=#fff440>#ffe830 stroke=#80682880:2,#40383840:2
+add53bbc1a	0,0,128,128	clear	\n WATER \n	sfx	gap=0 size=96 xscale=0.54 minx=0.4 rotate=-8 dx=-3 fill=#30e8ff>#00b8f8 stroke=#2088d0b0:2,#20406050:2
+1323326790	0,0,128,128	clear	\n FIRE \n	sfx	gap=0 size=88 xscale=0.83 minx=0.4 rotate=-8 fill=#ffe420>#ff6800 stroke=#c86018c0:2,#60301050:2
+c7ca12c74b	0,0,128,128	clear	\n OFF! \n	sfx	gap=0 size=100 xscale=0.76 minx=0.4 rotate=-8 fill=#fff6f6>#ffe4e8 stroke=#f09098:2.5,#a0606850:1.5

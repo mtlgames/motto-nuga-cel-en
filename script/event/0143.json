@@ -3,9 +3,9 @@
   {
    "id": "ev143:75",
    "jp": "#Kn[0,4]アイテムを手入しましたわ！#Kn[0,9999]",
-   "en": "",
+   "en": "#Kn[0,4]I have acquired an item!#Kn[0,9999]",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   }
  ]
 }

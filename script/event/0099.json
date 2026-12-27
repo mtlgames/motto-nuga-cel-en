@@ -3,16 +3,16 @@
   {
    "id": "ev99:76",
    "jp": "#Kn[2,0]あ、あら突然どうしたんです？　#nなにか用事でも…？",
-   "en": "",
+   "en": "#Kn[2,0]O-Oh, what brings you here all of a#nsudden? Did you need something...?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev99:78",
    "jp": "#Kn[2,9999]いや、別に用が無くても来て#nくれていいんですからね？　#nどんどんガンガンと！",
-   "en": "",
+   "en": "#Kn[2,9999]I mean, you can come even if#nyou don't need anything, okay?#nAnytime! Every day, even!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   }
  ]
 }

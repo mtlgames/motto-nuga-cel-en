@@ -3,287 +3,287 @@
   {
    "id": "OriginWeapon:0:0",
    "jp": "ダミー",
-   "en": "",
+   "en": "Dummy",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:1:0",
    "jp": "ムラクモソード",
-   "en": "",
+   "en": "Murakumo Sword",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:2:0",
    "jp": "リヴォルケイン",
-   "en": "",
+   "en": "Revolcane",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:3:0",
    "jp": "とんかち",
-   "en": "",
+   "en": "Carpenter's Mallet",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:4:0",
    "jp": "いやしの杖",
-   "en": "",
+   "en": "Healing Staff",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:5:0",
    "jp": "呪い杖",
-   "en": "",
+   "en": "Curse Staff",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:6:0",
    "jp": "ぴこはん",
-   "en": "",
+   "en": "Squeaky Hammer",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:7:0",
    "jp": "デリンジャー（ルゥ）",
-   "en": "",
+   "en": "Derringer (Ruu)",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:8:0",
    "jp": "バトルファン（ラミュウ）",
-   "en": "",
+   "en": "Battle Fan (Lamyu)",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:9:0",
    "jp": "草薙の剣（リール）",
-   "en": "",
+   "en": "Kusanagi (Riel)",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:10:0",
    "jp": "爪（クレットモンスター１用）",
-   "en": "",
+   "en": "Claws",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:11:0",
    "jp": "爪（クレットモンスター２用）",
-   "en": "",
+   "en": "Claws",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:12:0",
    "jp": "剛拳（ウェル）",
-   "en": "",
+   "en": "Mighty Fists (Wel)",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:13:0",
    "jp": "魔道書（アン）",
-   "en": "",
+   "en": "Grimoire (Ann)",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:14:0",
    "jp": "鉤爪（ザンビ）",
-   "en": "",
+   "en": "Claws (Zanbi)",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:15:0",
    "jp": "ブレードウイップ（パレット）",
-   "en": "",
+   "en": "Blade Whip (Palette)",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:16:0",
    "jp": "鉄の剣",
-   "en": "",
+   "en": "Iron Sword",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:17:0",
    "jp": "鉄拳",
-   "en": "",
+   "en": "Iron Fists",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:18:0",
    "jp": "鉄の槍",
-   "en": "",
+   "en": "Iron Spear",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:19:0",
    "jp": "金槌",
-   "en": "",
+   "en": "Iron Hammer",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:20:0",
    "jp": "千本",
-   "en": "",
+   "en": "Throwing Needles",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:21:0",
    "jp": "火の杖",
-   "en": "",
+   "en": "Fire Staff",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:22:0",
    "jp": "水の杖",
-   "en": "",
+   "en": "Water Staff",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:23:0",
    "jp": "電気杖",
-   "en": "",
+   "en": "Electric Staff",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:24:0",
    "jp": "ビリビリソード",
-   "en": "",
+   "en": "Zapzap Sword",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:25:0",
    "jp": "火炎槍",
-   "en": "",
+   "en": "Blazing Spear",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:26:0",
    "jp": "まさかり",
-   "en": "",
+   "en": "Broadaxe",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:27:0",
    "jp": "いやされない杖",
-   "en": "",
+   "en": "Unhealing Staff",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:28:0",
    "jp": "祝い杖",
-   "en": "",
+   "en": "Blessing Staff",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:29:0",
    "jp": "うぉーぴっく",
-   "en": "",
+   "en": "War Pick",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:30:0",
    "jp": "クチバシ",
-   "en": "",
+   "en": "Beak",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:31:0",
    "jp": "爪",
-   "en": "",
+   "en": "Claws",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:32:0",
    "jp": "肉球",
-   "en": "",
+   "en": "Paw Pads",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:33:0",
    "jp": "火の息",
-   "en": "",
+   "en": "Fire Breath",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:34:0",
    "jp": "氷の息",
-   "en": "",
+   "en": "Ice Breath",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:35:0",
    "jp": "雷の息",
-   "en": "",
+   "en": "Thunder Breath",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:36:0",
    "jp": "ロンギヌス",
-   "en": "",
+   "en": "Longinus",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:37:0",
    "jp": "グングニル",
-   "en": "",
+   "en": "Gungnir",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:38:0",
    "jp": "ゲイボルグ",
-   "en": "",
+   "en": "Gae Bolg",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:39:0",
    "jp": "ガ・ジャルグ",
-   "en": "",
+   "en": "Gae Dearg",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:40:0",
    "jp": "翼手杖",
-   "en": "",
+   "en": "Winged Staff",
    "box": "OriginWeapon.0",
    "max": 31
   }

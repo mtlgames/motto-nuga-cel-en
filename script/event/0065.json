@@ -3,114 +3,114 @@
   {
    "id": "ev65:76",
    "jp": "#Kn[0,0]にゃ！？　#nど、どういうことですか！",
-   "en": "",
+   "en": "#Kn[0,0]Mrow!? Wh-What is#nthe meaning of this!?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev65:78",
    "jp": "#Kn[0,9999]どういうこともないです！　#nこれがマスターの出した答え#nですから！",
-   "en": "",
+   "en": "#Kn[0,9999]It means just what it looks like! This#nis the answer the Master chose!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev65:80",
    "jp": "むぐぐぐ！　#nこうなったら！　私が目を#n覚まさせてあげます！",
-   "en": "",
+   "en": "Mrrrgh! In that case, I'll just have#nto open your eyes for you, Master!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev65:128",
    "jp": "きゃああああ！",
-   "en": "",
+   "en": "Kyaaaaah!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev65:131",
    "jp": "これで…ザンビ軍は…",
-   "en": "",
+   "en": "So now... the Zanbi Army is...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev65:134",
    "jp": "#Kn[1,6]こ、こいつはやべー！",
-   "en": "",
+   "en": "#Kn[1,6]Y-Yikes, this is bad!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev65:136",
    "jp": "#Kn[1,9999]む！？　#nぺたんこ星人発見！",
-   "en": "",
+   "en": "#Kn[1,9999]Hm!? Flat-chested alien spotted!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev65:138",
    "jp": "#Kn[1,0]ひゃああ！？　見つかった！",
-   "en": "",
+   "en": "#Kn[1,0]Eeeek!? She found me!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev65:139",
    "jp": "#Kn[1,9999]相手になるわよぺたんこ星人！",
-   "en": "",
+   "en": "#Kn[1,9999]Piyo will take you on,#nflat-chested alien!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev65:142",
    "jp": "か、かんべんして～！",
-   "en": "",
+   "en": "H-Have mercyyy!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev65:147",
    "jp": "後は、組織力を失った#nザンビ軍の残党を倒すだけ#nですね！",
-   "en": "",
+   "en": "Now all that's left is to#ndefeat the scattered#nremnants of the Zanbi Army!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev65:150",
    "jp": "もうすぐ…本当の平和が…",
-   "en": "",
+   "en": "Soon... there will be true peace...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev65:153",
    "jp": "さあ、マスター！　#nミナト区に帰りましょう！",
-   "en": "",
+   "en": "Come on, Master! Let's#ngo home to Minato Ward!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev65:156",
    "jp": "そうです！　#nまずは壊れたミナトタワーを#n直さないと！",
-   "en": "",
+   "en": "That's right! First of all, we have#nto fix our broken Minato Tower!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev65:159",
    "jp": "本拠地だし、間違ってないん#nだけど…凄く私情が入ってる#nような",
-   "en": "",
+   "en": "It is our headquarters, so she's#nnot wrong, but... I sense some#nvery personal feelings in there...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev65:162",
    "jp": "さあ、レッツゴー！",
-   "en": "",
+   "en": "Okay, let's gooo!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   }
  ]
 }

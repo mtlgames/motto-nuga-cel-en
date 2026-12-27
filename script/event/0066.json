@@ -3,193 +3,193 @@
   {
    "id": "ev66:75",
    "jp": "数ヵ月後",
-   "en": "",
+   "en": "A few months later",
    "box": "dialogue",
    "speaker": "ナレーション"
   },
   {
    "id": "ev66:78",
    "jp": "マスター…",
-   "en": "",
+   "en": "Master...",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev66:80",
    "jp": "マスター起きて下さい…",
-   "en": "",
+   "en": "Master, please wake up...",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev66:88",
    "jp": "#Kn[2,4]おはようございます♪#nマスター",
-   "en": "",
+   "en": "#Kn[2,4]Good morning, Master ♪",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev66:90",
    "jp": "#Kn[2,9999]#Kn[2,2]あ、そうか…二人の時は#nマスターじゃなくて…",
-   "en": "",
+   "en": "#Kn[2,9999]#Kn[2,2]Oh, that's right... When it's just the#ntwo of us, I shouldn't say Master...",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev66:91",
    "jp": "#Kn[2,9999]#Kn[2,2]あ、あなた…",
-   "en": "",
+   "en": "#Kn[2,9999]#Kn[2,2]D-Dear...",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev66:92",
    "jp": "#Kn[2,9999]#Kn[2,2]ま、まだ慣れなくて…その…#nごめんなさい",
-   "en": "",
+   "en": "#Kn[2,9999]#Kn[2,2]I-I'm still not used to#nit... Um... I'm sorry.",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev66:93",
    "jp": "#Kn[2,9999]#Kn[2,2]…",
-   "en": "",
+   "en": "#Kn[2,9999]#Kn[2,2]...",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev66:94",
    "jp": "#Kn[2,9999]#Kn[2,2]昨日の夜も今も、なんだか#n夢みたい…",
-   "en": "",
+   "en": "#Kn[2,9999]#Kn[2,2]Last night, and right now,#ntoo... It all feels like a dream...",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev66:95",
    "jp": "#Kn[2,9999]#Kn[2,2]私を選んでくれて#nありがとうございます…#nあなた…",
-   "en": "",
+   "en": "#Kn[2,9999]#Kn[2,2]Thank you for choosing me... dear...",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev66:96",
    "jp": "#Kn[2,9999]これ以上の幸せはありません…#n愛しています…",
-   "en": "",
+   "en": "#Kn[2,9999]I couldn't be any happier#nthan this... I love you...",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev66:99",
    "jp": "#Kn[1,4]マスターおっはよー#nマヤちゃん知らな…",
-   "en": "",
+   "en": "#Kn[1,4]Good morniiing, Master! Do#nyou know where Maya-chan i--",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev66:101",
    "jp": "#Kn[1,9999]#Kn[0,0]きゃあああああああ！",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,0]Kyaaaaaaaaah!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev66:103",
    "jp": "#Kn[0,9999]う、うわわわっ！？",
-   "en": "",
+   "en": "#Kn[0,9999]Wh-Whoooa!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev66:106",
    "jp": "#Kn[0,0]な、なに！？　何事！？　#nっと、うわっ！",
-   "en": "",
+   "en": "#Kn[0,0]Wh-What!? What happened!? I-- Whoa!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev66:108",
    "jp": "#Kn[0,9999]いやぁー",
-   "en": "",
+   "en": "#Kn[0,9999]Nooooo!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev66:111",
    "jp": "あらあら…#n布団に潜り込んじゃって…",
-   "en": "",
+   "en": "Oh my... She has burrowed#nright under the covers...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev66:117",
    "jp": "な、なんかよりヤバイ感じの#n絵面になってるわよ？",
-   "en": "",
+   "en": "Y-You know that makes the whole#nscene look even worse, right?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev66:119",
    "jp": "う、うう…",
-   "en": "",
+   "en": "U-Uuugh...",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev66:120",
    "jp": "な、なんで私はいつもこんな#n感じなんだろ…",
-   "en": "",
+   "en": "Wh-Why do things always#nturn out like this for me...?",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev66:122",
    "jp": "まあ、#nらしくて良いんじゃない？",
-   "en": "",
+   "en": "Well, it's very you.#nWhat's wrong with that?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev66:130",
    "jp": "もう、いいから#n出て行ってよーーーーー！！",
-   "en": "",
+   "en": "Oh, enough already!#nJust get ouuuuut!!",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev66:145",
    "jp": "クリアデータのセーブを行いますか？#n（クリアデータをロードする事で#n２週目をプレイする事ができます）",
-   "en": "",
+   "en": "Save your clear data? (Load the clear#ndata to play the game a second time.)",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": ""
   },
   {
    "id": "ev66:147",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "box": "choice"
   },
   {
    "id": "ev66:148",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "box": "choice"
   },
   {
    "id": "ev66:172",
    "jp": "クリアデータはセーブされませんが#n本当によろしいですか？#nよろしければタイトルに戻ります。",
-   "en": "",
+   "en": "Your clear data will not be#nsaved. Are you sure? If so, you#nwill return to the title screen.",
    "box": "dialogue",
-   "speaker": "マヤ"
+   "speaker": ""
   },
   {
    "id": "ev66:174",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "box": "choice"
   },
   {
    "id": "ev66:175",
    "jp": "やっぱりセーブする",
-   "en": "",
+   "en": "Save after all",
    "box": "choice"
   }
  ]

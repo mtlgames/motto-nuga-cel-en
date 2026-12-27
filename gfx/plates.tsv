@@ -1,0 +1,33 @@
+# Ward and dungeon name plates of the area menu (01_Minku, 256x64)
+5de1d247f9	0,0,256,64	clear	Minato	plate
+6858c96430	0,0,256,64	clear	Shibuya	plate
+4cf0040bcb	0,0,256,64	clear	Toshima	plate
+f84e3ce3be	0,0,256,64	clear	Ota	plate
+4c022894a5	0,0,256,64	clear	Chiyoda	plate
+312ec5f8e8	0,0,256,64	clear	Chuo	plate
+24b406ed38	0,0,256,64	clear	Shinjuku	plate
+21386e8bed	0,0,256,64	clear	Setagaya	plate
+f98752dcb0	0,0,256,64	clear	Suginami	plate
+6afa8cf45b	0,0,256,64	clear	Nerima	plate
+f8156dced5	0,0,256,64	clear	Itabashi	plate
+7771d9aa2b	0,0,256,64	clear	Adachi	plate
+23f0ddad2a	0,0,256,64	clear	Kita	plate
+1c9a5f2d2f	0,0,256,64	clear	Katsushika	plate
+73db434161	0,0,256,64	clear	Edogawa	plate
+89fe65a787	0,0,256,64	clear	Koto	plate
+c27aa7f8ec	0,0,256,64	clear	Sumida	plate
+ef673ec3d6	0,0,256,64	clear	Arakawa	plate
+4a6b7321c7	0,0,256,64	clear	Taito	plate
+e5e6a121fc	0,0,256,64	clear	Bunkyo	plate
+66a90154b4	0,0,256,64	clear	Nakano	plate
+45d3c571d3	0,0,256,64	clear	Meguro	plate
+61c8da29c8	0,0,256,64	clear	Shinagawa	plate
+62de9cd4b8	0,0,256,64	clear	Lost Village	plate	fill=#ff4e90 stroke=#980010:3,#300004:1.5
+58a655ff56	0,0,256,64	clear	Minato Tower Depot	plate	at=14,0,228,64 minx=0.6 fill=#eefff0 stroke=#00a050:3,#085038:1.5
+44c0e514ed	0,0,256,64	clear	Central Street	plate	at=14,0,228,64 minx=0.6 fill=#eefff0 stroke=#00a050:3,#085038:1.5
+b42b044c87	0,0,256,64	clear	Sun Building Mall	plate	at=14,0,228,64 minx=0.6 fill=#eefff0 stroke=#00a050:3,#085038:1.5
+cab5eba02e	0,0,256,64	clear	Windmill Bunker	plate	at=14,0,228,64 minx=0.6 fill=#eefff0 stroke=#00a050:3,#085038:1.5
+0499703f99	0,0,256,64	clear	Royal Shelter	plate	at=14,0,228,64 minx=0.6 fill=#eefff0 stroke=#00a050:3,#085038:1.5
+3879fcdaee	0,0,256,64	clear	Great Gold Mint	plate	at=14,0,228,64 minx=0.6 fill=#eefff0 stroke=#00a050:3,#085038:1.5
+cacdfae9ea	0,0,256,64	clear	Shinjuku Station	plate	at=14,0,228,64 minx=0.6 fill=#eefff0 stroke=#00a050:3,#085038:1.5
+5a764d8735	0,0,256,64	clear	Ancient Labyrinth	plate	at=14,0,228,64 minx=0.6 fill=#eefff0 stroke=#00a050:3,#085038:1.5

@@ -3,65 +3,65 @@
   {
    "id": "ev28:76",
    "jp": "#Kn[0,4]や、やりましたっ！　#nこれでミナトタワーへの砲撃が#n止みます！",
-   "en": "",
+   "en": "#Kn[0,4]W-We did it! Now they'll#nstop shelling Minato Tower!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev28:78",
    "jp": "#Kn[0,9999]う、うん、そうね…",
-   "en": "",
+   "en": "#Kn[0,9999]Y-Yeah, I guess they will...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev28:82",
    "jp": "これで主だった勢力は全て#n制圧した事になるわね！　#nレッドランスの天下よ！",
-   "en": "",
+   "en": "And that's every major#npower under our control! The#nworld belongs to Red Lance!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev28:84",
    "jp": "あらあら…これまでですか…#n残念",
-   "en": "",
+   "en": "Oh myyy... Is this the#nend for me? What a pity.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ウェル"
   },
   {
    "id": "ev28:87",
    "jp": "あなたには聞きたい事が#n沢山あります。#nミナトまでお付き合い下さいね",
-   "en": "",
+   "en": "There is a great deal I want to ask#nyou. Please accompany us to Minato.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev28:88",
    "jp": "尋問ですか？　#n怖いですわぁ…",
-   "en": "",
+   "en": "An interrogation? Oh, how scaaary...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ウェル"
   },
   {
    "id": "ev28:92",
    "jp": "#Kn[0,6]き、緊張感の無い…",
-   "en": "",
+   "en": "#Kn[0,6]N-Not a trace of fear...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev28:94",
    "jp": "#Kn[0,9999]やっぱりこの人、#nセレナさんの予想通り…？",
-   "en": "",
+   "en": "#Kn[0,9999]So is she really what#nSerena-san expected...?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev28:97",
    "jp": "……",
-   "en": "",
+   "en": "...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   }
  ]
 }

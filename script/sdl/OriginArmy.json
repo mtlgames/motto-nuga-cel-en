@@ -3,308 +3,308 @@
   {
    "id": "OriginArmy:0:0",
    "jp": "ダミー",
-   "en": "",
+   "en": "Dummy",
    "box": "OriginArmy.0",
    "max": 31
   },
   {
    "id": "OriginArmy:0:36",
    "jp": "ダミー",
-   "en": "",
+   "en": "Dummy",
    "box": "OriginArmy.36",
    "max": 31
   },
   {
    "id": "OriginArmy:1:0",
    "jp": "レッドランス",
-   "en": "",
+   "en": "Red Lance",
    "box": "OriginArmy.0",
    "max": 31
   },
   {
    "id": "OriginArmy:1:36",
    "jp": "これが出たらバグ～",
-   "en": "",
+   "en": "It's a bug!",
    "box": "OriginArmy.36",
    "max": 31
   },
   {
    "id": "OriginArmy:2:0",
    "jp": "ホワイトテール",
-   "en": "",
+   "en": "White Tail",
    "box": "OriginArmy.0",
    "max": 31
   },
   {
    "id": "OriginArmy:2:36",
    "jp": "ルゥ",
-   "en": "",
+   "en": "Ruu",
    "box": "OriginArmy.36",
    "max": 31
   },
   {
    "id": "OriginArmy:3:0",
    "jp": "グリーンシーズ",
-   "en": "",
+   "en": "Green Seeds",
    "box": "OriginArmy.0",
    "max": 31
   },
   {
    "id": "OriginArmy:3:36",
    "jp": "ラミュウ",
-   "en": "",
+   "en": "Lamyu",
    "box": "OriginArmy.36",
    "max": 31
   },
   {
    "id": "OriginArmy:4:0",
    "jp": "ブルーセイル",
-   "en": "",
+   "en": "Blue Sail",
    "box": "OriginArmy.0",
    "max": 31
   },
   {
    "id": "OriginArmy:4:36",
    "jp": "リール",
-   "en": "",
+   "en": "Riel",
    "box": "OriginArmy.36",
    "max": 31
   },
   {
    "id": "OriginArmy:5:0",
    "jp": "オレンジネイル",
-   "en": "",
+   "en": "Orange Nail",
    "box": "OriginArmy.0",
    "max": 31
   },
   {
    "id": "OriginArmy:5:36",
    "jp": "？？？",
-   "en": "",
+   "en": "???",
    "box": "OriginArmy.36",
    "max": 31
   },
   {
    "id": "OriginArmy:6:0",
    "jp": "ブラックロック",
-   "en": "",
+   "en": "Black Rock",
    "box": "OriginArmy.0",
    "max": 31
   },
   {
    "id": "OriginArmy:7:0",
    "jp": "パープルメイス",
-   "en": "",
+   "en": "Purple Mace",
    "box": "OriginArmy.0",
    "max": 31
   },
   {
    "id": "OriginArmy:7:36",
    "jp": "ウェル",
-   "en": "",
+   "en": "Wel",
    "box": "OriginArmy.36",
    "max": 31
   },
   {
    "id": "OriginArmy:8:0",
    "jp": "ザンビ軍",
-   "en": "",
+   "en": "Zanbi Army",
    "box": "OriginArmy.0",
    "max": 31
   },
   {
    "id": "OriginArmy:9:0",
    "jp": "セタガヤ軍",
-   "en": "",
+   "en": "Setagaya Army",
    "box": "OriginArmy.0",
    "max": 31
   },
   {
    "id": "OriginArmy:9:36",
    "jp": "セタガヤ区長",
-   "en": "",
+   "en": "#Width[0.78]Mayor of Setagaya#Width[1.0]",
    "box": "OriginArmy.36",
    "max": 31
   },
   {
    "id": "OriginArmy:10:0",
    "jp": "メグロ軍",
-   "en": "",
+   "en": "Meguro Army",
    "box": "OriginArmy.0",
    "max": 31
   },
   {
    "id": "OriginArmy:10:36",
    "jp": "メグロ区長",
-   "en": "",
+   "en": "#Width[0.78]Mayor of Meguro#Width[1.0]",
    "box": "OriginArmy.36",
    "max": 31
   },
   {
    "id": "OriginArmy:11:0",
    "jp": "シナガワ軍",
-   "en": "",
+   "en": "#Width[0.78]Shinagawa Army#Width[1.0]",
    "box": "OriginArmy.0",
    "max": 31
   },
   {
    "id": "OriginArmy:11:36",
    "jp": "シナガワ区長",
-   "en": "",
+   "en": "#Width[0.74]Mayor of Shinagawa#Width[1.0]",
    "box": "OriginArmy.36",
    "max": 31
   },
   {
    "id": "OriginArmy:12:0",
    "jp": "イエローフラウ",
-   "en": "",
+   "en": "Yellow Frau",
    "box": "OriginArmy.0",
    "max": 31
   },
   {
    "id": "OriginArmy:12:36",
    "jp": "リオ",
-   "en": "",
+   "en": "Rio",
    "box": "OriginArmy.36",
    "max": 31
   },
   {
    "id": "OriginArmy:13:0",
    "jp": "ネリマ軍",
-   "en": "",
+   "en": "Nerima Army",
    "box": "OriginArmy.0",
    "max": 31
   },
   {
    "id": "OriginArmy:13:36",
    "jp": "ネリマ区長",
-   "en": "",
+   "en": "#Width[0.78]Mayor of Nerima#Width[1.0]",
    "box": "OriginArmy.36",
    "max": 31
   },
   {
    "id": "OriginArmy:14:0",
    "jp": "ナカノ軍",
-   "en": "",
+   "en": "Nakano Army",
    "box": "OriginArmy.0",
    "max": 31
   },
   {
    "id": "OriginArmy:14:36",
    "jp": "ナカノ区長",
-   "en": "",
+   "en": "#Width[0.78]Mayor of Nakano#Width[1.0]",
    "box": "OriginArmy.36",
    "max": 31
   },
   {
    "id": "OriginArmy:15:0",
    "jp": "イタバシ軍",
-   "en": "",
+   "en": "Itabashi Army",
    "box": "OriginArmy.0",
    "max": 31
   },
   {
    "id": "OriginArmy:15:36",
    "jp": "イタバシ区長",
-   "en": "",
+   "en": "#Width[0.78]Mayor of Itabashi#Width[1.0]",
    "box": "OriginArmy.36",
    "max": 31
   },
   {
    "id": "OriginArmy:16:36",
    "jp": "ロア",
-   "en": "",
+   "en": "Roa",
    "box": "OriginArmy.36",
    "max": 31
   },
   {
    "id": "OriginArmy:17:0",
    "jp": "アダチ軍",
-   "en": "",
+   "en": "Adachi Army",
    "box": "OriginArmy.0",
    "max": 31
   },
   {
    "id": "OriginArmy:17:36",
    "jp": "アダチ区長",
-   "en": "",
+   "en": "#Width[0.78]Mayor of Adachi#Width[1.0]",
    "box": "OriginArmy.36",
    "max": 31
   },
   {
    "id": "OriginArmy:18:36",
    "jp": "レナ",
-   "en": "",
+   "en": "Rena",
    "box": "OriginArmy.36",
    "max": 31
   },
   {
    "id": "OriginArmy:19:36",
    "jp": "ルカ",
-   "en": "",
+   "en": "Luka",
    "box": "OriginArmy.36",
    "max": 31
   },
   {
    "id": "OriginArmy:20:0",
    "jp": "カツシカ軍",
-   "en": "",
+   "en": "#Width[0.78]Katsushika Army#Width[1.0]",
    "box": "OriginArmy.0",
    "max": 31
   },
   {
    "id": "OriginArmy:20:36",
    "jp": "カツシカ区長",
-   "en": "",
+   "en": "#Width[0.74]Mayor of Katsushika#Width[1.0]",
    "box": "OriginArmy.36",
    "max": 31
   },
   {
    "id": "OriginArmy:21:0",
    "jp": "エドガワ軍",
-   "en": "",
+   "en": "Edogawa Army",
    "box": "OriginArmy.0",
    "max": 31
   },
   {
    "id": "OriginArmy:21:36",
    "jp": "エドガワ区長",
-   "en": "",
+   "en": "#Width[0.78]Mayor of Edogawa#Width[1.0]",
    "box": "OriginArmy.36",
    "max": 31
   },
   {
    "id": "OriginArmy:22:0",
    "jp": "コウトウ軍",
-   "en": "",
+   "en": "Koto Army",
    "box": "OriginArmy.0",
    "max": 31
   },
   {
    "id": "OriginArmy:22:36",
    "jp": "コウトウ区長",
-   "en": "",
+   "en": "Mayor of Koto",
    "box": "OriginArmy.36",
    "max": 31
   },
   {
    "id": "OriginArmy:23:0",
    "jp": "スミダ軍",
-   "en": "",
+   "en": "Sumida Army",
    "box": "OriginArmy.0",
    "max": 31
   },
   {
    "id": "OriginArmy:23:36",
    "jp": "スミダ区長",
-   "en": "",
+   "en": "#Width[0.78]Mayor of Sumida#Width[1.0]",
    "box": "OriginArmy.36",
    "max": 31
   },
   {
    "id": "OriginArmy:24:36",
    "jp": "魔璃亜",
-   "en": "",
+   "en": "Maria",
    "box": "OriginArmy.36",
    "max": 31
   }

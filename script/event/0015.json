@@ -3,294 +3,294 @@
   {
    "id": "ev15:76",
    "jp": "おはようございま～す",
-   "en": "",
+   "en": "Good mooorning!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev15:79",
    "jp": "あれ？",
-   "en": "",
+   "en": "Huh?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev15:81",
    "jp": "ん？",
-   "en": "",
+   "en": "Hm?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev15:84",
    "jp": "…え？",
-   "en": "",
+   "en": "...Huh?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev15:87",
    "jp": "ルゥさん…その格好は#nどうしたんですか？",
-   "en": "",
+   "en": "Ruu-san... Why are#nyou dressed like that?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev15:90",
    "jp": "あ、そっか。セレナちゃんは#nルゥちゃん見てなかったよね！　#n実はトシマ区でね～",
-   "en": "",
+   "en": "Oh, right! Serena-chan never#ngot to see Ruu-chan! See,#nback in Toshima Ward~",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev15:93",
    "jp": "だーーー！　#n私はルゥではありません！",
-   "en": "",
+   "en": "Aaaaaah! I am not Ruu!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev15:94",
    "jp": "魔法少女！　#nミューテル・ルール！　#nですわ！",
-   "en": "",
+   "en": "I am the magical girl! Mutel#nRuru! And do not forget it!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev15:98",
    "jp": "#Kn[0,6]せめて口調を変えれば#nいいのに…",
-   "en": "",
+   "en": "#Kn[0,6]She could at least change#nthe way she talks...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev15:100",
    "jp": "#Kn[0,9999]ちょっとは変えようとしてた#nみたいだよ？",
-   "en": "",
+   "en": "#Kn[0,9999]Looks like she was trying#nto change it a liiittle bit?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev15:103",
    "jp": "名前が同じ『ル』で#n始まるのもね～",
-   "en": "",
+   "en": "And then there's how both#nnames start with the same \"Ru\"...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev15:106",
    "jp": "ガーーーー！！",
-   "en": "",
+   "en": "Gaaaaah!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev15:109",
    "jp": "…で、ルールさんは何をしに#nここに？",
-   "en": "",
+   "en": "...So, Ruru-san, what#ndid you come here for?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev15:111",
    "jp": "そ、そうですわ！",
-   "en": "",
+   "en": "Y-Yes, quite right!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev15:112",
    "jp": "これからも手を貸して#n差し上げてもよろしいかと#n思いましてね！　どうです？",
-   "en": "",
+   "en": "I was thinking that I might be#nwilling to go on lending you#na hand! What do you say?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev15:116",
    "jp": "なんでわざわざ変装して…",
-   "en": "",
+   "en": "Why go to the trouble of a disguise...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev15:118",
    "jp": "マスターのコスチュームの方が#n強いんだからそっちで来れば#nいいのに…",
-   "en": "",
+   "en": "Her Master costume's stronger, so#nwhy doesn't she just come in that...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev15:121",
    "jp": "素直に言うのは照れくさいの#nでは？",
-   "en": "",
+   "en": "Maybe she's too shy to#ncome right out and say it?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev15:123",
    "jp": "ギギギギッ！",
-   "en": "",
+   "en": "Grrrrrr!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev15:127",
    "jp": "ルゥ…ルールさんをメンバーに#n加えても良いでしょうか？",
-   "en": "",
+   "en": "May we invite Ruu...#nRuru-san to join us?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev15:129",
    "jp": "いい",
-   "en": "",
+   "en": "Sure",
    "box": "choice"
   },
   {
    "id": "ev15:130",
    "jp": "ダメ",
-   "en": "",
+   "en": "No way",
    "box": "choice"
   },
   {
    "id": "ev15:134",
    "jp": "はい、ありがとうございます",
-   "en": "",
+   "en": "Very good. Thank you, Master.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev15:138",
    "jp": "ルールさん、先日は仲間が#nお世話になったようで#nありがとうございました",
-   "en": "",
+   "en": "Ruru-san, I hear you were of#ngreat help to my friends the#nother day. Thank you very much.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev15:140",
    "jp": "#Kn[0,6]え！？　あ、ああ…どうって事#nありませんでしたわ！",
-   "en": "",
+   "en": "#Kn[0,6]Huh!? O-Oh, that...#nIt was nothing at all!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev15:141",
    "jp": "#Kn[0,9999]これからもお力を貸して頂ける#nとの事で、非常に心強く#n思います",
-   "en": "",
+   "en": "#Kn[0,9999]It is most reassuring to hear that you#nwill go on lending us your strength.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev15:142",
    "jp": "どうか宜しくお願いしますね？",
-   "en": "",
+   "en": "I do hope we shall get along well.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev15:144",
    "jp": "え…ええ！　解りましたわ！　#nそこまで言われては断れません",
-   "en": "",
+   "en": "Y... Yes! Very well! When you put#nit like that, I can hardly refuse.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev15:145",
    "jp": "手を貸して差し上げますわ！",
-   "en": "",
+   "en": "I shall lend you a hand!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev15:150",
    "jp": "マスターそんな事言わずに#nお願いします、ね？",
-   "en": "",
+   "en": "Master, please do not say such#na thing. Do it for me, won't you?",
    "box": "dialogue",
    "speaker": ""
   },
   {
    "id": "ev15:161",
    "jp": "#Kn[1,4]わーい！　宜しくね！　ル",
-   "en": "",
+   "en": "#Kn[1,4]Yaaay! Glad to have you! Ru--",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev15:163",
    "jp": "#Kn[1,9999]#Kn[0,14]ム！",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,14]Hmph!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev15:165",
    "jp": "#Kn[0,9999]ルールちゃん…",
-   "en": "",
+   "en": "#Kn[0,9999]Ruru-chan...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev15:167",
    "jp": "ええ、宜しくね！",
-   "en": "",
+   "en": "Yes, a pleasure!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev15:171",
    "jp": "やれやれ…",
-   "en": "",
+   "en": "Good grief...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev15:173",
    "jp": "微笑ましいですね",
-   "en": "",
+   "en": "It's kind of sweet, isn't it?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev15:176",
    "jp": "クレットが居ない時に#n決めちゃって良かったん#nですか？",
-   "en": "",
+   "en": "Was it all right to decide#nthis while Crett isn't here?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev15:177",
    "jp": "まあ、良いんじゃない？　#nマスターも良いって#n言ってるんだし",
-   "en": "",
+   "en": "Eh, it's fine, isn't it? The#nMaster says so, too.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev15:179",
    "jp": "そうですか…",
-   "en": "",
+   "en": "I see...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev15:180",
    "jp": "クレット…最近ふらっと#n居なくなりますけど、#nどうしたんでしょうね？",
-   "en": "",
+   "en": "Crett... She's been wandering#noff somewhere a lot lately.#nI wonder what's going on?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev15:182",
    "jp": "さあ？　ガードの甘い魚屋でも#n見つけたんじゃない？",
-   "en": "",
+   "en": "Who knows? Maybe she found#na fish shop with lousy security.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev15:183",
    "jp": "は、はぁ…",
-   "en": "",
+   "en": "O-Oh... I see...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   }
  ]
 }

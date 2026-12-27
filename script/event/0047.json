@@ -3,470 +3,470 @@
   {
    "id": "ev47:72",
    "jp": "マスターっ！！",
-   "en": "",
+   "en": "Master!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:83",
    "jp": "あらら…ウェル、#n派手にやったわねぇ…",
-   "en": "",
+   "en": "Oh dearie me... Wel,#nyou really went all out...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev47:84",
    "jp": "これでレッドランス軍も全滅…#nか。あっけないものね…",
-   "en": "",
+   "en": "So that's the end of Red Lance,#ntoo... Well, that was quick...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev47:87",
    "jp": "パレットよ…",
-   "en": "",
+   "en": "Palette...",
    "box": "dialogue",
    "speaker": "ザンビ"
   },
   {
    "id": "ev47:89",
    "jp": "ザ、ザンビ様！！",
-   "en": "",
+   "en": "L-Lord Zanbi!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev47:91",
    "jp": "人間の最大勢力も滅んだ…。#nこれからは魔族のカオス#nカルチャーの新時代だ…",
-   "en": "",
+   "en": "The mightiest power of mankind#nhas fallen... Now dawns a new age,#nthe Chaos Culture of demonkind...",
    "box": "dialogue",
    "speaker": "ザンビ"
   },
   {
    "id": "ev47:92",
    "jp": "全軍に告げよ！　これから#n人間界を、我が力で#n屈服させる！",
-   "en": "",
+   "en": "Tell all my hosts! From this#nday, the human world shall#nkneel before my might!",
    "box": "dialogue",
    "speaker": "ザンビ"
   },
   {
    "id": "ev47:93",
    "jp": "攻めて攻めて攻めまくれ！！",
-   "en": "",
+   "en": "Attack, attack, and attack again!!",
    "box": "dialogue",
    "speaker": "ザンビ"
   },
   {
    "id": "ev47:95",
    "jp": "おお！！　#nザンビ！　ザンビ！　ザンビ！",
-   "en": "",
+   "en": "Yeaaah!! Zanbi! Zanbi! Zanbi!",
    "box": "dialogue",
    "speaker": "一同"
   },
   {
    "id": "ev47:104",
    "jp": "うぅ…",
-   "en": "",
+   "en": "Ohh...",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "マヤ"
   },
   {
    "id": "ev47:106",
    "jp": "目が覚めたようね…",
-   "en": "",
+   "en": "You are awake, I see...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev47:108",
    "jp": "#Kn[0,0]ルゥ…ちゃん…、っ！！　#nこ、ここは！？",
-   "en": "",
+   "en": "#Kn[0,0]Ruu-chan...? Ah!! Wh-Where are we!?",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "マヤ"
   },
   {
    "id": "ev47:109",
    "jp": "#Kn[0,9999]ここはシブヤ区の本拠地だった#nところよ",
-   "en": "",
+   "en": "#Kn[0,9999]This is what used to be the#nheadquarters of Shibuya Ward.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev47:112",
    "jp": "ウェルが自爆して…#nそれから…？",
-   "en": "",
+   "en": "Wel blew herself up... and then...?",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "レイア"
   },
   {
    "id": "ev47:118",
    "jp": "ほえ？　ココは…",
-   "en": "",
+   "en": "Huh? Where are we...?",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev47:121",
    "jp": "ウェルの自爆でレッドランス軍#n本拠地は崩壊しましたわ",
-   "en": "",
+   "en": "Wel blew herself up, and the Red#nLance headquarters collapsed.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev47:124",
    "jp": "…マスターと…セレナさんは？",
-   "en": "",
+   "en": "...Where are the Master...#nand Serena-san?",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "マヤ"
   },
   {
    "id": "ev47:125",
    "jp": "それがどこにも…#n私達とは別の場所に飛ばされた#nようですわ",
-   "en": "",
+   "en": "They are nowhere to be found...#nIt seems they were blown to a#ndifferent place than we were.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev47:127",
    "jp": "そんな…！",
-   "en": "",
+   "en": "Oh, no...!",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "マヤ"
   },
   {
    "id": "ev47:130",
    "jp": "クレットもいない…！",
-   "en": "",
+   "en": "Crett's not here either...!",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev47:131",
    "jp": "クレットは最近本拠地で姿を#n見なかったから無事だと思う#nけど…",
-   "en": "",
+   "en": "Crett had not been seen at#nheadquarters of late, so I#nshould think she is safe, but...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev47:134",
    "jp": "落ち着いてください皆さん",
-   "en": "",
+   "en": "Please calm down, everyone.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "千代"
   },
   {
    "id": "ev47:137",
    "jp": "#Kn[0,0]千代さん！",
-   "en": "",
+   "en": "#Kn[0,0]Chiyo-san!",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev47:138",
    "jp": "#Kn[0,9999]レッドランスの兵士さんたちが#nマスター達の消息を必死に#n探しています",
-   "en": "",
+   "en": "#Kn[0,9999]The Red Lance soldiers are#ndoing all they can to find#nthe Master and the others.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "千代"
   },
   {
    "id": "ev47:142",
    "jp": "だから今はお前達の#n身体の治療が先だ…",
-   "en": "",
+   "en": "So for now, treating your#ninjuries comes first...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev47:144",
    "jp": "リール…",
-   "en": "",
+   "en": "Riel...",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "レイア"
   },
   {
    "id": "ev47:145",
    "jp": "治療に専念するんだ。#nザンビ軍との決戦の為に",
-   "en": "",
+   "en": "Focus on getting well. For the#ndecisive battle with the Zanbi Army.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev47:147",
    "jp": "マスター、セレナさん、#nクレット…無事でいてね…",
-   "en": "",
+   "en": "Master, Serena-san,#nCrett... Please be safe...",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "レイア"
   },
   {
    "id": "ev47:156",
    "jp": "うっ…んん…？",
-   "en": "",
+   "en": "Ugh... Mmm...?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:158",
    "jp": "あぁ！？　マスター！　#n大丈夫ですか！？",
-   "en": "",
+   "en": "Ah!? Master! Are you all right!?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:160",
    "jp": "寝たふりをする",
-   "en": "",
+   "en": "Pretend to be asleep",
    "box": "choice"
   },
   {
    "id": "ev47:161",
    "jp": "起きる",
-   "en": "",
+   "en": "Wake up",
    "box": "choice"
   },
   {
    "id": "ev47:164",
    "jp": "っ！？　マスター！？　#n脈はある…お目覚め下さい！",
-   "en": "",
+   "en": "!? Master!? There is a pulse...#nPlease, open your eyes!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:169",
    "jp": "ああ…#n大事無かったようで何よりです",
-   "en": "",
+   "en": "Ah... I am so glad to see#nthat you are not badly hurt.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:171",
    "jp": "まさかウェルが自爆するとは#n思いませんでした",
-   "en": "",
+   "en": "I never imagined that Wel#nwould destroy herself.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:172",
    "jp": "マスターを危険な目に合わせて#nしまい申し訳ありません…",
-   "en": "",
+   "en": "I am terribly sorry for putting#nyou in danger, Master...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:173",
    "jp": "どこかお怪我をされたり#nしていませんか？",
-   "en": "",
+   "en": "Have you been injured anywhere?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:175",
    "jp": "ある",
-   "en": "",
+   "en": "I have",
    "box": "choice"
   },
   {
    "id": "ev47:176",
    "jp": "大丈夫",
-   "en": "",
+   "en": "I'm fine",
    "box": "choice"
   },
   {
    "id": "ev47:180",
    "jp": "！　お怪我をさせてしまい#n申し訳ありません…",
-   "en": "",
+   "en": "! I am so sorry for#nletting you be hurt...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:181",
    "jp": "多少の心得はありますので#n少しでも痛む所は全て教えて#n下さい",
-   "en": "",
+   "en": "I have some knowledge of first#naid, so please tell me every#nplace that hurts, even a little.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:182",
    "jp": "……軽い擦過傷ですね。#nこれなら手持ちでなんとか…",
-   "en": "",
+   "en": "......Just a light graze. I#nshould be able to manage#nwith what I have on hand...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:183",
    "jp": "………",
-   "en": "",
+   "en": "......",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:188",
    "jp": "そうですか、#nそれは良かったです",
-   "en": "",
+   "en": "I see. That is good to hear.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:189",
    "jp": "後からでも違和感がある部分に#n気がついたら遠慮なく言って#n下さいね？",
-   "en": "",
+   "en": "If you notice anything that#nfeels wrong later on, please#ndo not hesitate to tell me.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:194",
    "jp": "ほ…",
-   "en": "",
+   "en": "Phew...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:195",
    "jp": "どうやらウェルの自爆の効果で#n遠くに飛ばされたようですね",
-   "en": "",
+   "en": "It seems the force of Wel's#nexplosion threw us a long way.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:196",
    "jp": "ここは…植生から見ると南では#n無いようですが、詳しい#n場所までは…",
-   "en": "",
+   "en": "Judging by the plants, we#nare not in the south. But as#nfor exactly where we are...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:197",
    "jp": "………",
-   "en": "",
+   "en": "......",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:198",
    "jp": "皆さんもどこかに#n飛ばされたのでしょうか？　#n姿が見えませんが…",
-   "en": "",
+   "en": "Were the others thrown somewhere as#nwell, I wonder? I do not see them...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:199",
    "jp": "私達がこうして無事なのです。#n皆さんもきっと無事です",
-   "en": "",
+   "en": "You and I are safe, as you can see. I#nam certain the others are safe, too.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:200",
    "jp": "さて、遭難した時は動かない#nのが鉄則ですが",
-   "en": "",
+   "en": "Now, the iron rule when one#nis lost is to stay where one is.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:201",
    "jp": "どこに飛ばされたのかすら#n解らないのでは、無事な方々も#n探し様がないはずです",
-   "en": "",
+   "en": "But if no one even knows where#nwe were thrown, those who are#nsafe will have no way to search.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:202",
    "jp": "開けた場所を探し、現在の#n位置を把握しましょう",
-   "en": "",
+   "en": "Let us look for open ground and#nwork out our present position.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:203",
    "jp": "その後、火を焚くなりして#n私達の位置を他の方々に#n知らせるのが良いかと思います",
-   "en": "",
+   "en": "After that, I think it would be#nbest to light a fire or the like, to#nshow the others where we are.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:204",
    "jp": "では、行きましょう",
-   "en": "",
+   "en": "Well then, shall we go?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:212",
    "jp": "マスター…私…ザンビ軍のこと#n薄々気がついていましたのに",
-   "en": "",
+   "en": "Master... I... I had a faint suspicion#nabout the Zanbi Army, and yet...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:213",
    "jp": "ご報告が遅れ、あげくこの#nような事態を招いてしまって…",
-   "en": "",
+   "en": "I was late in reporting it to you, and#nit has led us to a situation like this...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:214",
    "jp": "申し訳ありません。#nお許し下さい",
-   "en": "",
+   "en": "I am truly sorry. Please forgive me.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:216",
    "jp": "問題ない",
-   "en": "",
+   "en": "It's no problem",
    "box": "choice"
   },
   {
    "id": "ev47:217",
    "jp": "許さない",
-   "en": "",
+   "en": "I won't forgive you",
    "box": "choice"
   },
   {
    "id": "ev47:221",
    "jp": "ありがとうございます…#n実在する、とは聞いていたの#nですが、まさか本当に…",
-   "en": "",
+   "en": "Thank you very much... I had#nheard that they existed, but#nI never thought they really...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:223",
    "jp": "あ、これは言い訳ですね。#n申し訳ございません…",
-   "en": "",
+   "en": "Ah, that is just an excuse,#nis it not? I am so sorry...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:228",
    "jp": "誠に申し訳ありません。#n二度とこのような事が#n無いように致します",
-   "en": "",
+   "en": "I am deeply sorry. I will see to it that#nnothing like this ever happens again.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": ""
   },
   {
    "id": "ev47:230",
    "jp": "謝ってばかりですね、私。#nあの、マスター…",
-   "en": "",
+   "en": "I do keep apologizing,#ndo I not? Um, Master...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": ""
   },
   {
    "id": "ev47:235",
    "jp": "#Kn[1,0]マスター！",
-   "en": "",
+   "en": "#Kn[1,0]Master!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev47:237",
    "jp": "#Kn[1,9999]クレット！？　#n無事だったんですね！　#n………？",
-   "en": "",
+   "en": "#Kn[1,9999]Crett!? You are safe! ......?",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "セレナ"
   },
   {
    "id": "ev47:239",
    "jp": "マスター、よかった無事で…",
-   "en": "",
+   "en": "Master, thank goodness you're safe...",
    "box": "dialogue",
    "speaker": "クレット"
   }

@@ -3,135 +3,135 @@
   {
    "id": "ev18:76",
    "jp": "#Kn[1,4]ムラサキ、最近元気だよね",
-   "en": "",
+   "en": "#Kn[1,4]Murasaki's been so#ncheerful lately, hasn't she?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev18:78",
    "jp": "#Kn[1,9999]ええ、部屋にずっと居る事が#n多かったけど、最近はよく#n出かけてるみたいね",
-   "en": "",
+   "en": "#Kn[1,9999]Yeah. She used to be in her#nroom all the time, but it looks#nlike she goes out a lot now.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev18:81",
    "jp": "良いことじゃないですか、#n本来のお仕事が疎かになっては#nこまりますけど",
-   "en": "",
+   "en": "Is that not a good thing? So#nlong as she does not neglect#nher proper duties, that is.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev18:84",
    "jp": "今、次の勢力を下調べ中で#n丁度暇だから良いんだけどね#nところで…",
-   "en": "",
+   "en": "We're still scouting out our next#nopponent, so things are slow#nand I don't mind. By the way...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev18:85",
    "jp": "あの千代って子、#nどこのエリアに住んでるの？",
-   "en": "",
+   "en": "That Chiyo girl. Which#narea does she live in?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev18:88",
    "jp": "お隣のチヨダ区らしいよー",
-   "en": "",
+   "en": "She's from right next door,#nin Chiyoda Ward, I think!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev18:89",
    "jp": "ふーーん…",
-   "en": "",
+   "en": "Hmmmm...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev18:98",
    "jp": "#Kn[0,4]それでピヨちゃんがレイアの#n花瓶割っちゃってね",
-   "en": "",
+   "en": "#Kn[0,4]And then Piyo-chan went and#nbroke Leia's vase, you see.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev18:100",
    "jp": "#Kn[0,9999]#Kn[1,0]ええ！？　#nそれで、どうなったの？",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,0]Oh no!? And then what happened?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "千代"
   },
   {
    "id": "ev18:101",
    "jp": "#Kn[1,9999]もう、ミナトタワー中を上に#n行ったり下に行ったり大騒ぎで#n追いかけっこ",
-   "en": "",
+   "en": "#Kn[1,9999]Oh, it was chaos! They#nchased each other up and#ndown, all over Minato Tower.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev18:103",
    "jp": "#Kn[1,4]ふふふっ！　可笑しい…",
-   "en": "",
+   "en": "#Kn[1,4]Hee hee hee! How funny...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "千代"
   },
   {
    "id": "ev18:104",
    "jp": "#Kn[1,9999]#Kn[0,4]可笑しいよね",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,4]It is funny, isn't it?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev18:105",
    "jp": "#Kn[0,9999]…ミナト区は皆仲が良いのね",
-   "en": "",
+   "en": "#Kn[0,9999]...Everyone in Minato#nWard gets along so well.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "千代"
   },
   {
    "id": "ev18:106",
    "jp": "え？　ええ、みんな家族みたい#nで凄く楽しいわ",
-   "en": "",
+   "en": "Huh? Yes, we're all like one#nfamily. It's so much fun.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev18:108",
    "jp": "そんな区が世界を統一するなら#nそれが最高なのかな…",
-   "en": "",
+   "en": "If a ward like that were to#nunite the world, perhaps#nthat would be best of all...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "千代"
   },
   {
    "id": "ev18:109",
    "jp": "ん？　どうしたの？",
-   "en": "",
+   "en": "Hm? What's the matter?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev18:111",
    "jp": "ううん、なんでもない…#nなんでもないの",
-   "en": "",
+   "en": "No, it's nothing... It's nothing at all.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "千代"
   },
   {
    "id": "ev18:112",
    "jp": "私、もう行かなきゃ…またね！",
-   "en": "",
+   "en": "I have to be going#nnow... See you again!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "千代"
   },
   {
    "id": "ev18:113",
    "jp": "え？　うん、またね！",
-   "en": "",
+   "en": "Huh? Okay, see you again!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   }
  ]
 }

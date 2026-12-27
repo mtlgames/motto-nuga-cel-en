@@ -52,8 +52,9 @@ have text after it on the same line). 101 and 102 are NUL padded to sectors.
 - Opcode 0x0C strings (166 in events): comments, the interpreter skips them ([engine.md](engine.md), verified).
 - `OriginClassified`, 82 labels of a table of chances ("HP回復（％）"): the two functions that read the table
   (0x0885090C, 0x08850A34) take only the number at +0x40 (verified in the code).
-- `tll:373`-`378`: commas and `/*374*/` comments of the list's source file.- Developer strings: `01_Minku` members 1 and 9 (menus), debug labels of members 502-553, the sample script 599
-  (**guess**: nothing loads it), effect labels in `11_Effect`, animation labels in `CO2R` members.
+- `tll:373`-`378`: commas and `/*374*/` comments of the list's source file.
+- Developer strings: `01_Minku` members 1 and 9 (menus), debug labels of members 502-553, the sample script 599
+  (**guess**: no 599 in the code or data, and its lines are filler: ご～にょごにょ, 合成できますＹＯ), effect labels in `11_Effect`, animation labels in `CO2R` members.
 - EBOOT: `tools/eboot_text.py` `SKIP` (error messages, an effect key, digit glyphs) and `.wav` names (UTF-8).
 - **Name-entry charsets** (EBOOT 0x392a48-0x3931bc, kanji grid from 0x383500): the game asks the player for the
   character's name on a kana/kanji grid. An English name needs Latin rows there: engine work for phase 5 or 7.
@@ -74,6 +75,7 @@ first data block. The parser refuses non-zero bytes it cannot name, since an off
 |---|---|---|
 | 0xCD (205) | dialogue line | 5287 |
 | 0xD1 (209) | speaker name | 737 |
+| 0xCE (206) | portrait: window slot, `OriginChara` record (9999 = nobody), expression. With no name set, the plate shows that record's name, so `text.py` takes the `speaker` from it | 0 |
 | 0xD3 (211) | choice | 244 |
 | 0x0C (12) | comment, never shown | 166 |
 | 0xF9 (249) | tutorial text | 148 |

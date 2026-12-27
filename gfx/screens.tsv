@@ -1,0 +1,295 @@
+# Screens of 01_Minku and 13_memory
+# Fiction disclaimer: the ground is copied from 55 rows higher, where it has no lettering
+0d4ec44292	60,112,40,52	copy:62,33
+0d4ec44292	100,112,40,52	copy:135,58
+0d4ec44292	140,112,40,52	copy:174,49
+0d4ec44292	180,112,40,52	copy:214,50
+0d4ec44292	220,112,40,52	copy:221,50
+0d4ec44292	260,112,40,52	copy:292,48
+0d4ec44292	300,112,40,52	copy:334,22
+0d4ec44292	340,112,40,52	copy:308,168
+0d4ec44292	380,112,40,52	copy:347,195
+0d4ec44292	420,112,40,52	copy:388,48
+0d4ec44292	60,112,400,52	none	This game is a work of fiction.	help	at=60,111,392,28 size=15 fill=#100868 stroke=#fef1d8:3,#fddeaf:1.5
+0d4ec44292	60,136,400,24	none	It has no relation to real places, people or organizations.	help	at=54,134,404,26 size=14 fill=#100868 stroke=#fef1d8:3,#fddeaf:1.5
+# Chalkboard date: the month sign becomes a slash, the day sign goes
+f1b7561ec2	258,232,17,17	fill:#385a3f	/	hand	size=18 fill=#e0e4dc
+f1b7561ec2	258,260,17,16	fill:#385a3f
+# Recruiting ads
+012482a594	14,121,212,24	clear	Work 6 days a week!	help	size=18 fill=#ffffff stroke=#ffffff:0.3
+012482a594	14,145,212,24	clear	Tough types wanted!	help	size=18 fill=#ffffff stroke=#ffffff:0.3
+012482a594	14,169,212,23	clear	Beginners welcome!	help	size=18 fill=#ffffff stroke=#ffffff:0.3
+# Copyright line on the title background
+5e6c3cb074	291,255,76,11	col:372	Saki Hasemi	help	size=11 fill=#ffffff
+# Title menu
+13dfa84d24	32,10,1,8	fill:#feded3		menu	align=c
+13dfa84d24	33,7,1,14	fill:#feded3		menu	align=c
+13dfa84d24	34,5,1,17	fill:#feded3		menu	align=c
+13dfa84d24	35,4,1,18	fill:#feded3		menu	align=c
+13dfa84d24	36,4,2,19	fill:#feded3		menu	align=c
+13dfa84d24	38,3,10,20	fill:#feded3		menu	align=c
+13dfa84d24	48,4,1,19	fill:#feded3		menu	align=c
+13dfa84d24	49,4,1,20	fill:#feded3		menu	align=c
+13dfa84d24	50,5,1,19	fill:#feded3		menu	align=c
+13dfa84d24	51,4,2,20	fill:#feded3		menu	align=c
+13dfa84d24	53,3,6,21	fill:#feded3		menu	align=c
+13dfa84d24	59,3,5,20	fill:#feded3		menu	align=c
+13dfa84d24	64,3,1,19	fill:#feded3		menu	align=c
+13dfa84d24	65,4,2,18	fill:#feded3		menu	align=c
+13dfa84d24	67,5,3,17	fill:#feded3		menu	align=c
+13dfa84d24	70,6,2,17	fill:#feded3		menu	align=c
+13dfa84d24	72,7,1,16	fill:#feded3		menu	align=c
+13dfa84d24	73,8,2,15	fill:#feded3		menu	align=c
+13dfa84d24	75,9,19,14	fill:#feded3		menu	align=c
+13dfa84d24	94,8,5,15	fill:#feded3		menu	align=c
+13dfa84d24	99,9,8,14	fill:#feded3		menu	align=c
+13dfa84d24	107,8,5,15	fill:#feded3		menu	align=c
+13dfa84d24	112,9,7,14	fill:#feded3		menu	align=c
+13dfa84d24	119,10,2,12	fill:#feded3		menu	align=c
+13dfa84d24	121,9,2,13	fill:#feded3		menu	align=c
+13dfa84d24	123,9,2,14	fill:#feded3		menu	align=c
+13dfa84d24	125,8,7,15	fill:#feded3		menu	align=c
+13dfa84d24	132,9,6,14	fill:#feded3		menu	align=c
+13dfa84d24	138,9,1,13	fill:#feded3		menu	align=c
+13dfa84d24	139,10,1,12	fill:#feded3		menu	align=c
+13dfa84d24	140,11,1,11	fill:#feded3		menu	align=c
+13dfa84d24	141,12,1,9	fill:#feded3		menu	align=c
+13dfa84d24	142,13,1,8	fill:#feded3		menu	align=c
+13dfa84d24	143,14,1,6	fill:#feded3		menu	align=c
+13dfa84d24	144,16,1,2	fill:#feded3		menu	align=c
+13dfa84d24	34,6,112,18	none	New Game	menu	at=28,1,124,26 size=15 fill=#f632aa stroke=#ffffff:2,#8f0b0b:1.5 xscale=1.4
+13dfa84d24	28,39,1,2	fill:#dbe8fb		menu	align=c
+13dfa84d24	29,37,1,6	fill:#dbe8fb		menu	align=c
+13dfa84d24	30,36,2,8	fill:#dbe8fb		menu	align=c
+13dfa84d24	32,35,4,10	fill:#dbe8fb		menu	align=c
+13dfa84d24	36,35,1,15	fill:#dbe8fb		menu	align=c
+13dfa84d24	37,35,1,16	fill:#dbe8fb		menu	align=c
+13dfa84d24	38,35,1,17	fill:#dbe8fb		menu	align=c
+13dfa84d24	39,34,2,18	fill:#dbe8fb		menu	align=c
+13dfa84d24	41,34,12,19	fill:#dbe8fb		menu	align=c
+13dfa84d24	53,34,8,18	fill:#dbe8fb		menu	align=c
+13dfa84d24	61,34,1,17	fill:#dbe8fb		menu	align=c
+13dfa84d24	62,35,3,16	fill:#dbe8fb		menu	align=c
+13dfa84d24	65,35,2,15	fill:#dbe8fb		menu	align=c
+13dfa84d24	67,36,1,15	fill:#dbe8fb		menu	align=c
+13dfa84d24	68,36,1,16	fill:#dbe8fb		menu	align=c
+13dfa84d24	69,37,2,15	fill:#dbe8fb		menu	align=c
+13dfa84d24	71,38,1,15	fill:#dbe8fb		menu	align=c
+13dfa84d24	72,39,8,14	fill:#dbe8fb		menu	align=c
+13dfa84d24	80,38,10,14	fill:#dbe8fb		menu	align=c
+13dfa84d24	90,39,1,14	fill:#dbe8fb		menu	align=c
+13dfa84d24	91,38,12,15	fill:#dbe8fb		menu	align=c
+13dfa84d24	103,39,3,14	fill:#dbe8fb		menu	align=c
+13dfa84d24	106,38,9,15	fill:#dbe8fb		menu	align=c
+13dfa84d24	115,39,3,14	fill:#dbe8fb		menu	align=c
+13dfa84d24	118,39,3,13	fill:#dbe8fb		menu	align=c
+13dfa84d24	121,39,2,12	fill:#dbe8fb		menu	align=c
+13dfa84d24	123,39,1,13	fill:#dbe8fb		menu	align=c
+13dfa84d24	124,38,1,14	fill:#dbe8fb		menu	align=c
+13dfa84d24	125,38,11,15	fill:#dbe8fb		menu	align=c
+13dfa84d24	136,38,1,14	fill:#dbe8fb		menu	align=c
+13dfa84d24	137,39,3,13	fill:#dbe8fb		menu	align=c
+13dfa84d24	140,40,2,12	fill:#dbe8fb		menu	align=c
+13dfa84d24	142,42,2,9	fill:#dbe8fb		menu	align=c
+13dfa84d24	144,43,1,7	fill:#dbe8fb		menu	align=c
+13dfa84d24	145,45,1,3	fill:#dbe8fb		menu	align=c
+13dfa84d24	31,37,120,17	none	Continue	menu	at=26,31,122,26 size=15 fill=#0290e0 stroke=#ffffff:2,#0143ca:1.5 xscale=1.4
+13dfa84d24	35,71,1,7	fill:#e9fdd9		menu	align=c
+13dfa84d24	36,68,1,13	fill:#e9fdd9		menu	align=c
+13dfa84d24	37,67,2,15	fill:#e9fdd9		menu	align=c
+13dfa84d24	39,66,2,17	fill:#e9fdd9		menu	align=c
+13dfa84d24	41,66,6,18	fill:#e9fdd9		menu	align=c
+13dfa84d24	47,66,1,19	fill:#e9fdd9		menu	align=c
+13dfa84d24	48,65,4,20	fill:#e9fdd9		menu	align=c
+13dfa84d24	52,64,7,21	fill:#e9fdd9		menu	align=c
+13dfa84d24	59,65,3,20	fill:#e9fdd9		menu	align=c
+13dfa84d24	62,64,5,21	fill:#e9fdd9		menu	align=c
+13dfa84d24	67,63,4,21	fill:#e9fdd9		menu	align=c
+13dfa84d24	71,64,1,19	fill:#e9fdd9		menu	align=c
+13dfa84d24	72,64,1,18	fill:#e9fdd9		menu	align=c
+13dfa84d24	73,64,2,19	fill:#e9fdd9		menu	align=c
+13dfa84d24	75,65,2,19	fill:#e9fdd9		menu	align=c
+13dfa84d24	77,66,1,18	fill:#e9fdd9		menu	align=c
+13dfa84d24	78,67,1,17	fill:#e9fdd9		menu	align=c
+13dfa84d24	79,71,7,13	fill:#e9fdd9		menu	align=c
+13dfa84d24	86,72,2,11	fill:#e9fdd9		menu	align=c
+13dfa84d24	88,72,1,10	fill:#e9fdd9		menu	align=c
+13dfa84d24	89,71,1,12	fill:#e9fdd9		menu	align=c
+13dfa84d24	90,70,22,14	fill:#e9fdd9		menu	align=c
+13dfa84d24	112,70,5,15	fill:#e9fdd9		menu	align=c
+13dfa84d24	117,70,6,14	fill:#e9fdd9		menu	align=c
+13dfa84d24	123,70,1,13	fill:#e9fdd9		menu	align=c
+13dfa84d24	124,71,1,12	fill:#e9fdd9		menu	align=c
+13dfa84d24	125,71,1,11	fill:#e9fdd9		menu	align=c
+13dfa84d24	126,72,1,10	fill:#e9fdd9		menu	align=c
+13dfa84d24	127,73,12,9	fill:#e9fdd9		menu	align=c
+13dfa84d24	139,73,4,8	fill:#e9fdd9		menu	align=c
+13dfa84d24	143,74,1,6	fill:#e9fdd9		menu	align=c
+13dfa84d24	144,75,1,4	fill:#e9fdd9		menu	align=c
+13dfa84d24	39,66,107,20	none	Gallery	menu	at=30,62,116,26 size=15 fill=#01a95f stroke=#ffffff:2,#015b00:1.5 xscale=1.4
+# Options board
+c51ddcdad2	204,32,116,18	ink:#2d432f/80/1	Options	hand	at=206,31,118,26 size=20 fill=#2d432f rotate=2 xscale=1.4
+c51ddcdad2	44,57,102,17	ink:#febce4/190/2	Text Speed	menu	at=43,55,104,21 size=15 fill=#febce4 stroke=#febce4:0.3 xscale=1.4
+# Option sliders: the two ends of each of the eleven bars
+11f618ff47	9,9,20,11	ink:#ffffff/120/1	Min	tag	at=5,6,28,18 size=12 stroke=#626262:2,#020202:1.2 xscale=1.2
+11f618ff47	9,29,20,11	ink:#ffffff/120/1	Min	tag	at=5,26,28,18 size=12 stroke=#626262:2,#020202:1.2 xscale=1.2
+11f618ff47	9,49,20,11	ink:#ffffff/120/1	Min	tag	at=5,46,28,18 size=12 stroke=#626262:2,#020202:1.2 xscale=1.2
+11f618ff47	9,69,20,11	ink:#ffffff/120/1	Min	tag	at=5,66,28,18 size=12 stroke=#626262:2,#020202:1.2 xscale=1.2
+11f618ff47	9,89,20,11	ink:#ffffff/120/1	Min	tag	at=5,86,28,18 size=12 stroke=#626262:2,#020202:1.2 xscale=1.2
+11f618ff47	9,109,20,11	ink:#ffffff/120/1	Min	tag	at=5,106,28,18 size=12 stroke=#626262:2,#020202:1.2 xscale=1.2
+11f618ff47	9,129,20,11	ink:#ffffff/120/1	Min	tag	at=5,126,28,18 size=12 stroke=#626262:2,#020202:1.2 xscale=1.2
+11f618ff47	9,149,20,11	ink:#ffffff/120/1	Min	tag	at=5,146,28,18 size=12 stroke=#626262:2,#020202:1.2 xscale=1.2
+11f618ff47	9,169,20,11	ink:#ffffff/120/1	Min	tag	at=5,166,28,18 size=12 stroke=#626262:2,#020202:1.2 xscale=1.2
+11f618ff47	9,189,20,11	ink:#ffffff/120/1	Min	tag	at=5,186,28,18 size=12 stroke=#626262:2,#020202:1.2 xscale=1.2
+11f618ff47	9,209,20,11	ink:#ffffff/120/1	Min	tag	at=5,206,28,18 size=12 stroke=#626262:2,#020202:1.2 xscale=1.2
+11f618ff47	238,3,29,16	ink:#ffffff/120/1	Max	tag	at=234,0,35,22 size=15 stroke=#626262:2,#020202:1.2 xscale=1.2
+11f618ff47	238,23,29,16	ink:#ffffff/120/1	Max	tag	at=234,20,35,22 size=15 stroke=#626262:2,#020202:1.2 xscale=1.2
+11f618ff47	238,43,29,16	ink:#ffffff/120/1	Max	tag	at=234,40,35,22 size=15 stroke=#626262:2,#020202:1.2 xscale=1.2
+11f618ff47	238,63,29,16	ink:#ffffff/120/1	Max	tag	at=234,60,35,22 size=15 stroke=#626262:2,#020202:1.2 xscale=1.2
+11f618ff47	238,83,29,16	ink:#ffffff/120/1	Max	tag	at=234,80,35,22 size=15 stroke=#626262:2,#020202:1.2 xscale=1.2
+11f618ff47	238,103,29,16	ink:#ffffff/120/1	Max	tag	at=234,100,35,22 size=15 stroke=#626262:2,#020202:1.2 xscale=1.2
+11f618ff47	238,123,29,16	ink:#ffffff/120/1	Max	tag	at=234,120,35,22 size=15 stroke=#626262:2,#020202:1.2 xscale=1.2
+11f618ff47	238,143,29,16	ink:#ffffff/120/1	Max	tag	at=234,140,35,22 size=15 stroke=#626262:2,#020202:1.2 xscale=1.2
+11f618ff47	238,163,29,16	ink:#ffffff/120/1	Max	tag	at=234,160,35,22 size=15 stroke=#626262:2,#020202:1.2 xscale=1.2
+11f618ff47	238,183,29,16	ink:#ffffff/120/1	Max	tag	at=234,180,35,22 size=15 stroke=#626262:2,#020202:1.2 xscale=1.2
+11f618ff47	238,203,29,16	ink:#ffffff/120/1	Max	tag	at=234,200,35,22 size=15 stroke=#626262:2,#020202:1.2 xscale=1.2
+# Option buttons and speed words
+11f618ff47	301,8,75,13	fill:#75d7d8	Reset	menu	at=298,2,80,26 size=17 fill=#07414e stroke=#8de0e1:1 xscale=1.4
+11f618ff47	431,8,49,14	fill:#ee7475	OK	menu	at=428,4,54,26 size=17 fill=#540001 stroke=#f8a0a0:0.5 xscale=1.4
+11f618ff47	278,49,70,34	clear
+11f618ff47	281,51,64,11	none	Slow	tag	at=281,50,64,12 align=l size=11.5 stroke=#ffffff:0.4 xscale=1.4
+11f618ff47	281,61,64,10	none	Normal	tag	at=281,60,64,12 align=l size=11.5 stroke=#ffffff:0.4 xscale=1.4
+11f618ff47	281,70,64,11	none	Fast	tag	at=281,70,64,12 align=l size=11.5 stroke=#ffffff:0.4 xscale=1.4
+# Gallery category buttons, big and small: hollow letters, the bar colour inside a white outline
+865facf300	77,9,166,4	clear
+865facf300	77,13,166,22	col:76	Costumes	window_title	align=l at=81,9,158,30 size=22 fill=#f04f19 stroke=#ffffff:2,#f04f19:1 xscale=1.4
+865facf300	78,54,104,20	col:76	Event Art	window_title	align=l at=81,49,130,30 size=21 fill=#54a0ea stroke=#ffffff:2,#54a0ea:1 xscale=1.4
+865facf300	77,89,173,4	clear
+865facf300	77,93,173,21	col:76	Endings	window_title	align=l at=81,86,150,34 size=21 fill=#17c470 stroke=#ffffff:2,#17c470:1 xscale=1.4
+865facf300	52,126,132,14	col:48	Endings	window_title	at=52,123,132,20 size=13.5 fill=#4ebd6b stroke=#ffffff:1.8 xscale=1.5
+865facf300	280,126,73,14	col:276	Event Art	window_title	at=272,123,88,20 size=13.5 fill=#54a2f1 stroke=#ffffff:1.8 xscale=1.4
+865facf300	174,206,76,23	col:170	Side Stories	window_title	align=l at=176,203,140,30 size=21 fill=#5478e9 stroke=#ffffff:2,#5478e9:1 xscale=1.4
+865facf300	293,235,58,16	col:287	Side Stories	window_title	at=277,233,90,20 size=13.5 fill=#5478e9 stroke=#ffffff:1.8 xscale=1.4
+# Completion rate
+9f04771aeb	3,206,71,33	clear	Completion!!	menu	size=15 fill=#dc076e stroke=#fef0a4:2.5 rotate=9
+# Save / load headings
+92e930f104	1,128,111,50	clear	Save	banner	size=35 fill=#000d74 stroke=#ffffff:4.5 shadow=2,2,#00000060 xscale=1.3
+92e930f104	114,128,109,50	clear	Load	banner	size=35 fill=#5a1e36 stroke=#ffffff:4.5 shadow=2,2,#00000060 xscale=1.3
+# Dungeon name list (names as in plates.tsv)
+c3d7ecd731	0,0,104,16	clear	Minato Tower Depot	tag	align=l size=10.5 fill=#d1f7fb stroke=#086fae:1.3,#03569d:0.8
+c3d7ecd731	0,16,104,16	clear	Central Street	tag	align=l size=10.5 fill=#d1f7fb stroke=#086fae:1.3,#03569d:0.8
+c3d7ecd731	0,32,104,16	clear	Sun Building Mall	tag	align=l size=10.5 fill=#d1f7fb stroke=#086fae:1.3,#03569d:0.8
+c3d7ecd731	0,48,104,16	clear	Windmill Bunker	tag	align=l size=10.5 fill=#d1f7fb stroke=#086fae:1.3,#03569d:0.8
+c3d7ecd731	0,64,104,16	clear	Royal Shelter	tag	align=l size=10.5 fill=#d1f7fb stroke=#086fae:1.3,#03569d:0.8
+c3d7ecd731	0,80,104,16	clear	Great Gold Mint	tag	align=l size=10.5 fill=#d1f7fb stroke=#086fae:1.3,#03569d:0.8
+c3d7ecd731	0,96,104,16	clear	Shinjuku Station	tag	align=l size=10.5 fill=#d1f7fb stroke=#086fae:1.3,#03569d:0.8
+c3d7ecd731	0,112,104,16	clear	Ancient Labyrinth	tag	align=l size=10.5 fill=#d1f7fb stroke=#086fae:1.3,#03569d:0.8
+c3d7ecd731	128,0,66,16	clear	Choco	tag	align=l size=10.5 fill=#d1f7fb stroke=#086fae:1.3,#03569d:0.8
+c3d7ecd731	128,16,66,16	clear	Screw	tag	align=l size=10.5 fill=#d1f7fb stroke=#086fae:1.3,#03569d:0.8
+c3d7ecd731	128,32,66,16	clear	Diamond	tag	align=l size=10.5 fill=#d1f7fb stroke=#086fae:1.3,#03569d:0.8
+c3d7ecd731	128,48,66,16	clear	X	tag	align=l size=10.5 fill=#d1f7fb stroke=#086fae:1.3,#03569d:0.8
+c3d7ecd731	128,64,66,16	clear	Ramen	tag	align=l size=10.5 fill=#d1f7fb stroke=#086fae:1.3,#03569d:0.8
+c3d7ecd731	128,80,66,16	clear	Question	tag	align=l size=10.5 fill=#d1f7fb stroke=#086fae:1.3,#03569d:0.8
+c3d7ecd731	128,96,66,16	clear	Super Labyrinth	tag	align=l size=10.5 fill=#d1f7fb stroke=#086fae:1.3,#03569d:0.8
+# Game over
+6a255ab3ce	28,8,456,48	clear	Game Over	sfx	size=42 fill=#ffb0a0>#e01818 stroke=#fffee2:2.5,#0a0505:2 tracking=8 xscale=1.6
+# Gallery watermark: the dot ground repeats every 80x61 pixels along its own slope
+b080553528	50,0,20,16	copy:10,0
+b080553528	70,0,20,16	copy:110,0
+b080553528	90,0,20,16	copy:150,46
+b080553528	30,16,20,16	copy:70,77
+b080553528	50,16,20,16	copy:110,1
+b080553528	70,16,20,16	copy:10,1
+b080553528	90,16,20,16	copy:110,1
+b080553528	110,16,20,16	copy:150,47
+b080553528	30,32,20,16	copy:70,63
+b080553528	50,32,20,16	copy:70,78
+b080553528	70,32,20,16	copy:110,1
+b080553528	90,32,20,16	copy:10,1
+b080553528	110,32,20,16	copy:110,1
+b080553528	50,48,20,16	copy:30,63
+b080553528	70,48,20,16	copy:170,155
+b080553528	90,48,20,16	copy:150,2
+b080553528	110,48,20,16	copy:10,2
+b080553528	130,48,20,16	copy:110,2
+b080553528	90,64,20,16	copy:170,156
+b080553528	110,64,20,16	copy:150,3
+b080553528	130,64,20,16	copy:10,3
+b080553528	150,64,20,16	copy:110,3
+b080553528	170,64,20,16	copy:190,49
+b080553528	110,80,20,16	copy:70,80
+b080553528	130,80,20,16	copy:150,3
+b080553528	150,80,20,16	copy:10,3
+b080553528	170,80,20,16	copy:150,3
+b080553528	190,80,20,16	copy:190,49
+b080553528	210,80,20,16	copy:110,3
+b080553528	230,80,20,16	copy:250,3
+b080553528	110,96,20,16	copy:90,81
+b080553528	130,96,20,16	copy:170,157
+b080553528	150,96,20,16	copy:30,4
+b080553528	170,96,20,16	copy:10,4
+b080553528	190,96,20,16	copy:150,4
+b080553528	210,96,20,16	copy:190,50
+b080553528	230,96,20,16	copy:110,4
+b080553528	250,96,20,16	copy:250,4
+b080553528	130,112,20,16	copy:90,81
+b080553528	150,112,20,16	copy:170,158
+b080553528	170,112,20,16	copy:30,5
+b080553528	190,112,20,16	copy:10,5
+b080553528	210,112,20,16	copy:150,5
+b080553528	230,112,20,16	copy:190,51
+b080553528	250,112,20,16	copy:150,5
+b080553528	150,128,20,16	copy:90,82
+b080553528	170,128,40,16	copy:10,5
+b080553528	210,128,20,16	copy:10,5
+b080553528	230,128,20,16	copy:150,5
+b080553528	250,128,20,16	copy:190,51
+b080553528	170,144,20,16	copy:70,67
+b080553528	190,144,40,16	copy:10,6
+b080553528	230,144,20,16	copy:10,6
+b080553528	250,144,20,16	copy:250,83
+b080553528	190,160,20,16	copy:90,83
+b080553528	210,160,40,16	copy:10,7
+b080553528	250,160,20,16	copy:10,7
+b080553528	40,10,220,145	none	Gallery	banner	size=46 fill=#ffb040 stroke=#ffe4a0:4 rotate=32 xscale=1.3
+# Map backgrounds: building signs
+870ea282a5	286,132,28,13	fill:#c4c8b8	Finance	sign	at=285,130,29,16 size=9 fill=#2c6428
+870ea282a5	255,160,29,15	ink:#e8e8f8/110/1	Insurance	sign	at=253,155,33,26 size=9 fill=#f0f0f8 rotate=8 minx=0.5
+870ea282a5	255,175,28,14	ink:#e8f0e0/100/1	Life	sign	at=253,171,33,20 size=10 fill=#f4f8f0 rotate=8
+7f62df443f	352,79,34,13	fill:#c4c4c8	PC Co.	sign	at=349,77,40,17 size=11 fill=#403078
+7f62df443f	127,118,32,13	fill:#c4c0c8	100 Yen	sign	at=127,116,32,17 size=10 fill=#585068
+# Sun City arch and the aquarium banner
+0ec03a6bca	208,90,23,19	inpaint	SUN	sign	at=200,84,36,30 size=11 fill=#f0d878 stroke=#403018:1.5 rotate=-18
+0ec03a6bca	352,61,24,5	fill:#dfe5e9
+0ec03a6bca	346,66,36,12	fill:#dfe5e9
+0ec03a6bca	344,78,36,12	fill:#dfe5e9
+0ec03a6bca	341,90,36,12	fill:#dfe5e9
+0ec03a6bca	339,102,36,12	fill:#dfe5e9
+0ec03a6bca	337,114,36,12	fill:#dfe5e9
+0ec03a6bca	334,126,36,12	fill:#dfe5e9
+0ec03a6bca	332,138,36,12	fill:#dfe5e9
+0ec03a6bca	330,150,35,9	fill:#dfe5e9
+0ec03a6bca	340,64,32,100	none	Sun Aquarium	sign	at=303,58,96,112 size=13 fill=#6c3c98 rotate=101 align=c
+0ec03a6bca	355,68,26,92	none	Sea & Fish Paradise	sign	at=316,58,104,112 size=9 fill=#586070 rotate=101
+# Block flags
+0ec03a6bca	156,94,25,9	fill:#dde4e8	1st St	sign	at=153,90,31,17 size=9 fill=#2c7840
+0ec03a6bca	194,212,25,9	fill:#dde4e8	2nd St	sign	at=191,208,31,17 size=9 fill=#2c7840
+fc7e0b8671	292,38,22,9	fill:#d4dade	3rd St	sign	at=288,34,30,17 size=9 fill=#2c7840
+fc7e0b8671	292,122,23,9	fill:#e2e3e5	4th St	sign	at=288,118,31,17 size=9 fill=#2c7840
+fc7e0b8671	211,207,23,9	fill:#dedfe1	5th St	sign	at=207,203,31,17 size=9 fill=#2c7840
+# Shinjuku underground: station boards and wayfinding
+e997d534ff	76,16,31,27	ink:#28303c/105/1	Shinjuku\nSta.	sign	at=70,7,46,46 size=9 gap=9 fill=#20262e rotate=-19
+e997d534ff	381,9,22,27	ink:#28303c/105/1	Shinjuku\nSta.	sign	at=380,4,44,44 size=9 gap=9 fill=#20262e rotate=19
+e997d534ff	403,13,15,27	ink:#28303c/105/1
+e997d534ff	165,62,25,12	fill:#9ba9b2	Hatsudai	sign	at=165,56,23,24 size=8.5 fill=#20262e rotate=8 minx=0.45
+e997d534ff	319,58,27,13	fill:#9ba9b2	Sanchome	sign	at=318,50,28,30 size=8.5 fill=#20262e rotate=12 minx=0.45
+e997d534ff	253,101,33,13	fill:#a8b4b8	Yoyogi	sign	at=258,97,28,22 size=9 fill=#20262e rotate=-4 minx=0.45
+e997d534ff	71,109,34,12	fill:#c0b860	Transfer	sign	at=71,106,33,17 size=10 fill=#202418 rotate=-4 minx=0.5
+e997d534ff	222,154,32,11	fill:#c0b860	Gates	sign	at=220,150,36,18 size=10 fill=#202418 rotate=-5
+e997d534ff	189,175,28,10	fill:#c0b860	West Exit	sign	at=187,171,28,18 size=8 fill=#202418 rotate=6 minx=0.45
+e997d534ff	374,185,33,13	fill:#c0b860	Gates	sign	at=372,182,37,20 size=10 fill=#202418 rotate=5
+# Station boards of the second map
+1a7f63bd15	224,8,21,18	ink:#303838/110/1	Sasazuka	sign	at=223,3,26,28 size=7.5 fill=#20282c rotate=-28 minx=0.45
+1a7f63bd15	141,62,36,12	fill:#c0bb66	East Exit	sign	at=138,59,42,19 size=9 fill=#202418 rotate=-4
+1a7f63bd15	214,116,25,20	ink:#d8ecdc/150/1	Yamanote\nSobu\nSaikyo	sign	at=205,106,42,40 size=8 gap=7 fill=#e8f0e8 rotate=16
+1a7f63bd15	401,76,26,18	ink:#d8ecdc/150/1	Keio\nShonan	sign	at=396,66,36,38 size=9 gap=8 fill=#e8f0e8 rotate=-24

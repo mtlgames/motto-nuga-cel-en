@@ -3,1820 +3,1820 @@
   {
    "id": "elf:371afc",
    "jp": "ゲームのタイトル名",
-   "en": "",
+   "en": "Game title",
    "box": "system",
    "max": 19
   },
   {
    "id": "elf:371b10",
    "jp": "セーブデータはありません",
-   "en": "",
+   "en": "There is no save data",
    "box": "system",
    "max": 27
   },
   {
    "id": "elf:371b2c",
    "jp": "セーブデータのタイトル名",
-   "en": "",
+   "en": "Save data title",
    "box": "system",
    "max": 27
   },
   {
    "id": "elf:371b48",
    "jp": "セーブデータの説明文",
-   "en": "",
+   "en": "Save data details",
    "box": "system",
    "max": 23
   },
   {
    "id": "elf:371b60",
    "jp": "システムデータのタイトル名",
-   "en": "",
+   "en": "System data title",
    "box": "system",
    "max": 27
   },
   {
    "id": "elf:371b7c",
    "jp": "システムデータの説明文",
-   "en": "",
+   "en": "System data details",
    "box": "system",
    "max": 31
   },
   {
    "id": "elf:371d90",
    "jp": "もっとＮＵＧＡ-ＣＥＬ!",
-   "en": "",
+   "en": "Motto Nuga-Cel!",
    "box": "system",
    "max": 23
   },
   {
    "id": "elf:371db0",
    "jp": "システムファイル",
-   "en": "",
+   "en": "System File",
    "box": "system",
    "max": 19
   },
   {
    "id": "elf:371dc4",
    "jp": "システムデータ",
-   "en": "",
+   "en": "System Data",
    "box": "system",
    "max": 15
   },
   {
    "id": "elf:371dd4",
    "jp": "ゲーム内時間 ？年？月？日",
-   "en": "",
+   "en": "Game time: ?/?/?",
    "box": "system",
    "max": 27
   },
   {
    "id": "elf:371df0",
    "jp": "説明文",
-   "en": "",
+   "en": "Details",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:371e34",
    "jp": "#Speed[0]#Color[1]#Scale[0.8]データに異常があります。",
-   "en": "",
+   "en": "#Speed[0]#Color[1]#Scale[0.8]This data is corrupted.",
    "box": "system",
    "max": 55
   },
   {
    "id": "elf:371e6c",
    "jp": "#Speed[0]#Color[10]#Scale[0.8]新規データを作成します。",
-   "en": "",
+   "en": "#Speed[0]#Color[10]#Scale[0.8]Create new data.",
    "box": "system",
    "max": 55
   },
   {
    "id": "elf:371ea4",
    "jp": "#Speed[0]#Color[10]#Scale[0.8]新規データを作成します。#n#Color[1]メモリースティック#Scale[0.5]TM#Scale[0.8]の空き容量がたりません。",
-   "en": "",
+   "en": "#Speed[0]#Color[10]#Scale[0.8]Create new data.#n#Color[1]The Memory Stick#Scale[0.5]TM#Scale[0.8] is short of free space.",
    "box": "system",
    "max": 131
   },
   {
    "id": "elf:371f28",
    "jp": "起動時の初期化なので無視！",
-   "en": "",
+   "en": "Startup initialization, ignore!",
    "box": "system",
    "max": 27
   },
   {
    "id": "elf:371f44",
    "jp": "セーブする場所を選択してください。",
-   "en": "",
+   "en": "Choose where to save.",
    "box": "system",
    "max": 35
   },
   {
    "id": "elf:371f68",
    "jp": "ロードするデータを選択してください。",
-   "en": "",
+   "en": "Choose the data to load.",
    "box": "system",
    "max": 39
   },
   {
    "id": "elf:371f90",
    "jp": "コンバートするデータを選択してください。",
-   "en": "",
+   "en": "Choose the data to convert.",
    "box": "system",
    "max": 43
   },
   {
    "id": "elf:371fd0",
    "jp": "初期化中です。メモリースティック#Scale[0.5]TM#Scale[0.8]を抜いたり#n電源を切ったりしないでください。",
-   "en": "",
+   "en": "Initializing. Do not remove the Memory Stick#Scale[0.5]TM#Scale[0.8]#nor turn off the power.",
    "box": "system",
    "max": 103
   },
   {
    "id": "elf:372038",
    "jp": "セーブ中です。メモリースティック#Scale[0.5]TM#Scale[0.8]を抜いたり#n電源を切ったりしないでください。",
-   "en": "",
+   "en": "Saving. Do not remove the Memory Stick#Scale[0.5]TM#Scale[0.8]#nor turn off the power.",
    "box": "system",
    "max": 103
   },
   {
    "id": "elf:3720a0",
    "jp": "ロード中です。メモリースティック#Scale[0.5]TM#Scale[0.8]を抜いたり#n電源を切ったりしないでください。",
-   "en": "",
+   "en": "Loading. Do not remove the Memory Stick#Scale[0.5]TM#Scale[0.8]#nor turn off the power.",
    "box": "system",
    "max": 103
   },
   {
    "id": "elf:372108",
    "jp": "削除中です。メモリースティック#Scale[0.5]TM#Scale[0.8]を抜いたり#n電源を切ったりしないでください。",
-   "en": "",
+   "en": "Deleting. Do not remove the Memory Stick#Scale[0.5]TM#Scale[0.8]#nor turn off the power.",
    "box": "system",
    "max": 99
   },
   {
    "id": "elf:372180",
    "jp": "初期化に失敗しました。",
-   "en": "",
+   "en": "Initialization failed.",
    "box": "system",
    "max": 23
   },
   {
    "id": "elf:372198",
    "jp": "メモリースティック#Scale[0.5]TM#Scale[0.7]に空き容量がないため#n新規データを作成することができません。#n新規データを作成するには７３６ＫＢ以上の空き容量が必要です。",
-   "en": "",
+   "en": "The Memory Stick#Scale[0.5]TM#Scale[0.7] has no free space, so new data#ncannot be created. At least 736 KB of free space is needed#nto create new data.",
    "box": "system",
    "max": 167
   },
   {
    "id": "elf:372240",
    "jp": "メモリースティック#Scale[0.5]TM#Scale[0.7]の空き容量不足のため#n新規データを作成することができません。#n新規データを作成するには７３６ＫＢ以上の空き容量が必要です。",
-   "en": "",
+   "en": "The Memory Stick#Scale[0.5]TM#Scale[0.7] is short of free space, so new data#ncannot be created. At least 736 KB of free space is needed#nto create new data.",
    "box": "system",
    "max": 167
   },
   {
    "id": "elf:372384",
    "jp": "メモリースティック#Scale[0.5]TM#Scale[0.8]が初期化されていません。#nメモリースティック#Scale[0.5]TM#Scale[0.8]を初期化しますか？",
-   "en": "",
+   "en": "The Memory Stick#Scale[0.5]TM#Scale[0.8] is not formatted.#nFormat the Memory Stick#Scale[0.5]TM#Scale[0.8]?",
    "box": "system",
    "max": 131
   },
   {
    "id": "elf:372408",
    "jp": "セーブしますか？",
-   "en": "",
+   "en": "Save?",
    "box": "system",
    "max": 19
   },
   {
    "id": "elf:37241c",
    "jp": "上書きセーブしますか？",
-   "en": "",
+   "en": "Overwrite this save?",
    "box": "system",
    "max": 23
   },
   {
    "id": "elf:372434",
    "jp": "ロードしますか？",
-   "en": "",
+   "en": "Load?",
    "box": "system",
    "max": 19
   },
   {
    "id": "elf:372448",
    "jp": "クリアデータです。ロードしますか？",
-   "en": "",
+   "en": "This is a completed game. Load it?",
    "box": "system",
    "max": 35
   },
   {
    "id": "elf:37246c",
    "jp": "破損データです。削除しますか？",
-   "en": "",
+   "en": "This data is damaged. Delete it?",
    "box": "system",
    "max": 31
   },
   {
    "id": "elf:37248c",
    "jp": "データを削除してよろしいですか？",
-   "en": "",
+   "en": "Delete this data?",
    "box": "system",
    "max": 35
   },
   {
    "id": "elf:3724b0",
    "jp": "コンバートするために読み込みますか？",
-   "en": "",
+   "en": "Load this data to convert it?",
    "box": "system",
    "max": 39
   },
   {
    "id": "elf:3724d8",
    "jp": "セーブしないで戻ります。よろしいですか？",
-   "en": "",
+   "en": "Go back without saving?",
    "box": "system",
    "max": 43
   },
   {
    "id": "elf:372504",
    "jp": "ロードしないで戻ります。よろしいですか？",
-   "en": "",
+   "en": "Go back without loading?",
    "box": "system",
    "max": 43
   },
   {
    "id": "elf:372530",
    "jp": "コンバートしないで戻ります。よろしいですか？",
-   "en": "",
+   "en": "Go back without converting?",
    "box": "system",
    "max": 47
   },
   {
    "id": "elf:372560",
    "jp": "このゲームのセーブデータは存在しません。#nロードできません。",
-   "en": "",
+   "en": "There is no save data for this game.#nNothing can be loaded.",
    "box": "system",
    "max": 63
   },
   {
    "id": "elf:3725a0",
    "jp": "メモリースティック#Scale[0.5]TM#Scale[0.7]に空き容量がありません。#nセーブするには７３６ＫＢ以上の空き容量が必要です。#nこのままではセーブできませんが宜しいですか？",
-   "en": "",
+   "en": "The Memory Stick#Scale[0.5]TM#Scale[0.7] has no free space.#nAt least 736 KB of free space is needed to save.#nYou will not be able to save. Is that all right?",
    "box": "system",
    "max": 167
   },
   {
    "id": "elf:372648",
    "jp": "メモリースティック#Scale[0.5]TM#Scale[0.7]の空き容量がたりません。#nセーブするには７３６ＫＢ以上の空き容量が必要です。#nこのままではセーブできませんが宜しいですか？",
-   "en": "",
+   "en": "The Memory Stick#Scale[0.5]TM#Scale[0.7] is short of free space.#nAt least 736 KB of free space is needed to save.#nYou will not be able to save. Is that all right?",
    "box": "system",
    "max": 167
   },
   {
    "id": "elf:3726f0",
    "jp": "メモリースティック#Scale[0.5]TM#Scale[0.7]に空き容量がありません。#nセーブするには７３６ＫＢ以上の空き容量が必要です。#nセーブしないで戻りますがよろしいですか？",
-   "en": "",
+   "en": "The Memory Stick#Scale[0.5]TM#Scale[0.7] has no free space.#nAt least 736 KB of free space is needed to save.#nGo back without saving?",
    "box": "system",
    "max": 163
   },
   {
    "id": "elf:372794",
    "jp": "メモリースティック#Scale[0.5]TM#Scale[0.7]の空き容量がたりません。#nセーブするには７３６ＫＢ以上の空き容量が必要です。#nセーブしないで戻りますがよろしいですか？",
-   "en": "",
+   "en": "The Memory Stick#Scale[0.5]TM#Scale[0.7] is short of free space.#nAt least 736 KB of free space is needed to save.#nGo back without saving?",
    "box": "system",
    "max": 163
   },
   {
    "id": "elf:372838",
    "jp": "エラーが発生しました。",
-   "en": "",
+   "en": "An error occurred.",
    "box": "system",
    "max": 23
   },
   {
    "id": "elf:372850",
    "jp": "処理を中断しました。",
-   "en": "",
+   "en": "The process was canceled.",
    "box": "system",
    "max": 23
   },
   {
    "id": "elf:372cac",
    "jp": "上書きセーブしますか？#n※DELETEを選択するとデータを削除します。",
-   "en": "",
+   "en": "Overwrite this save?#n* Choose DELETE to delete the data.",
    "box": "system",
    "max": 67
   },
   {
    "id": "elf:372d58",
    "jp": "メモリースティック#Scale[0.5]TM#Scale[0.7]が抜かれたため初期化に失敗しました。",
-   "en": "",
+   "en": "The Memory Stick#Scale[0.5]TM#Scale[0.7] was removed, so initialization failed.",
    "box": "system",
    "max": 79
   },
   {
    "id": "elf:372da8",
    "jp": "メモリースティック#Scale[0.5]TM#Scale[0.7]が抜かれたためセーブに失敗しました。",
-   "en": "",
+   "en": "The Memory Stick#Scale[0.5]TM#Scale[0.7] was removed, so saving failed.",
    "box": "system",
    "max": 79
   },
   {
    "id": "elf:372df8",
    "jp": "メモリースティック#Scale[0.5]TM#Scale[0.7]が抜かれたためロードに失敗しました。",
-   "en": "",
+   "en": "The Memory Stick#Scale[0.5]TM#Scale[0.7] was removed, so loading failed.",
    "box": "system",
    "max": 79
   },
   {
    "id": "elf:372e48",
    "jp": "メモリースティック#Scale[0.5]TM#Scale[0.7]が抜かれたため削除に失敗しました。",
-   "en": "",
+   "en": "The Memory Stick#Scale[0.5]TM#Scale[0.7] was removed, so deleting failed.",
    "box": "system",
    "max": 79
   },
   {
    "id": "elf:372e98",
    "jp": "セーブ完了しました。",
-   "en": "",
+   "en": "Save complete.",
    "box": "system",
    "max": 23
   },
   {
    "id": "elf:372eb0",
    "jp": "ロード完了しました。",
-   "en": "",
+   "en": "Load complete.",
    "box": "system",
    "max": 23
   },
   {
    "id": "elf:372ec8",
    "jp": "初期化完了しました。",
-   "en": "",
+   "en": "Initialization complete.",
    "box": "system",
    "max": 23
   },
   {
    "id": "elf:372ee0",
    "jp": "削除完了しました。",
-   "en": "",
+   "en": "Deletion complete.",
    "box": "system",
    "max": 19
   },
   {
    "id": "elf:372ef4",
    "jp": "空き容量が足りないためセーブに失敗しました。",
-   "en": "",
+   "en": "Saving failed because there is not enough free space.",
    "box": "system",
    "max": 47
   },
   {
    "id": "elf:373160",
    "jp": "メモリースティック#Scale[0.5]TM#Scale[0.7]が差さっていません。#nセーブするには７３６ＫＢ以上の空き容量が必要です。#nこのままではセーブができませんが宜しいですか？",
-   "en": "",
+   "en": "There is no Memory Stick#Scale[0.5]TM#Scale[0.7] inserted.#nAt least 736 KB of free space is needed to save.#nYou will not be able to save. Is that all right?",
    "box": "system",
    "max": 163
   },
   {
    "id": "elf:373204",
    "jp": "メモリースティック#Scale[0.5]TM#Scale[0.7]が差さっていません。#nセーブするには７３６ＫＢ以上の空き容量が必要です。#nこのままではセーブができません。",
-   "en": "",
+   "en": "There is no Memory Stick#Scale[0.5]TM#Scale[0.7] inserted.#nAt least 736 KB of free space is needed to save.#nYou will not be able to save.",
    "box": "system",
    "max": 151
   },
   {
    "id": "elf:37329c",
    "jp": "メモリースティック#Scale[0.5]TM#Scale[0.7]が差さっていません。",
-   "en": "",
+   "en": "There is no Memory Stick#Scale[0.5]TM#Scale[0.7] inserted.",
    "box": "system",
    "max": 63
   },
   {
    "id": "elf:373470",
    "jp": "%s年",
-   "en": "",
+   "en": "%s/",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:373478",
    "jp": "%s月",
-   "en": "",
+   "en": "%s/",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:373480",
    "jp": "%s日",
-   "en": "",
+   "en": "%s",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:373488",
    "jp": "#Speed[0]#Color[0]#Scale[0.8]%s%s#n#nゲーム内時間 %s%s%s",
-   "en": "",
+   "en": "#Speed[0]#Color[0]#Scale[0.8]%s%s#n#nGame time: %s%s%s",
    "box": "system",
    "max": 59
   },
   {
    "id": "elf:392720",
    "jp": "ゲーム内時間 %04d年%02d月%02d日【%d周】",
-   "en": "",
+   "en": "Game time: %04d/%02d/%02d (Run %d)",
    "box": "system",
    "max": 39
   },
   {
    "id": "elf:392748",
    "jp": "ゲーム内時間 %04d年%02d月%02d日",
-   "en": "",
+   "en": "Game time: %04d/%02d/%02d",
    "box": "system",
    "max": 31
   },
   {
    "id": "elf:392768",
    "jp": "%s%s[lf]%d人、%d着、%dＧ",
-   "en": "",
+   "en": "%s%s[lf]%d people, %d costumes, %d G",
    "box": "system",
-   "max": 23
+   "max": 63
   },
   {
    "id": "elf:3929a8",
    "jp": "%s#Color[1]#Pos[%d,%d]英字",
-   "en": "",
+   "en": "%s#Color[1]#Pos[%d,%d]ABC",
    "box": "system",
    "max": 27
   },
   {
    "id": "elf:3929c4",
    "jp": "%s#Color[1]#Pos[%d,%d]数字",
-   "en": "",
+   "en": "%s#Color[1]#Pos[%d,%d]123",
    "box": "system",
    "max": 27
   },
   {
    "id": "elf:3929e0",
    "jp": "%s#Color[1]#Pos[%d,%d]記号",
-   "en": "",
+   "en": "%s#Color[1]#Pos[%d,%d]&!?",
    "box": "system",
    "max": 27
   },
   {
    "id": "elf:3929fc",
    "jp": "%s#Color[1]#Pos[%d,%d]第二#Pos[%d,%d]水準",
-   "en": "",
+   "en": "%s#Color[1]#Pos[%d,%d]Kanji#Pos[%d,%d]2",
    "box": "system",
    "max": 43
   },
   {
    "id": "elf:392f08",
    "jp": "英字",
-   "en": "",
+   "en": "ABC",
    "box": "system",
    "max": 27
   },
   {
    "id": "elf:392f28",
    "jp": "数字",
-   "en": "",
+   "en": "123",
    "box": "system",
    "max": 31
   },
   {
    "id": "elf:393068",
    "jp": "第二水準",
-   "en": "",
+   "en": "Kanji 2",
    "box": "system",
    "max": 19
   },
   {
    "id": "elf:3931bc",
    "jp": "#Style[1]#Scale[1.0]ちゃんと名前を入力してください！",
-   "en": "",
+   "en": "#Style[1]#Scale[1.0]Please enter a proper name!",
    "box": "system",
    "max": 55
   },
   {
    "id": "elf:3931f4",
    "jp": "#Style[1]#Scale[1.0]キャラの名前は#n#Color[2]%s#n#Color[0]でよろしいですか？",
-   "en": "",
+   "en": "#Style[1]#Scale[1.0]Is this name all right?#n#Color[2]%s#n#Color[0]",
    "box": "system",
    "max": 79
   },
   {
    "id": "elf:393244",
    "jp": "#Style[1]#Scale[1.0]主人公の名前は#n#Color[2]%s%s#n#Color[0]でよろしいですか？",
-   "en": "",
+   "en": "#Style[1]#Scale[1.0]Is this your name?#n#Color[2]%s %s#n#Color[0]",
    "box": "system",
    "max": 79
   },
   {
    "id": "elf:393294",
    "jp": "#Style[1]#Scale[1.0]名前入力をやめて戻ります。#nよろしいですか？",
-   "en": "",
+   "en": "#Style[1]#Scale[1.0]Stop entering a name#nand go back?",
    "box": "system",
    "max": 67
   },
   {
    "id": "elf:3932d8",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:3932e0",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:3932e8",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:3932f0",
    "jp": "未確認",
-   "en": "",
+   "en": "Unknown",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:3932f8",
    "jp": "決定",
-   "en": "",
+   "en": "OK",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:393300",
    "jp": "戻る",
-   "en": "",
+   "en": "Back",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:393308",
    "jp": "キャンセル",
-   "en": "",
+   "en": "Cancel",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:393314",
    "jp": "ランダム",
-   "en": "",
+   "en": "Random",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:393320",
    "jp": "１文字消去",
-   "en": "",
+   "en": "Delete",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:39332c",
    "jp": "終了",
-   "en": "",
+   "en": "Done",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:393370",
    "jp": "区長",
-   "en": "",
+   "en": "Mayor",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:393384",
    "jp": "#Speed[4]#Scale[1.0]指定不可な番号が#n指定されました",
-   "en": "",
+   "en": "#Speed[4]#Scale[1.0]An invalid number#nwas specified.",
    "box": "system",
    "max": 55
   },
   {
    "id": "elf:3933bc",
    "jp": "#Speed[4]#Scale[1.0]準備中",
-   "en": "",
+   "en": "#Speed[4]#Scale[1.0]Getting ready",
    "box": "system",
    "max": 27
   },
   {
    "id": "elf:3933fc",
    "jp": "を探索",
-   "en": "",
+   "en": ": explore",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:393404",
    "jp": "この区に攻め込む",
-   "en": "",
+   "en": "Attack this ward",
    "box": "system",
    "max": 19
   },
   {
    "id": "elf:393418",
    "jp": "この区を防衛する",
-   "en": "",
+   "en": "Defend this ward",
    "box": "system",
    "max": 19
   },
   {
    "id": "elf:39342c",
    "jp": "この区に投資する",
-   "en": "",
+   "en": "Invest in this ward",
    "box": "system",
    "max": 19
   },
   {
    "id": "elf:393440",
    "jp": "この区の支配力を回復する",
-   "en": "",
+   "en": "Restore this ward's control",
    "box": "system",
    "max": 27
   },
   {
    "id": "elf:39345c",
    "jp": "この区に建物を建てる",
-   "en": "",
+   "en": "Build in this ward",
    "box": "system",
    "max": 23
   },
   {
    "id": "elf:393474",
    "jp": "この区の建物を壊す",
-   "en": "",
+   "en": "Demolish this ward's building",
    "box": "system",
    "max": 19
   },
   {
    "id": "elf:3934ac",
    "jp": "#Speed[0]投資すると区の収入を増やす#nことができます。",
-   "en": "",
+   "en": "#Speed[0]Investing raises the#nward's income.",
    "box": "system",
    "max": 55
   },
   {
    "id": "elf:3934e4",
    "jp": "#Speed[0]資金を使うことで支配力を#n回復することができます。",
-   "en": "",
+   "en": "#Speed[0]Spend funds to restore#nyour control of the ward.",
    "box": "system",
    "max": 59
   },
   {
    "id": "elf:393520",
    "jp": "#Speed[0]建物を建築することができます。",
-   "en": "",
+   "en": "#Speed[0]You can put up a building.",
    "box": "system",
    "max": 39
   },
   {
    "id": "elf:393548",
    "jp": "#Speed[0]この区の建物を破壊すること#nができます。",
-   "en": "",
+   "en": "#Speed[0]You can demolish the building#nin this ward.",
    "box": "system",
    "max": 51
   },
   {
    "id": "elf:39357c",
    "jp": "#Speed[0]この区の建物は重要文化財！#n壊すことはできません。",
-   "en": "",
+   "en": "#Speed[0]This ward's building is a cultural#ntreasure! It can't be demolished.",
    "box": "system",
    "max": 59
   },
   {
    "id": "elf:3935b8",
    "jp": "#Speed[0]投資限界です。#nこれ以上投資出来ません。",
-   "en": "",
+   "en": "#Speed[0]You have hit the limit.#nYou can't invest any more.",
    "box": "system",
    "max": 51
   },
   {
    "id": "elf:393604",
    "jp": "#Style[1]#LineH[30]#Speed[0]#Scale[1.0]買う#n試着して買う#n売る#n合成場を借りる#n服を繕う（回復）",
-   "en": "",
+   "en": "#Style[1]#LineH[30]#Speed[0]#Scale[1.0]Buy#nTry on and buy#nSell#nUse the workshop#nMend costumes",
    "box": "system",
    "max": 99
   },
   {
    "id": "elf:393668",
    "jp": "#Style[1]#LineH[30]#Speed[0]#Scale[1.0]服の合成#nアイテムの合成",
-   "en": "",
+   "en": "#Style[1]#LineH[30]#Speed[0]#Scale[1.0]Craft costumes#nCraft items",
    "box": "system",
    "max": 63
   },
   {
    "id": "elf:3936d0",
    "jp": "#Style[1]#LineH[30]#Speed[0]#Scale[1.0]買う#n試着して買う#n売る#n合成場を借りる#n#Color[6]服を繕う（回復）",
-   "en": "",
+   "en": "#Style[1]#LineH[30]#Speed[0]#Scale[1.0]Buy#nTry on and buy#nSell#nUse the workshop#n#Color[6]Mend costumes",
    "box": "system",
    "max": 107
   },
   {
    "id": "elf:39374c",
    "jp": "個別回復",
-   "en": "",
+   "en": "Treat one person",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:393758",
    "jp": "体力　全員回復",
-   "en": "",
+   "en": "HP: treat everyone",
    "box": "system",
    "max": 15
   },
   {
    "id": "elf:393768",
    "jp": "疲労　全員回復",
-   "en": "",
+   "en": "Fatigue: treat everyone",
    "box": "system",
    "max": 15
   },
   {
    "id": "elf:393778",
    "jp": "全員全回復",
-   "en": "",
+   "en": "Full recovery for all",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:393bd8",
    "jp": "%s#Pos[16,160]資金#Pos[300,160]実行する#Pos[430,160]やめとく",
-   "en": "",
+   "en": "%s#Pos[16,160]Funds#Pos[300,160]Do it#Pos[430,160]Never mind",
    "box": "system",
    "max": 63
   },
   {
    "id": "elf:393c18",
    "jp": "%s#Pos[16,130]資金#Pos[30,160]実行する#Pos[160,160]やめとく",
-   "en": "",
+   "en": "%s#Pos[16,130]Funds#Pos[30,160]Do it#Pos[160,160]Never mind",
    "box": "system",
    "max": 59
   },
   {
    "id": "elf:393c54",
    "jp": "%s#Pos[30,160]実行する#Pos[160,160]やめとく",
-   "en": "",
+   "en": "%s#Pos[30,160]Do it#Pos[160,160]Never mind",
    "box": "system",
    "max": 43
   },
   {
    "id": "elf:393ca0",
    "jp": "%s#Color[%d]収入変化#n必要資金",
-   "en": "",
+   "en": "%s#Color[%d]Income change#nCost",
    "box": "system",
    "max": 31
   },
   {
    "id": "elf:393cc0",
    "jp": "%s#Color[%d]１マス回復#n#Color[%d]全マス回復",
-   "en": "",
+   "en": "%s#Color[%d]Restore 1 square#n#Color[%d]Restore all",
    "box": "system",
    "max": 47
   },
   {
    "id": "elf:393cf0",
    "jp": "%s#Color[%d]必要資金",
-   "en": "",
+   "en": "%s#Color[%d]Cost",
    "box": "system",
    "max": 23
   },
   {
    "id": "elf:393ef0",
    "jp": "#Style[1]##LineH[24]#Speed[0]はい#nいいえ",
-   "en": "",
+   "en": "#Style[1]##LineH[24]#Speed[0]Yes#nNo",
    "box": "system",
    "max": 43
   },
   {
    "id": "elf:393f1c",
    "jp": "#Style[1]##LineH[24]#Speed[0]はい",
-   "en": "",
+   "en": "#Style[1]##LineH[24]#Speed[0]Yes",
    "box": "system",
    "max": 35
   },
   {
    "id": "elf:393fe8",
    "jp": "ステータス",
-   "en": "",
+   "en": "Status",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:393ff4",
    "jp": "アイテム",
-   "en": "",
+   "en": "Items",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:394000",
    "jp": "着替える",
-   "en": "",
+   "en": "Change costume",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:39400c",
    "jp": "帰る",
-   "en": "",
+   "en": "Leave",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:3940e8",
    "jp": "どこからスタートしますか？",
-   "en": "",
+   "en": "Where will you start?",
    "box": "system",
    "max": 27
   },
   {
    "id": "elf:394138",
    "jp": "スタート地点",
-   "en": "",
+   "en": "Starting point",
    "box": "system",
    "max": 15
   },
   {
    "id": "elf:394148",
    "jp": "チェックポイント",
-   "en": "",
+   "en": "Checkpoint",
    "box": "system",
    "max": 19
   },
   {
    "id": "elf:39415c",
    "jp": "モンスター強襲！！",
-   "en": "",
+   "en": "Monsters attack!!",
    "box": "system",
    "max": 23
   },
   {
    "id": "elf:394f74",
    "jp": "ドット",
-   "en": "",
+   "en": "Sprite",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:394f7c",
    "jp": "全身",
-   "en": "",
+   "en": "Full body",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:394f84",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:394f8c",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:394f94",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:394f9c",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:394fa4",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:394fac",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:394fb4",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:394fbc",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:394fc4",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:394fd0",
    "jp": "頬染め　怒",
-   "en": "",
+   "en": "Blush (angry)",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:394fdc",
    "jp": "白目",
-   "en": "",
+   "en": "Eyes rolled back",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:395134",
    "jp": "#Color[9]？？？",
-   "en": "",
+   "en": "#Color[9]???",
    "box": "system",
    "max": 15
   },
   {
    "id": "elf:39517c",
    "jp": "？？？",
-   "en": "",
+   "en": "???",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:3951b0",
    "jp": "#Color[9]ページ %d/%d#n",
-   "en": "",
+   "en": "#Color[9]Page %d/%d#n",
    "box": "system",
    "max": 23
   },
   {
    "id": "elf:3951c8",
    "jp": "#Speed[0]#Color[9]ページ %d/%d#n",
-   "en": "",
+   "en": "#Speed[0]#Color[9]Page %d/%d#n",
    "box": "system",
    "max": 35
   },
   {
    "id": "elf:39520c",
    "jp": "%sの%s　",
-   "en": "",
+   "en": "%s: %s",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:395218",
    "jp": "%s体力が%s回復",
-   "en": "",
+   "en": "%sHP restored by %s",
    "box": "system",
    "max": 15
   },
   {
    "id": "elf:395228",
    "jp": "%s疲労が%s回復",
-   "en": "",
+   "en": "%sFatigue eased by %s",
    "box": "system",
    "max": 15
   },
   {
    "id": "elf:395238",
    "jp": "%s%sＧ取得",
-   "en": "",
+   "en": "%sGained %s G",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:395244",
    "jp": "%s%sＧ出費",
-   "en": "",
+   "en": "%sSpent %s G",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:395250",
    "jp": "%s%sの支配力が%s回復",
-   "en": "",
+   "en": "%sControl of %s#nrestored by %s",
    "box": "system",
    "max": 23
   },
   {
    "id": "elf:395268",
    "jp": "%sコスチュームの耐久値が回復",
-   "en": "",
+   "en": "%sCostume durability restored",
    "box": "system",
    "max": 31
   },
   {
    "id": "elf:395288",
    "jp": "%sを買ってしまった！",
-   "en": "",
+   "en": "Went and bought %s!",
    "box": "system",
    "max": 23
   },
   {
    "id": "elf:3952a0",
    "jp": "%sを手に入れた。",
-   "en": "",
+   "en": "Obtained %s.",
    "box": "system",
    "max": 19
   },
   {
    "id": "elf:3952b4",
    "jp": "何も見当たらなかった。",
-   "en": "",
+   "en": "There was nothing here.",
    "box": "system",
    "max": 23
   },
   {
    "id": "elf:3952cc",
    "jp": "トラップにかかりました。#nＨＰが%s減りました",
-   "en": "",
+   "en": "You triggered a trap.#nHP went down by %s",
    "box": "system",
    "max": 47
   },
   {
    "id": "elf:3952fc",
    "jp": "服を引っ掛けました。#n服耐久度が%s減りました",
-   "en": "",
+   "en": "A costume got caught on something.#nCostume durability went down by %s",
    "box": "system",
    "max": 47
   },
   {
    "id": "elf:39532c",
    "jp": "虫が降ってきた！！#n疲労度が%s溜まりました",
-   "en": "",
+   "en": "Bugs rained down!!#nFatigue went up by %s",
    "box": "system",
    "max": 43
   },
   {
    "id": "elf:395358",
    "jp": "%sの耐久度が回復しました",
-   "en": "",
+   "en": "The durability of %s was restored",
    "box": "system",
    "max": 27
   },
   {
    "id": "elf:395374",
    "jp": "メンバーの体力が少し回復しました。",
-   "en": "",
+   "en": "The party recovered a little HP.",
    "box": "system",
    "max": 35
   },
   {
    "id": "elf:395398",
    "jp": "メンバーの体力が回復しました。",
-   "en": "",
+   "en": "The party recovered HP.",
    "box": "system",
    "max": 31
   },
   {
    "id": "elf:3953b8",
    "jp": "メンバーの体力が大量に回復しました。",
-   "en": "",
+   "en": "The party recovered a lot of HP.",
    "box": "system",
    "max": 39
   },
   {
    "id": "elf:3953e0",
    "jp": "メンバーの疲労が少し回復しました。",
-   "en": "",
+   "en": "The party's fatigue eased a little.",
    "box": "system",
    "max": 35
   },
   {
    "id": "elf:395404",
    "jp": "メンバーの疲労が回復しました。",
-   "en": "",
+   "en": "The party's fatigue eased.",
    "box": "system",
    "max": 31
   },
   {
    "id": "elf:395424",
    "jp": "メンバーの疲労が大量に回復しました。",
-   "en": "",
+   "en": "The party's fatigue eased a lot.",
    "box": "system",
    "max": 39
   },
   {
    "id": "elf:39544c",
    "jp": "コスチュームの耐久値がかなり回復しました！",
-   "en": "",
+   "en": "Costume durability was restored a lot!",
    "box": "system",
    "max": 43
   },
   {
    "id": "elf:395478",
    "jp": "コスチュームの耐久値が少し回復しました。",
-   "en": "",
+   "en": "Costume durability was restored a little.",
    "box": "system",
    "max": 43
   },
   {
    "id": "elf:39581c",
    "jp": "ゲーム難易度を選択してください",
-   "en": "",
+   "en": "Choose a difficulty level",
    "box": "system",
    "max": 31
   },
   {
    "id": "elf:395860",
    "jp": "ノーマル",
-   "en": "",
+   "en": "Normal",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:39586c",
    "jp": "ハード",
-   "en": "",
+   "en": "Hard",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:395900",
    "jp": "%sに、#n　%sを奪われました！",
-   "en": "",
+   "en": "%s seized#n  %s!",
    "box": "system",
    "max": 31
   },
   {
    "id": "elf:395920",
    "jp": "%s制圧完了！",
-   "en": "",
+   "en": "%s is under your control!",
    "box": "system",
    "max": 15
   },
   {
    "id": "elf:395930",
    "jp": "%sの最大疲労度が%sアップしました！",
-   "en": "",
+   "en": "%s: maximum fatigue up by %s!",
    "box": "system",
    "max": 35
   },
   {
    "id": "elf:395954",
    "jp": "%sの攻が%sアップしました！",
-   "en": "",
+   "en": "%s: Attack up by %s!",
    "box": "system",
    "max": 27
   },
   {
    "id": "elf:395970",
    "jp": "%sの防が%sアップしました！",
-   "en": "",
+   "en": "%s: Defense up by %s!",
    "box": "system",
    "max": 27
   },
   {
    "id": "elf:39598c",
    "jp": "%sの魔が%sアップしました！",
-   "en": "",
+   "en": "%s: Magic up by %s!",
    "box": "system",
    "max": 27
   },
   {
    "id": "elf:3959a8",
    "jp": "%sの魔防が%sアップしました！",
-   "en": "",
+   "en": "%s: Resist up by %s!",
    "box": "system",
    "max": 31
   },
   {
    "id": "elf:3959c8",
    "jp": "%sの速が%sアップしました！",
-   "en": "",
+   "en": "%s: Speed up by %s!",
    "box": "system",
    "max": 27
   },
   {
    "id": "elf:395a1c",
    "jp": "%sが#n%sに攻め込んできました！",
-   "en": "",
+   "en": "%s#nhas attacked %s!",
    "box": "system",
    "max": 31
   },
   {
    "id": "elf:395ab4",
    "jp": "領地収入　%sＧ#n",
-   "en": "",
+   "en": "Ward income: %s G#n",
    "box": "system",
    "max": 19
   },
   {
    "id": "elf:395ac8",
    "jp": "施設収支　%sＧ#n",
-   "en": "",
+   "en": "Building balance: %s G#n",
    "box": "system",
    "max": 19
   },
   {
    "id": "elf:395adc",
    "jp": "資金　　　　%sＧ#n",
-   "en": "",
+   "en": "Funds: %s G#n",
    "box": "system",
    "max": 19
   },
   {
    "id": "elf:3965f4",
    "jp": "#Speed[0]編成する場所を選んでください！",
-   "en": "",
+   "en": "#Speed[0]Choose a position!",
    "box": "system",
    "max": 39
   },
   {
    "id": "elf:39664c",
    "jp": "#Speed[0]キャラクターを選択し#n編入してください。",
-   "en": "",
+   "en": "#Speed[0]Choose a character#nto join the party.",
    "box": "system",
    "max": 51
   },
   {
    "id": "elf:3966fc",
    "jp": "編入",
-   "en": "",
+   "en": "Add",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:396704",
    "jp": "装備",
-   "en": "",
+   "en": "Equip",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:39670c",
    "jp": "ステータス",
-   "en": "",
+   "en": "Status",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:396718",
    "jp": "戦闘中止",
-   "en": "",
+   "en": "Stop battle",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:396754",
    "jp": "#Speed[0]この編成で出撃しますか？",
-   "en": "",
+   "en": "#Speed[0]Go out with this party?",
    "box": "system",
    "max": 35
   },
   {
    "id": "elf:396784",
    "jp": "#Speed[0]#Style[3]#Pos[%d,%d]はい#Pos[%d,%d]いいえ",
-   "en": "",
+   "en": "#Speed[0]#Style[3]#Pos[%d,%d]Yes#Pos[%d,%d]No",
    "box": "system",
    "max": 51
   },
   {
    "id": "elf:396910",
    "jp": "体#n攻#n魔#n防#n魔防#n速",
-   "en": "",
+   "en": "HP#nAttack#nMagic#nDefense#nResist#nSpeed",
    "box": "system",
    "max": 27
   },
   {
    "id": "elf:396a98",
    "jp": "宿舎が満員です！",
-   "en": "",
+   "en": "The barracks are full!",
    "box": "system",
    "max": 19
   },
   {
    "id": "elf:396aac",
    "jp": "%sが仲間になった！",
-   "en": "",
+   "en": "%s joined you!",
    "box": "system",
    "max": 19
   },
   {
    "id": "elf:396ac0",
    "jp": "お別れできる人がいません！",
-   "en": "",
+   "en": "There's no one you can part with!",
    "box": "system",
    "max": 27
   },
   {
    "id": "elf:396b38",
    "jp": "#Speed[0]#Scale[0.8f]全員の体力を回復します。",
-   "en": "",
+   "en": "#Speed[0]#Scale[0.8f]Restore everyone's HP.",
    "box": "system",
    "max": 47
   },
   {
    "id": "elf:396b68",
    "jp": "#Speed[0]#Scale[0.8f]全員の疲労を回復します。",
-   "en": "",
+   "en": "#Speed[0]#Scale[0.8f]Reduce everyone's fatigue.",
    "box": "system",
    "max": 47
   },
   {
    "id": "elf:396b98",
    "jp": "#Speed[0]#Scale[0.8f]全員を完全に回復します。",
-   "en": "",
+   "en": "#Speed[0]#Scale[0.8f]Restore everyone completely.",
    "box": "system",
    "max": 47
   },
   {
    "id": "elf:396bd8",
    "jp": "回復する！",
-   "en": "",
+   "en": "Yes, please!",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:396be4",
    "jp": "やめとく！",
-   "en": "",
+   "en": "Never mind!",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:396f2c",
    "jp": "#Speed[0]#Pos[%d,%d]#Style[3]%s#Style[0]#Scale[0.8]#Width[0.85]#Pos[%d,%d]%s#Pos[%d,%d]%s#Width[0.7]#Pos[%d,%d]あと%sでレベルアップ#Width[1.0]#LineH[%d]#Pos[%d,%d]%s#n%s#n%s#n%s#n%s#n%s",
-   "en": "",
+   "en": "#Speed[0]#Pos[%d,%d]#Style[3]%s#Style[0]#Scale[0.8]#Width[0.85]#Pos[%d,%d]%s#Pos[%d,%d]%s#Width[0.7]#Pos[%d,%d]%s to next level#Width[1.0]#LineH[%d]#Pos[%d,%d]%s#n%s#n%s#n%s#n%s#n%s",
    "box": "system",
    "max": 187
   },
   {
    "id": "elf:3971f8",
    "jp": "未経験者歓迎！",
-   "en": "",
+   "en": "Beginners welcome!",
    "box": "system",
    "max": 15
   },
   {
    "id": "elf:397208",
    "jp": "体力自慢募集！",
-   "en": "",
+   "en": "Tough types wanted!",
    "box": "system",
    "max": 15
   },
   {
    "id": "elf:397218",
    "jp": "週６出れる方募集！",
-   "en": "",
+   "en": "Work 6 days a week!",
    "box": "system",
    "max": 19
   },
   {
    "id": "elf:397278",
    "jp": "決めた！",
-   "en": "",
+   "en": "It's you!",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:397284",
    "jp": "やめとく",
-   "en": "",
+   "en": "Never mind",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:3972e4",
    "jp": "別れる！",
-   "en": "",
+   "en": "Part ways!",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:3972f4",
    "jp": "誰とも会わない",
-   "en": "",
+   "en": "Meet no one",
    "box": "system",
    "max": 15
   },
   {
    "id": "elf:397368",
    "jp": "%sの",
-   "en": "",
+   "en": "%s:",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:39739c",
    "jp": "回復",
-   "en": "",
+   "en": "Healing",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:3973a4",
    "jp": "戦闘",
-   "en": "",
+   "en": "Battle",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:3973ac",
    "jp": "全部",
-   "en": "",
+   "en": "All",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:397400",
    "jp": "#Speed[0]#Pos[%d,%d]#Scale[0.8]アイテム#Pos[%d,%d]%s",
-   "en": "",
+   "en": "#Speed[0]#Pos[%d,%d]#Scale[0.8]Item#Pos[%d,%d]%s",
    "box": "system",
    "max": 55
   },
   {
    "id": "elf:397488",
    "jp": "近距離",
-   "en": "",
+   "en": "Close",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:397490",
    "jp": "中距離",
-   "en": "",
+   "en": "Middle",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:397498",
    "jp": "遠距離",
-   "en": "",
+   "en": "Long",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:3974c4",
    "jp": "#Speed[0]#Pos[%d,%d]#Scale[0.75]スキル#Pos[%d,%d]%s#Pos[%d,%d]疲労%s#Pos[%d,%d]#Scale[0.8]%s",
-   "en": "",
+   "en": "#Speed[0]#Pos[%d,%d]#Scale[0.75]Skill#Pos[%d,%d]%s#Pos[%d,%d]Fatigue %s#Pos[%d,%d]#Scale[0.8]%s",
    "box": "system",
    "max": 95
   },
   {
    "id": "elf:39769c",
    "jp": "購入",
-   "en": "",
+   "en": "Buy",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:3976a4",
    "jp": "キャンセル",
-   "en": "",
+   "en": "Cancel",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:3976b0",
    "jp": "売却",
-   "en": "",
+   "en": "Sell",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:3977c4",
    "jp": "繕う",
-   "en": "",
+   "en": "Mend",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:3977cc",
    "jp": "やめとく",
-   "en": "",
+   "en": "Never mind",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:397878",
    "jp": "レシピが開放されてません",
-   "en": "",
+   "en": "You don't have this recipe yet",
    "box": "system",
    "max": 27
   },
   {
    "id": "elf:397894",
    "jp": "？？？？？？？？",
-   "en": "",
+   "en": "????????",
    "box": "system",
    "max": 19
   },
   {
    "id": "elf:397938",
    "jp": "%sができた！",
-   "en": "",
+   "en": "You made %s!",
    "box": "system",
    "max": 15
   },
   {
    "id": "elf:3979e8",
    "jp": "攻%s",
-   "en": "",
+   "en": "Attack %s",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:3979f0",
    "jp": "防%s",
-   "en": "",
+   "en": "Defense %s",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:3979f8",
    "jp": "魔%s",
-   "en": "",
+   "en": "Magic %s",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:397a00",
    "jp": "魔防%s",
-   "en": "",
+   "en": "Resist %s",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:397a08",
    "jp": "速%s",
-   "en": "",
+   "en": "Speed %s",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:397a10",
    "jp": "全%s",
-   "en": "",
+   "en": "All %s",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:397a18",
    "jp": "？？？？",
-   "en": "",
+   "en": "????",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:397ae4",
    "jp": "#Color[9]#Scale[0.8]#Width[0.9]#Style[1]%s と %s を %s に#Scale[1.0]#Width[1.0]#I[17]#Width[0.9]#Scale[0.8]合成して使用します。",
-   "en": "",
+   "en": "#Color[9]#Scale[0.8]#Width[0.9]#Style[1]Craft %s and %s into %s#Scale[1.0]#Width[1.0]#I[17]#Width[0.9]#Scale[0.8]",
    "box": "system",
    "max": 127
   },
   {
    "id": "elf:397ce8",
    "jp": "#Style[1]#I[0]スタート！！",
-   "en": "",
+   "en": "#Style[1]#I[0]Start!!",
    "box": "system",
    "max": 27
   },
   {
    "id": "elf:397d04",
    "jp": "#Style[1]#I[0]ストップ！！",
-   "en": "",
+   "en": "#Style[1]#I[0]Stop!!",
    "box": "system",
    "max": 27
   },
   {
    "id": "elf:477008",
    "jp": "#Scale[0.8]#Style[3]#Pos[10,0]#Speed[0]#Color[7]防御",
-   "en": "",
+   "en": "#Scale[0.8]#Style[3]#Pos[10,0]#Speed[0]#Color[7]Guard",
    "box": "system",
    "max": 55
   },
   {
    "id": "elf:4772c0",
    "jp": "#Speed[0]#Color[7]体　%3d/%3d",
-   "en": "",
+   "en": "#Speed[0]#Color[7]HP %3d/%3d",
    "box": "system",
    "max": 31
   },
   {
    "id": "elf:479350",
    "jp": "#Speed[0]#Color[7]たたかう#nスキル#n防御#n着替え#nアイテム#n隊列#n逃げる",
-   "en": "",
+   "en": "#Speed[0]#Color[7]Attack#nSkill#nGuard#nCostume#nItem#nFormation#nRun",
    "box": "system",
    "max": 75
   },
   {
    "id": "elf:4793ac",
    "jp": "#Speed[0]#Color[7]キャラ詳細",
-   "en": "",
+   "en": "#Speed[0]#Color[7]Character",
    "box": "system",
    "max": 31
   },
   {
    "id": "elf:4794f4",
    "jp": "#Speed[0]#Color[7]体　　/#n攻#n魔#n防#n魔防#n速",
-   "en": "",
+   "en": "#Speed[0]#Color[7]HP    /#nAttack#nMagic#nDefense#nResist#nSpeed",
    "box": "system",
    "max": 47
   },
   {
    "id": "elf:479bac",
    "jp": "たたかう",
-   "en": "",
+   "en": "Attack",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:479d98",
    "jp": "スキル",
-   "en": "",
+   "en": "Skill",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:479e14",
    "jp": "#Speed[0]#Color[7]スキル詳細",
-   "en": "",
+   "en": "#Speed[0]#Color[7]Skill details",
    "box": "system",
    "max": 33
   },
   {
    "id": "elf:479e94",
    "jp": "　一覧",
-   "en": "",
+   "en": " List",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:479e9c",
    "jp": "耐久度順",
-   "en": "",
+   "en": "Durability",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:479ea8",
    "jp": "総合力順",
-   "en": "",
+   "en": "Total power",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:479eb4",
    "jp": "攻撃力順",
-   "en": "",
+   "en": "Attack",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:479ec0",
    "jp": "防御力順",
-   "en": "",
+   "en": "Defense",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:479ecc",
    "jp": "魔力順",
-   "en": "",
+   "en": "Magic",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:479ed4",
    "jp": "魔防御順",
-   "en": "",
+   "en": "Resist",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:479ee0",
    "jp": "速度順",
-   "en": "",
+   "en": "Speed",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:479f28",
    "jp": "着替え",
-   "en": "",
+   "en": "Costume",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:479f30",
    "jp": "#Speed[0]#Color[7]着替えれない！",
-   "en": "",
+   "en": "#Speed[0]#Color[7]Can't change!",
    "box": "system",
    "max": 35
   },
   {
    "id": "elf:479f98",
    "jp": "　回復",
-   "en": "",
+   "en": " Healing",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:479fa0",
    "jp": "　攻撃",
-   "en": "",
+   "en": " Attack",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:479fa8",
    "jp": "　補助",
-   "en": "",
+   "en": " Support",
    "box": "system",
    "max": 7
   },
   {
    "id": "elf:47a0d0",
    "jp": "#Speed[0]#Color[7]アイテム",
-   "en": "",
+   "en": "#Speed[0]#Color[7]Item",
    "box": "system",
    "max": 27
   },
   {
    "id": "elf:47a0ec",
    "jp": "#Speed[0]#Color[7]使えない！",
-   "en": "",
+   "en": "#Speed[0]#Color[7]Can't use it!",
    "box": "system",
    "max": 31
   },
   {
    "id": "elf:47a10c",
    "jp": "#Speed[0]#Color[7]　　からっぽ",
-   "en": "",
+   "en": "#Speed[0]#Color[7]  Empty",
    "box": "system",
    "max": 31
   },
   {
    "id": "elf:47a12c",
    "jp": "#Speed[0]#Color[7]アイテム詳細",
-   "en": "",
+   "en": "#Speed[0]#Color[7]Item details",
    "box": "system",
    "max": 33
   },
   {
    "id": "elf:47a1ac",
    "jp": "#Speed[0]#Color[7]　隊列",
-   "en": "",
+   "en": "#Speed[0]#Color[7] Formation",
    "box": "system",
    "max": 27
   },
   {
    "id": "elf:47a1c8",
    "jp": "#Speed[0]#Color[7]変更できません！",
-   "en": "",
+   "en": "#Speed[0]#Color[7]Can't change it!",
    "box": "system",
    "max": 35
   },
   {
    "id": "elf:47a1ec",
    "jp": "#Speed[0]#Color[7]逃げる",
-   "en": "",
+   "en": "#Speed[0]#Color[7]Run",
    "box": "system",
    "max": 27
   },
   {
    "id": "elf:47a208",
    "jp": "#Speed[0]#Color[7]逃げられない！",
-   "en": "",
+   "en": "#Speed[0]#Color[7]Can't escape!",
    "box": "system",
    "max": 39
   },
   {
    "id": "elf:47a230",
    "jp": "#Speed[0]#Color[7]本当に逃げますか？",
-   "en": "",
+   "en": "#Speed[0]#Color[7]Really run away?",
    "box": "system",
    "max": 39
   },
   {
    "id": "elf:47a258",
    "jp": "#Speed[0]#Color[7]はい#nいいえ",
-   "en": "",
+   "en": "#Speed[0]#Color[7]Yes#nNo",
    "box": "system",
    "max": 31
   }

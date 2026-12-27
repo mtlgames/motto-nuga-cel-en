@@ -3,219 +3,219 @@
   {
    "id": "ev219:77",
    "jp": "#Kn[0,10]あふぅ…リオ姉さん…#nそろそろ姉さん達に謝りに#n行った方が良いのでは～",
-   "en": "",
+   "en": "#Kn[0,10]*Yawn*... Rio-neesan... Isn't#nit about time you went and#napologized to my sisters?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev219:79",
    "jp": "#Kn[0,9999]#Kn[1,06]う、う～ん…その～…",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,06]U-Ummm... Well, you see...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev219:81",
    "jp": "#Kn[1,9999]ロア、姉さん達に#nかくまってる？って聞かれ#nたら白状しますからね～",
-   "en": "",
+   "en": "#Kn[1,9999]If my sisters ask whether Roa's hiding#nyou, Roa will confess, you know~",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev219:83",
    "jp": "#Kn[1,14]なにそれ酷い！",
-   "en": "",
+   "en": "#Kn[1,14]What!? That's so mean!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev219:85",
    "jp": "#Kn[1,9999]レナ姉さんに叱られたく#n無いのでぇ",
-   "en": "",
+   "en": "#Kn[1,9999]I don't want Rena-neesan#nto scold me, so...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev219:87",
    "jp": "うぅ！レナ姉には良い顔#nするんだな！",
-   "en": "",
+   "en": "Urgh! So you play nice#nfor Rena-nee, huh!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev219:89",
    "jp": "#Kn[0,04]よく構ってくれるので～",
-   "en": "",
+   "en": "#Kn[0,04]Well, she pays me lots of attention~",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev219:91",
    "jp": "#Kn[0,9999]#Kn[1,00]甘えん坊の末っ子め！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,00]You spoiled little baby of the family!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev219:93",
    "jp": "#Kn[1,9999]#Kn[0,04]あふあふ…リオ姉さんも#nツンデレってないで普段から#n甘えたらいいですよぉ",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,04]*Yawn*... Quit going tsundere on us#nand let her spoil you too, Rio-neesan~",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev219:95",
    "jp": "#Kn[0,9999]#Kn[1,10]な、何言ってんの！？#n別にわたしは甘えたく#nなんかッ！！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,10]Wh-What are you talking#nabout!? It's not like I WANT#nto be spoiled or anything!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev219:97",
    "jp": "#Kn[1,9999]#Kn[0,04]見事なツンデレです～",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,04]What a splendid tsundere~",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev219:99",
    "jp": "#Kn[0,9999]あ、姉をからかうなぁッ！",
-   "en": "",
+   "en": "#Kn[0,9999]D-Don't tease your big sister!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev219:101",
    "jp": "あの…お楽しみの処#nすみません…",
-   "en": "",
+   "en": "Um... I'm sorry to interrupt your fun...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev219:103",
    "jp": "#Kn[0,00]あれ？どうしたんですかぁ？",
-   "en": "",
+   "en": "#Kn[0,00]Oh? Is something the matter?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev219:105",
    "jp": "#Kn[0,9999]レッドランスから#n書状が届いています",
-   "en": "",
+   "en": "#Kn[0,9999]A letter has arrived from Red Lance.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev219:107",
    "jp": "#Kn[1,00]なんだって！？",
-   "en": "",
+   "en": "#Kn[1,00]Say WHAT!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev219:109",
    "jp": "#Kn[1,9999]読んでみますね～#nえ～…",
-   "en": "",
+   "en": "#Kn[1,9999]I'll read it out, then~ Let's see...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev219:111",
    "jp": "スギナミのボスってイエロー#nフラウの中で武闘派#nなんだって？",
-   "en": "",
+   "en": "\"So I hear the boss of Suginami#nis supposed to be Yellow#nFrau's big tough fighter?\"",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev219:113",
    "jp": "すげー弱かったんですけど#nかっこ笑い",
-   "en": "",
+   "en": "\"She was, like, super#nweak. Parenthesis, L-O-L.\"",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev219:115",
    "jp": "こりゃ楽勝だと思ったんで#nお前達の区を全部占領する#n事にしたわよ",
-   "en": "",
+   "en": "\"This looks like a total cakewalk,#nso I've decided to take over#nevery last one of your wards.\"",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev219:117",
    "jp": "首を洗ってまってな#nレッドランスのパレットより",
-   "en": "",
+   "en": "\"Wash your necks and wait for the#naxe. From Palette of Red Lance.\"",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev219:119",
    "jp": "#Kn[1,15]んなッ！ななななッ！！",
-   "en": "",
+   "en": "#Kn[1,15]Wha--! Wh-Wh-Wh-Whaaat!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev219:121",
    "jp": "#Kn[1,9999]レッドランスにパレット#nなんて人居ましたか～？",
-   "en": "",
+   "en": "#Kn[1,9999]Was there anybody called#nPalette in Red Lance~?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev219:123",
    "jp": "ちょっとそこのあなた！",
-   "en": "",
+   "en": "Hey, you over there!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev219:125",
    "jp": "は、はい？",
-   "en": "",
+   "en": "Y-Yes?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev219:127",
    "jp": "#Kn[1,15]宣戦布告よ！宣戦布告！#nレッドランスに攻め入るわ！",
-   "en": "",
+   "en": "#Kn[1,15]This is war! We're declaring war!#nWe're gonna invade Red Lance!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev219:129",
    "jp": "#Kn[1,9999]#Kn[0,10]し、しかし……",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,10]B-But...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev219:131",
    "jp": "#Kn[0,9999]#Kn[1,15]いいの！ここまでコケに#nされて黙って居られ#nないわ！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,15]I don't care! They've made#na total fool of me, and I'm#nnot gonna take it quietly!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev219:133",
    "jp": "#Kn[1,9999]あの～リオ姉さん？#n知りませんよ～？",
-   "en": "",
+   "en": "#Kn[1,9999]Um, Rio-neesan? Don't blame#nme if this goes wrong~",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev219:135",
    "jp": "#Kn[1,00]大丈夫！勝てばいいのよ！",
-   "en": "",
+   "en": "#Kn[1,00]It'll be fine! All we gotta do is win!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev219:137",
    "jp": "#Kn[1,9999]ん～…",
-   "en": "",
+   "en": "#Kn[1,9999]Mmm...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   }
  ]
 }

@@ -3,462 +3,462 @@
   {
    "id": "ev91:75",
    "jp": "おはようございます",
-   "en": "",
+   "en": "Good morning.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev91:77",
    "jp": "おはよう…",
-   "en": "",
+   "en": "Good morning...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev91:80",
    "jp": "………",
-   "en": "",
+   "en": "......",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev91:82",
    "jp": "…どうしたんですか？",
-   "en": "",
+   "en": "...Is something the matter?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev91:85",
    "jp": "#Kn[1,0]な、なにが？",
-   "en": "",
+   "en": "#Kn[1,0]L-Like what?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev91:86",
    "jp": "#Kn[1,9999]いえ、なんだかみんな…#n落ち着かない感じがするな、#nって",
-   "en": "",
+   "en": "#Kn[1,9999]Oh, it's just that everybody#nseems... kind of restless.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev91:88",
    "jp": "そんなことないわよ！　#nねえ、マヤ？",
-   "en": "",
+   "en": "No, we don't! Right, Maya?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev91:91",
    "jp": "#Kn[1,0]えっ！？　ええ！　#n今日は良い天気ですね！",
-   "en": "",
+   "en": "#Kn[1,0]Huh!? Y-Yes! Lovely#nweather today, isn't it!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev91:92",
    "jp": "#Kn[1,9999]……？　#nごほごほッ！",
-   "en": "",
+   "en": "#Kn[1,9999]......? *Cough, hack*!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev91:95",
    "jp": "#Kn[1,0]だ、大丈夫！？",
-   "en": "",
+   "en": "#Kn[1,0]A-Are you okay!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev91:96",
    "jp": "#Kn[1,9999]ええ、別にそんな大した#nことでは…",
-   "en": "",
+   "en": "#Kn[1,9999]Yes, it's really nothing#nworth fussing over...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev91:99",
    "jp": "健気ね…",
-   "en": "",
+   "en": "What a brave girl...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev91:102",
    "jp": "ヒック…",
-   "en": "",
+   "en": "*Sniffle*...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev91:103",
    "jp": "あの、本当に何か…？",
-   "en": "",
+   "en": "Um, is there really nothing...?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev91:106",
    "jp": "……駄目ッ！　やっぱりいつも#n通りなんて無理よ！",
-   "en": "",
+   "en": "......It's no good! I can't act#nlike everything's normal!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev91:107",
    "jp": "え…？",
-   "en": "",
+   "en": "Huh...?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev91:108",
    "jp": "あのね、ムラサキ良く聞いて？　#n私達…知ってるのよ",
-   "en": "",
+   "en": "Listen carefully, Murasaki,#nokay? We... know about it.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev91:109",
    "jp": "知ってるって…何をです？",
-   "en": "",
+   "en": "You know... about what?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev91:110",
    "jp": "もう、隠さなくてもいいの…#nつまりね…？",
-   "en": "",
+   "en": "You don't have to hide it#nanymore... What I mean is...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev91:115",
    "jp": "詳細が解りました",
-   "en": "",
+   "en": "I have learned the details.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev91:117",
    "jp": "セレナさん？　詳細って…",
-   "en": "",
+   "en": "Serena-san? What details...?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev91:118",
    "jp": "ムラサキの病状です…#n医療班の方からレポートを#n頂きました",
-   "en": "",
+   "en": "The details of Murasaki's#ncondition... The medical team#nhas given me their report.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev91:122",
    "jp": "#Kn[0,0]えッ！？",
-   "en": "",
+   "en": "#Kn[0,0]What!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev91:124",
    "jp": "#Kn[0,9999]それですね、見せてください",
-   "en": "",
+   "en": "#Kn[0,9999]So that's it. Please, let me see it.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev91:126",
    "jp": "#Kn[0,10]あ、ああ…#nレイアちょっと待って！",
-   "en": "",
+   "en": "#Kn[0,10]Ah, aah... Leia, wait a minute!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev91:128",
    "jp": "#Kn[0,9999]ごめんね、もう…#n知らない振りも、知らないで#nいることも耐えられない",
-   "en": "",
+   "en": "#Kn[0,9999]I'm sorry, but I just... I can't stand#npretending not to know, and I#ncan't stand not knowing, either.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev91:129",
    "jp": "あなたとこれから正しく接して#nいく為に必要なの、わかって？",
-   "en": "",
+   "en": "I need this so I can treat you#nthe right way from now on.#nYou understand, don't you?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev91:131",
    "jp": "ああ…",
-   "en": "",
+   "en": "Aaah...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev91:133",
    "jp": "読むわ…ムラサキ・シグレの#n病状について記す",
-   "en": "",
+   "en": "I'll read it... \"Report on the#ncondition of Murasaki Shigure.\"",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev91:134",
    "jp": "患者は一見健康体に見えるが#n著しく健常者と異なる部分が#nある…",
-   "en": "",
+   "en": "\"At first glance, the patient appears#nhealthy, but she differs markedly from#na healthy person in some ways...\"",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev91:135",
    "jp": "それは神経系…",
-   "en": "",
+   "en": "\"Namely, her nervous system...\"",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev91:136",
    "jp": "思考速度と末端神経との#n伝達速度に齟齬が見られ稀に#n運動に支障が出る。",
-   "en": "",
+   "en": "\"Her thoughts and peripheral#nnerve signals differ in speed,#nsometimes impairing movement.\"",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev91:137",
    "jp": "また、感覚器にも異常がみられ#n…眼球に異物が付着しても#n知覚しにくい模様。",
-   "en": "",
+   "en": "\"Abnormalities are also seen in#nthe sense organs... She is slow to#nnotice foreign objects on the eye.\"",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev91:138",
    "jp": "至極稀な病状であり、該当する#n病名が存在しないが命名すると#nすれば…",
-   "en": "",
+   "en": "\"The condition is extremely#nrare and has no existing name,#nbut if one were to name it...\"",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev91:140",
    "jp": "#Kn[1,0]ドジっ子症候群…はぁ！？",
-   "en": "",
+   "en": "#Kn[1,0]\"Clumsy girl syndrome\"... HUH!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev91:142",
    "jp": "#Kn[1,9999]患者は発達しすぎた運動神経を#n持て余し、体の動きに感覚が#n追いついていない様子。",
-   "en": "",
+   "en": "#Kn[1,9999]\"The patient cannot control her#noverdeveloped motor nerves, and her#nsenses fail to keep up with her body.\"",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev91:143",
    "jp": "よって常人では考えられない#n場所で転ぶ、四肢をぶつける#nなどの行動をとる。",
-   "en": "",
+   "en": "\"Hence she trips in places no#nordinary person would, bumps#nher arms and legs, and so forth.\"",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev91:144",
    "jp": "また、一部神経が発達しすぎた#n為か知覚神経が一部鈍感に#nなっており…",
-   "en": "",
+   "en": "\"Also, perhaps because some nerves#nare overdeveloped, some of her#nsensory nerves have become dull...\"",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev91:145",
    "jp": "度の合っていないコンタクト#nレンズを付けっ放しにしていた",
-   "en": "",
+   "en": "\"She had left in contact lenses#nwith the wrong prescription.\"",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev91:147",
    "jp": "とても萌える。#Kn[1,0]#nってなにこれ！？",
-   "en": "",
+   "en": "\"Extremely moe.\"#Kn[1,0]#nWait, what IS this!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev91:149",
    "jp": "#Kn[1,9999]え…ええ！？",
-   "en": "",
+   "en": "#Kn[1,9999]Huh... WHAAAT!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev91:154",
    "jp": "なに？　なに？　#nどういうことなの？",
-   "en": "",
+   "en": "What? What? What's it mean?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev91:157",
    "jp": "ぷっ！　くくくく………",
-   "en": "",
+   "en": "Pfft! Heh heh heh...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev91:160",
    "jp": "ああ…恥ずかしいです…",
-   "en": "",
+   "en": "Aaah... I'm so embarrassed...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev91:163",
    "jp": "#Kn[1,0]ちょ、これ…ええ！？",
-   "en": "",
+   "en": "#Kn[1,0]Hold on, this is... WHAAAT!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev91:164",
    "jp": "#Kn[1,9999]つまり私達の勘違いだったって#nことです",
-   "en": "",
+   "en": "#Kn[1,9999]In other words, it was all a#nmisunderstanding on our part.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev91:165",
    "jp": "そ、そんな…#nよく咳をしてるのは？",
-   "en": "",
+   "en": "N-No way... Then what#nabout all the coughing?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev91:168",
    "jp": "ツバを飲み込む時よく絡んで#nしまうんです…",
-   "en": "",
+   "en": "When I swallow my spit, it often#ngoes down the wrong way...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev91:171",
    "jp": "#Kn[1,6]ああ、たまになるよね！　#n変なところにツバが入るの！",
-   "en": "",
+   "en": "#Kn[1,6]Oh, that happens sometimes! When#nyour spit goes down the wrong hole!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev91:172",
    "jp": "#Kn[1,9999]だから大丈夫ですっていつも#n言ってたじゃないですかぁ…",
-   "en": "",
+   "en": "#Kn[1,9999]But I always told you I was fiiine...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev91:175",
    "jp": "#Kn[1,14]ああ、なんか腹立ってきた！　#n一発叩かせなさい！",
-   "en": "",
+   "en": "#Kn[1,14]Argh, now I'm getting mad!#nLet me smack you, just once!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev91:177",
    "jp": "#Kn[1,9999]ええ！？　#nそんな！　私は何も…！　#nマスター助けて下さい！",
-   "en": "",
+   "en": "#Kn[1,9999]Whaaat!? No! I didn't do anything...!#nMaster, please help me!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev91:179",
    "jp": "助ける",
-   "en": "",
+   "en": "Help her",
    "box": "choice"
   },
   {
    "id": "ev91:180",
    "jp": "助けない",
-   "en": "",
+   "en": "Don't help her",
    "box": "choice"
   },
   {
    "id": "ev91:185",
    "jp": "#Kn[1,14]あ、マスターはムラサキの#n味方なんですね！　もう！",
-   "en": "",
+   "en": "#Kn[1,14]Oh, so you're on Murasaki's#nside, Master! Honestly!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev91:187",
    "jp": "#Kn[1,9999]あ、ありがとうございます",
-   "en": "",
+   "en": "#Kn[1,9999]Th-Thank you very much.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev91:189",
    "jp": "#Kn[1,14]でも、見てなさいよぉ…#n絶対に…",
-   "en": "",
+   "en": "#Kn[1,14]But just you waaait...#nI am so going to...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev91:191",
    "jp": "#Kn[1,9999]ひーーん…レイアが怖いよう…",
-   "en": "",
+   "en": "#Kn[1,9999]Eeeep... Leia's scaring me...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev91:195",
    "jp": "#Kn[0,0]ええっ！？　そんなぁ",
-   "en": "",
+   "en": "#Kn[0,0]Whaaat!? Oh, nooo...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev91:197",
    "jp": "#Kn[0,9999]#Kn[1,14]ふふっ！　#nマスターも気持ちは同じよ！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,14]Hah! See? The Master#nfeels the same way I do!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev91:198",
    "jp": "#Kn[1,9999]よくも要らない気を使わせて#nくれたわね！",
-   "en": "",
+   "en": "#Kn[1,9999]How dare you make us#nall worry over nothing!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev91:200",
    "jp": "レイア、それは逆切れ…",
-   "en": "",
+   "en": "Leia, you can't get mad at#nme for your own mistake...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev91:202",
    "jp": "#Kn[1,14]うるさーーい！",
-   "en": "",
+   "en": "#Kn[1,14]Shut uuuup!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev91:203",
    "jp": "#Kn[1,9999]ひゃーーーー！",
-   "en": "",
+   "en": "#Kn[1,9999]Eeeeeek!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev91:209",
    "jp": "#Kn[1,6]んと…一件落着？",
-   "en": "",
+   "en": "#Kn[1,6]Umm... Case closed?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev91:211",
    "jp": "#Kn[1,9999]かな？　はは…",
-   "en": "",
+   "en": "#Kn[1,9999]I guess so? Ahaha...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   }
  ]
 }

@@ -3,286 +3,286 @@
   {
    "id": "ev84:76",
    "jp": "#Kn[0,4]１、２、３…#n１、２、３…",
-   "en": "",
+   "en": "#Kn[0,4]One, two, three... One, two, three...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev84:78",
    "jp": "#Kn[0,9999]セレナさん…#nなにをしてるんですか？",
-   "en": "",
+   "en": "#Kn[0,9999]Serena-san... What are you doing?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev84:79",
    "jp": "え？　なにって…#n編み物ですよ？",
-   "en": "",
+   "en": "Hm? What am I doing...?#nI am knitting, of course.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev84:81",
    "jp": "#Kn[1,0]…えっ！？",
-   "en": "",
+   "en": "#Kn[1,0]...Huh!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev84:82",
    "jp": "#Kn[1,9999]…？　#nあ、順番が…#n多分こうですよね…",
-   "en": "",
+   "en": "#Kn[1,9999]...? Oh, I have the order#nwrong... It must go like this...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev84:84",
    "jp": "#Kn[1,6]な、何を編んでるんだろう…#nほつれた毛玉を解いてるのかと#n思ってた…",
-   "en": "",
+   "en": "#Kn[1,6]Wh-What is she knitting...? I#nthought she was untangling#na frayed ball of yarn...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev84:85",
    "jp": "#Kn[1,9999]#Kn[0,4]はい、完成です！",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,4]There, all finished!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev84:87",
    "jp": "#Kn[0,9999]#Kn[1,0]ええっ！？",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,0]Whaaat!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev84:88",
    "jp": "#Kn[1,9999]…ん？",
-   "en": "",
+   "en": "#Kn[1,9999]...Hm?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev84:90",
    "jp": "編み終わりの伏せ止めを#nしてるように見えなかった…#nって、そうじゃなくて",
-   "en": "",
+   "en": "It didn't look at all like she#nwas binding off the last row...#nNo, wait, that's not the point.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev84:91",
    "jp": "#Kn[1,6]あの…#nそれは何なんでしょう…？",
-   "en": "",
+   "en": "#Kn[1,6]Um... What exactly is that...?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev84:92",
    "jp": "#Kn[1,9999]え？　#nああ、ごめんなさいこれじゃ#n解りにくいですよね",
-   "en": "",
+   "en": "#Kn[1,9999]Pardon? Oh, I am sorry. It#nmust be hard to tell like this.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev84:94",
    "jp": "ああ、そうだったんですね。#n広げて使うものな…",
-   "en": "",
+   "en": "Oh, so that's what it was. It's#nsomething you spread out to...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev84:95",
    "jp": "#Kn[0,4]はい♪　#nこれでわかりますよね？",
-   "en": "",
+   "en": "#Kn[0,4]There ♪ Now you#ncan tell, can you not?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev84:97",
    "jp": "#Kn[0,9999]#Kn[1,6]な、何がなんだかわからない#nです…",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,6]I-I have absolutely#nno idea what it is...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev84:98",
    "jp": "#Kn[1,9999]マスター喜んで下さるかしら？",
-   "en": "",
+   "en": "#Kn[1,9999]Will the Master be#npleased with it, I wonder?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev84:99",
    "jp": "マ、マスターに…？",
-   "en": "",
+   "en": "I-It's for the Master...?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev84:100",
    "jp": "ええ、お部屋にいらっしゃる#nかしら…",
-   "en": "",
+   "en": "Yes. I wonder if he is in his room...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev84:108",
    "jp": "マスター、失礼致します。#n突然押しかけてしまい、#n申し訳ありません…",
-   "en": "",
+   "en": "Pardon me, Master. I am sorry#nto drop in on you so suddenly...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev84:110",
    "jp": "失礼します…",
-   "en": "",
+   "en": "Excuse us...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev84:112",
    "jp": "こちら、趣味で編んでみたの#nですが、マスターにと思い#nまして…",
-   "en": "",
+   "en": "I knitted this as a hobby,#nand I thought that you might#nlike to have it, Master...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev84:113",
    "jp": "ちょっと季節に合わないかも#nしれませんが、如何で#nしょうか？",
-   "en": "",
+   "en": "It may not quite suit the#nseason, but what do you think?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev84:114",
    "jp": "少しだけでも、身に着けて#n頂けませんか？",
-   "en": "",
+   "en": "Would you try it on,#nif only for a moment?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev84:116",
    "jp": "かぶる",
-   "en": "",
+   "en": "Put it on your head",
    "box": "choice"
   },
   {
    "id": "ev84:117",
    "jp": "着る",
-   "en": "",
+   "en": "Wear it as a top",
    "box": "choice"
   },
   {
    "id": "ev84:118",
    "jp": "羽織る",
-   "en": "",
+   "en": "Drape it over you",
    "box": "choice"
   },
   {
    "id": "ev84:121",
    "jp": "なるほど、確かにあの毛糸の#n塊は帽子に見えないことも#nないです",
-   "en": "",
+   "en": "I see! It's true, that lump of yarn does#nnot entirely fail to look like a hat.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev84:122",
    "jp": "流石です、マスター！",
-   "en": "",
+   "en": "Brilliant as ever, Master!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev84:126",
    "jp": "一見無茶に見えますが、#n広げて無理やり袖を通すと#nデザイン重視の服にも…",
-   "en": "",
+   "en": "It looks impossible at first, but if#nyou stretch it out and force your#narms in, it could be a designer top...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev84:127",
    "jp": "凄いです、マスター！",
-   "en": "",
+   "en": "Simply amazing, Master!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev84:131",
    "jp": "あ、そうか…ブチブチ音が#nしてますが、広げて羽織れば#nショールっぽいです",
-   "en": "",
+   "en": "Oh, of course... I can hear it#nsnapping, but spread out and draped#nlike that, it's rather like a shawl.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev84:132",
    "jp": "納得です、マスター！",
-   "en": "",
+   "en": "I'm fully convinced, Master!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev84:136",
    "jp": "#Kn[0,0]あ！　#n違うんですよ、マスター",
-   "en": "",
+   "en": "#Kn[0,0]Ah! No, not like that, Master.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev84:138",
    "jp": "#Kn[0,9999]#Kn[1,6]ち、違うんですね…",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,6]S-So that's not it...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev84:140",
    "jp": "#Kn[1,9999]#Kn[0,4]マフラーはこうやって…#nはい、できました",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,4]A scarf goes on like#nthis... There, all done.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev84:141",
    "jp": "#Kn[0,9999]#Kn[1,6]マ、マフラー…ですか",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,6]A... A scarf, is it...?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev84:142",
    "jp": "#Kn[1,9999]#Kn[0,4]マフラーをあんなつけ方したり#nして…やんちゃで可愛いですよ#nマスター♪",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,4]Wearing a scarf like that... You#nare so adorably playful, Master ♪",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev84:143",
    "jp": "#Kn[0,9999]セレナさんが幸せそうに#nしてるんだし、ここは黙って#nおこう…",
-   "en": "",
+   "en": "#Kn[0,9999]Serena-san looks so happy, so#nI'd better keep quiet about it...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev84:144",
    "jp": "#Kn[0,4]それでは、また自信作が#n出来たらお持ちしますね",
-   "en": "",
+   "en": "#Kn[0,4]Well then, I will bring you my next#nmasterpiece when it is done.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev84:146",
    "jp": "#Kn[0,9999]#Kn[1,0]じ、自信作…！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,0]M-Masterpiece...!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev84:147",
    "jp": "#Kn[1,9999]ふふふ…",
-   "en": "",
+   "en": "#Kn[1,9999]Heh heh heh...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   }
  ]
 }

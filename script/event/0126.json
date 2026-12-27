@@ -3,9 +3,9 @@
   {
    "id": "ev126:75",
    "jp": "#Kn[0,4]アイテムをＧＥＴ～！#Kn[0,9999]",
-   "en": "",
+   "en": "#Kn[0,4]Item GET!#Kn[0,9999]",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   }
  ]
 }

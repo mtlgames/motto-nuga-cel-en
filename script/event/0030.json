@@ -3,100 +3,100 @@
   {
    "id": "ev30:76",
    "jp": "ここに絶対なにかあるはず…。#n『#Color[3]欠落たる異聞書#Color[0]』の秘密が…",
-   "en": "",
+   "en": "There must be something here...#nThe secret of the '#Color[3]Lost Apocrypha#Color[0]'...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "アン"
   },
   {
    "id": "ev30:77",
    "jp": "あった！",
-   "en": "",
+   "en": "Found it!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "アン"
   },
   {
    "id": "ev30:80",
    "jp": "#Kn[0,0]！？　ま、まさか…そんな！！",
-   "en": "",
+   "en": "#Kn[0,0]!? N-No... It can't be!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "アン"
   },
   {
    "id": "ev30:82",
    "jp": "#Kn[0,9999]早くこのことを知らせ#nなくては…",
-   "en": "",
+   "en": "#Kn[0,9999]I must let them know#nabout this at once...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "アン"
   },
   {
    "id": "ev30:84",
    "jp": "そうは行かない…",
-   "en": "",
+   "en": "Can't let you do that...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev30:86",
    "jp": "#Kn[0,0]お前は…#nラミュウ・ベリアス！？",
-   "en": "",
+   "en": "#Kn[0,0]You're... Lamyu Belias!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "アン"
   },
   {
    "id": "ev30:87",
    "jp": "#Kn[0,9999]アン…あんたには#n色々世話になったねぇ…",
-   "en": "",
+   "en": "#Kn[0,9999]Ann... You've done an awful#nlot for me, sweetheart...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev30:89",
    "jp": "残念だがあんたには#nここで死んでもらうよ！！",
-   "en": "",
+   "en": "Sorry to say, but this#nis where you die!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev30:90",
    "jp": "#Kn[0,0]ラミュウ…#nなぜこんな所に！？　#nなぜジャマをする！？",
-   "en": "",
+   "en": "#Kn[0,0]Lamyu... What are you doing here!?#nWhy are you getting in my way!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "アン"
   },
   {
    "id": "ev30:91",
    "jp": "#Kn[0,9999]フッ、ジャマ？　#n　あははははは！",
-   "en": "",
+   "en": "#Kn[0,9999]Heh. In your way? Ahahahaha!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev30:93",
    "jp": "そうだよ！　#nアンタはジャマなんだよ！　#nザンビ軍にとってはな！！",
-   "en": "",
+   "en": "That's right! You're the one in the#nway! In the way of the Zanbi Army!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev30:94",
    "jp": "#Kn[0,0]ザンビ軍だとッ！？　#nお前、まさか！",
-   "en": "",
+   "en": "#Kn[0,0]The Zanbi Army!? You#ncan't mean you've...!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "アン"
   },
   {
    "id": "ev30:96",
    "jp": "#Kn[0,9999]は、はははは！　この力！　#n比類なき力！　これでセレナを#n繋ぎ止められる！　ははぁッ！",
-   "en": "",
+   "en": "#Kn[0,9999]Ha, hahaha! This power! This#nmatchless power! With this I#ncan keep hold of Serena! Haha!",
    "box": "dialogue",
    "speaker": "ラミュウ"
   },
   {
    "id": "ev30:98",
    "jp": "くっ！　なんてことっ！？",
-   "en": "",
+   "en": "Kh! How could this happen!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "アン"
   }
  ]
 }

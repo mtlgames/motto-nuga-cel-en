@@ -3,175 +3,175 @@
   {
    "id": "OriginArea:0:0",
    "jp": "ダミー",
-   "en": "",
+   "en": "Dummy",
    "box": "OriginArea.0",
    "max": 31
   },
   {
    "id": "OriginArea:1:0",
    "jp": "ミナト",
-   "en": "",
+   "en": "Minato",
    "box": "OriginArea.0",
    "max": 31
   },
   {
    "id": "OriginArea:2:0",
    "jp": "シブヤ",
-   "en": "",
+   "en": "Shibuya",
    "box": "OriginArea.0",
    "max": 31
   },
   {
    "id": "OriginArea:3:0",
    "jp": "トシマ",
-   "en": "",
+   "en": "Toshima",
    "box": "OriginArea.0",
    "max": 31
   },
   {
    "id": "OriginArea:4:0",
    "jp": "オオタ",
-   "en": "",
+   "en": "Ota",
    "box": "OriginArea.0",
    "max": 31
   },
   {
    "id": "OriginArea:5:0",
    "jp": "チヨダ",
-   "en": "",
+   "en": "Chiyoda",
    "box": "OriginArea.0",
    "max": 31
   },
   {
    "id": "OriginArea:6:0",
    "jp": "チュウオウ",
-   "en": "",
+   "en": "Chuo",
    "box": "OriginArea.0",
    "max": 31
   },
   {
    "id": "OriginArea:7:0",
    "jp": "シンジュク",
-   "en": "",
+   "en": "Shinjuku",
    "box": "OriginArea.0",
    "max": 31
   },
   {
    "id": "OriginArea:8:0",
    "jp": "サイタマ",
-   "en": "",
+   "en": "Saitama",
    "box": "OriginArea.0",
    "max": 31
   },
   {
    "id": "OriginArea:9:0",
    "jp": "セタガヤ",
-   "en": "",
+   "en": "Setagaya",
    "box": "OriginArea.0",
    "max": 31
   },
   {
    "id": "OriginArea:10:0",
    "jp": "スギナミ",
-   "en": "",
+   "en": "Suginami",
    "box": "OriginArea.0",
    "max": 31
   },
   {
    "id": "OriginArea:11:0",
    "jp": "ネリマ",
-   "en": "",
+   "en": "Nerima",
    "box": "OriginArea.0",
    "max": 31
   },
   {
    "id": "OriginArea:12:0",
    "jp": "イタバシ",
-   "en": "",
+   "en": "Itabashi",
    "box": "OriginArea.0",
    "max": 31
   },
   {
    "id": "OriginArea:13:0",
    "jp": "アダチ",
-   "en": "",
+   "en": "Adachi",
    "box": "OriginArea.0",
    "max": 31
   },
   {
    "id": "OriginArea:14:0",
    "jp": "キタ",
-   "en": "",
+   "en": "Kita",
    "box": "OriginArea.0",
    "max": 31
   },
   {
    "id": "OriginArea:15:0",
    "jp": "カツシカ",
-   "en": "",
+   "en": "Katsushika",
    "box": "OriginArea.0",
    "max": 31
   },
   {
    "id": "OriginArea:16:0",
    "jp": "エドガワ",
-   "en": "",
+   "en": "Edogawa",
    "box": "OriginArea.0",
    "max": 31
   },
   {
    "id": "OriginArea:17:0",
    "jp": "コウトウ",
-   "en": "",
+   "en": "Koto",
    "box": "OriginArea.0",
    "max": 31
   },
   {
    "id": "OriginArea:18:0",
    "jp": "スミダ",
-   "en": "",
+   "en": "Sumida",
    "box": "OriginArea.0",
    "max": 31
   },
   {
    "id": "OriginArea:19:0",
    "jp": "アラカワ",
-   "en": "",
+   "en": "Arakawa",
    "box": "OriginArea.0",
    "max": 31
   },
   {
    "id": "OriginArea:20:0",
    "jp": "タイトウ",
-   "en": "",
+   "en": "Taito",
    "box": "OriginArea.0",
    "max": 31
   },
   {
    "id": "OriginArea:21:0",
    "jp": "ブンキョウ",
-   "en": "",
+   "en": "Bunkyo",
    "box": "OriginArea.0",
    "max": 31
   },
   {
    "id": "OriginArea:22:0",
    "jp": "ナカノ",
-   "en": "",
+   "en": "Nakano",
    "box": "OriginArea.0",
    "max": 31
   },
   {
    "id": "OriginArea:23:0",
    "jp": "メグロ",
-   "en": "",
+   "en": "Meguro",
    "box": "OriginArea.0",
    "max": 31
   },
   {
    "id": "OriginArea:24:0",
    "jp": "シナガワ",
-   "en": "",
+   "en": "Shinagawa",
    "box": "OriginArea.0",
    "max": 31
   }

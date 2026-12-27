@@ -3,363 +3,363 @@
   {
    "id": "ev88:77",
    "jp": "マスター、いらっしゃいます？　#n失礼しますね",
-   "en": "",
+   "en": "Master, are you there?#nI'm coming in, okay?",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev88:79",
    "jp": "突然すいません…実は#nお願いしたい事がありまして",
-   "en": "",
+   "en": "Sorry to barge in like this... The#nthing is, I've got a favor to ask.",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev88:80",
    "jp": "最近ムラサキの体の調子が#n良くないようなんです",
-   "en": "",
+   "en": "Murasaki hasn't been#nfeeling very well lately.",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev88:81",
    "jp": "元気付けてあげたいので#nマスター、一緒にお見舞いに#n行きませんか？",
-   "en": "",
+   "en": "I want to cheer her up, so would you#ncome with me to visit her, Master?",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev88:83",
    "jp": "行く",
-   "en": "",
+   "en": "Go",
    "box": "choice"
   },
   {
    "id": "ev88:84",
    "jp": "行かない",
-   "en": "",
+   "en": "Don't go",
    "box": "choice"
   },
   {
    "id": "ev88:88",
    "jp": "ありがとうございますじゃあ、#n早速いきましょうか",
-   "en": "",
+   "en": "Thank you so much! Let's#nhead right over, then.",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev88:96",
    "jp": "そ、そうですか…#nでは私だけで行ってきます#n失礼しました…",
-   "en": "",
+   "en": "O-Oh, I see... Then I'll go by#nmyself. Sorry to bother you...",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev88:108",
    "jp": "はい？",
-   "en": "",
+   "en": "Yes?",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev88:110",
    "jp": "私～、入るわよ？",
-   "en": "",
+   "en": "It's meee. I'm coming in, okay?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev88:111",
    "jp": "ええ、入って",
-   "en": "",
+   "en": "Sure, come in.",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev88:121",
    "jp": "お邪魔しま～す",
-   "en": "",
+   "en": "Pardon the intrusion~",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev88:123",
    "jp": "いらっしゃい…あ、あれ？　#nマスター？",
-   "en": "",
+   "en": "Welcome... Huh? Oh? Master?",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev88:124",
    "jp": "一緒にどうかな、と思って#n連れてきたわ",
-   "en": "",
+   "en": "I figured you'd like the company,#nso I brought him along.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev88:126",
    "jp": "レイア、そんな言い方…#nケホケホッ",
-   "en": "",
+   "en": "Leia, don't say it like#nthat... *Cough cough*!",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev88:128",
    "jp": "大丈夫か聞く",
-   "en": "",
+   "en": "Ask if she's okay",
    "box": "choice"
   },
   {
    "id": "ev88:129",
    "jp": "無視する",
-   "en": "",
+   "en": "Ignore it",
    "box": "choice"
   },
   {
    "id": "ev88:132",
    "jp": "え、あ、はい…元気ですよ？　#nケホケホッ",
-   "en": "",
+   "en": "Huh? Oh, yes... I'm fine,#nreally. *Cough cough*!",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev88:133",
    "jp": "元気って言ったそばから咳を#nするってどうなのよ…",
-   "en": "",
+   "en": "You say you're fine, and the very#nnext second you're coughing...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev88:135",
    "jp": "た、たまたまです…#nちょっと喉がからんで…#nケホケホッ！",
-   "en": "",
+   "en": "Th-That was just by chance...#nI had a little tickle in my#nthroat... *Cough cough*!",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev88:136",
    "jp": "はいはい、分かったからじっと#nしてなさい",
-   "en": "",
+   "en": "Yeah, yeah, I get it.#nNow just keep still.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev88:138",
    "jp": "…はい",
-   "en": "",
+   "en": "...Okay.",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev88:145",
    "jp": "#Kn[1,14]ほらじっとしてなさい！",
-   "en": "",
+   "en": "#Kn[1,14]Come on, keep still!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev88:147",
    "jp": "#Kn[1,9999]うう…はい",
-   "en": "",
+   "en": "#Kn[1,9999]Uuu... Okay.",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev88:151",
    "jp": "ええっと…お茶入れるわね？　#nどこだったかしら…",
-   "en": "",
+   "en": "Let's see... I'll make some tea,#nokay? Now, where was it...?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev88:153",
    "jp": "そこの戸棚の一番上です…#n手伝います…あわっ！",
-   "en": "",
+   "en": "It's on the top shelf of that#ncupboard... I'll help you... Awah!",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev88:159",
    "jp": "わ、ムラサキ！",
-   "en": "",
+   "en": "Whoa, Murasaki!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev88:161",
    "jp": "無視する",
-   "en": "",
+   "en": "Ignore it",
    "box": "choice"
   },
   {
    "id": "ev88:162",
    "jp": "支える",
-   "en": "",
+   "en": "Catch her",
    "box": "choice"
   },
   {
    "id": "ev88:166",
    "jp": "#Kn[0,0]うぎゅ！！",
-   "en": "",
+   "en": "#Kn[0,0]Oof!!",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev88:168",
    "jp": "#Kn[0,9999]#Kn[1,14]ほらぁ！　#nいいから座ってなさい！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,14]See!? Just sit down already!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev88:170",
    "jp": "#Kn[1,9999]はい…",
-   "en": "",
+   "en": "#Kn[1,9999]Okay...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev88:177",
    "jp": "す、すいません…#nマスター",
-   "en": "",
+   "en": "I-I'm sorry... Master.",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev88:178",
    "jp": "#Kn[0,10]も、もう大丈夫ですから…#nそ、その…手を…",
-   "en": "",
+   "en": "#Kn[0,10]I-I'm all right now, so...#nu-um... your hand...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev88:180",
    "jp": "#Kn[0,9999]放っておくとまた転ぶから暫く#nそうしておいて貰えませんか？　#nマスター",
-   "en": "",
+   "en": "#Kn[0,9999]She'll only fall over again if#nyou let go, so could you stay#nlike that for a while, Master?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev88:182",
    "jp": "もう！　レイア！",
-   "en": "",
+   "en": "Oh, honestly! Leia!",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev88:184",
    "jp": "手を離す",
-   "en": "",
+   "en": "Let go of her hand",
    "box": "choice"
   },
   {
    "id": "ev88:185",
    "jp": "一声かけてから手を離す",
-   "en": "",
+   "en": "Tell her, then let go",
    "box": "choice"
   },
   {
    "id": "ev88:189",
    "jp": "う、わわっ！　#nうぎゅ！",
-   "en": "",
+   "en": "Wa-Wawah! Oof!",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev88:195",
    "jp": "ちょっと、大丈夫？　#n自分で大丈夫って言ったん#nだから立たないと…",
-   "en": "",
+   "en": "Hey, are you okay? You said#nyou were fine, so you've#ngot to stay on your feet...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev88:197",
    "jp": "は、鼻が…",
-   "en": "",
+   "en": "M-My nose...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev88:199",
    "jp": "綺麗に顔から転んだわね…#nあ、鼻血が出てるわよ？",
-   "en": "",
+   "en": "You landed smack on your#nface... Oh, your nose is bleeding.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev88:201",
    "jp": "#Kn[0,0]え！？　やだ…",
-   "en": "",
+   "en": "#Kn[0,0]What!? Oh, no...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev88:203",
    "jp": "#Kn[0,9999]ちゃんと押さえてないと垂れて#n格好悪いわよ～",
-   "en": "",
+   "en": "#Kn[0,9999]Keep it pinched, or it'll drip,#nand that's not a good look~",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev88:205",
    "jp": "うう…",
-   "en": "",
+   "en": "Uuu...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev88:210",
    "jp": "あ、はい…#nありがとうございます",
-   "en": "",
+   "en": "Oh, yes... Thank you very much.",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev88:212",
    "jp": "ん～マスターは紳士ねぇ",
-   "en": "",
+   "en": "Mmm, what a gentleman#nyou are, Master.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev88:223",
    "jp": "はい、お茶",
-   "en": "",
+   "en": "Here, your tea.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev88:225",
    "jp": "ありがとう…",
-   "en": "",
+   "en": "Thank you...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev88:226",
    "jp": "本当に調子悪かったら医療班の#nところに行きなさいよ？",
-   "en": "",
+   "en": "If you really do feel bad, go and#nsee the medical team, okay?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev88:228",
    "jp": "うん、解った…#n大丈夫なんだけどな…",
-   "en": "",
+   "en": "Yeah, okay... I'm really#nall right, though...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev88:230",
    "jp": "はいはい…それじゃあいくわ。#nあんまり長居しても悪いし",
-   "en": "",
+   "en": "Sure, sure... Well, we'll be going.#nWe shouldn't stay too long.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev88:231",
    "jp": "うん、じゃあね…",
-   "en": "",
+   "en": "Okay, see you...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   }

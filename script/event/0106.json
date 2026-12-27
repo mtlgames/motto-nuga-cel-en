@@ -3,23 +3,23 @@
   {
    "id": "ev106:76",
    "jp": "マスター、ようこそ…#n今新しいお香を試していた#nところなんです",
-   "en": "",
+   "en": "Welcome, Master... I was#njust trying out a new incense.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev106:77",
    "jp": "#Kn[2,4]なんでも、異性に対して積極的#nな気持ちになるお香だとか#n…ふふ、冗談です",
-   "en": "",
+   "en": "#Kn[2,4]They say it makes one feel rather#nforward toward the opposite#nsex... Heh heh, I am joking.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev106:78",
    "jp": "#Kn[2,9999]ほ、本当ですよ？",
-   "en": "",
+   "en": "#Kn[2,9999]I-I really am, you know?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   }
  ]
 }

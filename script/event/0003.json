@@ -3,121 +3,121 @@
   {
    "id": "ev3:76",
    "jp": "さて、どうしたものかしら。#n戦闘準備出来てると#n思ってたんだけど…",
-   "en": "",
+   "en": "Now then, what should#nwe do? I thought we were#nall ready for battle, but...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev3:78",
    "jp": "まずは、コスチュームの確保を#n優先するべきですね",
-   "en": "",
+   "en": "First of all, we should make#nsecuring costumes our priority.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev3:79",
    "jp": "その後人員が不足するよう#nでしたら募集をするのが#n宜しいかと",
-   "en": "",
+   "en": "After that, if we find ourselves#nshort of people, I believe#nit would be best to recruit.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev3:82",
    "jp": "コスチュームってことは#n赤槍だね！",
-   "en": "",
+   "en": "If it's costumes, that#nmeans the Red Spear!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev3:85",
    "jp": "そうそう。#n赤槍さんなら何でも#n揃うからね",
-   "en": "",
+   "en": "That's right. You can get#nanything at the Red Spear.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev3:88",
    "jp": "ピヨちゃん昨日も#n行ってたよね？",
-   "en": "",
+   "en": "Piyo-chan, you went there#nyesterday too, didn't you?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev3:91",
    "jp": "またお菓子買ったんでしょ？",
-   "en": "",
+   "en": "You bought more sweets, didn't you?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev3:92",
    "jp": "ちゃんとジュースも買ったよ！",
-   "en": "",
+   "en": "I made sure to buy juice, too!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev3:93",
    "jp": "いや、ちゃんとっていうか…",
-   "en": "",
+   "en": "Is that what you call \"making sure\"...?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev3:96",
    "jp": "そんなに毎日お菓子食べると#n太っちゃうよ？",
-   "en": "",
+   "en": "If you eat sweets every single day#nlike that, you'll get fat, you know?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev3:98",
    "jp": "そうよ、服は着まわすんだから#n体型変えるんじゃないわよ？",
-   "en": "",
+   "en": "That's right. We share these#nclothes, so don't you go#nchanging your figure, okay?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev3:101",
    "jp": "わかってるよ～…あ！　今日は#nピヨコ饅頭Ｚの発売日だ！　#nちょっと行ってくる～",
-   "en": "",
+   "en": "I knooow... Oh! Piyoko Bun Z goes#non sale today! I'll be right baaack!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev3:104",
    "jp": "#Kn[1,14]ちょっとピヨ！　#nんもう！",
-   "en": "",
+   "en": "#Kn[1,14]Hey, Piyo! Oh, honestly!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev3:106",
    "jp": "#Kn[1,9999]あんなに毎日走り回ってるん#nだし、大丈夫ですよきっと…",
-   "en": "",
+   "en": "#Kn[1,9999]She runs around so much every#nday, I'm sure she'll be all right...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev3:107",
    "jp": "行き過ぎるところがあったら#nまた私が言いますから…#nケホケホ",
-   "en": "",
+   "en": "If she ever goes too far,#nI'll have another word#nwith her... *cough cough*",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev3:108",
    "jp": "う～ん…解ったわ、でも、#nムラサキ、あなたは逆にもっと#n食べないと駄目よ？",
-   "en": "",
+   "en": "Hmm... All right. But you,#nMurasaki, are the opposite.#nYou need to eat more, okay?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev3:109",
    "jp": "はい…ふふふ",
-   "en": "",
+   "en": "Okay... Hee hee.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   }
  ]
 }

@@ -3,387 +3,387 @@
   {
    "id": "ev49:76",
    "jp": "ここにいては危険にゃ！　#nたしかこの森の奥には、#nロストヴィレッジがあったはず",
-   "en": "",
+   "en": "Mrow! It's dangerous to stay here!#nI'm sure the Lost Village was#nsomewhere deep in this forest.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev49:77",
    "jp": "ひとまずそこで姿を隠すにゃ！",
-   "en": "",
+   "en": "Let's go into hiding there for meow!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev49:79",
    "jp": "ロストヴィレッジ…",
-   "en": "",
+   "en": "The Lost Village...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev49:80",
    "jp": "大昔に滅んじゃって#nそのままになっている村よ！",
-   "en": "",
+   "en": "It's the village that died out ages#nago and was left just as it was!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev49:81",
    "jp": "人からも魔族からも#n見向きもされてないから#n隠れるのに都合が良いわ！",
-   "en": "",
+   "en": "Neither humans nor demons#ngive it a second look, so it's#nthe perfect place to hide!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev49:82",
    "jp": "…わかりました。#nマスター、行きましょう",
-   "en": "",
+   "en": "...Understood. Let us go, Master.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev49:85",
    "jp": "！？　#nセレナ…この気配！？",
-   "en": "",
+   "en": "!? Serena... Do you feel that!?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev49:88",
    "jp": "せれなぁ……",
-   "en": "",
+   "en": "Serenaaa......",
    "box": "dialogue",
    "speaker": "ラミュウ"
   },
   {
    "id": "ev49:90",
    "jp": "！？",
-   "en": "",
+   "en": "!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev49:92",
    "jp": "せれなぁ…！",
-   "en": "",
+   "en": "Serenaaa...!",
    "box": "dialogue",
    "speaker": "ラミュウ"
   },
   {
    "id": "ev49:93",
    "jp": "あ、ああ…お姉さま…？",
-   "en": "",
+   "en": "Ah... Dear sister...?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev49:94",
    "jp": "おまえの匂いがしたんだ…#nふふ、姉妹だものねぇ？　#nそれぐらい解るさぁ",
-   "en": "",
+   "en": "I caught your scent... Heh#nheh, we're sisters, ain't#nwe? 'Course I can teeell...",
    "box": "dialogue",
    "speaker": "ラミュウ"
   },
   {
    "id": "ev49:97",
    "jp": "こ、これ魔医学の？　#n魔法攻撃で怪我してる#nみたい…",
-   "en": "",
+   "en": "I-Is this magical medicine?#nIt looks like she's been#nhurt by a magic attack...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev49:100",
    "jp": "お姉さま？　#n私の言葉がわかりますか？　#nお姉さまは怪我をしてるんです",
-   "en": "",
+   "en": "Dear sister? Can you understand#nwhat I am saying? You are injured.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev49:101",
    "jp": "早く手当てを…",
-   "en": "",
+   "en": "We must treat you at once...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev49:103",
    "jp": "セレナァ！　おまえ！　#n心配するのワ私の役メだろお！　#nああああ！　腹立つねぇ！",
-   "en": "",
+   "en": "Serenaaa! You... I'm the one who's#nsupposed to worry! Aaaagh! Damn it!",
    "box": "dialogue",
    "speaker": "ラミュウ"
   },
   {
    "id": "ev49:104",
    "jp": "お姉さま…大丈夫、セレナは#n良い子に言いつけを守ります！　#nだから！",
-   "en": "",
+   "en": "Dear sister... It is all right,#nSerena will be a good girl and#ndo as you say! So please!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev49:105",
    "jp": "あああ！　お前がセレナだから#nこんなことになるんだよぉ。#nお前も私になるんだぁ！",
-   "en": "",
+   "en": "Aaaah! It's all 'cause you're#nSerena! That's why it's like#nthiiis! You'll turn into me, tooo!",
    "box": "dialogue",
    "speaker": "ラミュウ"
   },
   {
    "id": "ev49:108",
    "jp": "正気を失ってるみたいね…#nやるしかないわ、セレナ…",
-   "en": "",
+   "en": "She seems to have lost her mind... We#nhave no choice but to fight, Serena...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev49:110",
    "jp": "せぇぇれぇなああああ！",
-   "en": "",
+   "en": "Seeeereeeenaaaaa!",
    "box": "dialogue",
    "speaker": "ラミュウ"
   },
   {
    "id": "ev49:112",
    "jp": "お姉さま！　",
-   "en": "",
+   "en": "Dear sister!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev49:202",
    "jp": "がッ！！　#nぐぅうぅぅ…！",
-   "en": "",
+   "en": "Gah!! Grrr... Gaaah...!",
    "box": "dialogue",
    "speaker": "ラミュウ"
   },
   {
    "id": "ev49:204",
    "jp": "お姉さまっ！",
-   "en": "",
+   "en": "Dear sister!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev49:206",
    "jp": "待ちな…！　#nそれ以上寄るんじゃないよ！",
-   "en": "",
+   "en": "Hold it...! Don't you come any closer!",
    "box": "dialogue",
    "speaker": "ラミュウ"
   },
   {
    "id": "ev49:208",
    "jp": "お、お姉さま！？　#n正気に戻ったんですね！",
-   "en": "",
+   "en": "D-Dear sister!? You have#ncome back to your senses!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev49:210",
    "jp": "はっ…もうどこからが正気で#nそうじゃなかったか#n判らなくなっちまったよ…",
-   "en": "",
+   "en": "Hah... I can't even tell anymore when#nI was sane and when I wasn't...",
    "box": "dialogue",
    "speaker": "ラミュウ"
   },
   {
    "id": "ev49:212",
    "jp": "今、手当てを…！",
-   "en": "",
+   "en": "Let me tend to your wounds...!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev49:214",
    "jp": "だから近寄るんじゃないって#n言ってんだろッ！！　#n何度も言わせんじゃないよ！",
-   "en": "",
+   "en": "I said stay away from me, damn#nit!! Don't make me keep saying it!",
    "box": "dialogue",
    "speaker": "ラミュウ"
   },
   {
    "id": "ev49:216",
    "jp": "ど、どうして…？",
-   "en": "",
+   "en": "Wh-Why...?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev49:218",
    "jp": "あんたが…大嫌いだからさ",
-   "en": "",
+   "en": "'Cause I... hate you.",
    "box": "dialogue",
    "speaker": "ラミュウ"
   },
   {
    "id": "ev49:222",
    "jp": "（体が変異しきって、邪法の#n物質になっている…ラミュウ…#nあなたセレナを守るために…）",
-   "en": "",
+   "en": "(Her body's become the very#nstuff of the evil arts... Lamyu...#nYou're protecting Serena...)",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev49:226",
    "jp": "じゃあね…セレナ…",
-   "en": "",
+   "en": "So long... Serena...",
    "box": "dialogue",
    "speaker": "ラミュウ"
   },
   {
    "id": "ev49:228",
    "jp": "ど、どこへ行くんです！？　#nお姉さま！！",
-   "en": "",
+   "en": "Wh-Where are you#ngoing!? Dear sister!!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev49:230",
    "jp": "どこへ行こうと#n私の勝手だ！",
-   "en": "",
+   "en": "Where I go is my own damn business!",
    "box": "dialogue",
    "speaker": "ラミュウ"
   },
   {
    "id": "ev49:231",
    "jp": "おまえは自分の道を#n行くんだろ！　#n道草食ってんじゃないよ！",
-   "en": "",
+   "en": "You're gonna walk your own#nroad, ain't you!? Then don't#ngo dawdling along the way!",
    "box": "dialogue",
    "speaker": "ラミュウ"
   },
   {
    "id": "ev49:233",
    "jp": "！？",
-   "en": "",
+   "en": "!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev49:236",
    "jp": "ふん……",
-   "en": "",
+   "en": "Hmph......",
    "box": "dialogue",
    "speaker": "ラミュウ"
   },
   {
    "id": "ev49:239",
    "jp": "お姉さま…",
-   "en": "",
+   "en": "Dear sister...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev49:241",
    "jp": "セレナ、マスター#n急ぎましょう！",
-   "en": "",
+   "en": "Serena, Master, let's hurry!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev49:242",
    "jp": "ザンビ軍に騒ぎを聞きつけ#nられてるかもしれないわ！",
-   "en": "",
+   "en": "The Zanbi Army might#nhave heard all that noise!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev49:244",
    "jp": "は、はい…",
-   "en": "",
+   "en": "Y-Yes...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev49:253",
    "jp": "ぐ、ぅぅ…#n情けないったら無いねぇ#nはは…",
-   "en": "",
+   "en": "Guh, ughh... Ain't I a#nsorry sight... Hah...",
    "box": "dialogue",
    "speaker": "ラミュウ"
   },
   {
    "id": "ev49:254",
    "jp": "喚いて叫んで負け続けて…",
-   "en": "",
+   "en": "Ranting and screaming and#nlosing, over and over...",
    "box": "dialogue",
    "speaker": "ラミュウ"
   },
   {
    "id": "ev49:255",
    "jp": "あたしは何が欲しかった…？　#nあたしは何がしたかった…？",
-   "en": "",
+   "en": "What was it I wanted...? What#nwas it I was trying to do...?",
    "box": "dialogue",
    "speaker": "ラミュウ"
   },
   {
    "id": "ev49:256",
    "jp": "あたしは誰と…",
-   "en": "",
+   "en": "Who was it I wanted to...",
    "box": "dialogue",
    "speaker": "ラミュウ"
   },
   {
    "id": "ev49:259",
    "jp": "…！",
-   "en": "",
+   "en": "...!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "兵士"
   },
   {
    "id": "ev49:261",
    "jp": "ふふっこれはこれは…、#n偉大なるザンビ様の#n下僕どもじゃないか…",
-   "en": "",
+   "en": "Heh heh. Well, well... If it ain't the#nlackeys of the great Lord Zanbi...",
    "box": "dialogue",
    "speaker": "ラミュウ"
   },
   {
    "id": "ev49:263",
    "jp": "急いでるようだけど、#n悪いねぇ…#nここは通行止めだよ！",
-   "en": "",
+   "en": "You look like you're in a hurry,#nbut sorry, sweethearts...#nThis road's closed!",
    "box": "dialogue",
    "speaker": "ラミュウ"
   },
   {
    "id": "ev49:265",
    "jp": "………",
-   "en": "",
+   "en": "......",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "兵士"
   },
   {
    "id": "ev49:267",
    "jp": "はッ、この程度の人数で#nこの私とやろうってのかい？　#n笑わせんじゃないよッ！！",
-   "en": "",
+   "en": "Hah! You think you can#ntake me on with this puny#nbunch? Don't make me laugh!!",
    "box": "dialogue",
    "speaker": "ラミュウ"
   },
   {
    "id": "ev49:270",
    "jp": "はあああああああッ！！！",
-   "en": "",
+   "en": "Haaaaaaaaah!!!",
    "box": "dialogue",
    "speaker": "ラミュウ"
   },
   {
    "id": "ev49:280",
    "jp": "はあああああああッ！！！",
-   "en": "",
+   "en": "Haaaaaaaaah!!!",
    "box": "dialogue",
    "speaker": "ラミュウ"
   },
   {
    "id": "ev49:282",
    "jp": "この声！",
-   "en": "",
+   "en": "That voice!",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "セレナ"
   },
   {
    "id": "ev49:284",
    "jp": "セレナ！　急いで！",
-   "en": "",
+   "en": "Serena! Hurry!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev49:286",
    "jp": "………お姉さま…",
-   "en": "",
+   "en": ".........Dear sister...",
    "box": "dialogue",
-   "speaker": "ラミュウ"
+   "speaker": "セレナ"
   }
  ]
 }

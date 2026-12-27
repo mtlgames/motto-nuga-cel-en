@@ -3,455 +3,455 @@
   {
    "id": "ev95:75",
    "jp": "（不思議ですわ…なんであんなに#nムキになったのかしら？）",
-   "en": "",
+   "en": "(How strange... Why did#nI get so worked up?)",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev95:76",
    "jp": "（普通に考えれば…#nシブヤで大人しくしていた方が#n良い…）",
-   "en": "",
+   "en": "(Common sense tells me... I ought#nto stay quietly in Shibuya...)",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev95:77",
    "jp": "（いや！　駄目よ！）",
-   "en": "",
+   "en": "(No! That will not do!)",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev95:78",
    "jp": "（…？？　だからどうして？）",
-   "en": "",
+   "en": "(...?? But why will it not?)",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev95:79",
    "jp": "（…むむむ？）",
-   "en": "",
+   "en": "(...Hmmmm?)",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev95:84",
    "jp": "ルゥちゃん？",
-   "en": "",
+   "en": "Ruu-chan?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev95:86",
    "jp": "#Kn[1,0]うわぁあ！！",
-   "en": "",
+   "en": "#Kn[1,0]Uwaaah!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev95:88",
    "jp": "#Kn[1,9999]#Kn[0,0]うひゃああ！！",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,0]Hyaaaah!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev95:90",
    "jp": "#Kn[0,9999]#Kn[1,6]きゅ、急に声をかけるんじゃ#nありません！　#nあと私はルールですわ！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,6]D-Do not speak to me out of#nnowhere! Also, I am Ruru!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev95:92",
    "jp": "#Kn[1,9999]#Kn[0,14]もう！　折角遊びに来たのに#nずっと難しい顔で唸ってて#nピヨつまんない～",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,14]Geez! I came all this way to#nplay, and you just keep groaning#nand frowning. Piyo's bored~",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev95:94",
    "jp": "#Kn[0,9999]ああ、それはごめんなさい…#nちょっと私の心について考えて#nいましたの…",
-   "en": "",
+   "en": "#Kn[0,9999]Ah, do forgive me... I was giving#nsome thought to my own heart...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev95:96",
    "jp": "こころ？",
-   "en": "",
+   "en": "Your heart?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev95:97",
    "jp": "そう、難しいですわよね…#n自分のことなのに…",
-   "en": "",
+   "en": "Yes. It is a difficult thing...#neven though it is my very own...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev95:99",
    "jp": "#Kn[0,4]またまた～ピヨ騙されない#nからね？　どうせ今晩のオカズ#nの事とか考えてたんでしょ？",
-   "en": "",
+   "en": "#Kn[0,4]Oh, suuure, you can't fool Piyo!#nYou were just thinking about#nwhat's for dinner tonight, right?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev95:101",
    "jp": "#Kn[0,9999]#Kn[1,14]ぬうぁあ！　あなたと一緒に#nするんじゃありません！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,14]Nwaaagh! Do not#nlump me in with you!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev95:102",
    "jp": "#Kn[1,9999]#Kn[0,4]うわわ！　追いかけっこだね！　#nこっちこっち～！　",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,4]Wawah! It's a game of tag!#nOver here, over here~!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev95:103",
    "jp": "#Kn[0,9999]待ちなさいピヨ～～ッ！！",
-   "en": "",
+   "en": "#Kn[0,9999]Piyooooo! Come back heeeere!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev95:111",
    "jp": "ひぃ…はぁ…う、うぅ…#nやっぱり、体力勝負では…#nひぃ…はぁ…",
-   "en": "",
+   "en": "Hah... hah... U-Uuu... I knew it, in a#ncontest of stamina... Hah... hah...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev95:113",
    "jp": "#Kn[0,4]ふっふっふ、ピヨの勝ちだね！",
-   "en": "",
+   "en": "#Kn[0,4]Heh heh heh, Piyo wins!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev95:115",
    "jp": "#Kn[0,9999]もう…負けでいいですわよ…#nふぅ…なんだか悩むのが#nバカバカしくなってきましたわ",
-   "en": "",
+   "en": "#Kn[0,9999]Fine... You may have your win...#nPhew... It is starting to feel#nsilly to worry about it at all.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev95:119",
    "jp": "ピヨちゃーーん",
-   "en": "",
+   "en": "Heeeey, Piyo-chan!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev95:122",
    "jp": "#Kn[0,4]あ、マヤちゃんだ",
-   "en": "",
+   "en": "#Kn[0,4]Oh, it's Maya-chan!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev95:124",
    "jp": "#Kn[0,9999]なんだかデジャビュですわね",
-   "en": "",
+   "en": "#Kn[0,9999]I am having a touch of deja vu.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev95:128",
    "jp": "た、たいっ…大変…はっはっ…",
-   "en": "",
+   "en": "It's... t-ter... terrible... Hah... hah...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev95:130",
    "jp": "どうしましたの？",
-   "en": "",
+   "en": "What is the matter?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev95:131",
    "jp": "ま、マスた…マスター…",
-   "en": "",
+   "en": "The M-Mas... The Master...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev95:132",
    "jp": "ミナトのマスターが？",
-   "en": "",
+   "en": "The Master of Minato?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev95:133",
    "jp": "お、お…そっ…わ、れて…",
-   "en": "",
+   "en": "He g-got... a... s... tack...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev95:135",
    "jp": "#Kn[1,0]襲われた！？",
-   "en": "",
+   "en": "#Kn[1,0]He got ATTACKED!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev95:136",
    "jp": "#Kn[1,9999]あのっ…さっき、と…つぜん",
-   "en": "",
+   "en": "#Kn[1,9999]Um... just now... all of a... sudden...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev95:138",
    "jp": "無事でいてっ！！",
-   "en": "",
+   "en": "Please be safe!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev95:141",
    "jp": "あ、ルゥちゃん！",
-   "en": "",
+   "en": "Ah, Ruu-chan!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev95:142",
    "jp": "はぁ！　はぁ！　#n…ふぅ…ふぅ…はああぁぁ…",
-   "en": "",
+   "en": "Hah! Hah! ...Phew...#nphew... Haaaaah...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev95:144",
    "jp": "ねぇねぇマヤちゃん、#nなにがあったの？",
-   "en": "",
+   "en": "Hey, hey, Maya-chan,#nwhat happened?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev95:145",
    "jp": "ああ実は、マスターが赤槍から#nおすそわけでアイスを貰ったの#n…ふぅ、ふぅ",
-   "en": "",
+   "en": "Oh, well, the Master got a#nstack of ice cream cups from#nthe Red Spear... Phew, phew...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev95:147",
    "jp": "#Kn[1,4]おお太っ腹だね！",
-   "en": "",
+   "en": "#Kn[1,4]Ooh, that's so generous!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev95:148",
    "jp": "#Kn[1,9999]凄い沢山だから冷蔵庫に入ら#nなくてね？　急いで食べないと#n溶けちゃうから…ふぅふぅ",
-   "en": "",
+   "en": "#Kn[1,9999]There's so much, it won't fit in#nthe fridge, you see? We've got to#neat it fast or it'll melt... Phew...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev95:149",
    "jp": "#Kn[1,2]急いで走ってきて知らせて#nくれたんだ？",
-   "en": "",
+   "en": "#Kn[1,2]So you ran all the way here to tell us?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev95:150",
    "jp": "#Kn[1,9999]ええ…ふぅふぅ…",
-   "en": "",
+   "en": "#Kn[1,9999]Yes... Phew, phew...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev95:152",
    "jp": "#Kn[1,0]あ！？　だからルゥちゃん#nあんな凄い勢いで走って#nいったんだ！",
-   "en": "",
+   "en": "#Kn[1,0]Ah!? So THAT'S why Ruu-chan#nwent running off so super fast!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev95:153",
    "jp": "#Kn[1,9999]何か叫んでたね…ふぅはぁ",
-   "en": "",
+   "en": "#Kn[1,9999]She was shouting something,#nwasn't she...? Phew, hah...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev95:154",
    "jp": "#Kn[1,0]急がなきゃルゥちゃんに#n全部食べられちゃう！　#nよーし負けないぞ～！",
-   "en": "",
+   "en": "#Kn[1,0]If we don't hurry, Ruu-chan's gonna#neat it all! Okaaay, I'm not gonna lose!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev95:156",
    "jp": "#Kn[1,9999]あ、ピヨちゃん！　#n待って～…はぁ…私の分…#n残ってるといいなぁ",
-   "en": "",
+   "en": "#Kn[1,9999]Ah, Piyo-chan! Wait for meee... Hah...#nI hope there's some left for me...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev95:164",
    "jp": "（無事でいて…っ！）",
-   "en": "",
+   "en": "(Please be safe...!)",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev95:171",
    "jp": "ご無事ですか！？",
-   "en": "",
+   "en": "Is everything all right!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev95:173",
    "jp": "ええ、まだ溶けてませんよ？　",
-   "en": "",
+   "en": "Yes, it has not melted yet.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev95:175",
    "jp": "へ…？",
-   "en": "",
+   "en": "Huh...?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev95:178",
    "jp": "そんなに急いで…#n食いしん坊ですね。マスターは#nバニラでいいですか？",
-   "en": "",
+   "en": "Rushing in like that... You#nreally love your food, don't you?#nMaster, is vanilla okay for you?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev95:180",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "box": "choice"
   },
   {
    "id": "ev95:181",
    "jp": "違うのがいい",
-   "en": "",
+   "en": "I'd like a different one",
    "box": "choice"
   },
   {
    "id": "ev95:184",
    "jp": "はい、どうぞ。",
-   "en": "",
+   "en": "Here you are.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev95:188",
    "jp": "ええっと～では…#nこのチョコでいいですか？",
-   "en": "",
+   "en": "Umm, then... would this#nchocolate one be okay?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev95:191",
    "jp": "あ、あれ？　#nミナトのマスター？　#n今、マヤさんが…？",
-   "en": "",
+   "en": "Wh-What? Master of Minato?#nBut just now, Maya-san...?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev95:194",
    "jp": "ああ、随分急いでたでしょう？　#n溶けちゃうといけない#nからって…",
-   "en": "",
+   "en": "Ah, she was in a great hurry,#nwas she not? She said that#nit must not be left to melt...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev95:197",
    "jp": "ドライアイスがあるから暫くは#n大丈夫だったんですけどね…",
-   "en": "",
+   "en": "We have dry ice, so it would've#nbeen fine for a while, though...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev95:198",
    "jp": "ん？　へ？　アイス？？　#n…さっきマスターが#n襲われたって…",
-   "en": "",
+   "en": "Hm? What? Ice cream??#n...But she said just now that#nthe Master got attacked...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev95:201",
    "jp": "ええ？　赤槍さんからアイスの#nおすそわけがありまして…#n発注し過ぎたらしいんです",
-   "en": "",
+   "en": "Pardon? He got a stack of#nice cream cups. The Red#nSpear ordered too many.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev95:204",
    "jp": "なんでも桁を二つも間違えた#nとか…ルールさんはバニラと#nチョコどっちがいいですか？",
-   "en": "",
+   "en": "I heard they were off by two#nwhole digits... Ruru-san, would#nyou like vanilla or chocolate?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev95:208",
    "jp": "は、はは…勘違い…",
-   "en": "",
+   "en": "Ha, haha... A misunderstanding...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev95:212",
    "jp": "なんでこんなに必死になったの#nかしら…ってもう流石に#nわかりましたわ",
-   "en": "",
+   "en": "Why was I so desperate, I wonder...?#nNo, by now even I can see why.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev95:213",
    "jp": "私、ミナトのマスターの#nことが…",
-   "en": "",
+   "en": "I... The Master of Minato... I...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev95:214",
    "jp": "ルールさん？",
-   "en": "",
+   "en": "Ruru-san?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev95:216",
    "jp": "#Kn[1,0]よし！　決めましたわ！",
-   "en": "",
+   "en": "#Kn[1,0]Very well! I have made up my mind!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev95:217",
    "jp": "#Kn[1,9999]え？　ええ…で、どちらに…",
-   "en": "",
+   "en": "#Kn[1,9999]Huh? O-Okay... So,#nwhich one will it...?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev95:218",
    "jp": "私はしつこいですからね？　#n覚悟なさい！　#nミナトのマスター！！",
-   "en": "",
+   "en": "I do not give up easily, you know.#nPrepare yourself, Master of Minato!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   }
  ]
 }

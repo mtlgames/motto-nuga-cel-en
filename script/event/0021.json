@@ -3,142 +3,142 @@
   {
    "id": "ev21:76",
    "jp": "ウェルディー様、以上が#nレッドランス軍に関する報告で#nあります",
-   "en": "",
+   "en": "Weldy-sama, that concludes the#nreport on the Red Lance army.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev21:78",
    "jp": "そう…。#nさがってよろしいですわ",
-   "en": "",
+   "en": "I see... You may go now.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ウェル"
   },
   {
    "id": "ev21:79",
    "jp": "はっ…",
-   "en": "",
+   "en": "Yes, ma'am...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev21:82",
    "jp": "チヨダが落ちた今、#n明日にでもレッドランスが#n攻めてくるかもね",
-   "en": "",
+   "en": "Now that Chiyoda has fallen, Red#nLance might come and attack#nas soon as tomorrow, you know.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev21:83",
    "jp": "パレットさん、#n心配してくださるの？",
-   "en": "",
+   "en": "Why, Palette-san, are#nyou worried about me?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ウェル"
   },
   {
    "id": "ev21:84",
    "jp": "別にアタシは心配なんてして#nないわよ",
-   "en": "",
+   "en": "It's not like I'm worried or anything.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev21:85",
    "jp": "このまま何もしないとあなたの#nエリアも時間の問題かなぁ～#nと思ってね！",
-   "en": "",
+   "en": "I just thought, if you sit there#nand do nothing, it's only a matter#nof time for your area, too~!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev21:86",
    "jp": "そうですわね、それは困り#nましたわ",
-   "en": "",
+   "en": "That is true, isn't it~ Oh my,#nthat would be a problem.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ウェル"
   },
   {
    "id": "ev21:87",
    "jp": "そこで相談なんだけどさ…",
-   "en": "",
+   "en": "So, here's what I wanted#nto talk to you about...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev21:89",
    "jp": "なんでしょう？",
-   "en": "",
+   "en": "What might that be?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ウェル"
   },
   {
    "id": "ev21:90",
    "jp": "耳かして！　#n実はもにょもにょ…",
-   "en": "",
+   "en": "Lend me your ear! You#nsee, mumble mumble...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev21:92",
    "jp": "#Kn[0,0]な！？",
-   "en": "",
+   "en": "#Kn[0,0]Oh my!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ウェル"
   },
   {
    "id": "ev21:93",
    "jp": "#Kn[0,9999]もにょもにょとしか言ってない#nですわ…",
-   "en": "",
+   "en": "#Kn[0,9999]All you said was \"mumble mumble\"...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ウェル"
   },
   {
    "id": "ev21:95",
    "jp": "#Kn[1,14]キィー！　空気読めよコイツ！",
-   "en": "",
+   "en": "#Kn[1,14]Eeeergh! Read the room, would you!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev21:96",
    "jp": "#Kn[1,9999]#Kn[1,14]だから！",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[1,14]I'm SAYING!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev21:98",
    "jp": "#Kn[1,9999]なるほど…ふむふむ…#nそれはいい考えですわ",
-   "en": "",
+   "en": "#Kn[1,9999]I see... Mm-hm, mm-hm...#nWhy, that is a good idea.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ウェル"
   },
   {
    "id": "ev21:99",
    "jp": "ところで、常々思っていたの#nですが、どうしてこんな#n回りくどいことを？",
-   "en": "",
+   "en": "By the way, I have always#nwondered~ Why do you do things#nin such a roundabout way?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ウェル"
   },
   {
    "id": "ev21:101",
    "jp": "すぐに決着をつけたら#nつまらない…それだけよ",
-   "en": "",
+   "en": "It'd be boring to settle things#nright away... That's all.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev21:102",
    "jp": "そういうものなのかしらねぇ",
-   "en": "",
+   "en": "Is that how it works, I wonder~",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ウェル"
   },
   {
    "id": "ev21:103",
    "jp": "そういうものよ",
-   "en": "",
+   "en": "That's how it works.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   }
  ]
 }

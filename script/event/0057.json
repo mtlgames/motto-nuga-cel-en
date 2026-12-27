@@ -3,545 +3,545 @@
   {
    "id": "ev57:72",
    "jp": "危ないですわっ！！",
-   "en": "",
+   "en": "Look out!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev57:83",
    "jp": "あらら…ウェル、#n派手にやったわねぇ…",
-   "en": "",
+   "en": "Oh dearie me... Wel,#nyou really went all out...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev57:84",
    "jp": "これでレッドランス軍も全滅…#nか。あっけないものね…",
-   "en": "",
+   "en": "So that's the end of Red Lance,#ntoo... Well, that was quick...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev57:87",
    "jp": "パレットよ…",
-   "en": "",
+   "en": "Palette...",
    "box": "dialogue",
    "speaker": "ザンビ"
   },
   {
    "id": "ev57:89",
    "jp": "ザ、ザンビ様！！",
-   "en": "",
+   "en": "L-Lord Zanbi!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev57:91",
    "jp": "人間の最大勢力も滅んだ…。#nこれからは魔族のカオス#nカルチャーの新時代だ…",
-   "en": "",
+   "en": "The mightiest power of mankind#nhas fallen... Now dawns a new age,#nthe Chaos Culture of demonkind...",
    "box": "dialogue",
    "speaker": "ザンビ"
   },
   {
    "id": "ev57:92",
    "jp": "全軍に告げよ！　これから#n人間界を、我が力で#n屈服させる！",
-   "en": "",
+   "en": "Tell all my hosts! From this#nday, the human world shall#nkneel before my might!",
    "box": "dialogue",
    "speaker": "ザンビ"
   },
   {
    "id": "ev57:93",
    "jp": "攻めて攻めて攻めまくれ！！",
-   "en": "",
+   "en": "Attack, attack, and attack again!!",
    "box": "dialogue",
    "speaker": "ザンビ"
   },
   {
    "id": "ev57:95",
    "jp": "おお！！　#nザンビ！　ザンビ！　ザンビ！",
-   "en": "",
+   "en": "Yeaaah!! Zanbi! Zanbi! Zanbi!",
    "box": "dialogue",
    "speaker": "一同"
   },
   {
    "id": "ev57:104",
    "jp": "うぅ…",
-   "en": "",
+   "en": "Ohh...",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "マヤ"
   },
   {
    "id": "ev57:106",
    "jp": "目が覚めましたか？",
-   "en": "",
+   "en": "Are you awake?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev57:108",
    "jp": "#Kn[0,0]セレナ…さん…、っ！！　#nこ、ここは！？",
-   "en": "",
+   "en": "#Kn[0,0]Serena-san... Ah!! Wh-Where are we!?",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "マヤ"
   },
   {
    "id": "ev57:110",
    "jp": "#Kn[0,9999]ここはシブヤ区の本拠地#nだったところです",
-   "en": "",
+   "en": "#Kn[0,9999]This is what used to be the#nheadquarters of Shibuya Ward.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev57:111",
    "jp": "どうやら私達はあの尋問の後…#nこの辺りまで吹き飛ばされて#nきたようなのです",
-   "en": "",
+   "en": "It seems that after the interrogation,#nwe were blown all the way out here.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev57:117",
    "jp": "ほえ？　ココは…",
-   "en": "",
+   "en": "Huh? Where are we...?",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev57:120",
    "jp": "ウェルの自爆でミナトタワーは#n崩壊してしまったようです",
-   "en": "",
+   "en": "It appears that Minato#nTower collapsed when#nWel destroyed herself.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev57:123",
    "jp": "…マスターと…ルゥは？",
-   "en": "",
+   "en": "...Where are the Master... and Ruu?",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "レイア"
   },
   {
    "id": "ev57:124",
    "jp": "それがどこにも…私達とは#n別の場所に飛ばされたようです",
-   "en": "",
+   "en": "They are nowhere to be found...#nIt seems they were blown to a#ndifferent place than we were.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev57:126",
    "jp": "そんな…！",
-   "en": "",
+   "en": "Oh, no...!",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "レイア"
   },
   {
    "id": "ev57:129",
    "jp": "#Kn[0,0]クレットもいない…！",
-   "en": "",
+   "en": "#Kn[0,0]Crett's not here either...!",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev57:130",
    "jp": "#Kn[0,9999]クレットは最近本拠地で姿を#n見ませんでしたから無事だと#n思うのですが…",
-   "en": "",
+   "en": "#Kn[0,9999]Crett had not been seen at#nheadquarters of late, so I#nbelieve she is safe, but...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev57:133",
    "jp": "落ち着いてください皆さん",
-   "en": "",
+   "en": "Please calm down, everyone.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "千代"
   },
   {
    "id": "ev57:136",
    "jp": "#Kn[0,0]千代さん！",
-   "en": "",
+   "en": "#Kn[0,0]Chiyo-san!",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev57:137",
    "jp": "#Kn[0,9999]レッドランスの兵士さんたちが#nマスター達の消息を必死に#n探しています",
-   "en": "",
+   "en": "#Kn[0,9999]The Red Lance soldiers are#ndoing all they can to find#nthe Master and the others.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "千代"
   },
   {
    "id": "ev57:141",
    "jp": "だから今はお前達の#n身体の治療が先だ…",
-   "en": "",
+   "en": "So for now, treating your#ninjuries comes first...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev57:143",
    "jp": "リール…",
-   "en": "",
+   "en": "Riel...",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "レイア"
   },
   {
    "id": "ev57:144",
    "jp": "治療に専念するんだ。#nザンビ軍との決戦の為に",
-   "en": "",
+   "en": "Focus on getting well. For the#ndecisive battle with the Zanbi Army.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev57:146",
    "jp": "マスター、ルゥ、クレット…#n無事でいてね…",
-   "en": "",
+   "en": "Master, Ruu, Crett... Please be safe...",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "レイア"
   },
   {
    "id": "ev57:155",
    "jp": "うぅ…はっ！？",
-   "en": "",
+   "en": "Ohh... Hah!?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:157",
    "jp": "ちょっと！　ねぇ！　#n寝てる場合じゃありませんわ！　#nミナトのマスター！　ねぇ！",
-   "en": "",
+   "en": "Excuse me! Hello! This is no time to#nbe sleeping! Master of Minato! Hello!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:159",
    "jp": "寝たふりをする",
-   "en": "",
+   "en": "Pretend to be asleep",
    "box": "choice"
   },
   {
    "id": "ev57:160",
    "jp": "起きる",
-   "en": "",
+   "en": "Wake up",
    "box": "choice"
   },
   {
    "id": "ev57:164",
    "jp": "こ、こら！？　#n焦らせるんじゃありません！　#nほら起きなさい！！",
-   "en": "",
+   "en": "S-Stop that!? Do not frighten#nme so! Come now, wake up!!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:169",
    "jp": "#Kn[2,2]ふう、やっとお目覚めですのね#n早起きは３Ｇの毒といいますわ#n早くお立ちなさい",
-   "en": "",
+   "en": "#Kn[2,2]Phew, awake at last, I see. The#nearly bird catches the germ, as#nthey say. Now, on your feet!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:171",
    "jp": "#Kn[2,9999]な、なんですか？　#n私は何もおかしなことはいって#nおりませんわ！",
-   "en": "",
+   "en": "#Kn[2,9999]Wh-What is it? I have not#nsaid anything strange!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:175",
    "jp": "………",
-   "en": "",
+   "en": "......",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:176",
    "jp": "どうやらナントカ自爆で#n吹っ飛ばされたみたい#nですわね…",
-   "en": "",
+   "en": "It seems that self-destruct#nthingamajig sent us flying...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:177",
    "jp": "まったく迷惑なことをする人#nですわ！　もっとエレガントに#n自爆できないのかしら！",
-   "en": "",
+   "en": "What an utter nuisance that#nwoman is! Could she not#nself-destruct more elegantly!?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:178",
    "jp": "みんなも巻き込まれたのかしら#n…あ、大丈夫かしら…",
-   "en": "",
+   "en": "I wonder if the others were#ncaught in it, too... Oh, I do#nhope they are all right...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:180",
    "jp": "#Kn[2,4]…まあ、大丈夫でしょ！　#nあの子達ならケロッとしてるに#n決まってますわ！",
-   "en": "",
+   "en": "#Kn[2,4]...Well, of course they are!#nKnowing those girls, they#nare surely right as rain!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:181",
    "jp": "#Kn[2,9999]じゃあ、あの子達を探しに#nいきますわよ？　#nそこらに転がってるでしょ",
-   "en": "",
+   "en": "#Kn[2,9999]Then let us go and look for#nthem, shall we? They must#nbe lying about somewhere.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:190",
    "jp": "みなさーーーん！　#nどこですのーーーー？",
-   "en": "",
+   "en": "Everyoooone! Wherever are yoooou?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:192",
    "jp": "………そんなに近くには#n居ないのかしら？",
-   "en": "",
+   "en": ".........Perhaps they are#nnot all that close by?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:193",
    "jp": "こんな人気のない深い森に#n二人っきり…",
-   "en": "",
+   "en": "All alone, just the two of us, in a#ndeep forest without a soul around...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:195",
    "jp": "#Kn[2,0]はっ！？　あなた、まさか！？",
-   "en": "",
+   "en": "#Kn[2,0]Hah!? You! You cannot mean to...!?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:196",
    "jp": "#Kn[2,9999]私の美しさに当てられて#n不埒な事を考えているのでは#nないでしょうね！？",
-   "en": "",
+   "en": "#Kn[2,9999]You are not having improper thoughts,#novercome by my beauty, are you!?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:198",
    "jp": "実は…",
-   "en": "",
+   "en": "Actually...",
    "box": "choice"
   },
   {
    "id": "ev57:199",
    "jp": "全然",
-   "en": "",
+   "en": "Not at all",
    "box": "choice"
   },
   {
    "id": "ev57:203",
    "jp": "#Kn[2,4]うっ！？　そ、そう…#nまあ気持ちは解らなくも",
-   "en": "",
+   "en": "#Kn[2,4]Oh!? I-I see... Well, it is not as if I#ncannot understand how you feel...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:204",
    "jp": "#Kn[2,9999]#Kn[2,4]駄目よ？　#nそういうのはちゃんと段階を#n踏んで頂かないと…",
-   "en": "",
+   "en": "#Kn[2,9999]#Kn[2,4]But you must not! One must follow#nthe proper steps in such matters...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:205",
    "jp": "#Kn[2,9999]#Kn[2,4]でも、まあ…#nちょ、ちょっとだけなら#n色々譲歩しても…",
-   "en": "",
+   "en": "#Kn[2,9999]#Kn[2,4]Although, well... I-If it is only#na little, I might be willing to#ncompromise somewhat...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:207",
    "jp": "#Kn[2,9999]ってなに言わせるんですの！　#n危ない危ない…",
-   "en": "",
+   "en": "#Kn[2,9999]Wait, what are you making me say!?#nThat was close, that was close...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:213",
    "jp": "むぅ…#nそんなすぐに言い切ることは#nないんじゃありませんこと！？",
-   "en": "",
+   "en": "Hmph... Must you be so#nvery quick to deny it!?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:214",
    "jp": "なんですの？　普通美女と#n二人っきりだとモヤモヤする#nものじゃないんですの！？",
-   "en": "",
+   "en": "What is this? Is one not#nnormally all aflutter when#nalone with a beautiful woman!?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:215",
    "jp": "それともなんですの？　#n私が気に入らないとでも…！",
-   "en": "",
+   "en": "Or what is it? Do you mean to say#nthat you do not care for me...!?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:217",
    "jp": "はい",
-   "en": "",
+   "en": "Yes, that's right",
    "box": "choice"
   },
   {
    "id": "ev57:218",
    "jp": "そんなことはない",
-   "en": "",
+   "en": "No, I do like you",
    "box": "choice"
   },
   {
    "id": "ev57:222",
    "jp": "#Kn[2,14]んなッ！？　#nこ、こここ…こんな屈辱は#n生まれて初めてですわ！",
-   "en": "",
+   "en": "#Kn[2,14]Wha--!? N-N-N-Never in my#nlife have I been so humiliated!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:224",
    "jp": "#Kn[2,9999]帰ったら覚えてらっしゃい！　#nルール様最高ですっ♪って#n意地でも言わせてやりますわ！",
-   "en": "",
+   "en": "#Kn[2,9999]Just you wait until we get home!#nI shall make you say 'Ruru-sama#nis the best ♪' if it kills me!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:230",
    "jp": "#Kn[2,2]う、うん、まあそうですわよね。#nじゃあなんですの？　#nあなたは紳士ってこと？",
-   "en": "",
+   "en": "#Kn[2,2]Y-Yes, well, naturally. Then#nwhat is it? Are you telling#nme you are a gentleman?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:231",
    "jp": "#Kn[2,9999]#Kn[2,2]ふ～ん…なかなか見所が#nありますのね…ふふふ",
-   "en": "",
+   "en": "#Kn[2,9999]#Kn[2,2]Hmmm... I dare say there is#nsome promise in you... Hehehe.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:233",
    "jp": "#Kn[2,9999]…しかし、あなたも不思議な#n人ですわよね",
-   "en": "",
+   "en": "#Kn[2,9999]...Still, you are a curious#nperson, you know.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:234",
    "jp": "私って本当はもっと内気な#n性格ですのよ？　#nあ、嘘だと思ったでしょう？",
-   "en": "",
+   "en": "I am really much more shy than#nthis, I will have you know. Ah, you#nthought that was a lie, did you not?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:235",
    "jp": "本当ですの…昔っからピヨしか#n親友と呼べる人は居ません#nでしたし…",
-   "en": "",
+   "en": "It is true... Ever since I was#nlittle, Piyo has been the only#none I could call a close friend...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:236",
    "jp": "それなのにこんなに自然に…#nお、お話が出来るのは不思議#nとしか言えないでしょう？",
-   "en": "",
+   "en": "And yet I can t-talk with#nyou so naturally... What can#none call that but curious?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:238",
    "jp": "……じ、実はあなたに話して#nおきたい重大な話がありますの#n…あまり驚かないでね？",
-   "en": "",
+   "en": "......I-In fact, there is a grave#nmatter I wish to tell you... Do#nnot be too shocked, all right?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:239",
    "jp": "私…実は…",
-   "en": "",
+   "en": "The truth is... I am...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:241",
    "jp": "シブヤ区ホワイトテールの#nマスター！　キャッツ・ルゥ#nなんですの！！",
-   "en": "",
+   "en": "The Master of Shibuya Ward's#nWhite Tail! I am Cats Ruu!!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:243",
    "jp": "はぁ…はぁ…ど、どう？　#n驚きました？",
-   "en": "",
+   "en": "Hah... Hah... W-Well?#nAre you surprised?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:245",
    "jp": "驚いた",
-   "en": "",
+   "en": "I'm surprised",
    "box": "choice"
   },
   {
    "id": "ev57:246",
    "jp": "すでに知っていた",
-   "en": "",
+   "en": "I already knew",
    "box": "choice"
   },
   {
    "id": "ev57:250",
    "jp": "#Kn[2,4]そうでしょう！？　#nずっと隠しておこうと思って#nおりましたが…",
-   "en": "",
+   "en": "#Kn[2,4]I thought as much! I had meant#nto keep it hidden forever, but...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:251",
    "jp": "#Kn[2,9999]少し、心苦しくなって#nきましたの…あ、他のみんな#nには内緒ですわよ？",
-   "en": "",
+   "en": "#Kn[2,9999]it had begun to weigh on#nmy heart a little... Ah, not a#nword to the others, all right?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:253",
    "jp": "あなたと私だけの秘密…#nですわね？",
-   "en": "",
+   "en": "It is a secret between#njust you and me... yes?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:259",
    "jp": "#Kn[2,0]んなッ！？　#nそ、そんな馬鹿な…ですわ",
-   "en": "",
+   "en": "#Kn[2,0]Whaaat!? Th-That is#nabsurd... I dare say.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:260",
    "jp": "#Kn[2,9999]流石ミナト区を治める#nマスター…#nなかなかの慧眼ですわ",
-   "en": "",
+   "en": "#Kn[2,9999]I would expect no less of the#nMaster who governs Minato#nWard... What a keen eye you have.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:267",
    "jp": "#Kn[1,0]マスター！",
-   "en": "",
+   "en": "#Kn[1,0]Master!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev57:269",
    "jp": "#Kn[1,9999]#Kn[0,0]クレット！　#n無事でしたのね！",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,0]Crett! You are all right!",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "ルール"
   },
   {
    "id": "ev57:271",
    "jp": "#Kn[0,9999]マスター、よかった無事で…",
-   "en": "",
+   "en": "#Kn[0,9999]Master, thank goodness you're safe...",
    "box": "dialogue",
    "speaker": "クレット"
   }

@@ -3,16 +3,16 @@
   {
    "id": "ev107:76",
    "jp": "マスターお疲れではない#nですか？　マッサージでも#n致しましょうか？",
-   "en": "",
+   "en": "Are you not tired, Master?#nShall I give you a massage?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev107:77",
    "jp": "こう見えても、マッサージ、#n整体が得意なんですよ♪#nどうぞ、横になって下さい…",
-   "en": "",
+   "en": "I may not look it, but I am quite#nskilled at massage and bodywork#n♪ Please, do lie down...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   }
  ]
 }

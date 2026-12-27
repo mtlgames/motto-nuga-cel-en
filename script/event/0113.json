@@ -3,23 +3,23 @@
   {
    "id": "ev113:76",
    "jp": "#Kn[2,4]おお、いい所に来ましたわね#n今からそちらに行こうかと#n思ってたところですわ",
-   "en": "",
+   "en": "#Kn[2,4]Oh, you have come at a good#ntime. I was just thinking#nof paying you a visit.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev113:77",
    "jp": "#Kn[2,9999]これ、ピヨに返しておいて#nくださいます？　#n面白かったって伝えて…",
-   "en": "",
+   "en": "#Kn[2,9999]Would you be so kind as#nto return this to Piyo? Tell#nher that it was amusing...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev113:78",
    "jp": "なんですの？　#n立ってるものは孫でも使えと#nいうではありませんか！",
-   "en": "",
+   "en": "What is that look for? As they#nsay, any grandchild in a storm!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   }
  ]
 }

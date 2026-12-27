@@ -3,282 +3,282 @@
   {
    "id": "ev22:76",
    "jp": "みなさん、目ぼしい勢力は#nシンジュク区パープルメイス軍#nのみとなりました！",
-   "en": "",
+   "en": "Everyone, the only power left#nworth mentioning is the Purple#nMace army of Shinjuku Ward!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev22:77",
    "jp": "シンジュクを落とせば全エリア#n制覇も目前です！",
-   "en": "",
+   "en": "Once we take Shinjuku, conquering#nevery area will be within reach!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev22:79",
    "jp": "ねぇ、全エリア制覇しちゃえば#n『#Color[3]欠落たる異聞書#Color[0]』の力なんて#nいらないんじゃないの？",
-   "en": "",
+   "en": "Hey, if we conquer all the#nareas, do we even need the#npower of the '#Color[3]Lost Apocrypha#Color[0]'?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev22:82",
    "jp": "ばかねぇ。#nもし誰か別の勢力に揃えられ#nでもしたらどうするのよ",
-   "en": "",
+   "en": "Silly. What would we do if some other#npower went and got the whole set?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev22:84",
    "jp": "あ、そうか…",
-   "en": "",
+   "en": "Oh, riiight...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev22:87",
    "jp": "念の為『#Color[3]欠落たる異聞書#Color[0]』の#n情報は集めておいた方が#nよさそうですね",
-   "en": "",
+   "en": "It sounds like we'd better keep#ngathering information on the#n'#Color[3]Lost Apocrypha#Color[0]', just in case.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev22:90",
    "jp": "伝説の異聞書を念の為か…#nなんだか余裕ね",
-   "en": "",
+   "en": "The legendary Apocrypha, \"just in#ncase\"... How very relaxed of you.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ルール"
   },
   {
    "id": "ev22:96",
    "jp": "み、みなさん大変です！",
-   "en": "",
+   "en": "E-Everyone, it's terrible!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev22:99",
    "jp": "どうしたの？　#nそんなに慌てて？",
-   "en": "",
+   "en": "What is the matter? Why#nare you in such a panic?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev22:100",
    "jp": "パープルメイス軍が、#nここに攻めて来ました！",
-   "en": "",
+   "en": "The Purple Mace army is here!#nThey've come to attack us!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev22:103",
    "jp": "#Kn[1,0]にゃんと！　",
-   "en": "",
+   "en": "#Kn[1,0]Meow-what!?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev22:105",
    "jp": "#Kn[1,9999]まさかこのタイミングで攻めて#nくるとは！　油断しました…",
-   "en": "",
+   "en": "#Kn[1,9999]To think that they would attack at#na time like this! I was careless...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev22:108",
    "jp": "マスター！　#n危険だからお下がりください！",
-   "en": "",
+   "en": "Master! It's dangerous#nhere, so please stay back!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev22:115",
    "jp": "はーい、お邪魔しますよー",
-   "en": "",
+   "en": "Hellooo, pardon the intrusion~",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "パレット"
   },
   {
    "id": "ev22:116",
    "jp": "パレット！",
-   "en": "",
+   "en": "Palette!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev22:120",
    "jp": "こんにちは、#nレッドランスの皆さん",
-   "en": "",
+   "en": "Good day to you all, Red Lance.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ウェル"
   },
   {
    "id": "ev22:122",
    "jp": "いったいどうやってここに！",
-   "en": "",
+   "en": "How on earth did you get in here!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev22:125",
    "jp": "そんなの簡単なことよ。#n正面から歩いてきただけだから",
-   "en": "",
+   "en": "Oh, that was easy. We just#nwalked in through the front.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "パレット"
   },
   {
    "id": "ev22:128",
    "jp": "パレットさんの魔の力を使って#nね…",
-   "en": "",
+   "en": "With a little help from#nPalette-san's magic, you see~",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ウェル"
   },
   {
    "id": "ev22:129",
    "jp": "今頃、門兵たちはぐぅぐぅ#n寝てるわよ♪　あはははは",
-   "en": "",
+   "en": "Your gate guards should#nbe fast asleep right about#nnow ♪ Ah ha ha ha!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "パレット"
   },
   {
    "id": "ev22:132",
    "jp": "パレット！　#nパープルメイス軍！　#nこれ以上好きにはさせません！",
-   "en": "",
+   "en": "Palette! And the Purple Mace#narmy! I will not let you do#nas you please any longer!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev22:135",
    "jp": "覚悟！",
-   "en": "",
+   "en": "Get ready!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev22:138",
    "jp": "こちらのセリフ、というやつ#nですね",
-   "en": "",
+   "en": "I believe the phrase#nis \"that's my line\"~",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ウェル"
   },
   {
    "id": "ev22:187",
    "jp": "なかなかお強いですわね…",
-   "en": "",
+   "en": "My, you are quite strong, aren't you...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ウェル"
   },
   {
    "id": "ev22:189",
    "jp": "そう簡単には負けないわ！",
-   "en": "",
+   "en": "We won't go down that easy!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev22:193",
    "jp": "ん？　パレットがいない？",
-   "en": "",
+   "en": "Hm? Where's Palette?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev22:196",
    "jp": "じゃ～ん！　#nこれ、必要になったから#n持ってくね！",
-   "en": "",
+   "en": "Ta-daaah! Turns out we need#nthis, so I'll be taking it with me!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "パレット"
   },
   {
    "id": "ev22:207",
    "jp": "にゃっ！？",
-   "en": "",
+   "en": "Mrow!?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev22:210",
    "jp": "#Kn[1,0]異聞書が！　しまった！",
-   "en": "",
+   "en": "#Kn[1,0]The Apocrypha! Oh no!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev22:211",
    "jp": "#Kn[1,9999]#Kn[0,4]じゃ、これで帰るね、#nウェル、やっちゃって！",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,4]Well, we'll be heading home#nnow. Wel, do your thing!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "パレット"
   },
   {
    "id": "ev22:213",
    "jp": "#Kn[0,9999]まて！",
-   "en": "",
+   "en": "#Kn[0,9999]Stop right there!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev22:217",
    "jp": "はい、煙幕ですわ",
-   "en": "",
+   "en": "Here you are, a smokescreen~",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ウェル"
   },
   {
    "id": "ev22:223",
    "jp": "#Kn[1,0]わっ！　なんで手からっ！？",
-   "en": "",
+   "en": "#Kn[1,0]Wah! Why is it coming#nout of her hand!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev22:225",
    "jp": "#Kn[1,9999]えほっ！　えほえほっ！！",
-   "en": "",
+   "en": "#Kn[1,9999]*Cough*! *Cough, cough*!!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev22:228",
    "jp": "目が～！　目が～！！",
-   "en": "",
+   "en": "My eyes! My eeeyes!!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ルール"
   },
   {
    "id": "ev22:232",
    "jp": "じゃねーーー…",
-   "en": "",
+   "en": "Toodleees...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "パレット"
   },
   {
    "id": "ev22:234",
    "jp": "ごきげんよう～",
-   "en": "",
+   "en": "Do take care~",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ウェル"
   },
   {
    "id": "ev22:238",
    "jp": "な、なんてこと！　#nゲホゲホ！　こんなあっさりと#n奪われてしまうなんて！",
-   "en": "",
+   "en": "Th-This is terrible! *Cough,#ncough*! To think they'd snatch#nit away from us that easily!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev22:241",
    "jp": "排煙口のスイッチはどこっ！？",
-   "en": "",
+   "en": "Where is the switch#nfor the smoke vents!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev22:243",
    "jp": "ゴホゴホゴホッ！",
-   "en": "",
+   "en": "*Cough, cough, cough*!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   }
  ]
 }

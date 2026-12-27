@@ -3,86 +3,86 @@
   {
    "id": "ev9:76",
    "jp": "リール！",
-   "en": "",
+   "en": "Riel!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev9:78",
    "jp": "レイア…",
-   "en": "",
+   "en": "Leia...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev9:79",
    "jp": "リール…覚悟してもらうわ",
-   "en": "",
+   "en": "Riel... Prepare yourself.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev9:80",
    "jp": "覚悟？　#n覚悟ならとっくにしている",
-   "en": "",
+   "en": "Prepare myself? I've been#nprepared for a long time.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev9:82",
    "jp": "この地を平和にする覚悟をな…",
-   "en": "",
+   "en": "Prepared to bring peace to this land...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev9:83",
    "jp": "そういうのを戯言って#nいうのよ！",
-   "en": "",
+   "en": "That's just drivel!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev9:85",
    "jp": "#Kn[0,0]ブルーセイルから、#n私から逃げたお前が#nそれを言うか！",
-   "en": "",
+   "en": "#Kn[0,0]You ran away from Blue Sail,#nfrom me, and you dare say that!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev9:87",
    "jp": "#Kn[0,9999]#Kn[1,0]！？",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,0]!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev9:88",
    "jp": "#Kn[1,9999]#Kn[0,14]叶える気もない理想は戯言で、#nそれを吐く者はいる",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,14]Ideals you have no intention#nof fulfilling are drivel, and#nsome people do spout them.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev9:89",
    "jp": "#Kn[0,9999]だが、私は違うぞ！　#n私は己の理想の為に戦う！",
-   "en": "",
+   "en": "#Kn[0,9999]But I'm not one of them!#nI fight for my own ideals!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev9:91",
    "jp": "#Kn[1,14]理想の為だったら何をしても#n良いっていうの！？",
-   "en": "",
+   "en": "#Kn[1,14]Are you saying anything goes,#nas long as it's for your ideals!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev9:92",
    "jp": "#Kn[1,9999]もう逃げない！　#n私はあなたを止めるわ！",
-   "en": "",
+   "en": "#Kn[1,9999]I won't run anymore!#nI'm going to stop you!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   }
  ]
 }

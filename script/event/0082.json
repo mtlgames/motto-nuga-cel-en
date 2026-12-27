@@ -3,268 +3,268 @@
   {
    "id": "ev82:76",
    "jp": "ん～…ここだッ！",
-   "en": "",
+   "en": "Mmm... Right HERE!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev82:79",
    "jp": "戦車…地雷。#nルゥさんの勝ちです",
-   "en": "",
+   "en": "Tank... meets mine. Ruu-san wins.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev82:82",
    "jp": "#Kn[0,4]甘いですわ！　#nその位置に地雷を置くのは#n定石でしてよ！",
-   "en": "",
+   "en": "#Kn[0,4]How naive! Placing a mine on that#nsquare is a standard opening!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev82:84",
    "jp": "#Kn[0,9999]うう…負けたぁ",
-   "en": "",
+   "en": "#Kn[0,9999]Uuu... I lost...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev82:88",
    "jp": "（定石…かな？　凄く適当に#n置いてあったような…）",
-   "en": "",
+   "en": "(Standard...? It looked like she#njust plopped it down anywhere...)",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev82:92",
    "jp": "#Kn[0,4]さて、では約束通りミナトの#nマスターを一日借りますわよ？",
-   "en": "",
+   "en": "#Kn[0,4]Now then, as promised,#nI shall be borrowing the#nMaster of Minato for the day.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev82:94",
    "jp": "#Kn[0,9999]うぅうぅ…",
-   "en": "",
+   "en": "#Kn[0,9999]Uuuuuu...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev82:98",
    "jp": "（勝手にこんな約束して良かった#nのかなぁ…）",
-   "en": "",
+   "en": "(Was it really okay to make a#npromise like this on our own...?)",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev82:101",
    "jp": "では、ごきげんようですわ！　#nお買い物～お買い物～♪",
-   "en": "",
+   "en": "I bid you all good day, then!#nShopping, shopping, off we go ♪",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev82:105",
    "jp": "…なんで、ルゥちゃんは#nマスターを貸して！　なんて#nいきなり言ったんだろ？",
-   "en": "",
+   "en": "...Why'd Ruu-chan suddenly say#n\"Lend me the Master!\" anyway?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev82:107",
    "jp": "そうですね…マスターが#n好きなのかもしれませんよ？",
-   "en": "",
+   "en": "Let's see... Maybe it's#nbecause she likes the Master?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev82:109",
    "jp": "#Kn[1,0]ええッ！？　す、好きって#nル、ルゥちゃんが？",
-   "en": "",
+   "en": "#Kn[1,0]Whaaat!? L-Likes!? R-Ruu-chan does?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev82:110",
    "jp": "#Kn[1,9999]予想ですけどね…好きな人と#n買い物に行くからあんなに#nニコニコしてたのでは？",
-   "en": "",
+   "en": "#Kn[1,9999]It's only a guess... But maybe she#nwas all smiles because she's going#nshopping with someone she likes?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev82:111",
    "jp": "#Kn[1,0]そ、そうだったんだ…#nルゥちゃんが…",
-   "en": "",
+   "en": "#Kn[1,0]S-So that's why... Ruu-chan...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev82:112",
    "jp": "#Kn[1,9999]少し前までは攻めた、#n攻められたでギスギスして#nましたけど…",
-   "en": "",
+   "en": "#Kn[1,9999]Until a little while ago, we#nwere attacking each other#nand things were very tense...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev82:113",
    "jp": "今は物資のやりとりも上手く#nいって、良い関係になってる#nようですし",
-   "en": "",
+   "en": "But now we trade supplies smoothly,#nand we seem to be on good terms.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev82:115",
    "jp": "う、うん…",
-   "en": "",
+   "en": "Y-Yeah...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev82:116",
    "jp": "昔から領地合併には領主の#n婚姻が一番と言われています#nからね",
-   "en": "",
+   "en": "And they've always said that the#nbest way to unite two lands is#nmatrimony between their lords.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev82:118",
    "jp": "#Kn[1,0]こ、婚姻…？　#nって、けっこん！？",
-   "en": "",
+   "en": "#Kn[1,0]M-Matrimony...? You#nmean, like, MARRIAGE!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev82:119",
    "jp": "#Kn[1,9999]ですから、自然な…え？　#nは、はい",
-   "en": "",
+   "en": "#Kn[1,9999]So it would only be#nnatur-- Huh? Y-Yes.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev82:120",
    "jp": "#Kn[1,0]あ、あわわ…ど、どうしよう…",
-   "en": "",
+   "en": "#Kn[1,0]Ah, awawa... Wh-What do I do...?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev82:121",
    "jp": "#Kn[1,9999]どうしようって…#nピヨちゃん、もしかして",
-   "en": "",
+   "en": "#Kn[1,9999]What do you do...?#nPiyo-chan, don't tell me you...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev82:122",
    "jp": "#Kn[1,0]マスターもルゥちゃんが#nす、好きなのかな？",
-   "en": "",
+   "en": "#Kn[1,0]Does the Master l-like Ruu-chan, too?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev82:123",
    "jp": "#Kn[1,9999]さあ、どうでしょう…#nでも…",
-   "en": "",
+   "en": "#Kn[1,9999]Hmm, I wonder... But...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev82:125",
    "jp": "でも？",
-   "en": "",
+   "en": "But?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev82:126",
    "jp": "ルゥさんスマートで綺麗だし、#n性格も明るくてハキハキしてる#nから魅力的ですよね",
-   "en": "",
+   "en": "Ruu-san is slim and pretty, and#nshe's cheerful and speaks her#nmind, so she is attractive, isn't she?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev82:128",
    "jp": "み、魅力的…！",
-   "en": "",
+   "en": "A-Attractive...!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev82:130",
    "jp": "ええ、でも大丈夫ですよ？　#nピヨちゃんだって…あれ？",
-   "en": "",
+   "en": "Yes, but don't worry, okay?#nPiyo-chan, you're also very... Huh?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev82:132",
    "jp": "決めた！",
-   "en": "",
+   "en": "I've decided!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev82:134",
    "jp": "#Kn[0,0]きゃっ！",
-   "en": "",
+   "en": "#Kn[0,0]Eek!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev82:135",
    "jp": "#Kn[0,9999]ピヨ綺麗になる！　#nルゥちゃんに負けない！",
-   "en": "",
+   "en": "#Kn[0,9999]Piyo's gonna get beautiful!#nI won't lose to Ruu-chan!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev82:137",
    "jp": "え、ええ、それは良い#nことだと思います",
-   "en": "",
+   "en": "Y-Yes, I think that's a very good idea.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev82:139",
    "jp": "凍った肉をペシペシ叩いたり#nペンキの刷毛で捌きの練習#nしたり",
-   "en": "",
+   "en": "I'll go smack-smack on#nfrozen meat, and practice#nblocking with a paintbrush...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev82:140",
    "jp": "#Kn[0,6]え？　えっ？",
-   "en": "",
+   "en": "#Kn[0,6]Huh? Wha?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev82:141",
    "jp": "#Kn[0,9999]３０分吸い続けて３０分吐き#n続ける呼吸法をマスター#nするよ！",
-   "en": "",
+   "en": "#Kn[0,9999]I'll master breathing in for 30#nminutes and out for 30 minutes!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev82:142",
    "jp": "ピヨちゃん、ギリギリな上に#n意味がわからないわ…",
-   "en": "",
+   "en": "Piyo-chan, that's legally risky,#nand it makes no sense...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev82:150",
    "jp": "ふう、やっぱり男手があると#n沢山買い込めますわねぇ",
-   "en": "",
+   "en": "Phew. One really can buy so much#nmore with a man along to carry it all.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev82:151",
    "jp": "また買出しをする時はミナト区の#nマスターに頼む事にしましょ！",
-   "en": "",
+   "en": "The next time I go shopping, I shall#nask the Master of Minato again!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   }
  ]
 }

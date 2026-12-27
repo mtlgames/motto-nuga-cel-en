@@ -3,16 +3,16 @@
   {
    "id": "ev111:76",
    "jp": "あら、ミナトのマスター。#nいらっしゃい歓迎しますわ",
-   "en": "",
+   "en": "Oh, Master of Minato. Come#nin, you are most welcome.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev111:77",
    "jp": "それでは私が焼いたスコーン#nでも召し上がれ",
-   "en": "",
+   "en": "Now then, do have one#nof the scones I baked.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   }
  ]
 }

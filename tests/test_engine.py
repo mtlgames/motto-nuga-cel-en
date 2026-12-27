@@ -44,6 +44,17 @@ def test_install_writes_only_where_it_may(elf):
 
 
 @needs_dump
+def test_moved_string_is_what_the_code_points_at(elf):
+    for off, (lui, addiu) in eboot_text.MOVED.items():
+        new, _ = engine.install(elf, [], {off: b"longer than its slot"})
+        hi, = struct.unpack_from("<H", new, engine.offset(lui))
+        lo, = struct.unpack_from("<h", new, engine.offset(addiu))
+        at = engine.offset((hi << 16) + lo)
+        assert new[at:at + 21] == b"longer than its slot\0"
+        assert new[off:off + 4] == elf[off:off + 4]
+
+
+@needs_dump
 def test_install_refuses_another_elf(elf):
     broken = bytearray(elf)
     broken[engine.offset(0x88A28D0)] ^= 1

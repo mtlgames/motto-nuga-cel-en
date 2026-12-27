@@ -3,168 +3,168 @@
   {
    "id": "ev228:77",
    "jp": "#Kn[1,06]や、やばいな……#n劣勢だ……#nルカ姉がどうなるか…",
-   "en": "",
+   "en": "#Kn[1,06]Th-This is bad... We're losing...#nWhat's gonna become of Luka-nee...?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev228:79",
    "jp": "#Kn[1,9999]……………………",
-   "en": "",
+   "en": "#Kn[1,9999].........",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev228:81",
    "jp": "#Kn[1,10]あ、あの、ルカ姉？#nまだまだこれからっていうか",
-   "en": "",
+   "en": "#Kn[1,10]U-Um, Luka-nee? This thing#nain't over yet, y'know, so...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev228:83",
    "jp": "#Kn[1,9999]………………ん～",
-   "en": "",
+   "en": "#Kn[1,9999]......Hmmm.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev228:85",
    "jp": "ルカ…姉さん？",
-   "en": "",
+   "en": "Luka...-neesan?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev228:87",
    "jp": "#Kn[1,04]ルカ姉さん、非常用物資の#n配給、終了しましたぁ",
-   "en": "",
+   "en": "#Kn[1,04]Luka-neesan, I've finished handing#nout the emergency supplies~",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev228:89",
    "jp": "#Kn[1,9999]ロアちゃん、ご苦労様",
-   "en": "",
+   "en": "#Kn[1,9999]Well done, Roa-chan.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev228:91",
    "jp": "へ？",
-   "en": "",
+   "en": "Huh?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev228:93",
    "jp": "#Kn[1,00]ルカ姉！頼まれた演説#nしてきたよ！#n効果があるかわかんないけど",
-   "en": "",
+   "en": "#Kn[1,00]Luka-nee! I gave that speech#nyou asked for! Don't know#nif it did any good, though.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev228:95",
    "jp": "#Kn[1,9999]リオちゃんは人を元気に#nする天才だから大丈夫よ",
-   "en": "",
+   "en": "#Kn[1,9999]You're a genius at cheering people#nup, Rio-chan. I'm sure it did.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev228:97",
    "jp": "そうかな…へへ",
-   "en": "",
+   "en": "You think so...? Hehe.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev228:99",
    "jp": "#Kn[1,08]お、おお？",
-   "en": "",
+   "en": "#Kn[1,08]O-Ohh?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev228:101",
    "jp": "#Kn[1,9999]レナちゃん",
-   "en": "",
+   "en": "#Kn[1,9999]Rena-chan.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev228:103",
    "jp": "#Kn[1,00]は、はいっ！？",
-   "en": "",
+   "en": "#Kn[1,00]Y-Yes!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev228:105",
    "jp": "#Kn[1,9999]劣勢ですが、イエローフラウ#nはまだ戦えます",
-   "en": "",
+   "en": "#Kn[1,9999]We are at a disadvantage, but#nYellow Frau can still fight.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev228:107",
    "jp": "う、うん",
-   "en": "",
+   "en": "Y-Yeah.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev228:109",
    "jp": "私はレナちゃんの、皆の#n奮戦でこの状況を打開できる#nと信じています",
-   "en": "",
+   "en": "I believe we can turn this#naround if you and everyone#nelse fight hard, Rena-chan.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev228:111",
    "jp": "苦労をかけますが、#nもう少しだけ、#n力を貸して下さい",
-   "en": "",
+   "en": "I know I'm asking a lot of#nyou, but please, lend me#nyour strength a little longer.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev228:113",
    "jp": "おお！やるぜーーー！",
-   "en": "",
+   "en": "Yeah! Let's do thiiis!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev228:115",
    "jp": "#Kn[1,04]はい～",
-   "en": "",
+   "en": "#Kn[1,04]Okaaay~",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev228:117",
    "jp": "#Kn[1,9999]ふふ……",
-   "en": "",
+   "en": "#Kn[1,9999]Hehe...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev228:119",
    "jp": "こ、これは一体……？",
-   "en": "",
+   "en": "Wh-What the heck is going on...?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev228:123",
    "jp": "タイトウ区の支配力が回復しました",
-   "en": "",
+   "en": "Taito Ward's control#nhas been restored.",
    "box": "dialogue",
    "speaker": ""
   },
   {
    "id": "ev228:125",
    "jp": "リオ、ロア、レナ、ルカの#n体力、疲労度、服が回復しました",
-   "en": "",
+   "en": "Rio, Roa, Rena and Luka#nregained HP, shed fatigue and#nhad their costumes mended.",
    "box": "dialogue",
    "speaker": ""
   }

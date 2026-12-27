@@ -31,6 +31,7 @@ SCRIPT = ROOT / "script"
 EVENT, FLOW, TABLES = "05_Event.uni", "01_Minku_gz.uni", "02_SD.uni"
 
 SPEAKER = 0xD1
+PORTRAIT = 0xCE   # slot, OriginChara record (9999 = nobody), expression; the plate shows that record's name
 OPCODES = {0xCD: "dialogue", SPEAKER: "name", 0xD3: "choice", 0xF9: "tutorial"}
 COMMENT = 0x0C   # the interpreter steps over it: its strings are the authors' notes (docs/re/text.md)
 STORY = {(TABLES, 101): 101, (TABLES, 102): 102}   # member -> story file. FLOW 13-18 are drafts nothing draws
@@ -259,8 +260,13 @@ def catalog():
     for name, path, which, leaf in sources():
         place = lambda key, name=name, path=path: (name, path, key)
         if which in ("event", "flow"):
-            script, speakers = stcm2l.parse(leaf), {}   # speakers: {window slot: the name last set for it}
+            script, speakers = stcm2l.parse(leaf), {}   # speakers: {window slot: who a name or portrait last put there}
+            at = 0
             for i, opcode, raw in stcm_strings(script):
+                for ins in script.instructions[at:i]:
+                    if ins.opcode == PORTRAIT and not ins.is_call and len(ins.params) > 1:
+                        speakers[ins.params[0][0]] = ins.params[1][0] & 0xFFFFFF   # named after the loop
+                at = i
                 slot = script.instructions[i].params[0][0] if script.instructions[i].params else None
                 if opcode == SPEAKER:
                     speakers[slot] = dec(raw)
@@ -283,13 +289,19 @@ def catalog():
                 cat.add(f"story/{story}.json", f"story{story}:{i}", place(i), text, box="story-wrapped")
         elif which == "elf":
             for off, size, raw in eboot_text.slots(leaf):
-                cat.add("system.json", f"elf:{off:x}", ("elf", (), off), dec(raw), box="system", max=size - 1)
+                room = eboot_text.MOVED_ROOM if off in eboot_text.MOVED else size - 1
+                cat.add("system.json", f"elf:{off:x}", ("elf", (), off), dec(raw), box="system", max=room)
         else:
             cat.add("title.json", "sfo:title", ("sfo", (), "TITLE"), sfo.read(leaf)["TITLE"][4], box="xmb", max=127)
     for (table, record, offset), copies in sdl.items():
         for path, raw, width in copies:
             cat.add(f"sdl/{table}.json", f"{table}:{record}:{offset}", (TABLES, path, (record, offset)), dec(raw),
                     group=(offset, raw), box=f"{table}.{offset}", max=width - 1)
+    people = {record: dec(copies[0][1]) for (table, record, offset), copies in sdl.items() if table == "OriginChara"}
+    for entries in cat.files.values():
+        for e in entries:
+            if isinstance(e.get("speaker"), int):
+                e["speaker"] = people.get(e["speaker"], "")
     return cat
 
 
@@ -350,16 +362,20 @@ def apply(texts, cat=None, english=False):
     def patch_elf(elf):
         out = bytearray(elf)
         slots = {off: (size, raw) for off, size, raw in eboot_text.slots(elf)}
+        moved = {}
         for off, text in places.get(("elf", ()), {}).items():
             size, old = slots[off]
             raw = code(text)
+            if english and off in eboot_text.MOVED and size <= len(raw) <= eboot_text.MOVED_ROOM:
+                moved[off] = raw
+                continue
             if english and not eboot_text.firmware(off):
                 raw = tokens.fit(raw, size - 1)
             if len(raw) >= size:
                 raise ValueError(f"elf:{off:x}: {len(raw)} bytes, the slot holds {size - 1}: needs relocating")
             end = off + max(len(raw), len(old)) + 1
             out[off:end] = raw.ljust(end - off, b"\0")
-        return engine.install(bytes(out), list(tokens.index))[0] if english else bytes(out)
+        return engine.install(bytes(out), list(tokens.index), moved)[0] if english else bytes(out)
 
     def patch_sfo(data):
         for key, text in places.get(("sfo", ()), {}).items():

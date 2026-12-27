@@ -1,0 +1,101 @@
+# Date parts: year and month turn into "/", the day sign goes
+860d9c411d	211,0,21,20	clear	/	tag	size=17 fill=#2c2838 stroke=#ffffff:2.5
+860d9c411d	211,20,21,20	clear	/	tag	size=17 fill=#2c2838 stroke=#ffffff:2.5
+860d9c411d	211,42,21,20	clear			
+a051c3dd5c	211,0,21,20	clear	/	tag	size=17 fill=#2c2838 stroke=#ffffff:2.5
+a051c3dd5c	211,20,21,20	clear	/	tag	size=17 fill=#2c2838 stroke=#ffffff:2.5
+a051c3dd5c	211,42,21,20	clear
+
+# Battle HUD: the hit-chance caption over its black bar (digits and % stay)
+35685b9ec3	0,468,4,22	clear			
+35685b9ec3	4,468,32,22	copy:40,468	Hit	tag	at=2,468,40,19 size=16 stroke=#101010:2
+
+# Battle UI atlas
+0ac75910a8	124,146,90,33	clear	Level Up	tag	size=19 fill=#e8ffff>#79f7ff stroke=#234ae1:2.5,#3a6ce0:1
+
+# Faction names: tall pale lettering, one size
+12a04e9988	2,4,118,56	clear	Red Lance	sign	font=MPLUSRounded1c-ExtraBold.ttf align=l valign=b size=34 minx=0.45 fill=#ffffff98
+12a04e9988	129,4,122,56	clear	Orange Nail	sign	font=MPLUSRounded1c-ExtraBold.ttf align=l valign=b size=34 minx=0.45 fill=#ffffff98
+12a04e9988	2,66,118,58	clear	White Tail	sign	font=MPLUSRounded1c-ExtraBold.ttf align=l valign=b size=34 minx=0.45 fill=#ffffff98
+12a04e9988	2,130,118,58	clear	Green Seeds	sign	font=MPLUSRounded1c-ExtraBold.ttf align=l valign=b size=34 minx=0.45 fill=#ffffff98
+12a04e9988	131,132,122,56	clear	Purple Mace	sign	font=MPLUSRounded1c-ExtraBold.ttf align=l valign=b size=34 minx=0.45 fill=#ffffff98
+12a04e9988	2,193,118,59	clear	Blue Sail	sign	font=MPLUSRounded1c-ExtraBold.ttf align=l valign=b size=34 minx=0.45 fill=#ffffff98
+12a04e9988	131,196,122,56	clear	Zanbi Army	sign	font=MPLUSRounded1c-ExtraBold.ttf align=l valign=b size=34 minx=0.45 fill=#ffffff98
+
+# Ward name labels, a 3 x 8 grid of 85 x 32 cells
+21968566fd	0,0,86,32	clear	Minato	tag	size=17 fill=#0a0a0a stroke=#ff6565:2.5,#3d1b1c:1.5
+21968566fd	86,0,85,32	clear	Shibuya	tag	size=17 fill=#0a0a0a stroke=#ffffff:2.5,#2c2c2c:1.5
+21968566fd	171,0,85,32	clear	Toshima	tag	size=17 fill=#0a0a0a stroke=#76fc78:2.5,#1c3c3c:1.5
+21968566fd	0,32,86,32	clear	Ota	tag	size=17 fill=#0a0a0a stroke=#80b2fe:2.5,#184040:1.5
+21968566fd	86,32,85,32	clear	Chiyoda	tag	size=17 fill=#0a0a0a stroke=#ffaa51:2.5,#3d1b1c:1.5
+21968566fd	171,32,85,32	clear	Chuo	tag	size=17 fill=#fffefe stroke=#5e5e5e:2.5,#2c2c2c:1.5
+21968566fd	0,64,86,32	clear	Shinjuku	tag	size=17 fill=#0a0a0a stroke=#d275fd:2.5,#3c1b3d:1.5
+21968566fd	86,64,85,32	clear	Zanbi	tag	size=17 fill=#101010 stroke=#e8e8e8:2.5,#303030:1.5
+21968566fd	171,64,85,32	clear	Setagaya	tag	size=17 fill=#101010 stroke=#e8e8e8:2.5,#303030:1.5
+21968566fd	0,96,86,32	clear	Suginami	tag	size=17 fill=#101010 stroke=#e8e8e8:2.5,#303030:1.5
+21968566fd	86,96,85,32	clear	Nerima	tag	size=17 fill=#101010 stroke=#e8e8e8:2.5,#303030:1.5
+21968566fd	171,96,85,32	clear	Itabashi	tag	size=17 fill=#101010 stroke=#e8e8e8:2.5,#303030:1.5
+21968566fd	0,128,86,32	clear	Adachi	tag	size=17 fill=#101010 stroke=#e8e8e8:2.5,#303030:1.5
+21968566fd	86,128,85,32	clear	Kita	tag	size=17 fill=#101010 stroke=#e8e8e8:2.5,#303030:1.5
+21968566fd	171,128,85,32	clear	Katsushika	tag	size=17 fill=#101010 stroke=#e8e8e8:2.5,#303030:1.5
+21968566fd	0,160,86,32	clear	Edogawa	tag	size=17 fill=#101010 stroke=#e8e8e8:2.5,#303030:1.5
+21968566fd	86,160,85,32	clear	Koto	tag	size=17 fill=#101010 stroke=#e8e8e8:2.5,#303030:1.5
+21968566fd	171,160,85,32	clear	Sumida	tag	size=17 fill=#101010 stroke=#e8e8e8:2.5,#303030:1.5
+21968566fd	0,192,86,32	clear	Arakawa	tag	size=17 fill=#101010 stroke=#e8e8e8:2.5,#303030:1.5
+21968566fd	86,192,85,32	clear	Taito	tag	size=17 fill=#101010 stroke=#e8e8e8:2.5,#303030:1.5
+21968566fd	171,192,85,32	clear	Bunkyo	tag	size=17 fill=#101010 stroke=#e8e8e8:2.5,#303030:1.5
+21968566fd	0,224,86,32	clear	Nakano	tag	size=17 fill=#101010 stroke=#e8e8e8:2.5,#303030:1.5
+21968566fd	86,224,85,32	clear	Meguro	tag	size=17 fill=#101010 stroke=#e8e8e8:2.5,#303030:1.5
+21968566fd	171,224,85,32	clear	Shinagawa	tag	size=17 fill=#101010 stroke=#e8e8e8:2.5,#303030:1.5
+
+# Faction name list on its grey ground
+261d3afab9	0,0,256,36	clear	White Tail	tag	at=2,0,240,40 size=29 fill=#5b5f5f stroke=#f2f2f2:2.5,#323232:1.5 xscale=1.3
+261d3afab9	0,36,256,36	clear	Green Seeds	tag	at=2,34,240,40 size=29 fill=#01330e stroke=#f2f2f2:2.5,#354228:1.5 xscale=1.3
+261d3afab9	0,72,256,36	clear	Blue Sail	tag	at=2,70,240,40 size=29 fill=#081450 stroke=#f2f2f2:2.5,#323232:1.5 xscale=1.3
+261d3afab9	0,108,256,36	clear	Orange Nail	tag	at=2,104,240,44 size=29 fill=#5a3205 stroke=#f2f2f2:2.5,#432828:1.5 xscale=1.3
+261d3afab9	0,144,256,36	clear	Black Rock	tag	at=2,142,240,40 size=29 fill=#202020 stroke=#f2f2f2:2.5,#323232:1.5 xscale=1.3
+261d3afab9	0,180,256,36	clear	Purple Mace	tag	at=2,176,240,44 size=29 fill=#200438 stroke=#f2f2f2:2.5,#323232:1.5 xscale=1.3
+261d3afab9	0,216,256,40	clear	Zanbi Army	tag	at=2,212,240,44 size=29 fill=#380000 stroke=#f2f2f2:2.5,#323232:1.5 xscale=1.3
+
+# Summary panel (07_Fuzzy): header on the dark board, three captions on the checked paper (period 31 px)
+79eb6e0140	180,6,106,18	clear			
+79eb6e0140	189,10,10,22	copy:309,22			
+79eb6e0140	199,11,10,22	copy:309,22			
+79eb6e0140	209,12,10,22	copy:309,22			
+79eb6e0140	219,13,10,22	copy:309,22			
+79eb6e0140	229,14,10,22	copy:309,22			
+79eb6e0140	239,15,10,22	copy:309,22			
+79eb6e0140	249,16,10,22	copy:309,22			
+79eb6e0140	259,17,10,22	copy:309,22			
+79eb6e0140	269,18,10,22	copy:309,22			
+79eb6e0140	279,19,10,22	copy:309,22			
+79eb6e0140	289,20,10,22	copy:309,22			
+79eb6e0140	299,21,10,22	copy:309,22			
+79eb6e0140	193,30,116,28	fill:#326246
+79eb6e0140	180,16,18,22	copy:185,60
+79eb6e0140	182,38,18,18	copy:185,62
+79eb6e0140	186,10,74,50	none	Days	tag	size=32 fill=#b4f9cd stroke=#15422a:3
+79eb6e0140	258,22,60,36	none	Passed	tag	size=22 fill=#b4f9cd stroke=#15422a:3
+79eb6e0140	283,60,23,24	fill:#326246
+79eb6e0140	284,146,22,25	copy:253,146
+79eb6e0140	84,99,80,29	copy:177,99	Ace	tag	at=90,99,80,30 size=24 align=l fill=#101010 stroke=#ffffff:3
+79eb6e0140	65,137,95,32	copy:189,137
+79eb6e0140	160,137,33,32	copy:253,137
+79eb6e0140	65,137,128,32	none	Wards Taken	tag	at=68,137,134,32 size=23 align=l fill=#101010 stroke=#ffffff:3
+79eb6e0140	98,181,53,31	copy:191,181	Income	tag	at=100,181,90,31 size=24 align=l fill=#101010 stroke=#ffffff:3
+
+# Name entry (07_Fuzzy): surname first, as the fields are
+2e93a3f1bd	134,20,262,34	fill:#e5e1df	Name your main character	tag	at=134,21,262,34 size=19 fill=#e8e4e0 stroke=#101010:2.5,#ffffff:2
+2e93a3f1bd	93,63,29,29	fill:#e5e1df	First	tag	at=91,66,32,25 size=14 fill=#e8e4e0 stroke=#101010:2.5,#ffffff:2
+2e93a3f1bd	264,63,32,29	fill:#e5e1df	Last	tag	at=262,66,35,25 size=14 fill=#e8e4e0 stroke=#101010:2.5,#ffffff:2
+c2e1b79a00	134,20,262,34	fill:#e5e1df	Name your character	tag	at=134,21,262,34 size=19 fill=#e8e4e0 stroke=#101010:2.5,#ffffff:2
+c2e1b79a00	119,63,32,29	fill:#e5e1df	Name	tag	at=108,66,44,25 size=14 fill=#e8e4e0 stroke=#101010:2.5,#ffffff:2
+
+# Battle chalkboard: the faction banner and the chalked date
+862923ca11	192,45,22,22	inpaint
+862923ca11	188,64,162,34	col:352
+862923ca11	188,97,156,15	col:186			
+862923ca11	344,99,2,11	fill:#200808			
+862923ca11	188,45,162,58	none	Red Lance	banner	at=190,54,158,54 size=33 fill=#300000 stroke=#ffe0d8:4,#200808:1.5
+862923ca11	374,75,21,17	col:372	/	hand	size=17 fill=#f4d8d0
+862923ca11	374,101,21,17	col:372

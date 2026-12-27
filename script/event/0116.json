@@ -3,9 +3,9 @@
   {
    "id": "ev116:75",
    "jp": "#Kn[0,4]アイテムを手に入れました！#Kn[0,9999]",
-   "en": "",
+   "en": "#Kn[0,4]I found an item!#Kn[0,9999]",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   }
  ]
 }

@@ -3,86 +3,86 @@
   {
    "id": "ev237:76",
    "jp": "ま、負けた…？#nあたくしのブラックロックが…#n負けた……？",
-   "en": "",
+   "en": "W-We lost...? My Black Rock... lost...?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "魔璃亜"
   },
   {
    "id": "ev237:78",
    "jp": "ありえない…ありえないわ…",
-   "en": "",
+   "en": "Impossible... It's impossible...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "魔璃亜"
   },
   {
    "id": "ev237:82",
    "jp": "あの、魔璃亜様？早く逃げま#nせんと、ミナトの兵士に#n気付かれますよ？",
-   "en": "",
+   "en": "Um, Maria-sama? If we don't#nrun away soon, the Minato#nsoldiers will notice us.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev237:84",
    "jp": "#Kn[0,14]なんであたくしがこそこそと#n逃げなければならないの！？",
-   "en": "",
+   "en": "#Kn[0,14]Why must I go sneaking#naway like this!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "魔璃亜"
   },
   {
    "id": "ev237:86",
    "jp": "#Kn[0,9999]…知りませんよ？散々酷い事#nしてきたんですから捕まった#nら、大変ですよ？",
-   "en": "",
+   "en": "#Kn[0,9999]...Don't blame me, then. After all#nthe awful things you did, you'll#nbe in trouble if they catch you.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev237:88",
    "jp": "う、うぐぐ………",
-   "en": "",
+   "en": "Ngh, grrrgh...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "魔璃亜"
   },
   {
    "id": "ev237:90",
    "jp": "まあ、ミナトは良い人達ばか#nりみたいですから、酷い事#nはされないと思いますが…",
-   "en": "",
+   "en": "Well, the people of Minato all#nseem very nice, so I don't think#nthey'd do anything awful to you...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev237:92",
    "jp": "そ、そう、そんなにミナトが#n好きならあなたはミナトに#n行けばいいじゃない！",
-   "en": "",
+   "en": "F-Fine! If you like Minato so much,#nthen why don't you just go to Minato!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "魔璃亜"
   },
   {
    "id": "ev237:94",
    "jp": "#Kn[1,06]え？なんでそんな…",
-   "en": "",
+   "en": "#Kn[1,06]Huh? Why would you say...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev237:96",
    "jp": "#Kn[1,9999]あたくしは暫くアリの巣に#n湯を注ぐ作業に集中すると#nしますわ！",
-   "en": "",
+   "en": "#Kn[1,9999]I shall be devoting myself to#nthe task of pouring hot water#ninto ant nests for a while!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "魔璃亜"
   },
   {
    "id": "ev237:98",
    "jp": "では、ごきげんよう！",
-   "en": "",
+   "en": "Good day to you!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "魔璃亜"
   },
   {
    "id": "ev237:101",
    "jp": "あ、待って下さいよ！#n誤解ですよ～！#n魔璃亜様～！？",
-   "en": "",
+   "en": "Ah, please wait! You've got it#nall wrooong! Maria-samaaa!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   }
  ]
 }

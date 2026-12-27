@@ -14,6 +14,9 @@ import pyeboot
 DIRECTORY = 0x373F50   # file offset of the first archive's record: name[0x40], u32 members, u32 3, u32 first row
 ROWS = 0x374400        # 16 bytes per member of every archive: u32 start sector in the file, u32 sectors, 2 x u32
 HEADER_SECTORS = 20    # the .uni header the members follow
+BASE = 0x8804000 - 0x54                       # address of a byte of the ELF = file offset + BASE
+COPIES, COPIES_END = 0xCD0A0, 0x21F420        # gzip streams of 129 members; the game takes these, not the archive's
+COPIES_TABLE, COPIES_TABLE_END = 0x21F420, 0x21F850   # rows of u16 archive number, u16 member id, u32 address
 
 
 @contextlib.contextmanager
@@ -62,6 +65,39 @@ def set_layout(elf, name, old, new):
             raise ValueError(f"{name}: the EBOOT row of member {ident} does not match the archive header")
         struct.pack_into("<II", out, row, start, grown)
         was, start = was + sectors, start + grown
+    return bytes(out)
+
+
+def embedded(elf):
+    """[(row offset, archive number, member id, file offset)] of the members the ELF holds its own copy of."""
+    out = []
+    for row in range(COPIES_TABLE, COPIES_TABLE_END, 8):
+        number, ident, address = struct.unpack_from("<HHI", elf, row)
+        if number != 0xFFFF:   # 0xFFFF ends each of the four lists
+            out.append((row, number, ident, address - BASE))
+    return out
+
+
+def set_copies(elf, old, new):
+    """`elf` with its own copies of archive members following the archives. `old` and `new` are {(archive number,
+    member id): gzip stream}; the copies are packed again into the block they had, and their pointers moved."""
+    rows = embedded(elf)
+    out, block, moved = bytearray(elf), bytearray(), {}
+    for _, number, ident, at in sorted(rows, key=lambda r: r[3]):
+        stream = old[number, ident]
+        if elf[at:at + len(stream)] != stream:
+            raise ValueError(f"the EBOOT's copy of archive {number} member {ident} is not the archive's")
+        if at not in moved:
+            block += bytes(-len(block) % 4)
+            moved[at] = len(block)
+            block += new[number, ident]
+        elif block[moved[at]:moved[at] + len(new[number, ident])] != new[number, ident]:
+            raise ValueError(f"archive {number} member {ident} shares its copy with a member that is now different")
+    if len(block) > COPIES_END - COPIES:
+        raise ValueError(f"the EBOOT's member copies take {len(block)} bytes, {COPIES_END - COPIES} fit")
+    out[COPIES:COPIES_END] = block + bytes(COPIES_END - COPIES - len(block))
+    for row, _, _, at in rows:
+        struct.pack_into("<I", out, row + 4, COPIES + moved[at] + BASE)
     return bytes(out)
 
 

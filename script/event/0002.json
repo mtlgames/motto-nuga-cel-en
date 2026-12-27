@@ -3,895 +3,895 @@
   {
    "id": "ev2:76",
    "jp": "基礎の基礎の訓練をしたけど、#n実戦となるとやっぱりまだまだ#n不安ね…",
-   "en": "",
+   "en": "I've put them through the#nbasics of the basics, but a real#nbattle still has me worried...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev2:78",
    "jp": "マスター、彼女達に稽古を#nつけてやって来ますね。#nチュートリアルってやつです",
-   "en": "",
+   "en": "Master, I'm off to give the girls some#ntraining. It's what you'd call a tutorial.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev2:88",
    "jp": "と、いう訳でこれからあなた達#nに戦闘のイロハを教えるわ！",
-   "en": "",
+   "en": "And so, I'm now going to teach#nyou lot the ABCs of battle!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev2:90",
    "jp": "はい、お願いします",
-   "en": "",
+   "en": "Okay, please do.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev2:91",
    "jp": "最後にサーを付けんか！",
-   "en": "",
+   "en": "The last word out of#nyour mouth will be \"sir\"!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev2:93",
    "jp": "サー、イエッサー！！",
-   "en": "",
+   "en": "Sir, yes, sir!!",
    "box": "dialogue",
    "speaker": "一同"
   },
   {
    "id": "ev2:95",
    "jp": "はい、サー",
-   "en": "",
+   "en": "Okay, sir!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev2:96",
    "jp": "宜しい、では始めるわ！",
-   "en": "",
+   "en": "Very good. Then let's begin!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev2:168",
    "jp": "#Kn[0,4]勝ちました！",
-   "en": "",
+   "en": "#Kn[0,4]We won!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev2:170",
    "jp": "#Kn[0,9999]やったー！",
-   "en": "",
+   "en": "#Kn[0,9999]Yaaay!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev2:173",
    "jp": "まあ、ざっとこんなものね",
-   "en": "",
+   "en": "Well, that was easy enough.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev2:176",
    "jp": "#Kn[1,0]ニャニャニャ！？　#nあたしが負けるなんて！",
-   "en": "",
+   "en": "#Kn[1,0]Mrow-wow-wow!? Me, losing!?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev2:178",
    "jp": "#Kn[1,9999]あ、有り得ないわ！　#n…まさか２周目？",
-   "en": "",
+   "en": "#Kn[1,9999]Th-That's impossible! ...Don't tell#nme this is your second playthrough?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev2:179",
    "jp": "そっちがその気ならこっちも#n本気出すわよ。#n後で覚えてらっしゃい…",
-   "en": "",
+   "en": "If that's how you want to#nplay it, I'll get serious,#ntoo. You'll be sorry later...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev2:182",
    "jp": "クレットさん？　#n何をブツブツ言ってるんです？",
-   "en": "",
+   "en": "Crett-san? What are#nyou mumbling about?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev2:184",
    "jp": "ニャ！？　#nなんでもないわよ？　#nうふふふぅ…",
-   "en": "",
+   "en": "Mrow!? Oh, nothing at#nall! Hee hee heee...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev2:187",
    "jp": "なんだか怖い…",
-   "en": "",
+   "en": "That's a little scary...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev2:221",
    "jp": "ま、負けちゃった…",
-   "en": "",
+   "en": "W-We lost...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev2:223",
    "jp": "えらく…強いわねこのネコ…",
-   "en": "",
+   "en": "This cat is... ridiculously strong...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev2:226",
    "jp": "勝てる気がしません…",
-   "en": "",
+   "en": "I don't feel like we could ever win...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev2:229",
    "jp": "まだまだねぇ、あなた達。#nコスチュームを装備しても#nその程度なの？",
-   "en": "",
+   "en": "You've got a long way to go,#ngirls. Is that the best you can#ndo, even in those costumes?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev2:233",
    "jp": "でも…このコスチューム#nそんなに強くないよ？",
-   "en": "",
+   "en": "But... these costumes aren't#nall that strong, you know?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev2:235",
    "jp": "#Kn[0,0]なにいってるの！",
-   "en": "",
+   "en": "#Kn[0,0]What are you talking about!?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev2:237",
    "jp": "#Kn[0,9999]最高級の素材を使って、#n職人が丹精込めて作った#n特注品なのよ！",
-   "en": "",
+   "en": "#Kn[0,9999]They're custom-made! The finest#nmaterials, with a craftsman's#nheart and soul in every stitch!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev2:240",
    "jp": "そんな宣伝文句に騙された、#nとか？　",
-   "en": "",
+   "en": "Let me guess, you fell for#na sales pitch like that?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev2:243",
    "jp": "よくある手ですね…#n５点セットでさらにお得に！　#nとか",
-   "en": "",
+   "en": "It is a common trick... \"Buy#nthe set of five and save#neven more!\" and so forth.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev2:246",
    "jp": "クレット…",
-   "en": "",
+   "en": "Crett...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev2:249",
    "jp": "#Kn[0,0]ああ！　#n何よそのやっちゃったね、#nでも気にしてないよ？",
-   "en": "",
+   "en": "#Kn[0,0]Hey! What's with those eyes!? Like#nyou're all saying, \"Oops, you blew it,",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev2:250",
    "jp": "#Kn[0,9999]みたいな目は！",
-   "en": "",
+   "en": "#Kn[0,9999]but don't worry, we don't mind\"!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev2:253",
    "jp": "ちなみにおいくらでした？",
-   "en": "",
+   "en": "Incidentally, how much were they?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev2:255",
    "jp": "…………",
-   "en": "",
+   "en": "......",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev2:258",
    "jp": "クレット～？",
-   "en": "",
+   "en": "Crett~?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev2:259",
    "jp": "１００００Ｇ…",
-   "en": "",
+   "en": "10,000 G...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev2:262",
    "jp": "…５着で、ですよね？",
-   "en": "",
+   "en": "...For all five, yes?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev2:263",
    "jp": "………………",
-   "en": "",
+   "en": ".........",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev2:266",
    "jp": "クレット…？",
-   "en": "",
+   "en": "Crett...?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev2:269",
    "jp": "い、１着で…",
-   "en": "",
+   "en": "F-For one...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev2:272",
    "jp": "たかッ！！　#nどこの王族の服よ！",
-   "en": "",
+   "en": "That's a fortune!! What royal#nfamily were these made for!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev2:275",
    "jp": "ど、どうしよう…#nもったいなくて着れないよ",
-   "en": "",
+   "en": "Wh-What do I do...?#nIt's too good to wear...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev2:278",
    "jp": "ムラサキちゃん、#n１００００Ｇってどれぐらい？",
-   "en": "",
+   "en": "Murasaki-chan, how#nmuch is 10,000 G?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev2:281",
    "jp": "ピヨコ饅頭を１０年間食べ続け#nられるぐらい…",
-   "en": "",
+   "en": "Enough to keep eating#nPiyoko Buns for ten years...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev2:283",
    "jp": "ええッ！？　#nピヨコ饅頭の方がいい～！",
-   "en": "",
+   "en": "Whaaat!? I'd rather#nhave the Piyoko Buns!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev2:290",
    "jp": "#Kn[0,14]うるさい、うるさ～い！",
-   "en": "",
+   "en": "#Kn[0,14]Oh, hush! Hush, hush, huuush!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev2:291",
    "jp": "#Kn[0,9999]素材は良いもの使ってるん#nだから、きっと強くなるわよ！　#n文句いわずにこの…",
-   "en": "",
+   "en": "#Kn[0,9999]They're made from good stuff,#nso I'm sure they'll get stronger!#nNow quit whining and...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev2:293",
    "jp": "クレットさん、#nこのコスチュームの代金は#nどこから持ってきたんですか？",
-   "en": "",
+   "en": "Crett-san, where did you get the#nmoney to pay for these costumes?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev2:295",
    "jp": "それは勿論レッドランスの",
-   "en": "",
+   "en": "Why, of course it came#nfrom Red Lance's...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev2:296",
    "jp": "………",
-   "en": "",
+   "en": "......",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev2:298",
    "jp": "こ、国庫から…",
-   "en": "",
+   "en": "F-From the treasury...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev2:299",
    "jp": "来るべき戦いに備えて倹約に#n倹約を重ねてきた区の予算が",
-   "en": "",
+   "en": "So that explains what happened#nto the ward funds we saved#nso carefully for the war...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev2:300",
    "jp": "泥棒にでも入られたかと#n思うほど、ごっそり減ったのは#nこういう訳でしたか…",
-   "en": "",
+   "en": "...so much was missing, I#nthought we had been robbed.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev2:302",
    "jp": "た、たた戦うには良い#nコスチュームが必要#nじゃない！？",
-   "en": "",
+   "en": "B-B-But you need good#ncostumes to fight, don't you!?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev2:303",
    "jp": "だ、だから気を利かせて！",
-   "en": "",
+   "en": "S-So I was just being thoughtful!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev2:304",
    "jp": "クレットさん、良い仕事を#n紹介しますわ",
-   "en": "",
+   "en": "Crett-san, I know just the job for you.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev2:305",
    "jp": "クレットさんは毛並みが#n申し分ないので良い仕事が#nできると思いますよ",
-   "en": "",
+   "en": "Your coat is quite flawless,#nCrett-san, so I am sure#nyou will do very well at it.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev2:307",
    "jp": "な、何？　その手は？　#nちょ、ま、にゃーーーー！",
-   "en": "",
+   "en": "Wh-What? What's that hand#nfor? H-Hey, wait, mrooooow!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev2:311",
    "jp": "…止めないんですか？",
-   "en": "",
+   "en": "...Aren't you going to stop her?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev2:313",
    "jp": "良い薬よ。#n確かに良い生地っぽいけど#n１００００Ｇは無いわ",
-   "en": "",
+   "en": "It'll do her good. The#nfabric does seem nice, but#n10,000 G is just ridiculous.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev2:317",
    "jp": "お饅頭…",
-   "en": "",
+   "en": "All those buns...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev2:319",
    "jp": "ケホケホ…",
-   "en": "",
+   "en": "*cough cough*...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev2:321",
    "jp": "ニャーーーーーー！！",
-   "en": "",
+   "en": "MROOOOOOOW!!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev2:348",
    "jp": "#X[-20]割と長くなるから#n#X[-20]面倒なら説明を飛ばせるわよ",
-   "en": "",
+   "en": "#X[-20]This runs pretty long, so you can skip the lesson if it's a bother.",
    "box": "tutorial"
   },
   {
    "id": "ev2:349",
    "jp": "#X[-20]だけど、あたし、同じこと#n#X[-20]話すの嫌いだから",
-   "en": "",
+   "en": "#X[-20]But I hate having to say the same thing twice...",
    "box": "tutorial"
   },
   {
    "id": "ev2:350",
    "jp": "#X[-20]後から見たくなっても#n#X[-20]知らないわよ？",
-   "en": "",
+   "en": "#X[-20]So if you want to see it later, don't come crying to me, okay?",
    "box": "tutorial"
   },
   {
    "id": "ev2:352",
    "jp": "見る",
-   "en": "",
+   "en": "Watch",
    "box": "choice"
   },
   {
    "id": "ev2:353",
    "jp": "見ない",
-   "en": "",
+   "en": "Skip",
    "box": "choice"
   },
   {
    "id": "ev2:363",
    "jp": "#X[-20]まず、戦闘前の編成から！",
-   "en": "",
+   "en": "#X[-20]First up, your lineup before a battle!",
    "box": "tutorial"
   },
   {
    "id": "ev2:364",
    "jp": "#X[-20]戦闘には最大３人まで#n#X[-20]参加できるわ。",
-   "en": "",
+   "en": "#X[-20]Up to three girls can take part in a battle.",
    "box": "tutorial"
   },
   {
    "id": "ev2:365",
    "jp": "#X[-20]上の列から順に#n#X[-20]１人目、２人目、３人目#n#X[-20]と並ぶの",
-   "en": "",
+   "en": "#X[-20]The first girl goes on top, the second in#n#X[-20]the middle, and the third on the bottom.",
    "box": "tutorial"
   },
   {
    "id": "ev2:374",
    "jp": "#X[-20]だから上の列に３人固まったりだとか#n#X[-20]はできないわよ。",
-   "en": "",
+   "en": "#X[-20]So you can't do things like bunch all three up on the top line.",
    "box": "tutorial"
   },
   {
    "id": "ev2:378",
    "jp": "#X[-20]左端が敵に一番近い前列",
-   "en": "",
+   "en": "#X[-20]The left end is the front row, closest to the enemy.",
    "box": "tutorial"
   },
   {
    "id": "ev2:382",
    "jp": "#X[-20]真ん中が中列",
-   "en": "",
+   "en": "#X[-20]The center is the middle row.",
    "box": "tutorial"
   },
   {
    "id": "ev2:386",
    "jp": "#X[-20]右端が後列ね",
-   "en": "",
+   "en": "#X[-20]And the right end is the back row.",
    "box": "tutorial"
   },
   {
    "id": "ev2:387",
    "jp": "#X[-20]では、マヤを一番上の前列に配置してみて",
-   "en": "",
+   "en": "#X[-20]Now, try placing Maya in the front row of the top line.",
    "box": "tutorial"
   },
   {
    "id": "ev2:392",
    "jp": "#X[-20]今回はマヤを一番上の前列に配置して下さい。",
-   "en": "",
+   "en": "#X[-20]This time, please place Maya in the front row of the top line.",
    "box": "tutorial"
   },
   {
    "id": "ev2:397",
    "jp": "#X[-20]じゃあ、次はレイアを真ん中の中列に配置してみて",
-   "en": "",
+   "en": "#X[-20]Okay, next, try placing Leia in the middle row of the center line.",
    "box": "tutorial"
   },
   {
    "id": "ev2:402",
    "jp": "#X[-20]今回はレイアを真ん中の中列に配置して下さい。",
-   "en": "",
+   "en": "#X[-20]This time, please place Leia in the middle row of the center line.",
    "box": "tutorial"
   },
   {
    "id": "ev2:407",
    "jp": "#X[-20]最後はムラサキを一番下の後列に配置してちょうだい",
-   "en": "",
+   "en": "#X[-20]Last, place Murasaki in the back row of the bottom line.",
    "box": "tutorial"
   },
   {
    "id": "ev2:412",
    "jp": "#X[-20]今回はムラサキを一番下の後列に配置して下さい。",
-   "en": "",
+   "en": "#X[-20]This time, please place Murasaki in the back row of the bottom line.",
    "box": "tutorial"
   },
   {
    "id": "ev2:417",
    "jp": "#X[-20]さて、攻撃範囲の説明に移るわよ。",
-   "en": "",
+   "en": "#X[-20]Now, let's move on to attack range.",
    "box": "tutorial"
   },
   {
    "id": "ev2:419",
    "jp": "#X[-20]ここが選んだ子の攻撃範囲を#n#X[-20]現してるわ",
-   "en": "",
+   "en": "#X[-20]This shows the attack range of the girl you've picked.",
    "box": "tutorial"
   },
   {
    "id": "ev2:422",
    "jp": "#X[-20]近は前列に居て目の前の敵#n#X[-20]しか攻撃できないわ！#n#X[-20]ちょっと使い難いわね。",
-   "en": "",
+   "en": "#X[-20]Close range can only hit the enemy right in front#n#X[-20]of you, from the front row! It's a bit tricky to use.",
    "box": "tutorial"
   },
   {
    "id": "ev2:423",
    "jp": "#X[-20]でも、この距離の武器は#n#X[-20]戦闘スキルに攻撃力が#n#X[-20]高いものが多いの",
-   "en": "",
+   "en": "#X[-20]But a lot of weapons with this range#n#X[-20]have battle skills with high attack power.",
    "box": "tutorial"
   },
   {
    "id": "ev2:424",
    "jp": "#X[-20]今のメンバーの中では#n#X[-20]マヤがそうね",
-   "en": "",
+   "en": "#X[-20]Out of our current members, that would be Maya.",
    "box": "tutorial"
   },
   {
    "id": "ev2:427",
    "jp": "#X[-20]中は中距離攻撃！#n#X[-20]１マス離れた敵にも#n#X[-20]攻撃できるわ！",
-   "en": "",
+   "en": "#X[-20]Middle range lets you hit enemies even with 1 space between you!",
    "box": "tutorial"
   },
   {
    "id": "ev2:428",
    "jp": "#X[-20]中列に置いて近距離攻撃#n#X[-20]の届かないところから#n#X[-20]攻撃してもよし",
-   "en": "",
+   "en": "#X[-20]You can stand in the middle row and attack#n#X[-20]from where close range can't reach you...",
    "box": "tutorial"
   },
   {
    "id": "ev2:429",
    "jp": "#X[-20]前列に置いて中列の#n#X[-20]敵を狙ってもいいわ！#n#X[-20]レイア、ピヨがこれね。",
-   "en": "",
+   "en": "#X[-20]...or stand in the front row and target the#n#X[-20]enemy's middle row! That's Leia and Piyo.",
    "box": "tutorial"
   },
   {
    "id": "ev2:432",
    "jp": "#X[-20]遠は遠距離攻撃！#n#X[-20]自分の配置に関係なく#n#X[-20]どこに居る敵にも攻撃できるわ！",
-   "en": "",
+   "en": "#X[-20]Long range is just that! It can hit an enemy#n#X[-20]anywhere, no matter where you're standing!",
    "box": "tutorial"
   },
   {
    "id": "ev2:433",
    "jp": "#X[-20]凄く使いやすいけど#n#X[-20]戦闘スキルの威力は低めね#n#X[-20]セレナ、ムラサキがこれよ",
-   "en": "",
+   "en": "#X[-20]It's super easy to use, but its battle skills are#n#X[-20]on the weak side. That's Serena and Murasaki.",
    "box": "tutorial"
   },
   {
    "id": "ev2:434",
    "jp": "#X[-20]さて、長くなっちゃったわね。#n#X[-20]今回はあたしがちゃっちゃと#n#X[-20]選んじゃうから次行きましょう",
-   "en": "",
+   "en": "#X[-20]Well, that got long. I'll just go ahead and#n#X[-20]pick for you this time, so let's move on.",
    "box": "tutorial"
   },
   {
    "id": "ev2:451",
    "jp": "#X[-20]さあ、遠慮はいらないわ。#n#X[-20]かかってきなさい！",
-   "en": "",
+   "en": "#X[-20]Now, don't hold back. Come and get me!",
    "box": "tutorial"
   },
   {
    "id": "ev2:452",
    "jp": "#X[-20]とまぁ、自由にやってもいいんだけど、#n#X[-20]説明しなきゃね",
-   "en": "",
+   "en": "#X[-20]Well, I'd let you do as you like, but I do have to explain.",
    "box": "tutorial"
   },
   {
    "id": "ev2:453",
    "jp": "#X[-20]軽く説明しておくわ",
-   "en": "",
+   "en": "#X[-20]I'll give you a quick rundown.",
    "box": "tutorial"
   },
   {
    "id": "ev2:454",
    "jp": "#X[-20]まずは体力！",
-   "en": "",
+   "en": "#X[-20]First, HP!",
    "box": "tutorial"
   },
   {
    "id": "ev2:457",
    "jp": "#X[-20]これが０になると戦闘不能よ。#n#X[-20]戦闘中に復活できるような#n#X[-20]アイテムも魔法も無いから",
-   "en": "",
+   "en": "#X[-20]When this hits 0, you're out of the fight. No#n#X[-20]item or magic can revive you mid-battle...",
    "box": "tutorial"
   },
   {
    "id": "ev2:458",
    "jp": "#X[-20]０にならないように気をつけてね",
-   "en": "",
+   "en": "#X[-20]...so be careful not to let it reach 0.",
    "box": "tutorial"
   },
   {
    "id": "ev2:459",
    "jp": "#X[-20]ちなみに戦闘が終わっても#n#X[-20]全快したりしないわよ？#n#X[-20]注意してね",
-   "en": "",
+   "en": "#X[-20]By the way, it doesn't fully recover after#n#X[-20]a battle, either. Watch out for that.",
    "box": "tutorial"
   },
   {
    "id": "ev2:460",
    "jp": "#X[-20]あ、今回は特別に回復してあげるから#n#X[-20]心配しないで",
-   "en": "",
+   "en": "#X[-20]Oh, I'll heal you this time as a special treat, so don't worry.",
    "box": "tutorial"
   },
   {
    "id": "ev2:463",
    "jp": "#X[-20]次は疲労度！",
-   "en": "",
+   "en": "#X[-20]Next, fatigue!",
    "box": "tutorial"
   },
   {
    "id": "ev2:464",
    "jp": "#X[-20]基本的に戦闘スキルや必殺技を使うと溜まるの",
-   "en": "",
+   "en": "#X[-20]Basically, it builds up when you use battle skills and special moves.",
    "box": "tutorial"
   },
   {
    "id": "ev2:465",
    "jp": "#X[-20]疲労度に余裕が無いと、#n#X[-20]いざという時に大技が撃てないから#n#X[-20]気をつけてね",
-   "en": "",
+   "en": "#X[-20]If your fatigue gets too high, you can't#n#X[-20]use your big moves when it counts!",
    "box": "tutorial"
   },
   {
    "id": "ev2:466",
    "jp": "#X[-20]これも戦闘が終わっても#n#X[-20]全快したりしないわ",
-   "en": "",
+   "en": "#X[-20]This doesn't fully recover after a battle, either.",
    "box": "tutorial"
   },
   {
    "id": "ev2:467",
    "jp": "#X[-20]基本的に体力と疲労度は#n#X[-20]一日毎にある程度#n#X[-20]回復するから",
-   "en": "",
+   "en": "#X[-20]Each day, you get some HP back and lose a little fatigue...",
    "box": "tutorial"
   },
   {
    "id": "ev2:468",
    "jp": "#X[-20]無理をさせなければ大丈夫",
-   "en": "",
+   "en": "#X[-20]...so you'll be fine as long as you don't overdo it.",
    "box": "tutorial"
   },
   {
    "id": "ev2:469",
    "jp": "#X[-20]さて、じゃあ基本の「たたかう」！",
-   "en": "",
+   "en": "#X[-20]Now then, the basic \"Attack\"!",
    "box": "tutorial"
   },
   {
    "id": "ev2:470",
    "jp": "#X[-20]自分の持ってる武器で#n#X[-20]攻撃範囲の敵を攻撃できるわ！",
-   "en": "",
+   "en": "#X[-20]You use the weapon you're holding to attack an enemy within range!",
    "box": "tutorial"
   },
   {
    "id": "ev2:473",
    "jp": "#X[-20]じゃあ、実際にやってみるわね。",
-   "en": "",
+   "en": "#X[-20]Okay, let me actually show you.",
    "box": "tutorial"
   },
   {
    "id": "ev2:477",
    "jp": "#X[-20]ここにどれだけダメージを#n#X[-20]与えることができるか、と#n#X[-20]命中率が出るわ",
-   "en": "",
+   "en": "#X[-20]Here you can see how much damage you can deal, and your hit rate.",
    "box": "tutorial"
   },
   {
    "id": "ev2:478",
    "jp": "#X[-20]攻撃する前に確かめてね",
-   "en": "",
+   "en": "#X[-20]Check it before you attack, okay?",
    "box": "tutorial"
   },
   {
    "id": "ev2:483",
    "jp": "#X[-20]それと、ここの数字が戦闘時の行動できる#n#X[-20]順番を表しているから注意してね。",
-   "en": "",
+   "en": "#X[-20]Also, the numbers here show the order everyone#n#X[-20]acts in during battle, so keep an eye on them.",
    "box": "tutorial"
   },
   {
    "id": "ev2:485",
    "jp": "#X[-20]さて、そろそろウンザリ#n#X[-20]してきたかしら？",
-   "en": "",
+   "en": "#X[-20]So, are you getting sick of this yet?",
    "box": "tutorial"
   },
   {
    "id": "ev2:486",
    "jp": "#X[-20]最後に大事な事を#n#X[-20]話すわね！",
-   "en": "",
+   "en": "#X[-20]I've got one last important thing to tell you!",
    "box": "tutorial"
   },
   {
    "id": "ev2:487",
    "jp": "#X[-20]ここ！",
-   "en": "",
+   "en": "#X[-20]Right here!",
    "box": "tutorial"
   },
   {
    "id": "ev2:490",
    "jp": "#X[-20]あなた達は着てる服の力で#n#X[-20]凄い力を得てるんだけど",
-   "en": "",
+   "en": "#X[-20]You girls get amazing power from the clothes you're wearing...",
    "box": "tutorial"
   },
   {
    "id": "ev2:491",
    "jp": "#X[-20]それの耐久度を表しているのが#n#X[-20]このアイコンよ！",
-   "en": "",
+   "en": "#X[-20]...and this icon shows how much durability they have left!",
    "box": "tutorial"
   },
   {
    "id": "ev2:492",
    "jp": "#X[-20]攻撃を受ける毎に赤くなっていって、#n#X[-20]真っ赤になると脱げてしまうの！#n#X[-20]特に弱点を突かれると致命的ね",
-   "en": "",
+   "en": "#X[-20]It turns redder with every hit you take, and once it's bright#n#X[-20]red, they come off! Hits to a weak point are especially deadly.",
    "box": "tutorial"
   },
   {
    "id": "ev2:493",
    "jp": "#X[-20]そうなると装備が無いあなた達は#n#X[-20]凄く弱くなっちゃって大ピンチ！",
-   "en": "",
+   "en": "#X[-20]Without your gear, you girls get super#n#X[-20]weak, and then you're in big trouble!",
    "box": "tutorial"
   },
   {
    "id": "ev2:494",
    "jp": "#X[-20]でも敵にも同じことが言えるから#n#X[-20]こっちの服を壊されないように、#n#X[-20]相手の服を壊す！　これが鉄則よ！",
-   "en": "",
+   "en": "#X[-20]But the same goes for the enemy, so break their clothes#n#X[-20]without letting them break yours! That's the golden rule!",
    "box": "tutorial"
   },
   {
    "id": "ev2:495",
    "jp": "#X[-20]まあ、壊れそうになったら戦闘コマンドの『着替え』で#n#X[-20]先に違う服に着替えておくのもいいわね。",
-   "en": "",
+   "en": "#X[-20]Well, if they're about to break, you can also use the \"Costume\"#n#X[-20]battle command to change into different clothes first.",
    "box": "tutorial"
   },
   {
    "id": "ev2:496",
    "jp": "#X[-20]さらに、#n#X[-20]このアイコンには重要な役目があるの！",
-   "en": "",
+   "en": "#X[-20]And there's more! This icon has another important job!",
    "box": "tutorial"
   },
   {
    "id": "ev2:497",
    "jp": "#X[-20]それはコスチュームパワー！",
-   "en": "",
+   "en": "#X[-20]And that is Costume Power!",
    "box": "tutorial"
   },
   {
    "id": "ev2:498",
    "jp": "#X[-20]一般兵は撃てないけど",
-   "en": "",
+   "en": "#X[-20]Regular soldiers can't do this...",
    "box": "tutorial"
   },
   {
    "id": "ev2:499",
    "jp": "#X[-20]あなた達はコスチューム（服）の力を溜め、開放することで#n#X[-20]#Scale[1.5]#Color[1]必殺技#Scale[1.0]#Color[0]を使う事ができるの！！",
-   "en": "",
+   "en": "#X[-20]...but you girls can build up Costume Power and#n#X[-20]release it to use #Scale[1.5]#Color[1]special moves#Scale[1.0]#Color[0]!!",
    "box": "tutorial"
   },
   {
    "id": "ev2:500",
    "jp": "#X[-20]凄く強いんだけど、#n#X[-20]パワーの溜め方が特殊なの",
-   "en": "",
+   "en": "#X[-20]They're super strong, but the way you store up the power is unusual.",
    "box": "tutorial"
   },
   {
    "id": "ev2:501",
    "jp": "#X[-20]ターン毎に自動で溜まっていくんだけど、#n#X[-20]壊れかけた服の方が早く溜まるらしいわ",
-   "en": "",
+   "en": "#X[-20]It builds up by itself every turn, but I hear it#n#X[-20]builds faster in clothes that are about to break.",
    "box": "tutorial"
   },
   {
    "id": "ev2:502",
    "jp": "#X[-20]必殺技が撃てるようになったら凄い勢いで光るから、#n#X[-20]それで察してね",
-   "en": "",
+   "en": "#X[-20]When you can use a special move, it'll glow like crazy, so take the hint.",
    "box": "tutorial"
   },
   {
    "id": "ev2:503",
    "jp": "#X[-20]勿論それ以外にも必要な疲労度が残っていないと#n#X[-20]撃てないわよ？",
-   "en": "",
+   "en": "#X[-20]Of course, if your fatigue's too high, you can't use one, okay?",
    "box": "tutorial"
   },
   {
    "id": "ev2:504",
    "jp": "#X[-20]あと…なんていうか",
-   "en": "",
+   "en": "#X[-20]And... how do I put this?",
    "box": "tutorial"
   },
   {
    "id": "ev2:505",
    "jp": "#X[-20]訓練が足りなかったのか、あなた達は必殺技を撃つと#n#X[-20]普通とは違った感じになるみたい",
-   "en": "",
+   "en": "#X[-20]Maybe you didn't train enough, but you girls seem#n#X[-20]a little... different when you use special moves.",
    "box": "tutorial"
   },
   {
    "id": "ev2:506",
    "jp": "#X[-20]まあ、それは撃ってみてのお楽しみってね！",
-   "en": "",
+   "en": "#X[-20]Well, you'll just have to try one and see!",
    "box": "tutorial"
   },
   {
    "id": "ev2:508",
    "jp": "#X[-20]あ、ごめん、もう一つ大事な事があったわ！#n#X[-20]「戦闘結果」についてよ",
-   "en": "",
+   "en": "#X[-20]Oh, sorry, there's one more important#n#X[-20]thing! It's about your \"battle results\".",
    "box": "tutorial"
   },
   {
    "id": "ev2:511",
    "jp": "#X[-20]まず、この時計マークの数字は#n#X[-20]制限ターン数を示しているの。",
-   "en": "",
+   "en": "#X[-20]First, the number by this clock mark shows the turn limit.",
    "box": "tutorial"
   },
   {
    "id": "ev2:512",
    "jp": "#X[-20]イベント戦闘と迷宮内の戦闘は無制限だけど、#n#X[-20]通常は戦闘が終わるターン数が出てるの",
-   "en": "",
+   "en": "#X[-20]Event battles and dungeon battles have no limit, but#n#X[-20]normally it shows how many turns until the battle ends.",
    "box": "tutorial"
   },
   {
    "id": "ev2:513",
    "jp": "#X[-20]これが０になると戦闘終了！#n#X[-20]それまでの戦闘内容で戦闘結果が表示されるわ",
-   "en": "",
+   "en": "#X[-20]When it hits 0, the battle's over! You'll get a#n#X[-20]result based on how you fought up to then.",
    "box": "tutorial"
   },
   {
    "id": "ev2:515",
    "jp": "#X[-20]戦闘結果には#n#X[-20]圧勝、勝利、引き分け、敗北、惨敗の５種類あるの",
-   "en": "",
+   "en": "#X[-20]There are five battle results: Total Victory,#n#X[-20]Victory, Draw, Defeat, and Crushing Defeat.",
    "box": "tutorial"
   },
   {
    "id": "ev2:516",
    "jp": "#X[-20]圧勝、勝利ならその区の支配力が私達の勢力に傾いて、#n#X[-20]敗北、惨敗ならその逆よ",
-   "en": "",
+   "en": "#X[-20]With a Total Victory or Victory, control of the ward tips toward#n#X[-20]our side. With a Defeat or Crushing Defeat, it goes the other way.",
    "box": "tutorial"
   },
   {
    "id": "ev2:517",
    "jp": "#X[-20]より大きく勝った方が支配力を大きく得る事ができるから#n#X[-20]狙うなら圧勝ね！",
-   "en": "",
+   "en": "#X[-20]The bigger the win, the more control you gain. So aim for Total Victory!",
    "box": "tutorial"
   },
   {
    "id": "ev2:518",
    "jp": "#X[-20]勝利を重ねてその区の支配力を完全に掌握すれば、#n#X[-20]その区を完全掌握ってことになるわ！",
-   "en": "",
+   "en": "#X[-20]Keep on winning until you hold all the control#n#X[-20]in a ward, and that ward is completely yours!",
    "box": "tutorial"
   },
   {
    "id": "ev2:519",
    "jp": "#X[-20]途中からノってきちゃって話しすぎたわね…#n#X[-20]そろそろ普通に戦いましょうか！",
-   "en": "",
+   "en": "#X[-20]I got carried away partway through and talked too#n#X[-20]much... How about we just fight normally now!",
    "box": "tutorial"
   },
   {
    "id": "ev2:520",
    "jp": "#X[-20]さあ！#n#X[-20]始めるわよ！！",
-   "en": "",
+   "en": "#X[-20]All right! Here we go!!",
    "box": "tutorial"
   }
  ]

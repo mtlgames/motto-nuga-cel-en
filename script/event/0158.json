@@ -3,14 +3,14 @@
   {
    "id": "ev158:79",
    "jp": "#Kn[0,0]っ！？　…申し訳ありません#nどうやらトラップにかかって#nしまったようですね#Kn[0,9999]",
-   "en": "",
+   "en": "#Kn[0,0]!? ...My apologies. It#nappears I have set off a trap.#Kn[0,9999]",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev158:82",
    "jp": "トラップにより服耐久度が#n減少しました。",
-   "en": "",
+   "en": "A trap lowered your#ncostume durability.",
    "box": "dialogue",
    "speaker": ""
   }

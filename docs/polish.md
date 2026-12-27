@@ -13,4 +13,22 @@ Engine and layout work to finish before phase 8 reviews final text. Tick a line 
       dungeon name with its English suffix there; `tools/fit.py` measures the two apart.
 - [ ] Square brackets draw nothing (the story pages end in a stray `]`): lint English text for `[` and `]` outside the
       control codes.
-- [ ] `tll:372` ends in leaked source (`},[cr][cr][lf]/*373*/{`): drop it in the translation.
+- [x] `tll:372` ends in leaked source (`},[cr][cr][lf]/*373*/{`): dropped by `batches.py` (`LEAKED`).
+- [ ] Hero names: name entry must ask for the given name first (D17), and the ward owner line `elf:393244` (`%s %s`)
+      must print given name, then family name.
+- [ ] Movies 0002-0005: re-encode the video with the English of `movies/` in place of the Japanese (D18). Keep the packs
+      and PES headers and put re-encoded H.264 access units of at most the old size in them (skill
+      `platform-psp.md`); sibling repos did this in `weiss-schwarz-portable-second-turn-en/tools/pmf.py` and
+      `seitokai-no-ichizon-lv-2-portable-en/tools/opmovie.py`. Frame-check the caption times first: they were read at
+      2 frames a second.
+- [ ] Battle effects in the game: are the mirrored ones the right way round, and does anything miss the two cleared
+      strokes `a407ca31f5`, `a9576ca743`?
+- [ ] Redrawn textures were looked at in the game on the main menu, party, shop, system, dungeon and formation screens
+      only. Look at the rest too: battle results, roulette, crafting, gallery pages, story cut-ins, tutorial pages.
+- [ ] Formation screen: the dungeon name is printed right of "Explore!" at a fixed place; check that the two stay apart
+      with the longest name. Status screen: the "Costume Skill" / "Unique Skill" marks lie under the skill names.
+- [ ] Options board `11f618ff47`: "Min" and "Max" reach 2-4 px past the Japanese; check that the game doesn't cut them.
+- [ ] Dates: 年 and 月 became `/` and 日 was cleared in the calendar textures. Check the date line in the ward map, the
+      summary panel and the save screen.
+- [ ] Stat labels `3534f269a9`, `40b9d4c2bc`: long words may be cut by the game's own rectangle ("Defense", "Strength").
+- [ ] Stat-up lettering `444d0cd86c`: が is cleared, so it should read "ATK UP 5".

@@ -3,375 +3,375 @@
   {
    "id": "ev225:79",
    "jp": "#Kn[2,04]よし……上手くいったぜ",
-   "en": "",
+   "en": "#Kn[2,04]All right... That worked like a charm.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev225:81",
    "jp": "#Kn[2,9999]#Kn[2,00]レッドランスの奴らが#nアラカワ攻めてる間に、ミナ#nトのマスターを仕留める！",
-   "en": "",
+   "en": "#Kn[2,9999]#Kn[2,00]While Red Lance is busy#nattacking Arakawa, I'll take#nout the Master of Minato!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev225:83",
    "jp": "#Kn[2,9999]ふふ、我ながら冴えてるぜ！#nキャラに合わない#nぐらいにな！",
-   "en": "",
+   "en": "#Kn[2,9999]Heh, damn, I'm sharp today!#nSo sharp it's outta character!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev225:86",
    "jp": "ん？なんだ？",
-   "en": "",
+   "en": "Hm? What was that?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev225:88",
    "jp": "おっと……#nニャーン",
-   "en": "",
+   "en": "Oops... Meow.",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:90",
    "jp": "なんだ猫か",
-   "en": "",
+   "en": "Oh, just a cat.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev225:93",
    "jp": "あっぶねぇ……#nさて、ミナトのマスターの#n部屋はっと…",
-   "en": "",
+   "en": "That was close... Now, where's#nthe Master of Minato's room...?",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:104",
    "jp": "よお、初めまして、だな#nミナトのマスターさん",
-   "en": "",
+   "en": "Yo. Nice to meet ya,#nMaster-san of Minato.",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:106",
    "jp": "何者か問いかける",
-   "en": "",
+   "en": "Ask who she is",
    "box": "choice"
   },
   {
    "id": "ev225:107",
    "jp": "………",
-   "en": "",
+   "en": "......",
    "box": "choice"
   },
   {
    "id": "ev225:111",
    "jp": "#Kn[2,9999]#Kn[2,02]俺はイエローフラウのレナ！#n私の可愛い妹達が#n随分と世話になったな！",
-   "en": "",
+   "en": "#Kn[2,9999]#Kn[2,02]Name's Rena, of Yellow Frau!#nI hear you took real good care#nof my darling little sisters!",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:116",
    "jp": "#Kn[2,9999]#Kn[2,02]へっへっへ……#n怖くて声が出せないか？",
-   "en": "",
+   "en": "#Kn[2,9999]#Kn[2,02]Heh heh heh... Too#nscared to speak up?",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:118",
    "jp": "#Kn[2,9999]#Kn[2,00]まあ、大人しくして#nくれた方が好都合だ",
-   "en": "",
+   "en": "#Kn[2,9999]#Kn[2,00]Well, you staying nice and#nquiet suits me just fine.",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:122",
    "jp": "#Kn[2,9999]覚悟してもらうぜ…#n怨んでもいいけど#n化けて出るなよ！",
-   "en": "",
+   "en": "#Kn[2,9999]Get ready to die... Hate me if ya want,#nbut don't come back to haunt me!",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:124",
    "jp": "でりゃーーー！",
-   "en": "",
+   "en": "Taaake thiiis!",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:126",
    "jp": "避ける",
-   "en": "",
+   "en": "Dodge",
    "box": "choice"
   },
   {
    "id": "ev225:127",
    "jp": "反撃する",
-   "en": "",
+   "en": "Counterattack",
    "box": "choice"
   },
   {
    "id": "ev225:131",
    "jp": "#Kn[2,00]なにっ！？#n避けるんじゃねぇ！",
-   "en": "",
+   "en": "#Kn[2,00]What!? Don't you dodge me!",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:133",
    "jp": "#Kn[2,9999]はぁーーーッ！！",
-   "en": "",
+   "en": "#Kn[2,9999]Haaaaaah!!",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:135",
    "jp": "オラオラオラオラオラ#nオラオラオラオラオラ！！",
-   "en": "",
+   "en": "ORA ORA ORA ORA ORA#nORA ORA ORA ORA ORA!!",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:140",
    "jp": "#Kn[2,11]うぐぅッ！？な………#n花飾：紅を着こんでる#n俺にダメージが…！？",
-   "en": "",
+   "en": "#Kn[2,11]Urgh!? Wha... I'm wearing#nthe Flower Wreath: Red,#nand I still took damage...!?",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:142",
    "jp": "ま、まぐれだ！#nまぐれに決まってる！#nまだまだいくぜぇ！！",
-   "en": "",
+   "en": "I-It was a fluke! It's gotta be a#nfluke! I'm just gettin' started!!",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:144",
    "jp": "#Kn[2,9999]はぁーーーッ！！",
-   "en": "",
+   "en": "#Kn[2,9999]Haaaaaah!!",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:146",
    "jp": "オラオラオラオラオラ#nオラオラオラオラオラ！！",
-   "en": "",
+   "en": "ORA ORA ORA ORA ORA#nORA ORA ORA ORA ORA!!",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:150",
    "jp": "無駄無駄無駄！と反撃",
-   "en": "",
+   "en": "MUDA MUDA MUDA! Hit back",
    "box": "choice"
   },
   {
    "id": "ev225:151",
    "jp": "さらに避ける",
-   "en": "",
+   "en": "Keep dodging",
    "box": "choice"
   },
   {
    "id": "ev225:155",
    "jp": "オラオラオラオラオラ#nオラオラオラオラオラ！！",
-   "en": "",
+   "en": "ORA ORA ORA ORA ORA#nORA ORA ORA ORA ORA!!",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:157",
    "jp": "オラオラオラ…くッ！",
-   "en": "",
+   "en": "ORA ORA ORA... Ngh!",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:159",
    "jp": "#Kn[2,11]う、うわぁッ！？",
-   "en": "",
+   "en": "#Kn[2,11]Wh-Whoa!?",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:161",
    "jp": "く、くそ………#n男はコスチュームを着れない#nはずなのになんで…？",
-   "en": "",
+   "en": "D-Damn it... Men can't wear#ncostumes, so how come...?",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:166",
    "jp": "#Kn[2,11]当たれ！当たれよ！#nこのッ！くそッ！#nちょこまかと！",
-   "en": "",
+   "en": "#Kn[2,11]C'mon, land one! Hit him! Why,#nyou! Damn it! Quit hoppin' around!",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:168",
    "jp": "なんだってんだよ！#nコスチュームも着てない#nくせに！",
-   "en": "",
+   "en": "What the hell is this! You're#nnot even wearing a costume!",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:170",
    "jp": "はあ、はぁ、はぁ…",
-   "en": "",
+   "en": "Huff, huff, huff...",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:174",
    "jp": "無駄無駄無駄！と反撃",
-   "en": "",
+   "en": "MUDA MUDA MUDA! Hit back",
    "box": "choice"
   },
   {
    "id": "ev225:175",
    "jp": "避ける",
-   "en": "",
+   "en": "Dodge",
    "box": "choice"
   },
   {
    "id": "ev225:179",
    "jp": "オラオラオラオラオラ#nオラオラオラオラオラ！！",
-   "en": "",
+   "en": "ORA ORA ORA ORA ORA#nORA ORA ORA ORA ORA!!",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:181",
    "jp": "オラオラオラ…くッ！",
-   "en": "",
+   "en": "ORA ORA ORA... Ngh!",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:183",
    "jp": "#Kn[2,11]うう……！？#nこれ以上食らうと破れちまう…！",
-   "en": "",
+   "en": "#Kn[2,11]Urgh...!? If I take any#nmore, it's gonna tear...!",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:185",
    "jp": "く、くそ………#n男はコスチュームを着れない#nはずなのにッ！",
-   "en": "",
+   "en": "D-Damn it... And men#naren't even supposed to#nbe able to wear costumes!",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:190",
    "jp": "今度は逃げるってのかよ！#nくそ！止まれ！",
-   "en": "",
+   "en": "So now you're running#naway!? Damn it! Hold still!",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:192",
    "jp": "#Kn[2,11]なんだってんだよ！#nコスチュームも着てない#nくせに！",
-   "en": "",
+   "en": "#Kn[2,11]What the hell is this! You're#nnot even wearing a costume!",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:194",
    "jp": "はあ、はぁ、はぁ…",
-   "en": "",
+   "en": "Huff, huff, huff...",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:198",
    "jp": "#Kn[2,9999]く、くそぉ……",
-   "en": "",
+   "en": "#Kn[2,9999]D-Damn it all...",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:200",
    "jp": "見逃してやるから帰れ",
-   "en": "",
+   "en": "I'll let you off, so go home",
    "box": "choice"
   },
   {
    "id": "ev225:201",
    "jp": "正々堂々と勝負しろ",
-   "en": "",
+   "en": "Fight me fair and square",
    "box": "choice"
   },
   {
    "id": "ev225:205",
    "jp": "な、なんだと！？#n暗殺しようとした俺を#n見逃すってのか？",
-   "en": "",
+   "en": "Wh-What!? I tried to assassinate#nyou, and you're letting me go?",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:207",
    "jp": "……………………#n格好つけやがって！",
-   "en": "",
+   "en": "............ Tryin' to look all cool!",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:209",
    "jp": "#Kn[2,00]お、俺は諦めないからな！",
-   "en": "",
+   "en": "#Kn[2,00]I-I ain't giving up, ya hear!",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:214",
    "jp": "う！？",
-   "en": "",
+   "en": "Urk!?",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:216",
    "jp": "そ、そうだ、ミナトは何も#n卑怯な手を使ってない",
-   "en": "",
+   "en": "Y-Yeah, that's right. Minato#nhasn't pulled one dirty trick...",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:218",
    "jp": "それなのに俺は暗殺なんて真似…くっ！",
-   "en": "",
+   "en": "And here I am, stooping#nto assassination... Ngh!",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:220",
    "jp": "妹の事で頭に血が#n上ってたみたいだ",
-   "en": "",
+   "en": "Guess I got all hot-headed#nover my sisters.",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:222",
    "jp": "#Kn[2,00]決着は戦場でつける！#nこれでいいな？",
-   "en": "",
+   "en": "#Kn[2,00]We'll settle this on the#nbattlefield! That okay with you?",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:226",
    "jp": "#Kn[2,9999]あばよっ！！",
-   "en": "",
+   "en": "#Kn[2,9999]See ya!!",
    "box": "dialogue",
    "speaker": "レナ"
   },
   {
    "id": "ev225:236",
    "jp": "ミナトのマスター#nトーキョー唯一の男の#nマスター…か",
-   "en": "",
+   "en": "The Master of Minato... The only#nmale Master in Tokyo, huh...",
    "box": "dialogue",
    "speaker": "レナ"
   }

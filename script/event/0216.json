@@ -3,105 +3,105 @@
   {
    "id": "ev216:76",
    "jp": "ぬぐぐ…まずい…",
-   "en": "",
+   "en": "Grrrgh... This is bad...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev216:78",
    "jp": "勝手に攻撃しといて#n負けました、じゃレナねぇ#n辺りに何言われるか…",
-   "en": "",
+   "en": "I attack without permission, and#nthen it's \"Sorry, we lost\"? Rena-nee's#ngonna have a few things to say...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev216:80",
    "jp": "持ちこたえるには…#nぬぬぬ……",
-   "en": "",
+   "en": "If we're gonna hold out... Nnngh...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev216:84",
    "jp": "あの、援軍を要請した方が#n良いのでは？",
-   "en": "",
+   "en": "Um, wouldn't it be better#nto ask for reinforcements?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev216:86",
    "jp": "#Kn[0,14]そんなみっともないマネは#nできないわ！",
-   "en": "",
+   "en": "#Kn[0,14]I can't do anything that embarrassing!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev216:88",
    "jp": "#Kn[0,9999]意地を張っても#nこのまま負けてしまっては#n元も子も…",
-   "en": "",
+   "en": "#Kn[0,9999]But if you're stubborn and we just end#nup losing, there'll be nothing left to...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev216:90",
    "jp": "#Kn[0,12]よし、演説を行うわよ！",
-   "en": "",
+   "en": "#Kn[0,12]All right, I'm gonna make a speech!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev216:92",
    "jp": "#Kn[0,9999]#Kn[1,08]は？",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,08]Pardon?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev216:94",
    "jp": "#Kn[1,9999]#Kn[0,02]私のナイスな演説で#n戦意を高揚させ、#n支配力を回復するの！",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,02]My awesome speech will get#neveryone fired up to fight,#nand our control will recover!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev216:96",
    "jp": "#Kn[0,9999]#Kn[1,10]あの、それでは#n一時凌ぎにしか…",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,10]Um, that would only#nbuy us a little time...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev216:98",
    "jp": "#Kn[1,9999]#Kn[0,00]さあ！やるわよ！",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,00]Come on! Let's do this!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev216:100",
    "jp": "#Kn[0,9999]えー……",
-   "en": "",
+   "en": "#Kn[0,9999]Ehhh...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev216:111",
    "jp": "立てよ区民！#n脱がされた恥ずかしさを#n怒りに変えて！",
-   "en": "",
+   "en": "Rise up, people of the ward! Turn the#nshame of being stripped into rage!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev216:114",
    "jp": "あ、なんだか演説自体は#n上手くいってるみたい…",
-   "en": "",
+   "en": "Oh, the speech itself actually#nseems to be going well...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev216:117",
    "jp": "スギナミ区の支配力が回復しました",
-   "en": "",
+   "en": "Suginami Ward's control#nhas been restored.",
    "box": "dialogue",
    "speaker": ""
   }

@@ -3,903 +3,903 @@
   {
    "id": "OriginEvent:0:0",
    "jp": "ダミー",
-   "en": "",
+   "en": "Dummy",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:1:0",
    "jp": "ＯＰ",
-   "en": "",
+   "en": "Opening",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:2:0",
    "jp": "戦闘講座",
-   "en": "",
+   "en": "Battle Lessons",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:3:0",
    "jp": "準備準備！",
-   "en": "",
+   "en": "Get Ready, Get Ready!",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:4:0",
    "jp": "宣戦布告",
-   "en": "",
+   "en": "Declaration of War",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:5:0",
    "jp": "勉強するピヨ！？",
-   "en": "",
+   "en": "Piyo Studies!?",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:6:0",
    "jp": "初勝利",
-   "en": "",
+   "en": "First Victory",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:7:0",
    "jp": "わるもの？",
-   "en": "",
+   "en": "Bad Guys?",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:8:0",
    "jp": "対価と代償",
-   "en": "",
+   "en": "Price and Payment",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:9:0",
    "jp": "レイアの決意",
-   "en": "",
+   "en": "Leia's Resolve",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:10:0",
    "jp": "勉強するピヨ！？２",
-   "en": "",
+   "en": "Piyo Studies!? 2",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:11:0",
    "jp": "奥の手",
-   "en": "",
+   "en": "The Trump Card",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:12:0",
    "jp": "解明！？",
-   "en": "",
+   "en": "Mystery Solved!?",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:13:0",
    "jp": "解明！？の後",
-   "en": "",
+   "en": "After Mystery Solved!?",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:14:0",
    "jp": "外套と短剣",
-   "en": "",
+   "en": "Cloak and Dagger",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:15:0",
    "jp": "新しい仲間？",
-   "en": "",
+   "en": "A New Friend?",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:16:0",
    "jp": "バカンス！",
-   "en": "",
+   "en": "Vacation!",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:17:0",
    "jp": "メル友",
-   "en": "",
+   "en": "Texting Buddies",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:18:0",
    "jp": "メル友２",
-   "en": "",
+   "en": "Texting Buddies 2",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:19:0",
    "jp": "不穏な影",
-   "en": "",
+   "en": "Ominous Shadows",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:20:0",
    "jp": "禁断の技術",
-   "en": "",
+   "en": "Forbidden Technology",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:21:0",
    "jp": "真打登場？",
-   "en": "",
+   "en": "The Star Arrives?",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:22:0",
    "jp": "強襲！",
-   "en": "",
+   "en": "Assault!",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:23:0",
    "jp": "追跡！",
-   "en": "",
+   "en": "Pursuit!",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:24:0",
    "jp": "矛盾",
-   "en": "",
+   "en": "Contradiction",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:25:0",
    "jp": "カウントダウン！",
-   "en": "",
+   "en": "Countdown!",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:26:0",
    "jp": "カウントダウン２",
-   "en": "",
+   "en": "Countdown 2",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:27:0",
    "jp": "ガメオベラ",
-   "en": "",
+   "en": "Gah-May Oh-Ver",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:28:0",
    "jp": "天下統一…",
-   "en": "",
+   "en": "All Unified...",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:29:0",
    "jp": "楽しい尋問",
-   "en": "",
+   "en": "A Fun Interrogation",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:30:0",
    "jp": "真実",
-   "en": "",
+   "en": "The Truth",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:31:0",
    "jp": "危険！",
-   "en": "",
+   "en": "Danger!",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:32:0",
    "jp": "マヤルート1",
-   "en": "",
+   "en": "Maya's Route 1",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:33:0",
    "jp": "マヤルート２",
-   "en": "",
+   "en": "Maya's Route 2",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:34:0",
    "jp": "逃走",
-   "en": "",
+   "en": "Flight",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:35:0",
    "jp": "マヤルート３",
-   "en": "",
+   "en": "Maya's Route 3",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:36:0",
    "jp": "それが選択",
-   "en": "",
+   "en": "That Is the Choice",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:37:0",
    "jp": "レイアルート１",
-   "en": "",
+   "en": "Leia's Route 1",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:38:0",
    "jp": "レイアルート２",
-   "en": "",
+   "en": "Leia's Route 2",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:40:0",
    "jp": "レイアルート３",
-   "en": "",
+   "en": "Leia's Route 3",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:42:0",
    "jp": "ピヨルート１",
-   "en": "",
+   "en": "Piyo's Route 1",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:43:0",
    "jp": "ピヨルート２",
-   "en": "",
+   "en": "Piyo's Route 2",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:45:0",
    "jp": "ピヨルート３",
-   "en": "",
+   "en": "Piyo's Route 3",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:47:0",
    "jp": "セレナルート１",
-   "en": "",
+   "en": "Serena's Route 1",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:48:0",
    "jp": "セレナルート２",
-   "en": "",
+   "en": "Serena's Route 2",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:50:0",
    "jp": "セレナルート３",
-   "en": "",
+   "en": "Serena's Route 3",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:52:0",
    "jp": "ムラサキルート１",
-   "en": "",
+   "en": "Murasaki's Route 1",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:53:0",
    "jp": "ムラサキルート２",
-   "en": "",
+   "en": "Murasaki's Route 2",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:55:0",
    "jp": "ムラサキルート３",
-   "en": "",
+   "en": "Murasaki's Route 3",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:57:0",
    "jp": "ルールルート１",
-   "en": "",
+   "en": "Ruru's Route 1",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:58:0",
    "jp": "ルールルート２",
-   "en": "",
+   "en": "Ruru's Route 2",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:60:0",
    "jp": "ルールルート３",
-   "en": "",
+   "en": "Ruru's Route 3",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:62:0",
    "jp": "運命",
-   "en": "",
+   "en": "Fate",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:63:0",
    "jp": "絶対強者",
-   "en": "",
+   "en": "The Absolute Ruler",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:64:0",
    "jp": "悲劇",
-   "en": "",
+   "en": "Tragedy",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:65:0",
    "jp": "セラフェノ",
-   "en": "",
+   "en": "Seraphino",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:66:0",
    "jp": "マヤエンド",
-   "en": "",
+   "en": "Maya's Ending",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:67:0",
    "jp": "レイアエンド",
-   "en": "",
+   "en": "Leia's Ending",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:68:0",
    "jp": "ピヨエンド",
-   "en": "",
+   "en": "Piyo's Ending",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:69:0",
    "jp": "セレナエンド",
-   "en": "",
+   "en": "Serena's Ending",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:70:0",
    "jp": "ムラサキエンド",
-   "en": "",
+   "en": "Murasaki's Ending",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:71:0",
    "jp": "ルールエンド",
-   "en": "",
+   "en": "Ruru's Ending",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:72:0",
    "jp": "お買い物したい！",
-   "en": "",
+   "en": "I Want to Go Shopping!",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:73:0",
    "jp": "お掃除したい！",
-   "en": "",
+   "en": "I Want to Clean!",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:74:0",
    "jp": "お料理したい！",
-   "en": "",
+   "en": "I Want to Cook!",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:75:0",
    "jp": "告白したい！",
-   "en": "",
+   "en": "I Want to Confess!",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:76:0",
    "jp": "い、一緒に…",
-   "en": "",
+   "en": "T-Together...",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:77:0",
    "jp": "こ、こんどこそ",
-   "en": "",
+   "en": "Th-This Time for Sure",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:78:0",
    "jp": "もう…いい",
-   "en": "",
+   "en": "Enough... Already",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:79:0",
    "jp": "…え？",
-   "en": "",
+   "en": "...Huh?",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:80:0",
    "jp": "ピヨ",
-   "en": "",
+   "en": "Peep",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:81:0",
    "jp": "ピヨピヨ",
-   "en": "",
+   "en": "Peep Peep",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:82:0",
    "jp": "コケ",
-   "en": "",
+   "en": "Cluck",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:83:0",
    "jp": "コケッコー",
-   "en": "",
+   "en": "Cock-a-Doodle-Doo",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:84:0",
    "jp": "趣味",
-   "en": "",
+   "en": "A Hobby",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:85:0",
    "jp": "作戦",
-   "en": "",
+   "en": "A Strategy",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:86:0",
    "jp": "過去",
-   "en": "",
+   "en": "The Past",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:87:0",
    "jp": "決意",
-   "en": "",
+   "en": "Resolve",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:88:0",
    "jp": "厄目祟目",
-   "en": "",
+   "en": "When It Rains, It Pours",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:89:0",
    "jp": "七転八倒",
-   "en": "",
+   "en": "Seven Falls, Eight Spills",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:90:0",
    "jp": "佳人薄命",
-   "en": "",
+   "en": "Beauties Die Young",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:91:0",
    "jp": "驚天動地",
-   "en": "",
+   "en": "Earth-Shattering News",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:92:0",
    "jp": "ルールですわ！",
-   "en": "",
+   "en": "I Am Ruru!",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:93:0",
    "jp": "ルゥですわ！",
-   "en": "",
+   "en": "I Am Ruu!",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:94:0",
    "jp": "どっちかしら？",
-   "en": "",
+   "en": "Which One, I Wonder?",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:95:0",
    "jp": "私ですわ！",
-   "en": "",
+   "en": "It Is I!",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:96:0",
    "jp": "週末EV：ﾏﾔ1",
-   "en": "",
+   "en": "Weekend: Maya 1",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:97:0",
    "jp": "週末EV：ﾏﾔ2",
-   "en": "",
+   "en": "Weekend: Maya 2",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:98:0",
    "jp": "週末EV：ﾏﾔ3",
-   "en": "",
+   "en": "Weekend: Maya 3",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:99:0",
    "jp": "週末EV：ﾚｲｱ1",
-   "en": "",
+   "en": "Weekend: Leia 1",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:100:0",
    "jp": "週末EV：ﾚｲｱ2",
-   "en": "",
+   "en": "Weekend: Leia 2",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:101:0",
    "jp": "週末EV：ﾚｲｱ3",
-   "en": "",
+   "en": "Weekend: Leia 3",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:102:0",
    "jp": "週末EV：ﾋﾟﾖ1",
-   "en": "",
+   "en": "Weekend: Piyo 1",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:103:0",
    "jp": "週末EV：ﾋﾟﾖ2",
-   "en": "",
+   "en": "Weekend: Piyo 2",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:104:0",
    "jp": "週末EV：ﾋﾟﾖ3",
-   "en": "",
+   "en": "Weekend: Piyo 3",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:105:0",
    "jp": "週末EV：ｾﾚﾅ1",
-   "en": "",
+   "en": "Weekend: Serena 1",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:106:0",
    "jp": "週末EV：ｾﾚﾅ2",
-   "en": "",
+   "en": "Weekend: Serena 2",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:107:0",
    "jp": "週末EV：ｾﾚﾅ3",
-   "en": "",
+   "en": "Weekend: Serena 3",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:108:0",
    "jp": "週末EV：ﾑﾗｻｷ1",
-   "en": "",
+   "en": "Weekend: Murasaki 1",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:109:0",
    "jp": "週末EV：ﾑﾗｻｷ2",
-   "en": "",
+   "en": "Weekend: Murasaki 2",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:110:0",
    "jp": "週末EV：ﾑﾗｻｷ3",
-   "en": "",
+   "en": "Weekend: Murasaki 3",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:111:0",
    "jp": "週末EV：ﾙｰﾙ1",
-   "en": "",
+   "en": "Weekend: Ruru 1",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:112:0",
    "jp": "週末EV：ﾙｰﾙ2",
-   "en": "",
+   "en": "Weekend: Ruru 2",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:113:0",
    "jp": "週末EV：ﾙｰﾙ3",
-   "en": "",
+   "en": "Weekend: Ruru 3",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:214:0",
    "jp": "リオ登場",
-   "en": "",
+   "en": "Rio Appears",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:215:0",
    "jp": "リオ初戦闘",
-   "en": "",
+   "en": "Rio's First Battle",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:216:0",
    "jp": "リオ負けかけ",
-   "en": "",
+   "en": "Rio on the Ropes",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:217:0",
    "jp": "リオ敗北",
-   "en": "",
+   "en": "Rio Defeated",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:218:0",
    "jp": "ロアの報告",
-   "en": "",
+   "en": "Roa's Report",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:219:0",
    "jp": "売られた喧嘩",
-   "en": "",
+   "en": "A Fight for Sale",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:220:0",
    "jp": "ロア初戦闘",
-   "en": "",
+   "en": "Roa's First Battle",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:221:0",
    "jp": "ロア負けかけ",
-   "en": "",
+   "en": "Roa on the Ropes",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:222:0",
    "jp": "ロア敗北",
-   "en": "",
+   "en": "Roa Defeated",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:223:0",
    "jp": "レナ宣戦布告",
-   "en": "",
+   "en": "Rena Declares War",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:224:0",
    "jp": "レナ初戦闘",
-   "en": "",
+   "en": "Rena's First Battle",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:225:0",
    "jp": "レナ負けかけ",
-   "en": "",
+   "en": "Rena on the Ropes",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:226:0",
    "jp": "レナ敗北",
-   "en": "",
+   "en": "Rena Defeated",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:227:0",
    "jp": "ルカ初戦闘",
-   "en": "",
+   "en": "Luka's First Battle",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:228:0",
    "jp": "ルカ負けかけ",
-   "en": "",
+   "en": "Luka on the Ropes",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:230:0",
    "jp": "ルカ敗北",
-   "en": "",
+   "en": "Luka Defeated",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:231:0",
    "jp": "マリア登場",
-   "en": "",
+   "en": "Maria Appears",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:232:0",
    "jp": "マリア毒",
-   "en": "",
+   "en": "Maria's Poison",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:233:0",
    "jp": "マリア飽きる　分",
-   "en": "",
+   "en": "Maria Gets Bored",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:234:0",
    "jp": "マリアバレる　分",
-   "en": "",
+   "en": "Maria Is Found Out",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:235:0",
    "jp": "マリア初戦",
-   "en": "",
+   "en": "Maria's First Battle",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:236:0",
    "jp": "マリア負けかけ",
-   "en": "",
+   "en": "Maria on the Ropes",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:237:0",
    "jp": "マリア敗北",
-   "en": "",
+   "en": "Maria Defeated",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:238:0",
    "jp": "テコ入れ１",
-   "en": "",
+   "en": "Ratings Boost 1",
    "box": "OriginEvent.0",
    "max": 27
   },
   {
    "id": "OriginEvent:239:0",
    "jp": "テコ入れ２",
-   "en": "",
+   "en": "Ratings Boost 2",
    "box": "OriginEvent.0",
    "max": 27
   }

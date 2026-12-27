@@ -3,23 +3,23 @@
   {
    "id": "ev112:76",
    "jp": "#Kn[2,0]ぬあッ！　こ、これは…#n噂をすれば蜂が刺すという#nやつですわね",
-   "en": "",
+   "en": "#Kn[2,0]Nwah! Th-This must be what they call#n\"speak of the devil and he stings\"!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev112:78",
    "jp": "#Kn[2,9999]実は…丁度あなたの話をメイド#n達としていたところですの",
-   "en": "",
+   "en": "#Kn[2,9999]As it happens... I was just#ntalking about you with my maids.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev112:79",
    "jp": "どんな話をしていたか#n知りたい？　…ふふん#nひ・み・つ・ですわ！",
-   "en": "",
+   "en": "Do you wish to know what we were#nsaying? ...Hmhm. That is a s-e-c-r-e-t!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   }
  ]
 }

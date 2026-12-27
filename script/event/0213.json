@@ -3,3786 +3,3786 @@
   {
    "id": "ev213:69",
    "jp": "#X[-20]キャラ別服と表情チェック",
-   "en": "",
+   "en": "#X[-20]Check costumes and expressions by character",
    "box": "tutorial"
   },
   {
    "id": "ev213:71",
    "jp": "マヤ",
-   "en": "",
+   "en": "Maya",
    "box": "choice"
   },
   {
    "id": "ev213:72",
    "jp": "レイア",
-   "en": "",
+   "en": "Leia",
    "box": "choice"
   },
   {
    "id": "ev213:73",
    "jp": "ピヨ",
-   "en": "",
+   "en": "Piyo",
    "box": "choice"
   },
   {
    "id": "ev213:74",
    "jp": "セレナ",
-   "en": "",
+   "en": "Serena",
    "box": "choice"
   },
   {
    "id": "ev213:75",
    "jp": "ムラサキ",
-   "en": "",
+   "en": "Murasaki",
    "box": "choice"
   },
   {
    "id": "ev213:76",
    "jp": "ルール",
-   "en": "",
+   "en": "Ruru",
    "box": "choice"
   },
   {
    "id": "ev213:97",
    "jp": "水着",
-   "en": "",
+   "en": "Swimsuit",
    "box": "choice"
   },
   {
    "id": "ev213:98",
    "jp": "初期装備",
-   "en": "",
+   "en": "Starting costume",
    "box": "choice"
   },
   {
    "id": "ev213:99",
    "jp": "巫女LV1",
-   "en": "",
+   "en": "Shrine Maiden LV1",
    "box": "choice"
   },
   {
    "id": "ev213:100",
    "jp": "巫女LV2",
-   "en": "",
+   "en": "Shrine Maiden LV2",
    "box": "choice"
   },
   {
    "id": "ev213:101",
    "jp": "巫女LV3",
-   "en": "",
+   "en": "Shrine Maiden LV3",
    "box": "choice"
   },
   {
    "id": "ev213:102",
    "jp": "次へ",
-   "en": "",
+   "en": "Next",
    "box": "choice"
   },
   {
    "id": "ev213:103",
    "jp": "終わる",
-   "en": "",
+   "en": "Quit",
    "box": "choice"
   },
   {
    "id": "ev213:113",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:115",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:117",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:119",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:121",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:123",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:125",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:127",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:129",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:131",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:136",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:138",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:140",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:142",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:144",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:146",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:148",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:150",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:152",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:154",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:159",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:161",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:163",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:165",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:167",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:169",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:171",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:173",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:175",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:177",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:182",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:184",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:186",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:188",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:190",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:192",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:194",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:196",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:198",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:200",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:205",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:207",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:209",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:211",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:213",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:215",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:217",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:219",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:221",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:223",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:227",
    "jp": "武者LV1",
-   "en": "",
+   "en": "Armor LV1",
    "box": "choice"
   },
   {
    "id": "ev213:228",
    "jp": "武者LV2",
-   "en": "",
+   "en": "Armor LV2",
    "box": "choice"
   },
   {
    "id": "ev213:229",
    "jp": "武者LV3",
-   "en": "",
+   "en": "Armor LV3",
    "box": "choice"
   },
   {
    "id": "ev213:230",
    "jp": "次へ",
-   "en": "",
+   "en": "Next",
    "box": "choice"
   },
   {
    "id": "ev213:237",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:239",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:241",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:243",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:245",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:247",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:249",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:251",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:253",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:255",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:260",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:262",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:264",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:266",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:268",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:270",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:272",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:274",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:276",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:278",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:283",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:285",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:287",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:289",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:291",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:293",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:295",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:297",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:299",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:301",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:305",
    "jp": "忍者LV1",
-   "en": "",
+   "en": "Ninja LV1",
    "box": "choice"
   },
   {
    "id": "ev213:306",
    "jp": "忍者LV2",
-   "en": "",
+   "en": "Ninja LV2",
    "box": "choice"
   },
   {
    "id": "ev213:307",
    "jp": "忍者LV3",
-   "en": "",
+   "en": "Ninja LV3",
    "box": "choice"
   },
   {
    "id": "ev213:308",
    "jp": "次へ",
-   "en": "",
+   "en": "Next",
    "box": "choice"
   },
   {
    "id": "ev213:315",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:317",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:319",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:321",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:323",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:325",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:327",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:329",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:331",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:333",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:338",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:340",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:342",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:344",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:346",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:348",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:350",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:352",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:354",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:356",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:361",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:363",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:365",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:367",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:369",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:371",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:373",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:375",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:377",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:379",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:383",
    "jp": "浴衣LV1",
-   "en": "",
+   "en": "Yukata LV1",
    "box": "choice"
   },
   {
    "id": "ev213:384",
    "jp": "浴衣LV2",
-   "en": "",
+   "en": "Yukata LV2",
    "box": "choice"
   },
   {
    "id": "ev213:385",
    "jp": "浴衣LV3",
-   "en": "",
+   "en": "Yukata LV3",
    "box": "choice"
   },
   {
    "id": "ev213:386",
    "jp": "次へ",
-   "en": "",
+   "en": "Next",
    "box": "choice"
   },
   {
    "id": "ev213:393",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:395",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:397",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:399",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:401",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:403",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:405",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:407",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:409",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:411",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:416",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:418",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:420",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:422",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:424",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:426",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:428",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:430",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:432",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:434",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:439",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:441",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:443",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:445",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:447",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:449",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:451",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:453",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:455",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:457",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:461",
    "jp": "スク水LV1",
-   "en": "",
+   "en": "Old Swimsuit LV1",
    "box": "choice"
   },
   {
    "id": "ev213:462",
    "jp": "スク水LV2",
-   "en": "",
+   "en": "Old Swimsuit LV2",
    "box": "choice"
   },
   {
    "id": "ev213:463",
    "jp": "スク水LV3",
-   "en": "",
+   "en": "Old Swimsuit LV3",
    "box": "choice"
   },
   {
    "id": "ev213:464",
    "jp": "次へ",
-   "en": "",
+   "en": "Next",
    "box": "choice"
   },
   {
    "id": "ev213:471",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:473",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:475",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:477",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:479",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:481",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:483",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:485",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:487",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:489",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:494",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:496",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:498",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:500",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:502",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:504",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:506",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:508",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:510",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:512",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:517",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:519",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:521",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:523",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:525",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:527",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:529",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:531",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:533",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:535",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:539",
    "jp": "YシャツLV1",
-   "en": "",
+   "en": "Dress Shirt LV1",
    "box": "choice"
   },
   {
    "id": "ev213:540",
    "jp": "YシャツLV2",
-   "en": "",
+   "en": "Dress Shirt LV2",
    "box": "choice"
   },
   {
    "id": "ev213:541",
    "jp": "YシャツLV3",
-   "en": "",
+   "en": "Dress Shirt LV3",
    "box": "choice"
   },
   {
    "id": "ev213:542",
    "jp": "次へ",
-   "en": "",
+   "en": "Next",
    "box": "choice"
   },
   {
    "id": "ev213:549",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:551",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:553",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:555",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:557",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:559",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:561",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:563",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:565",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:567",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:572",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:574",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:576",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:578",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:580",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:582",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:584",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:586",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:588",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:590",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:595",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:597",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:599",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:601",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:603",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:605",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:607",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:609",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:611",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:613",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:617",
    "jp": "セーラー服LV1",
-   "en": "",
+   "en": "Sailor LV1",
    "box": "choice"
   },
   {
    "id": "ev213:618",
    "jp": "セーラー服LV2",
-   "en": "",
+   "en": "Sailor LV2",
    "box": "choice"
   },
   {
    "id": "ev213:619",
    "jp": "セーラー服LV3",
-   "en": "",
+   "en": "Sailor LV3",
    "box": "choice"
   },
   {
    "id": "ev213:620",
    "jp": "次へ",
-   "en": "",
+   "en": "Next",
    "box": "choice"
   },
   {
    "id": "ev213:627",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:629",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:631",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:633",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:635",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:637",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:639",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:641",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:643",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:645",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:650",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:652",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:654",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:656",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:658",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:660",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:662",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:664",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:666",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:668",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:673",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:675",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:677",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:679",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:681",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:683",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:685",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:687",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:689",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:691",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:695",
    "jp": "ナースLV1",
-   "en": "",
+   "en": "Nurse LV1",
    "box": "choice"
   },
   {
    "id": "ev213:696",
    "jp": "ナースLV2",
-   "en": "",
+   "en": "Nurse LV2",
    "box": "choice"
   },
   {
    "id": "ev213:697",
    "jp": "ナースLV3",
-   "en": "",
+   "en": "Nurse LV3",
    "box": "choice"
   },
   {
    "id": "ev213:698",
    "jp": "次へ",
-   "en": "",
+   "en": "Next",
    "box": "choice"
   },
   {
    "id": "ev213:705",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:707",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:709",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:711",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:713",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:715",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:717",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:719",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:721",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:723",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:728",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:730",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:732",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:734",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:736",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:738",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:740",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:742",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:744",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:746",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:751",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:753",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:755",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:757",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:759",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:761",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:763",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:765",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:767",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:769",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:773",
    "jp": "メイドLV1",
-   "en": "",
+   "en": "Maid LV1",
    "box": "choice"
   },
   {
    "id": "ev213:774",
    "jp": "メイドLV2",
-   "en": "",
+   "en": "Maid LV2",
    "box": "choice"
   },
   {
    "id": "ev213:775",
    "jp": "メイドLV3",
-   "en": "",
+   "en": "Maid LV3",
    "box": "choice"
   },
   {
    "id": "ev213:776",
    "jp": "次へ",
-   "en": "",
+   "en": "Next",
    "box": "choice"
   },
   {
    "id": "ev213:783",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:785",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:787",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:789",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:791",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:793",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:795",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:797",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:799",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:801",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:806",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:808",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:810",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:812",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:814",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:816",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:818",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:820",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:822",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:824",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:829",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:831",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:833",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:835",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:837",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:839",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:841",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:843",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:845",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:847",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:851",
    "jp": "ミリタリーLV1",
-   "en": "",
+   "en": "Military LV1",
    "box": "choice"
   },
   {
    "id": "ev213:852",
    "jp": "ミリタリーLV2",
-   "en": "",
+   "en": "Military LV2",
    "box": "choice"
   },
   {
    "id": "ev213:853",
    "jp": "ミリタリーLV3",
-   "en": "",
+   "en": "Military LV3",
    "box": "choice"
   },
   {
    "id": "ev213:854",
    "jp": "次へ",
-   "en": "",
+   "en": "Next",
    "box": "choice"
   },
   {
    "id": "ev213:861",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:863",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:865",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:867",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:869",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:871",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:873",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:875",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:877",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:879",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:884",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:886",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:888",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:890",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:892",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:894",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:896",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:898",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:900",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:902",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:907",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:909",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:911",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:913",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:915",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:917",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:919",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:921",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:923",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:925",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:929",
    "jp": "ボンテージLV1",
-   "en": "",
+   "en": "Bondage LV1",
    "box": "choice"
   },
   {
    "id": "ev213:930",
    "jp": "ボンテージLV2",
-   "en": "",
+   "en": "Bondage LV2",
    "box": "choice"
   },
   {
    "id": "ev213:931",
    "jp": "ボンテージLV3",
-   "en": "",
+   "en": "Bondage LV3",
    "box": "choice"
   },
   {
    "id": "ev213:932",
    "jp": "次へ",
-   "en": "",
+   "en": "Next",
    "box": "choice"
   },
   {
    "id": "ev213:939",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:941",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:943",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:945",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:947",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:949",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:951",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:953",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:955",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:957",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:962",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:964",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:966",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:968",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:970",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:972",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:974",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:976",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:978",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:980",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:985",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:987",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:989",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:991",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:993",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:995",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:997",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:999",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1001",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1003",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1007",
    "jp": "カウボーイLV1",
-   "en": "",
+   "en": "Cowboy LV1",
    "box": "choice"
   },
   {
    "id": "ev213:1008",
    "jp": "カウボーイLV2",
-   "en": "",
+   "en": "Cowboy LV2",
    "box": "choice"
   },
   {
    "id": "ev213:1009",
    "jp": "カウボーイLV3",
-   "en": "",
+   "en": "Cowboy LV3",
    "box": "choice"
   },
   {
    "id": "ev213:1010",
    "jp": "次へ",
-   "en": "",
+   "en": "Next",
    "box": "choice"
   },
   {
    "id": "ev213:1017",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1019",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1021",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1023",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1025",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1027",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1029",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1031",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1033",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1035",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1040",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1042",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1044",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1046",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1048",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1050",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1052",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1054",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1056",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1058",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1063",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1065",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1067",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1069",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1071",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1073",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1075",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1077",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1079",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1081",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1085",
    "jp": "ドレスLV1",
-   "en": "",
+   "en": "Dress LV1",
    "box": "choice"
   },
   {
    "id": "ev213:1086",
    "jp": "ドレスLV2",
-   "en": "",
+   "en": "Dress LV2",
    "box": "choice"
   },
   {
    "id": "ev213:1087",
    "jp": "ドレスLV3",
-   "en": "",
+   "en": "Dress LV3",
    "box": "choice"
   },
   {
    "id": "ev213:1088",
    "jp": "次へ",
-   "en": "",
+   "en": "Next",
    "box": "choice"
   },
   {
    "id": "ev213:1095",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1097",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1099",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1101",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1103",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1105",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1107",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1109",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1111",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1113",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1118",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1120",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1122",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1124",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1126",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1128",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1130",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1132",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1134",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1136",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1141",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1143",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1145",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1147",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1149",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1151",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1153",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1155",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1157",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1159",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1163",
    "jp": "ヒーローLV1",
-   "en": "",
+   "en": "Hero LV1",
    "box": "choice"
   },
   {
    "id": "ev213:1164",
    "jp": "ヒーローLV2",
-   "en": "",
+   "en": "Hero LV2",
    "box": "choice"
   },
   {
    "id": "ev213:1165",
    "jp": "ヒーローLV3",
-   "en": "",
+   "en": "Hero LV3",
    "box": "choice"
   },
   {
    "id": "ev213:1166",
    "jp": "次へ",
-   "en": "",
+   "en": "Next",
    "box": "choice"
   },
   {
    "id": "ev213:1173",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1175",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1177",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1179",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1181",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1183",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1185",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1187",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1189",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1191",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1196",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1198",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1200",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1202",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1204",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1206",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1208",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1210",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1212",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1214",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1219",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1221",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1223",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1225",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1227",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1229",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1231",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1233",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1235",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1237",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1241",
    "jp": "モンスターLV1",
-   "en": "",
+   "en": "Monster LV1",
    "box": "choice"
   },
   {
    "id": "ev213:1242",
    "jp": "モンスターLV2",
-   "en": "",
+   "en": "Monster LV2",
    "box": "choice"
   },
   {
    "id": "ev213:1243",
    "jp": "モンスターLV3",
-   "en": "",
+   "en": "Monster LV3",
    "box": "choice"
   },
   {
    "id": "ev213:1244",
    "jp": "最強服",
-   "en": "",
+   "en": "Strongest costume",
    "box": "choice"
   },
   {
    "id": "ev213:1245",
    "jp": "戻る",
-   "en": "",
+   "en": "Back",
    "box": "choice"
   },
   {
    "id": "ev213:1252",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1254",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1256",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1258",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1260",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1262",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1264",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1266",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1268",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1270",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1275",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1277",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1279",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1281",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1283",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1285",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1287",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1289",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1291",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1293",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1298",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1300",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1302",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1304",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1306",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1308",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1310",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1312",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1314",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1316",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1321",
    "jp": "真顔",
-   "en": "",
+   "en": "Neutral",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1323",
    "jp": "笑い",
-   "en": "",
+   "en": "Smile",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1325",
    "jp": "驚き",
-   "en": "",
+   "en": "Surprise",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1327",
    "jp": "悲しみ",
-   "en": "",
+   "en": "Sorrow",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1329",
    "jp": "叫び",
-   "en": "",
+   "en": "Scream",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1331",
    "jp": "怒り",
-   "en": "",
+   "en": "Anger",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1333",
    "jp": "苦しみ",
-   "en": "",
+   "en": "Pain",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1335",
    "jp": "頬染め",
-   "en": "",
+   "en": "Blush",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1337",
    "jp": "困惑",
-   "en": "",
+   "en": "Confusion",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev213:1339",
    "jp": "特殊",
-   "en": "",
+   "en": "Special",
    "box": "dialogue",
    "speaker": "？？？"
   }

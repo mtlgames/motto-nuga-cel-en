@@ -3,23 +3,23 @@
   {
    "id": "ev110:76",
    "jp": "#Kn[2,4]マスター、様子を見に来て#n頂けたんですね。#nありがとうございます…",
-   "en": "",
+   "en": "#Kn[2,4]Master, you came to see how I#nwas doing. Thank you so much...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev110:78",
    "jp": "#Kn[2,9999]大丈夫です、全然調子が良くて#nその…コホコホ！　#nあ、その…",
-   "en": "",
+   "en": "#Kn[2,9999]I'm all right. I'm feeling perfectly#nfine, and... *cough cough*! Oh, um...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev110:80",
    "jp": "ほ、本当ですよ？",
-   "en": "",
+   "en": "I-I really am, okay?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   }
  ]
 }

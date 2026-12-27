@@ -3,735 +3,735 @@
   {
    "id": "OriginSkillBattle:0:0",
    "jp": "戦う",
-   "en": "",
+   "en": "Attack",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:0:16",
    "jp": "通常攻撃。#n属性と射程は武器に依存。",
-   "en": "",
+   "en": "A normal attack. Element and#nrange depend on the weapon.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:1:0",
    "jp": "一途恋戟",
-   "en": "",
+   "en": "Lovestruck Blade",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:1:16",
    "jp": "近距離の敵一体に攻撃して#n大ダメージ。#n斬属性。",
-   "en": "",
+   "en": "Deals heavy damage to one#nenemy at close range.#nSlash element.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:1:236",
    "jp": "対象：敵単体#n威力：超特大",
-   "en": "",
+   "en": "Target: one enemy#nPower: colossal",
    "box": "OriginSkillBattle.236",
    "max": 127
   },
   {
    "id": "OriginSkillBattle:2:0",
    "jp": "苛澄槍葬",
-   "en": "",
+   "en": "Lucid Lance Dirge",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:2:16",
    "jp": "３マス前を中心に、斜め十字#nの形に攻撃。#n突属性。",
-   "en": "",
+   "en": "Hits an X shape centered#n3 squares ahead.#nPierce element.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:2:236",
    "jp": "対象：範囲内全員#n威力：超特大",
-   "en": "",
+   "en": "Target: all in range#nPower: colossal",
    "box": "OriginSkillBattle.236",
    "max": 127
   },
   {
    "id": "OriginSkillBattle:3:0",
    "jp": "だいかくめい",
-   "en": "",
+   "en": "Great Revolution",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:3:16",
    "jp": "３マス前を中心に、十字の形#nに攻撃。#n打属性",
-   "en": "",
+   "en": "Hits a cross shape centered#n3 squares ahead.#nStrike element.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:4:0",
    "jp": "抱擁寵愛",
-   "en": "",
+   "en": "Loving Embrace",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:4:16",
    "jp": "味方全員のＨＰを完全回復。",
-   "en": "",
+   "en": "Fully restores the HP#nof all allies.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:4:236",
    "jp": "対象：味方全員#n威力：超特大",
-   "en": "",
+   "en": "Target: all allies#nPower: colossal",
    "box": "OriginSkillBattle.236",
    "max": 127
   },
   {
    "id": "OriginSkillBattle:5:0",
    "jp": "驟雨滅砲",
-   "en": "",
+   "en": "Shower of Ruin",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:5:16",
    "jp": "敵全体を火炎レーザー攻撃。#n炎属性。",
-   "en": "",
+   "en": "Hits all enemies with#na blazing laser.#nFire element.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:5:236",
    "jp": "対象：敵全員#n威力：超特大",
-   "en": "",
+   "en": "Target: all enemies#nPower: colossal",
    "box": "OriginSkillBattle.236",
    "max": 127
   },
   {
    "id": "OriginSkillBattle:6:0",
    "jp": "猫ネコ祭",
-   "en": "",
+   "en": "Kitty Cat Carnival",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:6:16",
    "jp": "敵全員にダメージ。#n打属性。",
-   "en": "",
+   "en": "Damages all enemies.#nStrike element.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:7:0",
    "jp": "全力掃射",
-   "en": "",
+   "en": "Full Barrage",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:7:16",
    "jp": "敵前列を攻撃。#n突属性。",
-   "en": "",
+   "en": "Hits the enemy front row.#nPierce element.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:8:0",
    "jp": "蒼染の炎",
-   "en": "",
+   "en": "Azure Flame",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:8:16",
    "jp": "３マス前を中心に、斜め十字#nの形に攻撃。#n炎属性。",
-   "en": "",
+   "en": "Hits an X shape centered#n3 squares ahead.#nFire element.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:9:0",
    "jp": "剣魔連斬",
-   "en": "",
+   "en": "Demonblade Flurry",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:9:16",
    "jp": "近距離の敵一体に攻撃。#n斬属性。",
-   "en": "",
+   "en": "Attacks one enemy#nat close range.#nSlash element.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:10:0",
    "jp": "鬼神舞",
-   "en": "",
+   "en": "Fierce God Dance",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:10:16",
    "jp": "敵前列、中列を髪で攻撃。#n突属性。",
-   "en": "",
+   "en": "Hits the enemy front and#nmiddle rows with her hair.#nPierce element.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:11:0",
    "jp": "鳳凰列牙",
-   "en": "",
+   "en": "Phoenix Fang",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:11:16",
    "jp": "レーザー大。#n水属性。",
-   "en": "",
+   "en": "Large laser.#nWater element.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:12:0",
    "jp": "Ｇぱんち",
-   "en": "",
+   "en": "G Punch",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:12:16",
    "jp": "遠距離の敵一人に大ダメージ#nの攻撃。#n打属性。",
-   "en": "",
+   "en": "Deals heavy damage to one#nenemy at long range.#nStrike element.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:13:0",
    "jp": "鳳凰天牙",
-   "en": "",
+   "en": "Phoenix Skyfang",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:14:0",
    "jp": "レグザリオ",
-   "en": "",
+   "en": "Regzario",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:14:16",
    "jp": "レーザー小。#n雷属性。",
-   "en": "",
+   "en": "Small laser.#nThunder element.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:14:236",
    "jp": "対象：範囲内全員#n威力：特大",
-   "en": "",
+   "en": "Target: all in range#nPower: huge",
    "box": "OriginSkillBattle.236",
    "max": 127
   },
   {
    "id": "OriginSkillBattle:15:0",
    "jp": "連刃乱舞",
-   "en": "",
+   "en": "Dancing Blades",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:15:16",
    "jp": "敵一体に無数の斬撃で攻撃。#n斬属性。",
-   "en": "",
+   "en": "Slashes one enemy#ncountless times.#nSlash element.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:16:0",
    "jp": "鎌鼬",
-   "en": "",
+   "en": "Weasel Wind",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:16:16",
    "jp": "斬撃をとばして攻撃。#n斬属性。#n前２列内の敵一体。",
-   "en": "",
+   "en": "Sends a slash flying.#nSlash element.#nOne enemy in the front 2 rows.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:16:236",
    "jp": "対象：敵単体#n威力：大",
-   "en": "",
+   "en": "Target: one enemy#nPower: large",
    "box": "OriginSkillBattle.236",
    "max": 127
   },
   {
    "id": "OriginSkillBattle:17:0",
    "jp": "摩擦切り",
-   "en": "",
+   "en": "Friction Slash",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:17:16",
    "jp": "摩擦で剣を熱して攻撃。#n炎属性。#n前１列内の敵一体。",
-   "en": "",
+   "en": "Heats the sword by friction.#nFire element.#nOne enemy in the front row.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:18:0",
    "jp": "Ｄロール",
-   "en": "",
+   "en": "D Roll",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:18:16",
    "jp": "反動を利用し何度も攻撃。#n打属性。#n前２列内の敵全体。",
-   "en": "",
+   "en": "Hits again and again on the#nrebound. Strike element.#nAll enemies, front 2 rows.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:18:236",
    "jp": "対象：範囲内全員#n威力：小",
-   "en": "",
+   "en": "Target: all in range#nPower: small",
    "box": "OriginSkillBattle.236",
    "max": 127
   },
   {
    "id": "OriginSkillBattle:19:0",
    "jp": "スマッシュ",
-   "en": "",
+   "en": "Smash",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:19:16",
    "jp": "ガード無視の一撃。#n炎属性。#n前２列内の敵一体。",
-   "en": "",
+   "en": "A blow that ignores guarding.#nFire element.#nOne enemy in the front 2 rows.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:19:236",
    "jp": "対象：敵単体#n威力：中",
-   "en": "",
+   "en": "Target: one enemy#nPower: medium",
    "box": "OriginSkillBattle.236",
    "max": 127
   },
   {
    "id": "OriginSkillBattle:20:0",
    "jp": "なぎ払い",
-   "en": "",
+   "en": "Mow Down",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:20:16",
    "jp": "近くの敵を纏めて攻撃。#n斬属性。#n前１列内の敵全体。",
-   "en": "",
+   "en": "Attacks all nearby enemies.#nSlash element.#nAll enemies in the front row.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:21:0",
    "jp": "雷電突き",
-   "en": "",
+   "en": "Lightning Thrust",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:21:16",
    "jp": "雷を纏った突きで攻撃。#n雷属性。#n直線状の敵全体。",
-   "en": "",
+   "en": "A thrust clad in lightning.#nThunder element.#nAll enemies in a line.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:21:236",
    "jp": "対象：範囲内全員#n威力：中",
-   "en": "",
+   "en": "Target: all in range#nPower: medium",
    "box": "OriginSkillBattle.236",
    "max": 127
   },
   {
    "id": "OriginSkillBattle:22:0",
    "jp": "炎ノック",
-   "en": "",
+   "en": "Fireball Batting",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:22:16",
    "jp": "火の玉を叩いて高速射出。#n炎属性。#n敵全体。",
-   "en": "",
+   "en": "Bats balls of fire at speed.#nFire element.#nAll enemies.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:22:236",
    "jp": "対象：敵全員#n威力：大",
-   "en": "",
+   "en": "Target: all enemies#nPower: large",
    "box": "OriginSkillBattle.236",
    "max": 127
   },
   {
    "id": "OriginSkillBattle:23:0",
    "jp": "雷アッパー",
-   "en": "",
+   "en": "Thunder Uppercut",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:23:16",
    "jp": "雷を纏わせ、敵を攻撃。#n雷属性。#n前２列内の敵一体。",
-   "en": "",
+   "en": "Attacks clad in lightning.#nThunder element.#nOne enemy in the front 2 rows.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:24:0",
    "jp": "雨あられ",
-   "en": "",
+   "en": "Needle Rain",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:24:16",
    "jp": "敵に針の雨を降らせる。#n突属性。#n敵全体",
-   "en": "",
+   "en": "Rains needles on the enemy.#nPierce element.#nAll enemies.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:24:236",
    "jp": "対象：敵全員#n威力：小",
-   "en": "",
+   "en": "Target: all enemies#nPower: small",
    "box": "OriginSkillBattle.236",
    "max": 127
   },
   {
    "id": "OriginSkillBattle:25:0",
    "jp": "五月雨",
-   "en": "",
+   "en": "Early Summer Rain",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:25:16",
    "jp": "水弾を乱れ打ち。#n水属性。#n敵全体。",
-   "en": "",
+   "en": "Fires water shots wildly.#nWater element.#nAll enemies.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:26:0",
    "jp": "鳳水花",
-   "en": "",
+   "en": "Phoenix Waterspout",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:26:16",
    "jp": "水の竜巻で攻撃。水属性。#n３マス前を中心に十字内の#n敵全体。",
-   "en": "",
+   "en": "A water tornado. Water element.#nAll enemies in a cross centered#n3 squares ahead.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:27:0",
    "jp": "雷光",
-   "en": "",
+   "en": "Lightning",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:27:16",
    "jp": "雷を落として攻撃。#n雷属性。#n敵全体。",
-   "en": "",
+   "en": "Calls down lightning.#nThunder element.#nAll enemies.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:28:0",
    "jp": "焔陽",
-   "en": "",
+   "en": "Blazing Sun",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:28:16",
    "jp": "炎の塊で敵を焼き尽くす。#n炎属性。３マス前を中心に#n斜め十字内の敵全体。",
-   "en": "",
+   "en": "Burns with a mass of flame.#nFire element. All enemies in an#nX centered 3 squares ahead.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:29:0",
    "jp": "点滴！",
-   "en": "",
+   "en": "IV Drip!",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:29:16",
    "jp": "味方一人を回復します。",
-   "en": "",
+   "en": "Heals one ally.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:29:236",
    "jp": "対象：味方単体#n威力：小",
-   "en": "",
+   "en": "Target: one ally#nPower: small",
    "box": "OriginSkillBattle.236",
    "max": 127
   },
   {
    "id": "OriginSkillBattle:30:0",
    "jp": "オキシレイン",
-   "en": "",
+   "en": "Oxy-Rain",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:30:16",
    "jp": "味方全体を回復します。",
-   "en": "",
+   "en": "Heals all allies.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:30:236",
    "jp": "対象：味方全員#n威力：小",
-   "en": "",
+   "en": "Target: all allies#nPower: small",
    "box": "OriginSkillBattle.236",
    "max": 127
   },
   {
    "id": "OriginSkillBattle:31:0",
    "jp": "怪力",
-   "en": "",
+   "en": "Brute Strength",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:31:16",
    "jp": "味方一人の攻撃力をＵＰ。#n味方単体。",
-   "en": "",
+   "en": "Raises one ally's Attack.#nOne ally.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:31:236",
    "jp": "対象：味方単体#n効果：攻撃ＵＰ",
-   "en": "",
+   "en": "Target: one ally#nEffect: Attack up",
    "box": "OriginSkillBattle.236",
    "max": 127
   },
   {
    "id": "OriginSkillBattle:32:0",
    "jp": "疾風",
-   "en": "",
+   "en": "Gale",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:32:16",
    "jp": "味方一人の速さをＵＰ。#n味方単体。",
-   "en": "",
+   "en": "Raises one ally's Speed.#nOne ally.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:32:236",
    "jp": "対象：味方単体#n効果：速さＵＰ",
-   "en": "",
+   "en": "Target: one ally#nEffect: Speed up",
    "box": "OriginSkillBattle.236",
    "max": 127
   },
   {
    "id": "OriginSkillBattle:33:0",
    "jp": "堅牢",
-   "en": "",
+   "en": "Rock Solid",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:33:16",
    "jp": "味方一人の防御力をＵＰ。#n味方単体。",
-   "en": "",
+   "en": "Raises one ally's Defense.#nOne ally.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:33:236",
    "jp": "対象：味方単体#n効果：防御ＵＰ",
-   "en": "",
+   "en": "Target: one ally#nEffect: Defense up",
    "box": "OriginSkillBattle.236",
    "max": 127
   },
   {
    "id": "OriginSkillBattle:34:0",
    "jp": "瞑想",
-   "en": "",
+   "en": "Meditation",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:34:16",
    "jp": "味方一人の魔攻をＵＰ。#n味方単体。",
-   "en": "",
+   "en": "Raises one ally's Magic.#nOne ally.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:34:236",
    "jp": "対象：味方単体#n効果：魔攻ＵＰ",
-   "en": "",
+   "en": "Target: one ally#nEffect: Magic up",
    "box": "OriginSkillBattle.236",
    "max": 127
   },
   {
    "id": "OriginSkillBattle:35:0",
    "jp": "封壁",
-   "en": "",
+   "en": "Warding Wall",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:35:16",
    "jp": "味方一人の魔防をＵＰ。#n味方単体。",
-   "en": "",
+   "en": "Raises one ally's Resist.#nOne ally.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:35:236",
    "jp": "対象：味方単体#n効果：魔防ＵＰ",
-   "en": "",
+   "en": "Target: one ally#nEffect: Resist up",
    "box": "OriginSkillBattle.236",
    "max": 127
   },
   {
    "id": "OriginSkillBattle:36:0",
    "jp": "碧帝",
-   "en": "",
+   "en": "Jade Emperor",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:36:16",
    "jp": "味方一人の全能力をＵＰ。#n味方単体。",
-   "en": "",
+   "en": "Raises one ally's every stat.#nOne ally.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:36:236",
    "jp": "対象：味方単体#n効果：全能力ＵＰ",
-   "en": "",
+   "en": "Target: one ally#nEffect: all stats up",
    "box": "OriginSkillBattle.236",
    "max": 127
   },
   {
    "id": "OriginSkillBattle:37:0",
    "jp": "断裁",
-   "en": "",
+   "en": "Cutting Cloth",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:37:16",
    "jp": "敵の服だけを攻撃。#n服破壊。#n敵全体。",
-   "en": "",
+   "en": "Attacks only the costumes.#nCostume break.#nAll enemies.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:38:0",
    "jp": "墨染の炎",
-   "en": "",
+   "en": "Ink-Dyed Flame",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:39:0",
    "jp": "斬影烈華",
-   "en": "",
+   "en": "Shadowcut Bloom",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:39:16",
    "jp": "敵全員に斬撃ダメージ",
-   "en": "",
+   "en": "Slash damage to all enemies.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:40:0",
    "jp": "水撃涼華",
-   "en": "",
+   "en": "Cool Water Bloom",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:40:16",
    "jp": "敵全員に水撃ダメージ",
-   "en": "",
+   "en": "Water damage to all enemies.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:41:0",
    "jp": "灼熱業華",
-   "en": "",
+   "en": "Scorching Bloom",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:41:16",
    "jp": "敵全員に火炎ダメージ",
-   "en": "",
+   "en": "Fire damage to all enemies.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:42:0",
    "jp": "天衣散華",
-   "en": "",
+   "en": "Disrobing Bloom",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:42:16",
    "jp": "敵全員に脱衣効果",
-   "en": "",
+   "en": "Strips the costumes#nof all enemies.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
   {
    "id": "OriginSkillBattle:43:0",
    "jp": "アルラクネ",
-   "en": "",
+   "en": "Arlakune",
    "box": "OriginSkillBattle.0",
    "max": 15
   },
   {
    "id": "OriginSkillBattle:43:16",
    "jp": "敵全員にスタン効果",
-   "en": "",
+   "en": "Stuns all enemies.",
    "box": "OriginSkillBattle.16",
    "max": 135
   }

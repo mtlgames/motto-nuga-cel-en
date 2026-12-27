@@ -1,0 +1,14 @@
+{
+ "plate": {"font": "MPLUSRounded1c-ExtraBold.ttf", "size": 34, "fill": "#0a0a0a", "stroke": "#ffffff:2.5,#101010:1.5"},
+ "map_label": {"font": "MPLUSRounded1c-ExtraBold.ttf", "size": 18, "fill": "#202420", "stroke": "#ffffff:1.5,#303430:1.2"},
+ "banner": {"font": "MPLUSRounded1c-ExtraBold.ttf", "size": 40, "fill": "#0a1420", "stroke": "#ffffff:4,#101418:1.5"},
+ "help": {"font": "MPLUSRounded1c-Bold.ttf", "size": 13, "fill": "#101010"},
+ "menu": {"font": "MPLUSRounded1c-ExtraBold.ttf", "size": 20, "fill": "#282c28", "stroke": "#ffffff:2"},
+ "title_bar": {"font": "MPLUSRounded1c-ExtraBold.ttf", "size": 20, "fill": "#302818"},
+ "window_title": {"font": "MPLUSRounded1c-Bold.ttf", "size": 19, "fill": "#ffffff", "stroke": "#283030:1"},
+ "tag": {"font": "MPLUSRounded1c-ExtraBold.ttf", "size": 16, "fill": "#ffffff", "stroke": "#303830:1.5"},
+ "result": {"font": "MPLUSRounded1c-ExtraBold.ttf", "size": 40, "fill": "#e88a10", "stroke": "#ffffff:3,#604010:1.5"},
+ "sfx": {"font": "Bangers-Regular.ttf", "size": 48, "fill": "#ffffff"},
+ "hand": {"font": "PatrickHand-Regular.ttf", "size": 20, "fill": "#404040"},
+ "sign": {"font": "MPLUSRounded1c-Bold.ttf", "size": 16, "fill": "#101010"}
+}

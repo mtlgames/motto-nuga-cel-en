@@ -2,8 +2,16 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate is next (phases 0-5 done 2026-12-27). Last build: the English font and engine patches, no
-  English text yet.
+- **Phase:** 7. Insert, fit, check is next (phases 0-6 done 2026-12-27). Last build: all text and all graphics in
+  English; the movies still show Japanese.
+- **Done (phase 6):** all 9,024 strings are in English, reviewed by codex batch by batch and then twice chapter by
+  chapter (18 chapters, reports and verdicts in `work/qa/story/`, this machine only). 342 of the 424 textures of the
+  survey are redrawn from `gfx/*.tsv`; 82 keep their Japanese with a reason (`gfx/kept.tsv`, D15). `PIC1.PNG` is redrawn
+  by `tools/pic1.py`. The movies' text is translated with its times in `movies/`. `tools/check_phase6.py` proves all of
+  this; `tools/check.py` now also runs the text lint, the width gate and the graphics check. A tour of the build found
+  two faults that before/after sheets hid, both fixed: the EBOOT holds its own copy of 129 members, which the build now
+  rewrites (`eboot.set_copies`, `docs/re/uni.md`), and 256-colour palettes are in the PS2's order (`tools/art2.py`),
+  so every redraw got a second look with the right colours (`docs/notes/gfx-recolour.md`).
 - **Done (phase 5):** `tools/engine.py` puts a proportional Latin font into the game's own font, expands long EBOOT
   strings from tokens and writes card names sideways (`docs/re/engine.md`, D10-D13). Marker and ruler builds toured:
   every box shows its id. Strings nothing draws are out of `script/` (D14). Every group of strings has a measured box
@@ -17,13 +25,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Identity build: `tools/build.py` takes every archive apart (`containers.py`: gzip, CLC2, CL3L; `stcm2l.py`),
   writes it back and keeps the EBOOT's member table in step (`eboot.py`); `--identity` gives the dump back. A probe
   with a re-signed EBOOT, moved and recompressed members and a grown event ran in PPSSPP.
-- **Next (phase 6):** glossary (names, items, skills), then translation batches with `tools/fit.py` as the length
-  check, reviews by codex (D7), and the graphics text of `docs/re/graphics*.tsv` beside them. Nothing wraps by itself:
-  English lines need `#n`, within the lines and pixels of `docs/boxes.tsv`. No square brackets in text: they draw
-  nothing.
-- **Phase 7 list:** `docs/polish.md` (name entry needs Latin keys, long names on cards).
-- **Later:** movies 0002-0005 need their video re-encoded; graphics redraws must
-  write every copy of a texture (some sit in STCM2L data blocks of `CL3L` `main.DAT`).
+- **Next (phase 7):** work through `docs/polish.md`: Latin keys and name order in name entry, the movies' video
+  re-encoded with the English of `movies/`, long names on battle cards, then the redrawn textures and menus looked at
+  in the game. Replace the placeholder `check` of phase 7 in `status.json`, and add a `romdiff.py` pass for writes
+  outside the allowed ranges. After a text change run `batches.py fix`, `lint`, and re-review the chapter it touched
+  (`batches.py chapters`, `review.py story`, a verdict line), or `check_phase6.py` fails.
 - **Open bugs:** none.
 - **Debug tool limits:** scenes with no heap name in `scenes.tsv` are proven by a non-blank shot only; no save
   editor yet (D9). Flow 551 (dungeon without a map) shows black and is not a scene.
@@ -32,3 +38,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
   EBOOT is proven in PPSSPP only, not on a PSP or Vita (say so in the release README).
 - **Waiting on the user:** (non-blocking) press a key in the PPSSPP window once:
   `tools/ppsspp/PPSSPPWindows64.exe build/nugacel_en.iso`; Start is Space by default.
+  (non-blocking) The name tags on the swimsuit sprites stay Japanese (D15): a few pixels, part of the drawing. Say so if
+  they should be English. (non-blocking) Staff names in `movies/0004.tsv` are guessed readings of the kanji (D18);
+  correct any you know.

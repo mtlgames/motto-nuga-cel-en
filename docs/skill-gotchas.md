@@ -30,3 +30,19 @@
 - `references/pipeline.md` §Marker: a second marker build whose text is a digit ruler measures boxes faster than ids.
 - `references/pipeline.md` §Marker: tutorial slides can be pictures of the game's own menus, so Japanese "text" in a
   marker shot may be a texture. Look it up in the graphics survey before hunting for a missed string.
+- `references/translation.md` §Review: a reviewer's suggested line can cover only part of a long box. Applying it as a
+  replacement drops the rest; compare lengths with the old line after each round (15 lines here).
+- `assets/batches.py`: lines of only punctuation or digits (…, ！？) reach no translator and stay blank. List entries
+  with no English before the build.
+- `references/graphics.md`: battle sound effects can be drawn mirrored. Flip a kana that reads as nonsense before
+  guessing it, and compare the masks of all of them: pairs are mirror images.
+- `references/graphics.md` §Parallel redraws: a fit check says nothing about leftover strokes of the Japanese. Ask the
+  redraw agents for 3x crops against the original, and look at the sheets yourself.
+- `references/graphics.md` §Edit and re-import: a texture can sit on the disc twice, once in its archive and once gzipped
+  inside the executable. The game showed Japanese for 129 members whose archive copy was English. Search the
+  decompressed streams of the EXE too, and look at the redraws in the game before calling them done.
+- `scripts/qa_gate.py`: a verdict file rewritten with the same words keeps its first-seen time (`.mtimes`), so after
+  the sheet changed it still prints NO VERDICT. Write a new note, saying what was fixed.
+- `references/platform-psp.md`: a PSP game can keep PS2 texture habits: 256-colour palettes with entries 8-15 and 16-23
+  of every 32 swapped, and 0x80 as opaque. Read plain, a sheet looks almost right (noisy edges, odd outlines), so
+  compare one decoded texture with the emulator's picture, colour by colour, before any redraw.

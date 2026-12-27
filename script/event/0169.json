@@ -3,14 +3,14 @@
   {
    "id": "ev169:79",
    "jp": "#Kn[0,0]ぬぁっ！？　#nなんですの一体！？#Kn[0,9999]",
-   "en": "",
+   "en": "#Kn[0,0]Nwah!? What in the world was that!?#Kn[0,9999]",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev169:82",
    "jp": "トラップにより疲労度が#n増加えました。",
-   "en": "",
+   "en": "A trap raised your fatigue.",
    "box": "dialogue",
    "speaker": ""
   }

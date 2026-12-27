@@ -12,6 +12,11 @@
   row; found by name, records are 0x50 bytes with one blank one), rows at `0x374400`, 16 bytes per member of all
   archives: `u32 start sector (from the file start), u32 sectors, u32, u32`. `eboot.set_layout` rewrites them and
   `build.py` calls it for every archive, so any resize means a re-signed EBOOT.
+- **The EBOOT holds its own copy of 129 members** (verified: every stream equals the archive's; with only the archives
+  changed the game kept showing the old textures). Gzip streams, 4-byte aligned, at ELF `0xCD0A0`-`0x21F420`; found
+  through four lists at `0x21F420` of `u16 archive number (1 = 01_Minku), u16 member id, u32 address`, each ended by
+  0xFFFF. They cover the menus, district plates and battle panels the game wants at once. `eboot.set_copies` packs
+  them again after every change: the English ones are smaller in total, and it fails when they no longer fit.
 - A recompressed (zlib) gzip stream loads (verified: every `01_Minku` member recompressed at its sector count
   boots to the title). The game's own compressor is not zlib, so unchanged members keep their original streams.
 - Free space: none needed inside an archive; a rebuilt, larger file is moved to the end of the ISO by
@@ -32,6 +37,9 @@ images in their data blocks); the `.ar2` files are `ART2`.
 ## `ART2` textures (verified: all 6,400+ references decode, `tools/art2.py`)
 
 `"ART2", u32 bits (4/8/32), u32 width, u32 height, char name[16]`, pixels (not swizzled), then the RGBA palette.
+Alpha 0x80 is opaque. A 256-colour palette is in the PS2's order: entries 8-15 and 16-23 of every 32 are swapped
+(verified: the options board decodes as the game shows it only this way; of the 332 surveyed ones none reads better in
+plain order). Until 2026-12-27 `art2.py` read it plain, so older sheets in `work/art/` have wrong colours at the edges.
 
 ## Inventory
 

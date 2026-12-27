@@ -3,14 +3,14 @@
   {
    "id": "ev152:79",
    "jp": "#Kn[0,0]きゃっ！？　#nちょっ、なによこれ？！　#nもう最悪！！#Kn[0,9999]",
-   "en": "",
+   "en": "#Kn[0,0]Eek!? Hey, what is this!?#nOh, this is the worst!!#Kn[0,9999]",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev152:82",
    "jp": "トラップによりＨＰが#n減少しました。",
-   "en": "",
+   "en": "A trap lowered your HP.",
    "box": "dialogue",
    "speaker": ""
   }

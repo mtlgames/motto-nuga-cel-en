@@ -60,6 +60,9 @@ objects are). `tools/recon/textwin.py` lists the windows from the code.
 3. **Sideways names.** Battle cards write names downwards, one kanji per line (0x0889B43C). For a name in letters the
    splitter now emits byte 2 and the letter; the expansion turns that into a glyph of `fonts/spine.png`, turned by 90
    degrees, with its width as the line height.
+4. **Moved strings.** A string the PSP's save menu shows cannot be a token (the firmware reads it). When its English is
+   longer than its slot, the code that loads its address (`lui`/`addiu` of `eboot_text.MOVED`) is pointed at a copy in
+   the freed bitmaps, at most 63 bytes. One so far: 0x392768.
 
 ## Scripts
 

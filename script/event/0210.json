@@ -3,131 +3,131 @@
   {
    "id": "ev210:78",
    "jp": "これは…私には使えないタイプの#n杖ですね。",
-   "en": "",
+   "en": "This is... a type of#nstaff that I cannot use.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev210:80",
    "jp": "ムラサキなら使えると思いますので#n拾っておきましょう。",
-   "en": "",
+   "en": "I believe Murasaki could#nuse it, so let us pick it up.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev210:83",
    "jp": "#X[-20]『#Color[3]祝い杖#Color[0]』を手に入れました。",
-   "en": "",
+   "en": "#X[-20]Obtained '#Color[3]Blessing Staff#Color[0]'.",
    "box": "tutorial"
   },
   {
    "id": "ev210:99",
    "jp": "これは…私には使えないタイプの#n杖ですね。",
-   "en": "",
+   "en": "This is... a type of#nstaff that I cannot use.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev210:101",
    "jp": "ムラサキなら使えると思いますので#n拾っておきましょう。",
-   "en": "",
+   "en": "I believe Murasaki could#nuse it, so let us pick it up.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev210:104",
    "jp": "#X[-20]『#Color[3]祝い杖#Color[0]』を手に入れました。",
-   "en": "",
+   "en": "#X[-20]Obtained '#Color[3]Blessing Staff#Color[0]'.",
    "box": "tutorial"
   },
   {
    "id": "ev210:118",
    "jp": "すごいですねー",
-   "en": "",
+   "en": "Wow, this is amazing...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev210:120",
    "jp": "ちょっとムラサキ。#nちゃんと前向いて歩かないと#n危ないわよ。",
-   "en": "",
+   "en": "Hey, Murasaki. Watch where#nyou're walking or you'll get hurt.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev210:122",
    "jp": "もう…そこまでドジじゃないよ",
-   "en": "",
+   "en": "Oh, come on... I'm not that clumsy...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev210:124",
    "jp": "っきゃ！？",
-   "en": "",
+   "en": "Eep!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev210:130",
    "jp": "ちょっ！？#n大丈夫ムラサキ？",
-   "en": "",
+   "en": "Wha--!? Murasaki, are you okay?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev210:132",
    "jp": "へ、平気…慣れてるから…",
-   "en": "",
+   "en": "I-I'm fine... I'm used to it...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev210:134",
    "jp": "そういう問題じゃないでしょ…",
-   "en": "",
+   "en": "That's really not the point...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev210:136",
    "jp": "…あれ？#nこれなんだろう？",
-   "en": "",
+   "en": "...Huh? I wonder what this is...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev210:138",
    "jp": "どれどれ？#n…あー、これ今のあなたに#nぴったりだわ。",
-   "en": "",
+   "en": "Let me see. ...Ohhh, this is#njust perfect for you right now.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev210:139",
    "jp": "え？#nど、どういうこと？",
-   "en": "",
+   "en": "Huh? Wh-What do you mean?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev210:140",
    "jp": "はいはい。#n判らないならいいから#n先に進みましょう。",
-   "en": "",
+   "en": "Yeah, yeah. If you don't get it,#nnever mind. Let's keep moving.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev210:141",
    "jp": "ちょ、ちょっとレイア？！",
-   "en": "",
+   "en": "W-Wait, Leia?!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev210:146",
    "jp": "#X[-20]『#Color[3]祝い杖#Color[0]』を手に入れました。",
-   "en": "",
+   "en": "#X[-20]Obtained '#Color[3]Blessing Staff#Color[0]'.",
    "box": "tutorial"
   }
  ]

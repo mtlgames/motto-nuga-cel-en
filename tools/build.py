@@ -22,15 +22,17 @@ ROM = ROOT / "rom" / "Motto Nuga Cel.iso"
 OUT = ROOT / "build" / "nugacel_en.iso"
 EBOOT = "/PSP_GAME/SYSDIR/EBOOT.BIN"
 SFO = "/PSP_GAME/PARAM.SFO"
+PIC1 = "/PSP_GAME/PIC1.PNG"
 
 
-def replacements(edit=None, patch_elf=None, patch_sfo=None):
+def replacements(edit=None, patch_elf=None, patch_sfo=None, patch_pic=None):
     """{path on disc: new bytes} for every archive and the EBOOT, each one rebuilt from its parts.
 
     edit(archive name, path, leaf) returns new bytes for a leaf or None (path: member id, then CLC2 ids and
-    CL3L names); patch_elf(elf) returns the patched ELF; patch_sfo(data) the patched PARAM.SFO. The ELF's member
-    table follows the rebuilt archives."""
+    CL3L names); patch_elf(elf) returns the patched ELF; patch_sfo(data) the patched PARAM.SFO; patch_pic(data) the
+    patched PIC1.PNG. The ELF's member table follows the rebuilt archives."""
     out, layouts = {}, {}
+    was, now = {}, {}   # (archive number, member id): gzip stream, for the ELF's own copies
     with open(ROM, "rb") as f:
         files = {path: (lba, size) for path, lba, size, _ in iso9660.listing(f)}
 
@@ -39,29 +41,47 @@ def replacements(edit=None, patch_elf=None, patch_sfo=None):
             f.seek(lba * 2048)
             return f.read(size)
 
+        original = read(EBOOT)
+        elf = eboot.decrypt(original)
+        copied = {}
+        for _, number, ident, _ in eboot.embedded(elf):
+            copied.setdefault(number, set()).add(ident)
         for path in sorted(p for p in files if p.endswith(".uni")):
             data = read(path)
             name = path.rsplit("/", 1)[1]
             hook = (lambda p, leaf, name=name: edit(name, p, leaf)) if edit else None
-            out[path] = uni.rebuild(data, {i: containers.repack(blob, hook, (i,))
-                                           for i, blob in uni.split(data).items()})
+            members = uni.split(data)
+            new = {i: containers.repack(blob, hook, (i,)) for i, blob in members.items()}
+            out[path] = uni.rebuild(data, new)
+            for i in copied.get(int(name[:2]), ()):
+                for streams, blob in ((was, members[i]), (now, new[i])):
+                    streams[int(name[:2]), i] = blob[:containers.gunzip(blob)[1]]
             layouts[name] = [uni.table(d[:0xA000], 0xA000) for d in (data, out[path])]
-        original = read(EBOOT)
         if patch_sfo:
             out[SFO] = patch_sfo(read(SFO))
-    elf = eboot.decrypt(original)
+        if patch_pic:
+            out[PIC1] = patch_pic(read(PIC1))
     for name, (old, new) in layouts.items():
         elf = eboot.set_layout(elf, name, old, new)
+    elf = eboot.set_copies(elf, was, now)
     out[EBOOT] = eboot.pack(original, patch_elf(elf) if patch_elf else elf)
     return out
 
 
-def build(out=OUT, edit=None, patch_elf=None, patch_sfo=None):
+def build(out=OUT, edit=None, patch_elf=None, patch_sfo=None, patch_pic=None):
     check_rom.check()
     out = Path(out)
     out.parent.mkdir(parents=True, exist_ok=True)
-    iso9660.patch(str(ROM), str(out), replacements(edit, patch_elf, patch_sfo))
+    iso9660.patch(str(ROM), str(out), replacements(edit, patch_elf, patch_sfo, patch_pic))
     return out
+
+
+def both(first, second):
+    """One edit() that runs `second` on what `first` made of the leaf."""
+    def edit(name, path, leaf):
+        new = first(name, path, leaf)
+        return second(name, path, new or leaf) or new
+    return edit
 
 
 def sha1(path):
@@ -86,5 +106,11 @@ if __name__ == "__main__":
         english = dict(line.split("\t") for line in lines if line)
     else:
         english = text.english()
-    path = build(args.out or OUT, *text.apply(english, english=True))
-    print(f"built {path} ({path.stat().st_size} bytes, {len(english)} strings in English)")
+    import gfx
+    import pic1
+    edit,patch_elf, patch_sfo = text.apply(english, english=True)
+    draw, todo, done = gfx.editor()
+    path = build(args.out or OUT, both(edit, draw), patch_elf, patch_sfo, pic1.redraw)
+    if left := sorted(set(todo) - set(done)):
+        sys.exit(f"graphics in gfx/ that are in no archive: {left}")
+    print(f"built {path} ({path.stat().st_size} bytes, {len(english)} strings and {len(done)} textures in English)")

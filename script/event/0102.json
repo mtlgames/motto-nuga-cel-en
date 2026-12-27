@@ -3,16 +3,16 @@
   {
    "id": "ev102:76",
    "jp": "#Kn[2,2]あっマスターいらっしゃい～！　#n遊びにきたんだよね？",
-   "en": "",
+   "en": "#Kn[2,2]Ah, Master, hiii! You#ncame to play, right?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev102:77",
    "jp": "#Kn[2,9999]じゃあ、かくれんぼしよ！　#nマスターが鬼ね？　#nよーい、スタート！",
-   "en": "",
+   "en": "#Kn[2,9999]Then let's play hide-and-seek! You're#nit, Master, okay? Ready, set, go!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   }
  ]
 }

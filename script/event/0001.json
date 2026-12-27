@@ -3,1105 +3,1105 @@
   {
    "id": "ev1:78",
    "jp": "ベタなリアクションだねぇ…。#nあたしの名はクレット。#n見てのとおり喋るネコよ",
-   "en": "",
+   "en": "What a corny reaction... The#nname's Crett. And as you#ncan see, I'm a talking cat.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:80",
    "jp": "はぁ…。#nそのネコさんが私になにか#n御用でしょうか？",
-   "en": "",
+   "en": "Uh-huh... And what might a#ntalking cat want with me?",
    "box": "dialogue",
    "speaker": "ナレーション"
   },
   {
    "id": "ev1:81",
    "jp": "あんた、さっきからよくある#nゲームのようなシリアスな#n設定話してるけどさ",
-   "en": "",
+   "en": "You've been going on with this#nserious backstory, like something#nout of any old game, right?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:82",
    "jp": "ええ、それがなにか…",
-   "en": "",
+   "en": "Yes, and what of it...?",
    "box": "dialogue",
    "speaker": "ナレーション"
   },
   {
    "id": "ev1:84",
    "jp": "ぶっちゃけ言うと、#nこのゲームはそんなゲーム#nじゃないんだよ！",
-   "en": "",
+   "en": "Well, to put it bluntly, this#nisn't that kind of game!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:85",
    "jp": "#Kn[1,0]え？ ええええええ！！？　",
-   "en": "",
+   "en": "#Kn[1,0]Huh? Whaaaaaat!!?",
    "box": "dialogue",
    "speaker": "ナレーション"
   },
   {
    "id": "ev1:86",
    "jp": "#Kn[1,9999]そんな…#nこのゲームはシリアスな#nゲームじゃないんですか！？",
-   "en": "",
+   "en": "#Kn[1,9999]No... You mean this game#nisn't a serious game!?",
    "box": "dialogue",
    "speaker": "ナレーション"
   },
   {
    "id": "ev1:88",
    "jp": "パッケージ見りゃ#nわかるじゃん…",
-   "en": "",
+   "en": "One look at the box#nwould've told you that...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:89",
    "jp": "え？…",
-   "en": "",
+   "en": "Huh...?",
    "box": "dialogue",
    "speaker": "ナレーション"
   },
   {
    "id": "ev1:90",
    "jp": "な？",
-   "en": "",
+   "en": "See?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:91",
    "jp": "エロゲーですか？　これ？",
-   "en": "",
+   "en": "Is this... an erotic game?",
    "box": "dialogue",
    "speaker": "ナレーション"
   },
   {
    "id": "ev1:93",
    "jp": "#Kn[0,14]ば、ばか！　#n何をいってるんだお前は！",
-   "en": "",
+   "en": "#Kn[0,14]Y-You idiot! What are you saying!?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:95",
    "jp": "#Kn[0,9999]滅多な事を言うんじゃない！　#nただでさえ色々厳しいんだ！",
-   "en": "",
+   "en": "#Kn[0,9999]Don't go blurting things like that!#nWe've got it hard enough as it is!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:97",
    "jp": "このゲームはこの世界を#n可愛い女の子達と統一する話",
-   "en": "",
+   "en": "This is a game about uniting the#nworld with a bunch of cute girls.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:99",
    "jp": "以上！",
-   "en": "",
+   "en": "The end!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:100",
    "jp": "#Kn[1,0]え？　女の子達？　男は？",
-   "en": "",
+   "en": "#Kn[1,0]Huh? Girls? What about the men?",
    "box": "dialogue",
    "speaker": "ナレーション"
   },
   {
    "id": "ev1:102",
    "jp": "#Kn[1,9999]男はまったく出てこない#n立ち絵的な意味で",
-   "en": "",
+   "en": "#Kn[1,9999]There are no men at all. Not#nas character art, anyway.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:103",
    "jp": "#Kn[1,10]えええ！！　そうなんですか！",
-   "en": "",
+   "en": "#Kn[1,10]Whaaat!! Really!?",
    "box": "dialogue",
    "speaker": "ナレーション"
   },
   {
    "id": "ev1:105",
    "jp": "#Kn[1,9999]今回はかっこいい男が、#nやれ攻めだ！　やれ受けだ！　#nとかやらないから♪",
-   "en": "",
+   "en": "#Kn[1,9999]This time you won't get any hot#nguys fussing over who's on top#nand who's on the bottom ♪",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:106",
    "jp": "はぁ…",
-   "en": "",
+   "en": "Uh-huh...",
    "box": "dialogue",
    "speaker": "ナレーション"
   },
   {
    "id": "ev1:107",
    "jp": "（随分と極端な例えだなぁ…）",
-   "en": "",
+   "en": "(That's a pretty extreme example...)",
    "box": "dialogue",
    "speaker": "ナレーション"
   },
   {
    "id": "ev1:109",
    "jp": "っというわけで、そろそろ#nまじめに本編に行かないとね♪",
-   "en": "",
+   "en": "And sooo, it's about time#nwe got serious and moved#non to the main story ♪",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:110",
    "jp": "ここらへんで本編スタート！",
-   "en": "",
+   "en": "The main story starts#nright about here!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:111",
    "jp": "#Kn[1,10]あの、私の出番は！？",
-   "en": "",
+   "en": "#Kn[1,10]Um, what about my part!?",
    "box": "dialogue",
    "speaker": "ナレーション"
   },
   {
    "id": "ev1:113",
    "jp": "#Kn[1,9999]ない",
-   "en": "",
+   "en": "#Kn[1,9999]You don't have one.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:114",
    "jp": "#Kn[1,0]そんな！",
-   "en": "",
+   "en": "#Kn[1,0]Oh, come on!",
    "box": "dialogue",
    "speaker": "ナレーション"
   },
   {
    "id": "ev1:115",
    "jp": "#Kn[1,9999]私、事務所からナレの仕事#n入ったからって、#n喜んできたんですよ～！",
-   "en": "",
+   "en": "#Kn[1,9999]My agency told me I'd landed#na narration job, and I was#nso happy to come heeere!",
    "box": "dialogue",
    "speaker": "ナレーション"
   },
   {
    "id": "ev1:117",
    "jp": "む～、しょうがないなぁ。#nじゃあ、適当にしゃべって…#nヨロシク",
-   "en": "",
+   "en": "Hmm, oh, fine. Then just say#nwhatever you like... Thanks a bunch.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:119",
    "jp": "あ、いっちゃった…。#n本当に適当だな…",
-   "en": "",
+   "en": "Ah, she's gone... She#nreally does just wing it...",
    "box": "dialogue",
    "speaker": "ナレーション"
   },
   {
    "id": "ev1:120",
    "jp": "えー…失礼しました。#nでは、大変お待たせしました。#nゲームの世界へどうぞ！",
-   "en": "",
+   "en": "Ahem... Pardon the interruption.#nThank you all for waiting.#nWelcome to the world of the game!",
    "box": "dialogue",
    "speaker": "ナレーション"
   },
   {
    "id": "ev1:121",
    "jp": "（しかし、ギャラ、#nちゃんとでるんだろうな…）",
-   "en": "",
+   "en": "(I am going to get paid#nfor this, though... right?)",
    "box": "dialogue",
    "speaker": "ナレーション"
   },
   {
    "id": "ev1:124",
    "jp": "#Kn[0,6]あの、いきなりスタート前から#nこんな調子で大丈夫なんで#nしょうか？",
-   "en": "",
+   "en": "#Kn[0,6]Um, we haven't even started#nyet, and it's already like#nthis... Will we be all right?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev1:126",
    "jp": "#Kn[0,9999]おもしろければいいんじゃ#nない？",
-   "en": "",
+   "en": "#Kn[0,9999]If it's funny, who cares?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev1:129",
    "jp": "わ、私はおふざけごとは#nごめんだわ！　#nあんた達と一緒にしないで！",
-   "en": "",
+   "en": "W-Well, I want no part of this clowning#naround! Don't lump me in with you lot!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev1:132",
    "jp": "私は…ごほごほ…",
-   "en": "",
+   "en": "I... *cough cough*...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev1:135",
    "jp": "みんな少し、落ち着きなさい…#nこれはこれで一つの手法と#nいうやつです…ふふ",
-   "en": "",
+   "en": "Settle down a little, everyone...#nThis, too, is what one calls#na technique... Heh heh.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev1:139",
    "jp": "？　…で、では今度こそ#nオープニングスタートです！",
-   "en": "",
+   "en": "Huh...? W-Well then, this time#nthe opening starts for real!",
    "box": "dialogue",
-   "speaker": "ナレーション"
+   "speaker": "マヤ"
   },
   {
    "id": "ev1:149",
    "jp": "トーキョー２３#n政治、治安、衣食住がカオスと#nなっているこの世界…",
-   "en": "",
+   "en": "Tokyo 23. A world where#npolitics, public order, and daily#nlife have all fallen into chaos...",
    "box": "dialogue",
    "speaker": "ナレーション"
   },
   {
    "id": "ev1:150",
    "jp": "いや、むしろ文化など無いと#n言ってもいいかもしれない",
-   "en": "",
+   "en": "Indeed, one might even say#nthat it has no culture left at all.",
    "box": "dialogue",
    "speaker": "ナレーション"
   },
   {
    "id": "ev1:151",
    "jp": "それぞれの地区のマスターが#n治める２３区は#n現在交戦状態にある",
-   "en": "",
+   "en": "Its 23 wards, each governed#nby its own Master, are now#nat war with one another.",
    "box": "dialogue",
    "speaker": "ナレーション"
   },
   {
    "id": "ev1:152",
    "jp": "始まった戦いの決着はなかなか#nつかなかった",
-   "en": "",
+   "en": "The fighting dragged#non, with no end in sight.",
    "box": "dialogue",
    "speaker": "ナレーション"
   },
   {
    "id": "ev1:153",
    "jp": "そう、もはや戦いの意味など#nないように",
-   "en": "",
+   "en": "It was as if the battles no#nlonger had any meaning at all.",
    "box": "dialogue",
    "speaker": "ナレーション"
   },
   {
    "id": "ev1:154",
    "jp": "そんな繰り返す日々の中、#n歴史を動かす出来事が起きた",
-   "en": "",
+   "en": "Then, amid those endless#ndays, something happened#nthat would change history.",
    "box": "dialogue",
    "speaker": "ナレーション"
   },
   {
    "id": "ev1:155",
    "jp": "『#Color[3]欠落たる異聞書#Color[0]』",
-   "en": "",
+   "en": "The '#Color[3]Lost Apocrypha#Color[0]'.",
    "box": "dialogue",
    "speaker": "ナレーション"
   },
   {
    "id": "ev1:156",
    "jp": "世界に３つ隠されているという#nそれを集め、それに記載されて#nいる謎を解いたものが、",
-   "en": "",
+   "en": "Three are said to lie hidden in#nthe world. Whoever gathers them#nand solves the riddle they hold...",
    "box": "dialogue",
    "speaker": "ナレーション"
   },
   {
    "id": "ev1:157",
    "jp": "世界の覇者になれるというのだ",
-   "en": "",
+   "en": "...will become the ruler of the world.",
    "box": "dialogue",
    "speaker": "ナレーション"
   },
   {
    "id": "ev1:158",
    "jp": "誰が言ったのか？　#n誰があると保障したのか？　#nそんなことは誰もわからない…",
-   "en": "",
+   "en": "Who said so? Who could vouch#nthat they exist? Nobody knows...",
    "box": "dialogue",
    "speaker": "ナレーション"
   },
   {
    "id": "ev1:159",
    "jp": "だけど人々は信じた。#nいや、信ずるしかなかった…#nこのカオスを終わらすために…",
-   "en": "",
+   "en": "And yet people believed. No, they#nhad no choice but to believe...#nif this chaos was ever to end...",
    "box": "dialogue",
    "speaker": "ナレーション"
   },
   {
    "id": "ev1:169",
    "jp": "おはようございますマスター。#nもう、お昼ですよ。#n今日はいかがなさいますか？",
-   "en": "",
+   "en": "Good morning, Master! Well,#nit's already noon. What#nare your plans for today?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:171",
    "jp": "#Kn[1,10]お目覚めになられましたか#nマスター？",
-   "en": "",
+   "en": "#Kn[1,10]Are you awake, Master?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev1:172",
    "jp": "#Kn[1,9999]どうしましたセレナ？　#n軍師がそんなに慌てて…。#n兵達が驚きますよ！",
-   "en": "",
+   "en": "#Kn[1,9999]What's wrong, Serena? A#nstrategist getting all flustered?#nYou'll scare the troops!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:174",
    "jp": "#Kn[1,6]あら、怒られちゃった、#nごめんなさいね騒々しくて",
-   "en": "",
+   "en": "#Kn[1,6]Oh my, I have been scolded. Do#nforgive me for the commotion.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev1:175",
    "jp": "#Kn[1,9999]で、用件は？",
-   "en": "",
+   "en": "#Kn[1,9999]So, what is it?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:177",
    "jp": "マスター現在我が軍の領土は、#n悲しき事にわずかでございます",
-   "en": "",
+   "en": "Master, sad to say, the territory our#narmy holds at present is very small.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev1:179",
    "jp": "今までは資金温存、#n兵の訓練と守りの政策しか#nとれませんでしたが…",
-   "en": "",
+   "en": "Until now, all we could do was#nsave our funds, train our soldiers,#nand keep to the defensive...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev1:181",
    "jp": "新しいコスチュームも#nクレットが手に入れ、ついに#n準備が整いました！",
-   "en": "",
+   "en": "But Crett has now obtained#nnew costumes, and at last our#npreparations are complete!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev1:182",
    "jp": "これでいつでも攻勢に転じる#nことが出来ます",
-   "en": "",
+   "en": "We can now go on the#noffensive whenever we wish.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev1:183",
    "jp": "今までは守ることしか#n出来ませんでしたが、#nこれからは攻勢に出られます！",
-   "en": "",
+   "en": "Until now we could only defend,#nbut from here on, we can attack!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev1:185",
    "jp": "にゃ！　やりましたねセレナ！　#nついにこの時が！　マスター！　#n早速攻撃の準備を！",
-   "en": "",
+   "en": "Mrow! You did it, Serena! The time#nhas come at last! Master! Let's#nget ready to attack, right now!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:187",
    "jp": "準備する",
-   "en": "",
+   "en": "Get ready",
    "box": "choice"
   },
   {
    "id": "ev1:188",
    "jp": "準備しない",
-   "en": "",
+   "en": "Don't get ready",
    "box": "choice"
   },
   {
    "id": "ev1:191",
    "jp": "流石マスター！　#n守ってばかりでは勝てない#nですからね！",
-   "en": "",
+   "en": "That's our Master! You can't#nwin if all you ever do is defend!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:193",
    "jp": "世界を統一し、このカオスな#n時代に平和を！",
-   "en": "",
+   "en": "Let's unite the world and bring#npeace to this age of chaos!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:194",
    "jp": "はい、その理念はレッドランス#n軍全員が共感するところです",
-   "en": "",
+   "en": "Yes. That is an ideal every member#nof the Red Lance army shares.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev1:199",
    "jp": "えー、マスター…攻められる#n時に攻めちゃいましょうよー",
-   "en": "",
+   "en": "Awww, Master... Let's attack#nwhile the attacking's good!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:200",
    "jp": "平和な世界は一度世界統一でも#nしないと実現しませんって",
-   "en": "",
+   "en": "You won't get a peaceful world#nwithout uniting it first, you know.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:202",
    "jp": "クレットさん、マスターは徒に#n攻勢に出て余計な被害を#n避けたいのでは？",
-   "en": "",
+   "en": "Crett-san, perhaps the Master#nwishes to avoid needless#nlosses from a rash attack?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev1:204",
    "jp": "それなら余計に統一を急ぐべき#nですよ！　マスターご決断を！",
-   "en": "",
+   "en": "Then that's all the more#nreason to hurry up and unite it!#nMaster, your decision, please!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:206",
    "jp": "攻める",
-   "en": "",
+   "en": "Attack",
    "box": "choice"
   },
   {
    "id": "ev1:207",
    "jp": "攻めない",
-   "en": "",
+   "en": "Don't attack",
    "box": "choice"
   },
   {
    "id": "ev1:211",
    "jp": "やった！　ではセレナ、#n攻撃準備を通達して！",
-   "en": "",
+   "en": "Yes! Serena, give the order#nto prepare for the attack!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:213",
    "jp": "はい、了解致しました",
-   "en": "",
+   "en": "Yes, understood.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev1:218",
    "jp": "またまたー、冗談ですよね？　#n改めて言ってみよー！",
-   "en": "",
+   "en": "Oh, youuu! You're joking, right?#nLet's try that answer one more time!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:222",
    "jp": "ところで、一つお耳に入れたい#nことがあります",
-   "en": "",
+   "en": "By the way, there is one matter I#nwould like to bring to your attention.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev1:223",
    "jp": "３つ集めて謎を解けば世界の#n覇者になれるという",
-   "en": "",
+   "en": "It is said that whoever gathers#nall three and solves their#nriddle will rule the world...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev1:224",
    "jp": "『#Color[3]欠落たる異聞書#Color[0]』の情報を#n入手しました",
-   "en": "",
+   "en": "I have obtained information#non the '#Color[3]Lost Apocrypha#Color[0]'.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev1:226",
    "jp": "#Kn[0,0]にゃんとっ！",
-   "en": "",
+   "en": "#Kn[0,0]Meow-what!?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:227",
    "jp": "#Kn[0,9999]どうやらその話はうわさでは#nなく、実在する可能性が#nありそうです",
-   "en": "",
+   "en": "#Kn[0,9999]It appears that the story is no#nmere rumor. There is a chance#nthat they really do exist.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev1:229",
    "jp": "にゃるほど…#n『#Color[3]欠落たる異聞書#Color[0]』か",
-   "en": "",
+   "en": "I see-ow... The '#Color[3]Lost Apocrypha#Color[0]', huh?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:230",
    "jp": "マスターこれは一応気にして#nおいたほうがよろしいですね！",
-   "en": "",
+   "en": "Master, we'd better keep this#none in mind, just in case!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:231",
    "jp": "セレナ、こっちの情報収集にも#n努めてください！",
-   "en": "",
+   "en": "Serena, please work on gathering#ninformation about this, too!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:232",
    "jp": "了解しました",
-   "en": "",
+   "en": "Understood.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev1:233",
    "jp": "では、私は兵達の士気を高める#nため、マスターのお言葉を#n伝えてまいります。失礼…",
-   "en": "",
+   "en": "Then I shall go and pass on#nthe Master's words, to raise the#nsoldiers' morale. Excuse me...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev1:238",
    "jp": "あ、言い忘れました",
-   "en": "",
+   "en": "Ah, I forgot to mention something.",
    "box": "dialogue",
-   "speaker": "ナレーション"
+   "speaker": "セレナ"
   },
   {
    "id": "ev1:240",
    "jp": "マスター、寝起きの後は#nちゃんとお顔をお洗い#n下さいね♪",
-   "en": "",
+   "en": "Master, please be sure to wash your#nface properly after you get up ♪",
    "box": "dialogue",
-   "speaker": "ナレーション"
+   "speaker": "セレナ"
   },
   {
    "id": "ev1:244",
    "jp": "マスター！",
-   "en": "",
+   "en": "Master!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:245",
    "jp": "早速ですがまずはシブヤ区の#nホワイトテールを攻めてみては#nいかがでしょうか？",
-   "en": "",
+   "en": "Let's get right to it! How about#nwe start by attacking White#nTail, over in Shibuya Ward?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:246",
    "jp": "ここは現在もっとも勢力の弱い#n地区です！　#n初陣を飾るのには適当かと！",
-   "en": "",
+   "en": "Right now it's the weakest#nward of all! Just the place#nto win our very first battle!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:248",
    "jp": "そこにする",
-   "en": "",
+   "en": "Let's go there",
    "box": "choice"
   },
   {
    "id": "ev1:249",
    "jp": "違う所がいい",
-   "en": "",
+   "en": "Somewhere else",
    "box": "choice"
   },
   {
    "id": "ev1:252",
    "jp": "了解しました！　ではセレナに#n伝えてまいります！",
-   "en": "",
+   "en": "Got it! I'll go and let Serena know!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:257",
    "jp": "#Kn[2,0]にゃにゃ！　#n今シンジュクやチヨダに#n喧嘩売るのは危険です！",
-   "en": "",
+   "en": "#Kn[2,0]Mrow-wow! Picking a fight#nwith Shinjuku or Chiyoda#nright now is dangerous!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:259",
    "jp": "#Kn[2,9999]シブヤにしときましょ？　#nね？",
-   "en": "",
+   "en": "#Kn[2,9999]Let's just make it Shibuya,#nokay? Pretty please?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:265",
    "jp": "マスター",
-   "en": "",
+   "en": "Master.",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev1:268",
    "jp": "セレナさんからお話は#n聞きました",
-   "en": "",
+   "en": "Serena-san told me everything.",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev1:269",
    "jp": "まもなく戦いが始まるの#nですね！",
-   "en": "",
+   "en": "The fighting is about to begin, isn't it!",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev1:271",
    "jp": "私…マスターのために一生懸命#nがんばります！",
-   "en": "",
+   "en": "I... I'll do my very#nbest for you, Master!",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev1:273",
    "jp": "だからいつまでも子供扱い#nしないでくださいね！",
-   "en": "",
+   "en": "So please don't keep treating#nme like a child forever, okay?",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev1:274",
    "jp": "こう見えてもこの数ヶ月、#n訓練をがんばったんですから！",
-   "en": "",
+   "en": "I may not look it, but I've trained#nreally hard these past few months!",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev1:278",
    "jp": "#Kn[1,4]あ、マヤちゃん！",
-   "en": "",
+   "en": "#Kn[1,4]Oh, Maya-chan!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev1:280",
    "jp": "#Kn[1,9999]ピヨちゃん？　#nそれにレイア",
-   "en": "",
+   "en": "#Kn[1,9999]Piyo-chan? And Leia, too?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev1:281",
    "jp": "レイアちゃんがね、これから#n戦いが始まるから、マスターに#n勇気を貰いたいんだってさ！",
-   "en": "",
+   "en": "Leia-chan says the fighting's#ngonna start soon, so she wants#nthe Master to give her courage!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev1:284",
    "jp": "#Kn[0,0]ちょっとピヨ！　#nな、なにを言ってるの！",
-   "en": "",
+   "en": "#Kn[0,0]Hey, Piyo! Wh-What are you saying!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev1:285",
    "jp": "#Kn[0,9999]#Kn[0,14]私そんなことひとつも言って#nないわよ！　勝手なこと#n言わないでちょうだい！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[0,14]I never said anything of the#nsort! Don't go making things up!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev1:287",
    "jp": "#Kn[0,9999]え？　ホント？　#nさっき言ってたモガ！！",
-   "en": "",
+   "en": "#Kn[0,9999]Huh? Really? But you#njust said-- mmph!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev1:288",
    "jp": "#Kn[0,10]ちょっ！　だまりなさい！",
-   "en": "",
+   "en": "#Kn[0,10]Hey! Be quiet!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev1:290",
    "jp": "#Kn[0,9999]#Kn[1,0]モガモガ！ 　#n口ふさがな…モガ！！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,0]Mmph, mmph! You're#ncovering my mou-- mmmph!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev1:292",
    "jp": "#Kn[1,9999]#Kn[0,10]ま、マスター、#nこのコの言ってることは#n全部ウソだから！",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,10]M-Master, everything#nthis girl says is a lie!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev1:293",
    "jp": "#Kn[0,9999]#Kn[0,10]私、そんなこと一言も#n言ってないんだから！！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[0,10]I never said one word of that, got it!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev1:295",
    "jp": "#Kn[0,9999]…",
-   "en": "",
+   "en": "#Kn[0,9999]...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev1:297",
    "jp": "でも…がんばったら、その、#nちゃんと褒めて…#nいや、な、なんでもないわ！",
-   "en": "",
+   "en": "But... if I do my best, um, I'd like you#nto praise me... N-No, i-it's nothing!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev1:300",
    "jp": "あ、別にそうしてもらいたい#nとかそんなんじゃなくて、#nでも、ちょっとだけなら…",
-   "en": "",
+   "en": "Ah, it's not like I want#nyou to or anything, but,#nwell, maybe just a little...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev1:305",
    "jp": "ちょっとレイア！　#nピヨちゃんが白目むいてるわ！",
-   "en": "",
+   "en": "Wait, Leia! Piyo-chan's eyes#nhave rolled back in her head!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev1:310",
    "jp": "へっ？",
-   "en": "",
+   "en": "Huh?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev1:313",
    "jp": "ピヨちゃん！",
-   "en": "",
+   "en": "Piyo-chan!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev1:316",
    "jp": "#Kn[0,0]ちょっとピヨ！　#nしっかりしなさい！",
-   "en": "",
+   "en": "#Kn[0,0]Hey, Piyo! Pull yourself together!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev1:318",
    "jp": "#Kn[0,9999]あ？ 　あううう？",
-   "en": "",
+   "en": "#Kn[0,9999]Ah? Uuugh?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev1:321",
    "jp": "#Kn[0,4]よかったぁ…",
-   "en": "",
+   "en": "#Kn[0,4]Thank goodness...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev1:323",
    "jp": "#Kn[0,9999]なんかあたし今、宇宙（そら）#nが見えてたような…#n流星がぱぁ～っと",
-   "en": "",
+   "en": "#Kn[0,9999]I think I just saw the whole cosmos...#nThe shooting stars went whoooosh...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev1:326",
    "jp": "いやあ～、何言ってるのよ#nこのコは！",
-   "en": "",
+   "en": "Ah ha ha, what is this#ngirl talking about!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev1:328",
    "jp": "へ、夢見てたのかなぁ…",
-   "en": "",
+   "en": "Huh, was I dreaming?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev1:329",
    "jp": "#Kn[0,10]そ、そうよ！　もう寝ぼけて#nないでさっさとマスターに#n挨拶しなさい！",
-   "en": "",
+   "en": "#Kn[0,10]Th-That's right! Now stop#ntalking in your sleep and#nsay hello to the Master!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev1:331",
    "jp": "#Kn[0,9999]#Kn[1,4]マスター！　#nピヨもがんばって#n戦うからね～！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,4]Master! Piyo's gonna#nfight really hard, tooooo!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev1:332",
    "jp": "#Kn[1,9999]#Kn[0,4]うんうん！",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,4]Good, good!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev1:333",
    "jp": "#Kn[0,9999]#Kn[1,4]あ、そうだ、そういえばさっき#nレイアちゃんがマスターに#n勇気…",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,4]Oh, yeah! Earlier, Leia-chan wanted#nthe Master to give her some cour--",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev1:335",
    "jp": "#Kn[1,9999]なー！！",
-   "en": "",
+   "en": "#Kn[1,9999]Gaaah!!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev1:337",
    "jp": "モガ！",
-   "en": "",
+   "en": "Mmph!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev1:339",
    "jp": "ではマスター！　#n後ほど！　ははは",
-   "en": "",
+   "en": "Well then, Master! See#nyou later! Ha ha ha...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev1:345",
    "jp": "ではマスター、私も戦いの#n準備をして参ります",
-   "en": "",
+   "en": "Well then, Master, I'll go and#nget ready for battle, too.",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev1:346",
    "jp": "かならずマスターの#nお役にたつようがんばります！",
-   "en": "",
+   "en": "I'll do my best to be of use#nto you, Master! I promise!",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev1:350",
    "jp": "マスター、戦いの準備はほぼ#n整いました！",
-   "en": "",
+   "en": "Master, we're just#nabout ready for battle!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:356",
    "jp": "ま、マスター…こほこほ",
-   "en": "",
+   "en": "M-Master... *cough cough*",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev1:358",
    "jp": "#Kn[0,0]ムラサキ…だめよ！　#nあなたは部屋で寝てないと！",
-   "en": "",
+   "en": "#Kn[0,0]Murasaki... You can't! You#nshould be in your room, in bed!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:360",
    "jp": "#Kn[0,9999]大丈夫です、#n体調もだいぶ良くなりました",
-   "en": "",
+   "en": "#Kn[0,9999]I'm all right. I'm feeling#nmuch better now.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev1:361",
    "jp": "あの、私も戦いに参加して#nよろしいですか？",
-   "en": "",
+   "en": "Um, may I join the fighting, too?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev1:362",
    "jp": "にゃ！　だ、ダメですよ！　#nそんな身体では！",
-   "en": "",
+   "en": "Mrow! N-No, you can't!#nNot in your condition!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:364",
    "jp": "あなたが良くても皆の#n足手まといになる可能性だって#nあるんですから！",
-   "en": "",
+   "en": "Even if you're fine with it, you might#nend up dragging everyone else down!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:365",
    "jp": "大丈夫です！　#n自分のことは自分でなんとか#nします！",
-   "en": "",
+   "en": "I'll be all right! I'll take#ncare of myself somehow!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev1:366",
    "jp": "だから…私も戦いに参加します",
-   "en": "",
+   "en": "So... I'm going to fight, too.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev1:368",
    "jp": "もう、一人で部屋で寝ている#nのはイヤなんです…",
-   "en": "",
+   "en": "I just can't bear lying in my#nroom all alone anymore...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev1:370",
    "jp": "ムラサキ…そこまで…。#nマスターどうしましょうか？　#n参加を認めますか？",
-   "en": "",
+   "en": "Murasaki... It means that much#nto you... Master, what should#nwe do? Will you let her join?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:372",
    "jp": "認める",
-   "en": "",
+   "en": "Let her",
    "box": "choice"
   },
   {
    "id": "ev1:373",
    "jp": "認めない",
-   "en": "",
+   "en": "Don't let her",
    "box": "choice"
   },
   {
    "id": "ev1:377",
    "jp": "#Kn[1,2]ありがとうございます！　#n私…マスターの為、#nがんばります！",
-   "en": "",
+   "en": "#Kn[1,2]Thank you so much! I... I'll#ndo my best for you, Master!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev1:379",
    "jp": "#Kn[1,9999]ムラサキ…",
-   "en": "",
+   "en": "#Kn[1,9999]Murasaki...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:383",
    "jp": "そ、そんな…#nマスター、どうかお願いしま…#nごほごほ",
-   "en": "",
+   "en": "Oh, no... Master, please, I#nbeg of y-- *cough cough*",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev1:384",
    "jp": "マスター、ここはムラサキの#n意思を尊重してあげませんか？",
-   "en": "",
+   "en": "Master, won't you respect#nMurasaki's wishes here?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:392",
    "jp": "では、失礼いたします…っあ！",
-   "en": "",
+   "en": "Then, if you'll excuse me... Eep!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev1:398",
    "jp": "このコの場合ドジっコなのか#n病弱でコケたのか微妙ね…",
-   "en": "",
+   "en": "With this girl, it's hard to say#nif she tripped because she's a#nklutz or because she's frail...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:401",
    "jp": "と、いった感じでマスター。#nご覧の通り皆の士気も#n上がっています！",
-   "en": "",
+   "en": "And so, Master, that's how#nthings are. As you can see,#neveryone's morale is up!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:402",
    "jp": "必ず戦いに勝利しましょう！　#nっとその前にあたしから#n提案ですが、",
-   "en": "",
+   "en": "Let's win this battle no#nmatter what! Oh, but before#nthat, I have a suggestion.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:403",
    "jp": "ホワイトテールとの戦闘の前に#n他のエリアを攻めて力を#nつけるのも手ですよ！",
-   "en": "",
+   "en": "Before you fight White Tail, you#ncould always attack other areas#nand build up your strength!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:404",
    "jp": "ホワイトテールが強いと#n感じたら思い出して下さいね！",
-   "en": "",
+   "en": "If White Tail ever feels too strong,#njust remember I said that, okay?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev1:414",
    "jp": "ミナト区・レッドランスも#n動き出すか…",
-   "en": "",
+   "en": "So Minato Ward's Red Lance#nis on the move as well...",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev1:416",
    "jp": "いかがいたしましょうか？",
-   "en": "",
+   "en": "What would you have us do?",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev1:417",
    "jp": "しばらくは様子見かなぁ…。#nまぁ、この世界がどう動くか",
-   "en": "",
+   "en": "Watch and wait for a while,#nI suppose... Well, let's see#nwhich way this world moves.",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev1:418",
    "jp": "あっと、このことは王にはまだ#n報告しなくていいわよ。#nわかったわね",
-   "en": "",
+   "en": "Oh, and there's no need to#nreport this to the king just#nyet. Is that understood?",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev1:419",
    "jp": "はっ！",
-   "en": "",
+   "en": "Yes, ma'am!",
    "box": "dialogue",
    "speaker": "？？？"
   },
   {
    "id": "ev1:420",
    "jp": "これでこの世界の各マスターが#n立ち上がったわね…すべては#n計画通りってこと…ふふふ",
-   "en": "",
+   "en": "And with that, every Master in#nthis world has risen up... All#naccording to plan... Heh heh heh.",
    "box": "dialogue",
    "speaker": "？？？"
   }

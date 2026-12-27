@@ -3,287 +3,287 @@
   {
    "id": "ev87:76",
    "jp": "さて、会議はこのへんにして…#n本題に入りましょうか…",
-   "en": "",
+   "en": "Well, that's enough of the meeting...#nLet's get down to the real business.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev87:78",
    "jp": "はい？",
-   "en": "",
+   "en": "Pardon?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev87:79",
    "jp": "セレナ…あなた最近マスターと#nベタベタし過ぎじゃない？",
-   "en": "",
+   "en": "Serena... Haven't you been getting#nawfully clingy with the Master lately?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev87:80",
    "jp": "#Kn[0,6]え？　#nそ、そうでしょうか？",
-   "en": "",
+   "en": "#Kn[0,6]Hm? H-Have I?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev87:82",
    "jp": "#Kn[0,9999]#Kn[1,14]そうよ！　マスターが断らない#nのを良い事に手をつないだり#n寄りかかったり！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,14]You sure have! Just because the#nMaster won't say no, you hold#nhands with him, you lean on him!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev87:84",
    "jp": "#Kn[1,9999]それは、その…つい",
-   "en": "",
+   "en": "#Kn[1,9999]Well, that is... I simply couldn't help...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev87:85",
    "jp": "#Kn[1,14]ついじゃないわ！　#n今もあわよくば二人っきりに#nなろうとしてるでしょ！？",
-   "en": "",
+   "en": "#Kn[1,14]\"Couldn't help it\" my tail! Even#nnow you're hoping to get him#nall to yourself, aren't you!?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev87:86",
    "jp": "#Kn[1,9999]#Kn[1,14]今日は追い出されたりしない#nからね！",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[1,14]Well, today you're not chasing me out!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev87:87",
    "jp": "#Kn[1,9999]そんな、追い出すだなんて…",
-   "en": "",
+   "en": "#Kn[1,9999]Chasing you out? I would never...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev87:88",
    "jp": "#Kn[1,14]最初はマヤが一番の要注意人物#nだと思ってたけど、まさかの#nダークホースよね…ぐるるる",
-   "en": "",
+   "en": "#Kn[1,14]I used to think Maya was the one#nto watch out for, but you turned#nout to be the dark horse... Grrrr.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev87:90",
    "jp": "#Kn[1,9999]#Kn[0,6]ええと…その…",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,6]Well... That is...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev87:91",
    "jp": "#Kn[0,9999]今日からは何があっても#nマスターのそばから離れ#nませんからね！",
-   "en": "",
+   "en": "#Kn[0,9999]Starting today, I'm not#nleaving the Master's side,#nno matter what happens!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev87:96",
    "jp": "クレットいる～？",
-   "en": "",
+   "en": "Is Crett in heeere?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev87:98",
    "jp": "えらくタイミングが良いわね…#nなんです？",
-   "en": "",
+   "en": "Your timing's awfully#ngood... What is it?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev87:100",
    "jp": "なんか三味線協会の人が大事な#n用があるって来てるけど？",
-   "en": "",
+   "en": "There's someone here from the#nShamisen Makers' Guild. Something#nabout important business with you?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev87:104",
    "jp": "#Kn[1,0]ひっ！？　#nセレナ…！　#n貴方の仕業ね！",
-   "en": "",
+   "en": "#Kn[1,0]Eek!? Serena...! This is YOUR doing!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev87:106",
    "jp": "#Kn[1,9999]いえ、これは本当に#n知りませんよ？",
-   "en": "",
+   "en": "#Kn[1,9999]No, I honestly know#nnothing about this one.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev87:110",
    "jp": "#Kn[0,0]レイア！　#n留守だって言って追い返して！",
-   "en": "",
+   "en": "#Kn[0,0]Leia! Tell them I'm out#nand send them away!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev87:112",
    "jp": "#Kn[0,9999]留守とかってそんな半端な#n追い返し方でいいの？",
-   "en": "",
+   "en": "#Kn[0,9999]Out? Are you sure you want#nto send them off with a#nhalf-baked excuse like that?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev87:113",
    "jp": "そんなに嫌だったらハッキリ#n言わないと何度でも来るん#nじゃない？",
-   "en": "",
+   "en": "If you hate it that much, you'd#nbetter tell them flat out, or won't#nthey just keep coming back?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev87:115",
    "jp": "む、むむ…セレナ！　#n…に任せると、どうされるか#nわからないし…",
-   "en": "",
+   "en": "Grr, grrr... Serena, you go! ...No,#nif I leave it to you, there's no#ntelling what'll happen to me...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev87:119",
    "jp": "酷い言われようです…",
-   "en": "",
+   "en": "What a dreadful thing#nto say about me...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev87:121",
    "jp": "やむを得ないわ…ちょっと#n行ってくるけど妙な事したら#n駄目よ",
-   "en": "",
+   "en": "I've got no choice... I'm#nstepping out for a bit, but#ndon't you try anything funny!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev87:123",
    "jp": "はい",
-   "en": "",
+   "en": "Of course.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev87:128",
    "jp": "さて、釘も刺されてしまいまし#nたし、今日は何もしないで#nおきましょう",
-   "en": "",
+   "en": "Well then, now that I have#nbeen warned, I had best#nnot do anything today.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev87:129",
    "jp": "…残念ですか？",
-   "en": "",
+   "en": "...Are you disappointed?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev87:131",
    "jp": "残念",
-   "en": "",
+   "en": "Disappointed",
    "box": "choice"
   },
   {
    "id": "ev87:132",
    "jp": "そんなことはない",
-   "en": "",
+   "en": "No, not at all",
    "box": "choice"
   },
   {
    "id": "ev87:136",
    "jp": "あ…そんなに肯定されると何か#nしたくなってしまいますね…",
-   "en": "",
+   "en": "Oh... When you agree so#nreadily, it does make me#nwant to do something...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev87:137",
    "jp": "でも…我慢しましょう？　#nほとぼりが冷めてからで、ね？",
-   "en": "",
+   "en": "But... let us be patient,#nshall we? Once things have#ncooled down, all right?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev87:138",
    "jp": "では、失礼します…",
-   "en": "",
+   "en": "Now, if you will excuse me...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev87:146",
    "jp": "#Kn[2,4]ふふ…なんだか可愛い",
-   "en": "",
+   "en": "#Kn[2,4]Heh heh... How cute you are.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev87:147",
    "jp": "#Kn[2,9999]では、また今度で…#n愛しのマスター…",
-   "en": "",
+   "en": "#Kn[2,9999]Until next time, then...#nmy beloved Master...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev87:152",
    "jp": "あ、あの…私はいるんだけど…",
-   "en": "",
+   "en": "U-Um... I'm still here, you know...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev87:161",
    "jp": "ふう、緊張した…#nまだドキドキしてる…#n思ったより上手く話せたけど…",
-   "en": "",
+   "en": "Phew, I was so nervous... My#nheart's still pounding... It went#nbetter than I expected, but...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev87:162",
    "jp": "やり過ぎて、押し付けがましい#n女って思われてないかしら…",
-   "en": "",
+   "en": "What if I went too far, and he#nthinks I'm a pushy woman...?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev87:163",
    "jp": "こっち方面は駄目だな…#n予想外の事があると頭が#n真っ白になっちゃって…",
-   "en": "",
+   "en": "I'm hopeless at this sort of thing...#nWhen something unexpected#nhappens, my mind just goes blank...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev87:164",
    "jp": "さっきは動揺して昔読んだ#n小説にあったセリフをそのまま#n話してしまったし…",
-   "en": "",
+   "en": "I was so rattled just now#nthat I used a line straight#nout of a novel I once read...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev87:165",
    "jp": "先の先まで考えるから良く#nないのかもしれませんね",
-   "en": "",
+   "en": "Perhaps my trouble is that I always#nthink too many moves ahead.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev87:166",
    "jp": "いつか自然な自分のままで#nマスターにちゃんと気持ちを#n伝えよう…",
-   "en": "",
+   "en": "Someday, I'll be myself and tell#nthe Master how I really feel...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev87:167",
    "jp": "必ず…",
-   "en": "",
+   "en": "I promise...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   }
  ]
 }

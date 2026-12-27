@@ -3,16 +3,16 @@
   {
    "id": "ev100:76",
    "jp": "いらっしゃい、マスター。#n丁度よかったわ",
-   "en": "",
+   "en": "Come on in, Master.#nYou're just in time.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev100:77",
    "jp": "ムラサキがさっき変なこと#n言っててね！　#nなんと…",
-   "en": "",
+   "en": "Murasaki said the weirdest#nthing a minute ago! Get this...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   }
  ]
 }

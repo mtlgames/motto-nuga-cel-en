@@ -3,23 +3,23 @@
   {
    "id": "ev101:76",
    "jp": "#Kn[2,0]わわッ！？　マスター！？",
-   "en": "",
+   "en": "#Kn[2,0]Wawah!? Master!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev101:78",
    "jp": "#Kn[2,9999]私凄いかも…占いやってたら#n待ち人すぐ来るって…",
-   "en": "",
+   "en": "#Kn[2,9999]Wow, I'm good at this... My#nfortune said the one I'm waiting#nfor would be here soon...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev101:79",
    "jp": "あ、いや、なんでもない！　#nささ！　お菓子でも食べる！？",
-   "en": "",
+   "en": "Ah, I mean, it's nothing! C-Come on!#nWant some snacks or something!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   }
  ]
 }

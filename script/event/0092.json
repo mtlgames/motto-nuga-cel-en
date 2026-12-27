@@ -3,212 +3,212 @@
   {
    "id": "ev92:76",
    "jp": "ひぃ…はぁ…ひぃ…はあぁ#nや、やっぱり…体力勝負では…#n敵いませんわね…",
-   "en": "",
+   "en": "Hah... hah... I-I knew it... In a contest#nof stamina... I am no match for her...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev92:78",
    "jp": "#Kn[0,2]ルゥちゃん、どうしたのー？　#n今はルゥちゃんが鬼だよ～？",
-   "en": "",
+   "en": "#Kn[0,2]What's wroooong, Ruu-chan?#nYou're it now, you know~",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev92:80",
    "jp": "#Kn[0,9999]#Kn[1,14]だーーかーーらーー！　#n私はルールですわ！　#nはぁ…はぁ…",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,14]How maaany tiiimes...#nI am Ruru! Hah... hah...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev92:82",
    "jp": "#Kn[1,9999]もう…疲れたなら休む～？　#nルールちゃん？",
-   "en": "",
+   "en": "#Kn[1,9999]Geez... If you're tired, you#nwanna take a break? Ruru-chan?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev92:84",
    "jp": "ええ…ちょっと休ませて…#nひぃ…はぁ…",
-   "en": "",
+   "en": "Yes... Do let me rest#na little... Hah... hah...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev92:86",
    "jp": "#Kn[0,4]あいあい～…#nもぐもぐ…うまうま",
-   "en": "",
+   "en": "#Kn[0,4]Okey-dokey~... Munch#nmunch... Nom nom.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev92:87",
    "jp": "#Kn[0,9999]その体力は一体どこから…#nひぃ…はぁ…ふぅ…",
-   "en": "",
+   "en": "#Kn[0,9999]Where in the world does she get all#nthat stamina...? Hah... hah... phew...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev92:88",
    "jp": "#Kn[0,4]へへ～ピヨ、レイアちゃんから#n脳筋って言われてるからね！",
-   "en": "",
+   "en": "#Kn[0,4]Ehehe~ That's 'cause Leia-chan#nsays Piyo's got muscles for brains!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev92:89",
    "jp": "#Kn[0,9999]それ、誉めてませんわよ…",
-   "en": "",
+   "en": "#Kn[0,9999]That is not a compliment...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev92:91",
    "jp": "あれ？　マヤちゃんだ…",
-   "en": "",
+   "en": "Huh? It's Maya-chan...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev92:93",
    "jp": "なにやら慌てているみたい…#nあ、こっちに来ますわね",
-   "en": "",
+   "en": "She seems to be in a hurry...#nAh, she is coming this way.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev92:96",
    "jp": "いたいた！　はぁ、はぁ、はぁ、#nル、ルールさん大変なの！",
-   "en": "",
+   "en": "There you are! Hah, hah,#nhah... R-Ruru-san, it's terrible!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev92:98",
    "jp": "#Kn[1,6]ど、どうしたんですの？",
-   "en": "",
+   "en": "#Kn[1,6]Wh-Whatever is the matter?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev92:100",
    "jp": "#Kn[1,9999]シブヤ区の兵士さん達が…#n暴動を起しかけてるって！",
-   "en": "",
+   "en": "#Kn[1,9999]The soldiers of Shibuya Ward...#nThey're about to start a riot!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev92:102",
    "jp": "な、なんですって！？",
-   "en": "",
+   "en": "Wh-What did you say!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev92:112",
    "jp": "シブヤ区の独立を！",
-   "en": "",
+   "en": "Independence for Shibuya Ward!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev92:114",
    "jp": "独立を！",
-   "en": "",
+   "en": "Independence!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev92:118",
    "jp": "#Kn[0,14]こらーーー！　あなた達！　#n纏まっているところに変な#n波風立てるんじゃありません！",
-   "en": "",
+   "en": "#Kn[0,14]Stop thaaat! You lot! Do not go#nmaking waves when everything#nhas settled down so nicely!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev92:119",
    "jp": "#Kn[0,9999]ルゥ様！",
-   "en": "",
+   "en": "#Kn[0,9999]Ruu-sama!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev92:120",
    "jp": "私達のシブヤは占領された#n訳でも、降伏した訳でも#nありませんわ！",
-   "en": "",
+   "en": "Our Shibuya has not been#noccupied, nor has it surrendered!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev92:121",
    "jp": "以前にお話したでしょう！？　#nつまりですわね…",
-   "en": "",
+   "en": "Did I not explain this to you before!?#nYou see, what it means is...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev92:125",
    "jp": "へぇ…いつもはアレな感じ#nだけど、ああしてると#nマスターっぽいわね",
-   "en": "",
+   "en": "Huh... She's usually, well, you#nknow, but seeing her like that,#nshe really looks like a Master.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev92:127",
    "jp": "レイア、ちょっと言いすぎよ",
-   "en": "",
+   "en": "Leia, that's going a little too far.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev92:129",
    "jp": "そんなこと言って…マヤも#n同じような事考えてるん#nじゃないの？",
-   "en": "",
+   "en": "You say that... but aren't you thinking#npretty much the same thing, Maya?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev92:131",
    "jp": "え？　は、はは…",
-   "en": "",
+   "en": "Huh? A-Ahaha...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev92:134",
    "jp": "オン、オフを使い分けるのも#n良いマスターの条件なのです。#nその点ルゥさんは…",
-   "en": "",
+   "en": "A good Master must also know when#nto switch on and when to switch#noff. In that regard, Ruu-san is...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev92:139",
    "jp": "だーーーーー！　なんで#nそんな物分りが悪いんですの！　#nもうみんな表に出なさい！！",
-   "en": "",
+   "en": "Raaaaagh! Why are you all so#nslow to understand!? That does#nit, everybody step outside!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev92:143",
    "jp": "いつものルゥちゃんに戻った…",
-   "en": "",
+   "en": "She's back to being#nthe usual Ruu-chan...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev92:145",
    "jp": "まだまだのようですね…#n私達が直接出て行くと拙いので#n陰からフォローしましょう",
-   "en": "",
+   "en": "She has some way to go yet... It#nwould be unwise for us to step in,#nso let us help from the shadows.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev92:148",
    "jp": "…ですね",
-   "en": "",
+   "en": "...Yes, let's.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   }
  ]
 }

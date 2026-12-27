@@ -3,48 +3,48 @@
   {
    "id": "ev209:78",
    "jp": "これは…杖ですね",
-   "en": "",
+   "en": "This is... a staff, isn't it?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev209:80",
    "jp": "多分セレナさんが使えると思うので#n私が持っておきますね。",
-   "en": "",
+   "en": "I think Serena-san can probably#nuse it, so I'll hold on to it for her.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev209:83",
    "jp": "#X[-20]『#Color[3]いやされない杖#Color[0]』を手に入れました。",
-   "en": "",
+   "en": "#X[-20]Obtained '#Color[3]Unhealing Staff#Color[0]'.",
    "box": "tutorial"
   },
   {
    "id": "ev209:97",
    "jp": "あら？#nこれは…",
-   "en": "",
+   "en": "Oh? This is...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev209:99",
    "jp": "…どうやら私専用武器のようですね。#n今度からはこれも装備できます。#nいつでもお申し付けください。",
-   "en": "",
+   "en": "...It appears to be a weapon meant#nfor me alone. I can equip this as well#nfrom now on. Please ask at any time.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev209:100",
    "jp": "（お姉さま…）",
-   "en": "",
+   "en": "(Dear sister...)",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev209:103",
    "jp": "#X[-20]『#Color[3]いやされない杖#Color[0]』を手に入れました。",
-   "en": "",
+   "en": "#X[-20]Obtained '#Color[3]Unhealing Staff#Color[0]'.",
    "box": "tutorial"
   }
  ]

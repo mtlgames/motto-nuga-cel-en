@@ -3,16 +3,16 @@
   {
    "id": "ev96:76",
    "jp": "#Kn[2,4]あ、マスター会いに来て#nくれたんですねうれしいです",
-   "en": "",
+   "en": "#Kn[2,4]Oh, Master, you came to#nsee me! I'm so happy.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev96:77",
    "jp": "#Kn[2,9999]お茶でもいかがですか？　#nどうぞ、お掛けになって#nお待ち下さい…",
-   "en": "",
+   "en": "#Kn[2,9999]Would you like some tea? Please,#nhave a seat and wait just a moment...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   }
  ]
 }

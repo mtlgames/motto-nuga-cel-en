@@ -3,203 +3,203 @@
   {
    "id": "ev202:76",
    "jp": "封印は解かれました…",
-   "en": "",
+   "en": "The seal has been broken...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev202:77",
    "jp": "いいですか、お前達…。#nマスターのお慈悲です。#n生かしておいてあげましょう",
-   "en": "",
+   "en": "Listen well, all of you...#nBy the Master's mercy, you#nshall be allowed to live.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev202:78",
    "jp": "全ての勢力の頂点に立った#nマスターがこの世の覇者です",
-   "en": "",
+   "en": "The Master, who stands above every#npower, is the ruler of this world.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev202:79",
    "jp": "あなたたち人間はマスターの#n支配下のもとで生きるのです",
-   "en": "",
+   "en": "You humans shall live#nunder the Master's rule.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev202:81",
    "jp": "これが…真の平和なのです！",
-   "en": "",
+   "en": "This... is true peace!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev202:88",
    "jp": "長かったですわ…マスター",
-   "en": "",
+   "en": "It has been so long... Master.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev202:89",
    "jp": "こうして直接触れて、温もりを#n感じながらお話が出来る日を#n幾度夢に見たか…",
-   "en": "",
+   "en": "How often I dreamed of the day#nI could touch you like this, feel#nyour warmth, and talk with you...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev202:90",
    "jp": "もう、お傍を離れません。#nあの日…#nあなたが封印された日…",
-   "en": "",
+   "en": "I will never leave your side#nagain. That day... the day#nyou were sealed away...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev202:91",
    "jp": "あの時ほどお傍を離れた我が#n身を呪った事はありません#nでした",
-   "en": "",
+   "en": "Never have I cursed myself as I#ndid then, for having left your side.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev202:92",
    "jp": "あんな思いを二度とせぬよう#nずっとこうしていましょうね…#nマスター…ザンビ様…",
-   "en": "",
+   "en": "Let us stay like this forever,#nso that I never feel that way#nagain... Master... Lord Zanbi...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev202:95",
    "jp": "#Kn[1,14]こらーーー！！",
-   "en": "",
+   "en": "#Kn[1,14]Heeeey!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev202:97",
    "jp": "#Kn[1,9999]#Kn[0,0]うわわっ！",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,0]Eeek!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev202:98",
    "jp": "#Kn[0,9999]#Kn[1,14]私だって凄く苦労したのに#nなんで一人だけイチャイチャ#nしてんのよ！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,14]I worked my tail off, too, so#nwhy are you the only one who#ngets to be all lovey-dovey!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev202:100",
    "jp": "#Kn[1,9999]#Kn[0,14]何が苦労よ！　予定通りに#n行ったのはオオタ区ぐらいな#nものじゃない！",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,14]Worked, my foot! Ota Ward was about#nthe only thing that went to plan!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev202:101",
    "jp": "#Kn[0,9999]#Kn[1,14]それはあんたがしっかりと#n情報流さないからでしょ！？",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,14]That's because you never passed#nme any decent information!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev202:102",
    "jp": "#Kn[1,9999]#Kn[0,14]人のせいにするんじゃ#nないわよ！",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,14]Don't you go blaming other people!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev202:103",
    "jp": "#Kn[0,9999]#Kn[0,14]あんたの悪事がイマイチ地味#nだから、ミナト区のやつらを#n誘導するのに苦労したのよ！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[0,14]Your evil deeds were so drab, I had a#nhard time steering that Minato bunch!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev202:104",
    "jp": "#Kn[0,9999]#Kn[1,14]言わせておけばーー！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,14]Why, you little...! Say that again!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev202:105",
    "jp": "#Kn[1,9999]#Kn[0,14]こっちのセリフよ！　#nこうなったら勝負よ！",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,14]That's MY line! All#nright, let's settle this!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev202:107",
    "jp": "#Kn[0,9999]良いわ！　#nあんたとガチで殴りあうのも#nあの日の河原以来ね！",
-   "en": "",
+   "en": "#Kn[0,9999]You're on! You and me, trading real#npunches... It'll be the first time#nsince that day on the riverbank!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev202:109",
    "jp": "ふふん！　っと、そうだ！　#n殴り合いも良いけど…#nゲームで勝負ってのはどう？",
-   "en": "",
+   "en": "Hmhm! Oh, wait, I know! A#nfistfight's fine and all, but... how#nabout we settle it with a game?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev202:111",
    "jp": "ゲーム？",
-   "en": "",
+   "en": "A game?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev202:113",
    "jp": "そう、トーキョーをお互い#n半分づつ支配するの",
-   "en": "",
+   "en": "Right. We split Tokyo down the#nmiddle and each rule one half.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev202:115",
    "jp": "ふむふむ…",
-   "en": "",
+   "en": "Uh-huh, uh-huh...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev202:116",
    "jp": "それで５００年でどれだけ#n人間の数を増やせるか#n競うのよ！",
-   "en": "",
+   "en": "And then we compete to see#nwho can raise the human#npopulation the most in 500 years!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev202:117",
    "jp": "もちろん健康状態その他も#nポイントになるわ！",
-   "en": "",
+   "en": "Of course, their health and all#nthe rest count for points, too!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev202:119",
    "jp": "#Kn[1,2]おお！　なんだか面白そう！",
-   "en": "",
+   "en": "#Kn[1,2]Ooh! Now that sounds kinda fun!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev202:121",
    "jp": "#Kn[1,9999]でしょう？　#nでは、マスター見てて下さいね",
-   "en": "",
+   "en": "#Kn[1,9999]Doesn't it? Well then, Master,#nplease keep your eyes on me.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev202:130",
    "jp": "よーし、頑張るぞー！",
-   "en": "",
+   "en": "All riiight, I'm gonna give it my all!",
    "box": "dialogue",
    "speaker": "パレット"
   }

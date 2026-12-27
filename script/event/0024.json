@@ -3,149 +3,149 @@
   {
    "id": "ev24:76",
    "jp": "ううん…",
-   "en": "",
+   "en": "Hmm...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev24:78",
    "jp": "どうしたんですか？　#nセレナさん",
-   "en": "",
+   "en": "What's the matter, Serena-san?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev24:79",
    "jp": "ああ、皆さん…実はちょっと#nシンジュクのマスターについて#n考えていました",
-   "en": "",
+   "en": "Ah, everyone... The truth is,#nI was thinking a little about#nthe Master of Shinjuku.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev24:80",
    "jp": "ああ、#nあのボケボケーっとした人ね",
-   "en": "",
+   "en": "Oh, that woman with#nher head in the clouds.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev24:83",
    "jp": "面白い人だよね！　#nピヨ友達になりたいな！",
-   "en": "",
+   "en": "She's so funny! Piyo wants#nto be friends with her!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev24:86",
    "jp": "ちょっとピヨ！　相手は裏で#n他勢力を操っていたシンジュク#nのマスターなのよ！？",
-   "en": "",
+   "en": "Now, Piyo! She is the Master of#nShinjuku, who was controlling the#nother powers from the shadows!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev24:89",
    "jp": "そう、問題はそれなのです",
-   "en": "",
+   "en": "Yes, that is precisely the problem.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev24:92",
    "jp": "え？",
-   "en": "",
+   "en": "Pardon?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev24:93",
    "jp": "あの方が、かつてオオタ区に#n裏から介入し、",
-   "en": "",
+   "en": "That she once meddled in Ota#nWard from behind the scenes...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev24:94",
    "jp": "邪法の技術を提供、研究をして#nいた人だとは到底思えません",
-   "en": "",
+   "en": "...supplying and researching#nthe techniques of evil arts... I#nsimply cannot believe it of her.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev24:97",
    "jp": "た、確かに",
-   "en": "",
+   "en": "Th-That's true.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev24:100",
    "jp": "言われてみればそうね…",
-   "en": "",
+   "en": "Now that you mention it, yeah...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev24:101",
    "jp": "パレットさんが本拠地を攻め#nられているにも関わらず姿を#n見せないのも気になります",
-   "en": "",
+   "en": "It also troubles me that Palette-san#ndoes not show herself, even with#ntheir headquarters under attack.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev24:103",
    "jp": "それは残りの異聞書を探しに#n出ていて、近くに居なかったん#nじゃない？",
-   "en": "",
+   "en": "Couldn't she have been away#nlooking for the last Apocrypha?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev24:104",
    "jp": "お忘れですか？　リールさんが#nシンジュクは異聞書に興味は#n無い、と言っておられたのを",
-   "en": "",
+   "en": "Have you forgotten? Riel-san#ntold us that Shinjuku had no#ninterest in the Apocrypha.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev24:106",
    "jp": "#Kn[1,0]あ！？　た、確かに…",
-   "en": "",
+   "en": "#Kn[1,0]Ah!? Th-That's right...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev24:107",
    "jp": "#Kn[1,9999]そう、そもそも今回異聞書を#n奪いに来た事のつじつまが#n合わないのです…",
-   "en": "",
+   "en": "#Kn[1,9999]Yes. The very fact that#nthey came to steal the#nApocrypha does not add up...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev24:110",
    "jp": "うー、難しい話だぁ…",
-   "en": "",
+   "en": "Uuu, this is hard stuff...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev24:113",
    "jp": "ピヨしっかり！　そこまで#n複雑な話ではありませんわ！",
-   "en": "",
+   "en": "Piyo, pull yourself together! It#nis not that complicated a story!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev24:117",
    "jp": "セレナさん、つまりそれは…",
-   "en": "",
+   "en": "Serena-san, so that means...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev24:119",
    "jp": "そう、おそらく…#n黒幕は別に居る…",
-   "en": "",
+   "en": "Yes. Most likely... the true#nmastermind is someone else...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   }
  ]
 }

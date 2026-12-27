@@ -83,6 +83,26 @@ def test_a_grown_member_moves_the_eboot_rows():
     assert len(uni.split(archives["02_SD.uni"])[18]) > len(uni.split((DATA / "02_SD.uni").read_bytes())[18])
 
 
+@pytest.mark.skipif(not build.ROM.is_file(), reason="needs the dump in rom/")
+def test_the_eboots_own_copies_follow_the_archives():
+    """The game takes 129 members from gzip streams inside the EBOOT, never from the archive."""
+    def mark(name, path, leaf):
+        # first bytes of the pixels of the ally screen's fonts and of a district plate
+        return leaf[:32] + b"MARK" + leaf[36:] if (name, path[0]) in (("01_Minku_gz.uni", 101), ("03_cg_gz.uni", 3601)) \
+            and leaf[:4] == b"ART2" else None
+
+    out = build.replacements(edit=mark)
+    elf = eboot.decrypt(out[build.EBOOT])
+    archives = {int(path.rsplit("/", 1)[1][:2]): uni.split(data) for path, data in out.items() if path.endswith(".uni")}
+    rows = eboot.embedded(elf)
+    assert len(rows) == 130
+    for _, number, ident, at in rows:
+        blob = archives[number][ident]
+        stream = blob[:containers.gunzip(blob)[1]]
+        assert elf[at:at + len(stream)] == stream, (number, ident)
+    assert b"MARK" in containers.gunzip(archives[3][3601])[0]
+
+
 def test_set_string_pads_to_the_next_word():
     block = stcm2l.Block(0, 0, 0, b"")
     block.set_string(b"abcd")

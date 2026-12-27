@@ -16,6 +16,8 @@ from pathlib import Path
 import keystone
 from PIL import Image
 
+import eboot_text
+
 ROOT = Path(__file__).resolve().parents[1]
 FONTS = ROOT / "fonts"
 
@@ -309,8 +311,9 @@ def token(index):
     return bytes((TOKEN, DIGIT + index // DIGITS, DIGIT + index % DIGITS))
 
 
-def install(elf, strings=()):
-    """(patched ELF, pool bytes left). token(i) in any string the game draws then reads as strings[i] (raw bytes)."""
+def install(elf, strings=(), moved=None):
+    """(patched ELF, pool bytes left). token(i) in any string the game draws then reads as strings[i] (raw bytes).
+    `moved` {file offset in eboot_text.MOVED: raw}: strings the code reads from a longer copy instead."""
     if len(elf) != 0x47A7C4:
         raise ValueError("not the decrypted EBOOT of this game")
     image = Image1(elf)
@@ -347,6 +350,11 @@ def install(elf, strings=()):
     image.code(0x88A28D0, [0x906A0000, 0x90690001, 0x000A1A00, 0xA5037A20, 0x94E37A20, 0x00691821, 0xA4837A20],
                assemble(READ_CODE, 0x88A28D0))
     image.code(0x88A2A68, [0x44821000, 0x3C0209EA], assemble(f"j {advance}\nnop", 0x88A2A68))
+    for off, raw in (moved or {}).items():
+        (lui, addiu), (old_hi, old_lo) = eboot_text.MOVED[off], hi_lo(off + BASE)
+        hi, lo = hi_lo(pool.add(raw + b"\0") + BASE)
+        image.code(lui, [0x3C050000 | old_hi], struct.pack("<I", 0x3C050000 | hi))
+        image.code(addiu, [0x24A50000 | old_lo & 0xFFFF], struct.pack("<I", 0x24A50000 | lo & 0xFFFF))
     half = offset(HALF_TABLE)
     for code in range(0x21, 0x7F):    # letters HalfFont lacks (& @ ;...) were never drawn; [ and ] still are not,
         if image.data[half + code] == 0xFF and chr(code) not in "[]":     # since the story pages end in a stray ]

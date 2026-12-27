@@ -3,79 +3,79 @@
   {
    "id": "ev39:76",
    "jp": "ここにいては危険にゃ！　#nたしかこの森の奥には、#nロストヴィレッジがあったはず",
-   "en": "",
+   "en": "Mrow! It's dangerous to stay here!#nI'm sure the Lost Village was#nsomewhere deep in this forest.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev39:77",
    "jp": "ひとまずそこで姿を隠すにゃ！",
-   "en": "",
+   "en": "Let's go into hiding there for meow!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev39:79",
    "jp": "ロストヴィレッジって#n前セレナさんが言ってた…？",
-   "en": "",
+   "en": "The Lost Village... Is that the one#nSerena-san talked about before?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev39:80",
    "jp": "大昔に滅んじゃってそのままに#nなっている村よ！",
-   "en": "",
+   "en": "It's the village that died out ages#nago and was left just as it was!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev39:81",
    "jp": "人からも魔族からも見向きも#nされてないから隠れるのに#n都合が良いわ！",
-   "en": "",
+   "en": "Neither humans nor demons#ngive it a second look, so it's#nthe perfect place to hide!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev39:83",
    "jp": "わかった！　#nじゃあマスター！　#n急ぐわよ！",
-   "en": "",
+   "en": "Got it! All right, Master! Let's hurry!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev39:85",
    "jp": "#Kn[0,0]！　レイア！　敵よ！",
-   "en": "",
+   "en": "#Kn[0,0]Ah! Leia! Enemies!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev39:87",
    "jp": "#Kn[0,9999]くっザンビ軍！？",
-   "en": "",
+   "en": "#Kn[0,9999]Kh, the Zanbi Army!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev39:176",
    "jp": "ふぅ…",
-   "en": "",
+   "en": "Phew...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev39:178",
    "jp": "#Kn[0,0]レイア！　#n怪我は大丈夫かにゃ！？",
-   "en": "",
+   "en": "#Kn[0,0]Mrow! Leia! Are you okay!?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev39:179",
    "jp": "#Kn[0,9999]うん、大丈夫よ！　#nロストヴィレッジまで急ぎ#nましょう！",
-   "en": "",
+   "en": "#Kn[0,9999]Yeah, I'm fine! Let's#nhurry to the Lost Village!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   }
  ]
 }

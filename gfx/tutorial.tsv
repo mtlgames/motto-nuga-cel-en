@@ -1,0 +1,163 @@
+# Tutorial screenshots (03_cg): pictures of the game's own screens. Wording and styles follow the live windows
+# (menubars, menus1, menus2); list text is set in `help` (no Roboto Condensed TrueType in fonts/)
+
+# --- Battle (7ad3a91bbe) and battle results (edf08e994f) ---
+7ad3a91bbe,edf08e994f	196,144,23,20	ink:#fd9b29/130/2	S	menu	size=15 fill=#fd9b29 stroke= at=197,143,22,19
+7ad3a91bbe,edf08e994f	228,147,63,12	col:227	Attack	help	at=227,144,66,18 size=14 fill=#101010
+7ad3a91bbe	218,213,31,9	col:214	Hit	help	at=219,210,30,17 size=12 fill=#ffffff stroke=#040404:2
+# stat labels of the two cards
+7ad3a91bbe	81,185,16,12	col:79	HP	help	at=80,182,19,19 size=12 align=l xscale=0.9 fill=#101010 stroke=#ffffff:1
+7ad3a91bbe	81,198,30,12	col:120	ATK	help	at=81,195,34,19 size=12 align=l xscale=0.9 fill=#101010 stroke=#ffffff:1
+7ad3a91bbe	81,211,30,12	col:120	MAG	help	at=81,208,34,19 size=12 align=l xscale=0.9 fill=#101010 stroke=#ffffff:1
+7ad3a91bbe	81,224,30,12	col:120	DEF	help	at=81,221,34,19 size=12 align=l xscale=0.9 fill=#101010 stroke=#ffffff:1
+7ad3a91bbe,edf08e994f	81,238,30,12	col:120	RES	help	at=81,235,34,19 size=12 align=l xscale=0.9 fill=#101010 stroke=#ffffff:1
+7ad3a91bbe,edf08e994f	81,251,30,12	col:120	SPD	help	at=81,248,34,19 size=12 align=l xscale=0.9 fill=#101010 stroke=#ffffff:1
+7ad3a91bbe	348,185,18,12	fill:#e5e2e0	HP	help	at=348,182,20,19 size=12 align=l xscale=0.9 fill=#101010 stroke=#ffffff:1
+7ad3a91bbe	348,198,31,12	col:390	ATK	help	at=348,195,34,19 size=12 align=l xscale=0.9 fill=#101010 stroke=#ffffff:1
+7ad3a91bbe	348,211,31,12	col:390	MAG	help	at=348,208,34,19 size=12 align=l xscale=0.9 fill=#101010 stroke=#ffffff:1
+7ad3a91bbe	348,224,31,12	col:390	DEF	help	at=348,221,34,19 size=12 align=l xscale=0.9 fill=#101010 stroke=#ffffff:1
+7ad3a91bbe,edf08e994f	348,238,31,12	col:390	RES	help	at=348,235,34,19 size=12 align=l xscale=0.9 fill=#101010 stroke=#ffffff:1
+7ad3a91bbe,edf08e994f	348,251,31,12	col:390	SPD	help	at=348,248,34,19 size=12 align=l xscale=0.9 fill=#101010 stroke=#ffffff:1
+# names down the side of the cards
+7ad3a91bbe	62,142,11,40	col:73	Crett	help	rotate=90 at=60,142,18,42 size=11 fill=#101010
+7ad3a91bbe	440,142,11,30	col:451	Maya	help	rotate=90 at=437,142,18,40 size=11 fill=#101010
+7ad3a91bbe	463,141,12,41	col:475	Murasaki	help	rotate=90 at=460,140,18,48 size=11 fill=#101010
+7ad3a91bbe	487,141,12,34	col:499	Leia	help	rotate=90 at=484,141,18,40 size=11 fill=#101010
+edf08e994f	62,143,11,25	col:73	Crett	help	rotate=90 at=60,143,18,27 size=9 fill=#101010 minx=0.6
+edf08e994f	440,143,11,26	col:451	Maya	help	rotate=90 at=437,143,18,26 size=9 fill=#101010
+edf08e994f	463,142,12,27	col:475	Murasaki	help	rotate=90 at=460,142,18,28 size=9 fill=#101010 minx=0.45
+edf08e994f	487,142,12,27	col:499	Leia	help	rotate=90 at=484,142,18,27 size=9 fill=#101010
+# results on the black band
+edf08e994f	28,189,57,22	inpaint	Total Victory	result	at=10,187,94,28 size=17 fill=#e8a10a>#b84303 stroke=#fffd94:2,#a86810:1
+edf08e994f	119,192,58,23	inpaint	Victory	result	at=108,189,80,29 size=19 fill=#f85818>#a9130f stroke=#fbbbc4:2,#883038:1
+edf08e994f	211,192,94,21	inpaint	Draw	result	at=213,189,89,28 size=20 fill=#07ca42>#4880a8 stroke=#f5fecc:2.5,#788050:1
+edf08e994f	338,193,58,23	inpaint	Defeat	result	at=329,190,76,29 size=20 fill=#201810>#07509a stroke=#b8eaff:2.5,#0a3977:1
+edf08e994f	434,188,56,24	inpaint	Crushing Defeat	result	at=412,187,99,28 size=16 fill=#4e222e>#b022b0 stroke=#f09ba9:2,#4e2230:1
+
+# --- Main menu (2daa4d3a1f): date ---
+2daa4d3a1f	73,7,13,11	inpaint	/	menu	size=15 fill=#101010 stroke=#ffffff:2 at=72,3,16,20
+2daa4d3a1f	30,57,13,10	inpaint	/	menu	size=12 fill=#101010 stroke=#ffffff:2 at=29,53,16,18
+2daa4d3a1f	95,39,10,10	inpaint
+2daa4d3a1f	132,12,17,15	inpaint	Sun	menu	size=12 fill=#d81010 stroke=#d81010:0.5 at=129,9,23,21 minx=0.5
+# main menu entries
+2daa4d3a1f	58,100,38,13	col:52	Move	help	at=45,97,64,21 size=14 fill=#101010 stroke=#ffffff:1.5
+2daa4d3a1f	59,115,36,13	col:130	Shop	help	at=45,112,64,21 size=14 fill=#101010 stroke=#ffffff:1.5
+2daa4d3a1f	43,129,66,15	col:125	System	help	at=43,127,66,21 size=14 fill=#101010 stroke=#ffffff:1.5
+2daa4d3a1f	187,99,37,15	col:175	Party	help	at=180,97,52,21 size=14 fill=#101010 stroke=#ffffff:1.5
+2daa4d3a1f	187,114,37,14	col:175	Info	help	at=180,112,52,21 size=14 fill=#101010 stroke=#ffffff:1.5
+2daa4d3a1f	187,129,37,15	col:175	Quit	help	at=180,127,52,21 size=14 fill=#101010 stroke=#ffffff:1.5
+
+# --- District menus (0bc432daf9 Minato, 56f35a251c Shibuya) ---
+0bc432daf9	116,13,92,28	col:108	Minato	menu	at=106,11,116,35 size=25 fill=#282860 stroke=#ffffff:2.5,#181838:1
+56f35a251c	114,13,96,28	col:108	Shibuya	menu	at=106,11,116,35 size=25 fill=#282860 stroke=#ffffff:2.5,#181838:1
+0bc432daf9,56f35a251c	77,50,53,17	col:150	Ruler	menu	at=72,47,64,23 size=14 fill=#101010 stroke=#ffffff:2.5,#402828:1.5
+56f35a251c	175,50,48,17	col:240	Ruu	help	at=184,48,48,21 size=15 fill=#101010
+0bc432daf9,56f35a251c	38,76,50,16	col:89	Control	menu	at=36,72,58,26 align=l size=13 fill=#101010 stroke=#ffffff:2.5,#402828:1.5
+0bc432daf9	38,95,32,16	col:89	Income	menu	at=36,90,58,26 align=l size=13 fill=#101010 stroke=#ffffff:2.5,#402828:1.5
+56f35a251c	38,95,32,16	col:89	Strength	menu	at=36,90,64,26 align=l size=13 fill=#101010 stroke=#ffffff:2.5,#402828:1.5
+0bc432daf9,56f35a251c	38,113,32,16	col:89	Building	menu	at=36,108,58,26 align=l size=13 fill=#101010 stroke=#ffffff:2.5,#402828:1.5
+0bc432daf9,56f35a251c	38,131,32,16	col:89	Dungeon	menu	at=36,126,58,26 align=l size=13 fill=#101010 stroke=#ffffff:2.5,#402828:1.5
+0bc432daf9	107,111,113,15	col:240	Minato Tower	help	at=108,109,150,19 align=l size=14 fill=#101010
+0bc432daf9	107,130,147,15	col:258	Minato Tower Depot	help	at=108,128,150,19 align=l size=14 fill=#101010
+56f35a251c	105,111,62,15	col:240	Nanako the Dog	help	at=108,109,140,19 align=l size=14 fill=#101010
+56f35a251c	105,130,128,15	col:240	Central Street	help	at=108,128,140,19 align=l size=14 fill=#101010
+# lists
+0bc432daf9	64,154,80,15	col:150	Get Ready, Get Ready!	help	at=66,152,190,19 align=l size=13 fill=#101010
+0bc432daf9	64,172,190,15	col:256	Minato Tower Depot: explore	help	at=66,170,192,19 align=l size=13 fill=#101010
+0bc432daf9	64,208,130,15	col:250	Invest in this ward	help	at=66,206,192,19 align=l size=13 fill=#101010
+0bc432daf9	64,226,190,16	col:258	Restore this ward's control	help	at=66,224,192,19 align=l size=13 fill=#101010
+0bc432daf9	64,244,150,16	col:250	Demolish this ward's building	help	at=66,242,192,19 align=l size=13 fill=#101010
+56f35a251c	64,172,160,15	col:250	Central Street: explore	help	at=66,170,192,19 align=l size=13 fill=#807870
+56f35a251c	64,189,140,16	col:250	Attack this ward	help	at=66,188,192,19 align=l size=13 fill=#101010
+0bc432daf9,56f35a251c	430,18,33,20	ink:#101010/170/2	Move	menu	at=422,9,50,38 rotate=20 size=14 fill=#101010 stroke=#ffffff:1.5
+
+# --- Workshop menu (c28aabe908, cc723d8a29): logo as the live banner 1cf2803a70, then the two entries ---
+c28aabe908,cc723d8a29	78,13,130,38	none	—	banner	size=30 xscale=4 minx=0.3 fill=#180408 stroke=#180408:11,#f03c50:2.5,#180408:2 at=68,2,154,60
+c28aabe908,cc723d8a29	78,13,130,38	none	Workshop	banner	size=29 xscale=1.3 fill=#ffd060>#f83c50 stroke=#100000:2 at=70,12,148,40
+c28aabe908,cc723d8a29	104,66,86,15	col:70	Craft costumes	help	at=74,64,146,19 size=15 fill=#201010
+c28aabe908,cc723d8a29	74,84,148,16	col:68	Craft items	help	at=74,83,146,19 size=15 fill=#201010
+
+# --- Roulette (687f2037c5) ---
+687f2037c5	71,160,111,16	inpaint	Stats UP	menu	at=70,157,113,22 size=14 fill=#101010 stroke=#101010:0
+687f2037c5	41,181,15,15	ink:#000000/150/2	ATK	menu	at=33,177,30,23 size=12 fill=#000000 stroke=#ffffff:1.5
+687f2037c5	81,181,15,15	ink:#000000/150/2	DEF	menu	at=73,177,30,23 size=12 fill=#000000 stroke=#ffffff:1.5
+687f2037c5	119,181,15,15	ink:#000000/150/2	MAG	menu	at=111,177,30,23 size=12 fill=#000000 stroke=#ffffff:1.5
+687f2037c5	149,181,31,15	ink:#000000/150/2	RES	menu	at=149,177,30,23 size=12 fill=#000000 stroke=#ffffff:1.5
+687f2037c5	197,181,15,15	ink:#000000/150/2	SPD	menu	at=189,177,30,23 size=12 fill=#000000 stroke=#ffffff:1.5
+
+# --- Item Crafting (d4cfabc94e, 833a89a3de, 7d305d1638, 16bd5fb5c6, 5b512b7dde): title and tabs ---
+d4cfabc94e,833a89a3de,7d305d1638,16bd5fb5c6,5b512b7dde	212,21,93,13	inpaint:0	Item Crafting	window_title	at=190,17,136,22 size=15 stroke=#240c38:2
+d4cfabc94e,833a89a3de	41,60,80,16	col:122	Recipe	tag	at=36,57,92,23 size=15 fill=#fffce8 stroke=#402818:2
+d4cfabc94e,833a89a3de	168,61,67,15	col:167	Manual	tag	at=168,58,66,21 size=15 fill=#c8c0c0 stroke=#383028:2
+d4cfabc94e,833a89a3de	277,61,35,15	col:313	Materials	tag	at=269,58,56,21 size=13 fill=#fffce8 stroke=#481838:2
+7d305d1638,16bd5fb5c6,5b512b7dde	43,61,63,15	col:40	Recipe	tag	at=40,58,68,23 size=15 fill=#c8c0c0 stroke=#383028:2
+7d305d1638,16bd5fb5c6,5b512b7dde	171,61,65,15	col:170	Manual	tag	at=170,58,68,21 size=15 fill=#fffce8 stroke=#402818:2
+16bd5fb5c6,5b512b7dde	388,62,66,15	col:386	Result	tag	at=388,59,72,21 size=15 fill=#fffce8 stroke=#481838:2
+# recipe lists and materials
+d4cfabc94e,833a89a3de	32,80,46,14	col:150	Milk	help	at=34,78,150,18 align=l size=14 fill=#807870
+d4cfabc94e,833a89a3de	32,97,46,15	col:150	Bad Bacteria	help	at=34,95,150,19 align=l size=14 fill=#101010
+d4cfabc94e,833a89a3de	276,81,48,16	col:350	Good Bacteria	help	at=278,81,130,18 align=l size=14 fill=#101010
+d4cfabc94e,833a89a3de	276,100,48,14	col:350	Pomegranate	help	at=278,98,130,18 align=l size=14 fill=#101010
+833a89a3de	188,130,135,15	col:150	You made Bad Bacteria!	help	at=140,128,232,19 size=14 fill=#101010
+7d305d1638	30,83,52,14	col:150	Good Bacteria	help	at=34,81,180,18 align=l size=14 fill=#101010
+7d305d1638	30,101,52,14	col:150	Good Bacteria	help	at=34,99,180,18 align=l size=14 fill=#101010
+7d305d1638	30,118,68,14	col:150	Enju Berry	help	at=34,116,180,18 align=l size=14 fill=#101010
+7d305d1638	30,135,68,15	col:150	Enju Berry	help	at=34,133,180,19 align=l size=14 fill=#101010
+7d305d1638	30,153,68,14	col:150	Enju Berry	help	at=34,151,180,18 align=l size=14 fill=#101010
+16bd5fb5c6,5b512b7dde	30,82,52,14	col:150	Good Bacteria	help	at=34,80,180,18 align=l size=14 fill=#807870
+16bd5fb5c6,5b512b7dde	30,99,68,14	col:150	Plain Cloth	help	at=34,97,180,18 align=l size=14 fill=#101010
+16bd5fb5c6	30,117,68,14	col:150	Plain Cloth	help	at=34,115,180,18 align=l size=14 fill=#101010
+16bd5fb5c6	30,135,52,14	col:150	Pomegranate	help	at=34,133,180,18 align=l size=14 fill=#101010
+16bd5fb5c6	270,135,54,14	ink:#201018/190/2	Bad Bacteria	help	at=272,133,130,18 align=l size=14 fill=#101010
+5b512b7dde	30,117,68,6	col:150
+5b512b7dde	30,133,52,13	col:150	Pomegranate	help	at=34,130,120,18 align=l size=13 fill=#c0c0b8
+5b512b7dde	175,129,162,15	col:150	You made Aid-Band!	help	at=140,127,232,19 size=14 fill=#101010
+
+# --- Costume Crafting, costume list (87a4724da8) ---
+87a4724da8,34eeb2a57d	94,14,70,13	inpaint:0	Costume Crafting	window_title	at=60,10,138,22 size=15 stroke=#240c38:2
+e0aa25caad,16879b52c7	226,21,88,14	inpaint:0	Costume Crafting	window_title	at=208,18,136,22 size=15 stroke=#240c38:2
+87a4724da8	100,43,48,14	col:150
+87a4724da8	58,41,42,16	col:56	Costume	tag	at=52,39,102,21 size=15 fill=#fffce8 stroke=#402818:2
+87a4724da8	74,60,92,14	col:190	Blazer	help	at=75,58,130,18 align=l size=14 fill=#1818c0
+87a4724da8	74,78,92,15	col:190	Ironclad Sailor	help	at=75,76,130,19 align=l size=14 fill=#1818c0
+87a4724da8	74,96,92,14	col:190	Tunic	help	at=75,94,130,18 align=l size=14 fill=#1818c0
+87a4724da8	74,113,92,15	col:190	Ao Dai	help	at=75,111,130,19 align=l size=14 fill=#1818c0
+87a4724da8	74,131,92,14	col:190	Pajamas	help	at=75,129,130,18 align=l size=14 fill=#1818c0
+87a4724da8	34,231,95,20	copy:379,203	Worn by	menu	at=33,229,110,24 align=l size=14 fill=#000000 stroke=#ffffff:2.5
+87a4724da8	168,234,32,15	inpaint	Maya	help	at=155,232,58,19 size=14 fill=#101010
+# costume status panel (87a4724da8, 34eeb2a57d)
+87a4724da8,34eeb2a57d	298,9,162,17	col:296	Costume Status	menu	at=299,8,159,22 size=14 fill=#ffffff stroke=#401c20:2
+87a4724da8,34eeb2a57d	270,31,20,17	inpaint	ATK	menu	at=264,30,32,22 size=12 fill=#b01010 stroke=#ffffff:2 shadow=1,1,#00000080
+87a4724da8,34eeb2a57d	272,50,16,14	inpaint	DEF	menu	at=264,46,32,22 size=12 fill=#684800 stroke=#ffffff:2 shadow=1,1,#00000080
+87a4724da8,34eeb2a57d	272,65,16,14	inpaint	MAG	menu	at=263,61,34,22 size=12 fill=#801890 stroke=#ffffff:2 shadow=1,1,#00000080
+87a4724da8,34eeb2a57d	261,79,39,16	inpaint	RES	menu	at=264,76,32,22 size=12 fill=#086828 stroke=#ffffff:2 shadow=1,1,#00000080
+87a4724da8,34eeb2a57d	272,95,16,14	inpaint	SPD	menu	at=264,91,32,22 size=12 fill=#285898 stroke=#ffffff:2 shadow=1,1,#00000080
+87a4724da8,34eeb2a57d	265,122,83,13	col:350	Auto Skill	tag	at=269,117,74,21 size=13 fill=#c8c0c0 stroke=#383028:2
+87a4724da8,34eeb2a57d	414,120,77,15	col:492	Battle Skill	tag	at=413,117,80,21 size=13 fill=#fffce8 stroke=#402818:2
+87a4724da8	355,138,40,13	col:450	Rock Solid	help	at=325,136,100,18 size=13 fill=#101010
+87a4724da8	341,248,25,12	fill:#ebe8e7	OK	help	at=342,245,28,19 align=l size=12 fill=#101010
+87a4724da8	389,248,26,12	fill:#ebe8e7	Back	help	at=389,245,32,19 align=l size=12 fill=#101010
+87a4724da8	438,248,59,12	fill:#ebe8e7	Skill Details	help	at=438,244,60,21 align=l size=12 fill=#101010 xscale=0.8
+
+# --- Costume Crafting, confirm (34eeb2a57d) ---
+34eeb2a57d	71,43,66,15	col:138	Confirm	tag	at=70,40,70,21 size=14 fill=#fffce8 stroke=#481838:2
+34eeb2a57d	98,63,62,14	ink:#201010/190/2	Blazer	help	at=70,61,118,18 size=14 fill=#101010
+34eeb2a57d	97,111,64,14	ink:#201010/190/2	Patch Red	help	at=70,109,118,18 size=14 fill=#101010
+34eeb2a57d	98,160,62,14	ink:#201010/190/2	Blazer	help	at=70,158,118,18 size=14 fill=#101010
+34eeb2a57d	90,217,80,16	col:80	All Set!	tag	at=88,213,84,24 size=16 fill=#ffffff stroke=#182858:2
+34eeb2a57d	355,137,40,13	col:450	Rock Solid	help	at=325,135,100,18 size=13 fill=#101010
+34eeb2a57d	355,167,40,13	col:450	Rock Solid	help	at=325,165,100,18 size=13 fill=#101010
+34eeb2a57d	266,192,224,40	col:492	Made for Maya alone,\nand it cost plenty. It has\nhidden power... maybe?	help	at=268,192,220,41 align=l size=12 gap=13 fill=#ffffff stroke=#203028:1
+34eeb2a57d	297,248,25,12	fill:#ebe8e7	Back	help	at=298,245,26,19 align=l size=11 fill=#101010
+34eeb2a57d	345,248,59,12	fill:#ebe8e7	Skill Details	help	at=345,245,60,19 align=l size=11 fill=#101010 xscale=0.8
+34eeb2a57d	439,248,58,12	fill:#ebe8e7	Show Character	help	at=437,244,62,21 align=l size=11 fill=#101010 xscale=0.67
+
+# --- Costume Crafting, materials (e0aa25caad, 16879b52c7) ---
+e0aa25caad,16879b52c7	415,23,26,12	inpaint	OK	help	at=415,20,28,18 align=l size=13 fill=#101010
+e0aa25caad,16879b52c7	462,23,28,12	inpaint	Back	help	at=462,20,32,18 align=l size=13 fill=#101010
+e0aa25caad,16879b52c7	189,44,33,14	col:223	Materials	tag	at=182,41,50,20 size=13 fill=#fffce8 stroke=#402818:2
+e0aa25caad,16879b52c7	397,45,66,13	col:395	Result	tag	at=396,39,70,21 size=15 fill=#fffce8 stroke=#481838:2
+e0aa25caad,16879b52c7	199,62,66,13	col:290	Patch Red	help	at=200,60,90,17 align=l size=13 fill=#101010
+e0aa25caad,16879b52c7	393,62,48,14	col:455	ATK+1	help	at=380,60,74,18 size=13 fill=#101010
+e0aa25caad,16879b52c7	18,101,136,23	inpaint	Costume	menu	at=12,94,148,36 size=30 fill=#ffffff stroke=#201810:3
+e0aa25caad,16879b52c7	21,125,67,16	col:110	Blazer	help	at=24,123,100,19 align=l size=14 fill=#2020b0

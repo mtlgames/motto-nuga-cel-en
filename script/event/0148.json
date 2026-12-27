@@ -3,14 +3,14 @@
   {
    "id": "ev148:79",
    "jp": "#Kn[0,0]きゃっ！？　#nな、なに？！#Kn[0,9999]",
-   "en": "",
+   "en": "#Kn[0,0]Eek!? Wh-What was that!?#Kn[0,9999]",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev148:82",
    "jp": "トラップにより服耐久度が#n減少しました。",
-   "en": "",
+   "en": "A trap lowered your#ncostume durability.",
    "box": "dialogue",
    "speaker": ""
   }

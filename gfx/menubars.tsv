@@ -1,0 +1,15 @@
+# Header bars of the menus (01_Minku, and the copy in 07_Fuzzy): plain bar beside the letters repeated under them
+dd14fd4a5c,6364c7ced0	88,2,132,24	col:86	Main Menu	title_bar	fill=#030302
+dd14fd4a5c,6364c7ced0	88,37,126,24	col:86	Move	title_bar	fill=#030302
+dd14fd4a5c,6364c7ced0	88,72,126,24	col:86	Build	title_bar	fill=#030302
+dd14fd4a5c,6364c7ced0	88,107,126,24	col:86	Demolish	title_bar	fill=#030302
+dd14fd4a5c,6364c7ced0	88,142,126,24	col:86	Invest	title_bar	fill=#030302
+dd14fd4a5c,6364c7ced0	88,177,126,24	col:86	Restore Control	title_bar	fill=#030302
+dd14fd4a5c,6364c7ced0	88,212,126,24	col:86	Defend	title_bar	fill=#030302
+dd14fd4a5c,6364c7ced0	344,2,126,24	col:342	System	title_bar	fill=#030302
+dd14fd4a5c,6364c7ced0	344,37,126,24	col:342	Shop	title_bar	fill=#030302
+dd14fd4a5c,6364c7ced0	344,72,126,24	col:342	Workshop	title_bar	fill=#030302
+dd14fd4a5c,6364c7ced0	344,107,126,24	col:342	Party	title_bar	fill=#030302
+dd14fd4a5c,6364c7ced0	344,142,126,24	col:342	Restore Party	title_bar	fill=#030302
+dd14fd4a5c,6364c7ced0	344,177,126,24	col:342	Recruit	title_bar	fill=#030302
+dd14fd4a5c,6364c7ced0	344,212,126,24	col:342	Information	title_bar	fill=#030302

@@ -3,79 +3,79 @@
   {
    "id": "ev34:76",
    "jp": "ここにいては危険にゃ！　#nたしかこの森の奥には、#nロストヴィレッジがあったはず",
-   "en": "",
+   "en": "Mrow! It's dangerous to stay here!#nI'm sure the Lost Village was#nsomewhere deep in this forest.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev34:77",
    "jp": "ひとまずそこで姿を隠すにゃ！",
-   "en": "",
+   "en": "Let's go into hiding there for meow!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev34:79",
    "jp": "え、ロストヴィレッジって#nあの？",
-   "en": "",
+   "en": "Huh? The Lost Village?#nYou mean THAT one?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev34:80",
    "jp": "そう、大昔に滅んじゃって#nそのままになっている村よ",
-   "en": "",
+   "en": "Yes, the village that died out ages#nago and was left just as it was.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev34:81",
    "jp": "人からも魔族からも見向きも#nされてないから隠れるのに#n都合が良いわ！",
-   "en": "",
+   "en": "Neither humans nor demons#ngive it a second look, so it's#nthe perfect place to hide!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev34:82",
    "jp": "わかりました！　#nさ、マスター急ぎましょう！",
-   "en": "",
+   "en": "All right! Come on, Master, let's hurry!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev34:84",
    "jp": "#Kn[1,0]っ！　マヤ！　敵よ！",
-   "en": "",
+   "en": "#Kn[1,0]Ah! Maya! Enemies!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev34:86",
    "jp": "#Kn[1,9999]ザンビ軍！",
-   "en": "",
+   "en": "#Kn[1,9999]The Zanbi Army!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev34:177",
    "jp": "く…",
-   "en": "",
+   "en": "Kh...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev34:179",
    "jp": "#Kn[1,0]マヤ！　#n怪我は大丈夫かにゃ！？",
-   "en": "",
+   "en": "#Kn[1,0]Mrow! Maya! Are you hurt!?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev34:180",
    "jp": "#Kn[1,9999]はい。ロストヴィレッジまで#n急ぎましょう！",
-   "en": "",
+   "en": "#Kn[1,9999]I'm fine. Let's hurry#nto the Lost Village!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   }
  ]
 }

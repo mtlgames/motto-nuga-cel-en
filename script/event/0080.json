@@ -3,472 +3,472 @@
   {
    "id": "ev80:76",
    "jp": "マスター！　助けて！",
-   "en": "",
+   "en": "Master! Help!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev80:78",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "box": "choice"
   },
   {
    "id": "ev80:79",
    "jp": "嫌だ",
-   "en": "",
+   "en": "No way",
    "box": "choice"
   },
   {
    "id": "ev80:83",
    "jp": "やった！　じゃあ…",
-   "en": "",
+   "en": "Yay! Then...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev80:88",
    "jp": "ええ～そんな事言わずに#n助けてよ～。#nね？",
-   "en": "",
+   "en": "Awww, don't say that, help#nPiyo ouuut. Pleeease?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev80:96",
    "jp": "#Kn[1,0]ちょっと待った！！",
-   "en": "",
+   "en": "#Kn[1,0]Hold it right there!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev80:98",
    "jp": "#Kn[1,9999]わッ！？　#nみつかっちゃった！",
-   "en": "",
+   "en": "#Kn[1,9999]Whoa!? She found Piyo!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev80:100",
    "jp": "#Kn[1,14]こら！　待ちなさい！　#nああ、もう！",
-   "en": "",
+   "en": "#Kn[1,14]Hey! Get back here! Oh, for...!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev80:101",
    "jp": "#Kn[1,9999]マスター、今度ピヨが来たら#n捕まえておいて下さいね！",
-   "en": "",
+   "en": "#Kn[1,9999]Master, the next time Piyo shows#nup, please catch her for me!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev80:102",
    "jp": "こら～！　ピヨ～！！　#nどこ行ったー！！",
-   "en": "",
+   "en": "Heeey! Piyooo!! Where did you go!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev80:107",
    "jp": "#Kn[2,4]へへ～ピヨのかくれんぼテクを#n見たか♪　#nドアの後ろ隠れ身の術～",
-   "en": "",
+   "en": "#Kn[2,4]Hehe, how's that for hide-and-seek#nskills ♪ Secret ninja art:#nHiding Behind the Door!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev80:108",
    "jp": "#Kn[2,9999]#Kn[2,2]ねね、マスターこれから街に…",
-   "en": "",
+   "en": "#Kn[2,9999]#Kn[2,2]Hey, hey, Master,#nlet's go to town and...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev80:111",
    "jp": "#Kn[2,9999]！？　#nマスターベッド貸して！",
-   "en": "",
+   "en": "#Kn[2,9999]!? Master, lend Piyo your bed!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev80:114",
    "jp": "すみませんマスター。#nピヨちゃん見ませんでした？",
-   "en": "",
+   "en": "Excuse me, Master. Have#nyou seen Piyo-chan?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev80:116",
    "jp": "ココに居る",
-   "en": "",
+   "en": "She's right here",
    "box": "choice"
   },
   {
    "id": "ev80:117",
    "jp": "見て無い",
-   "en": "",
+   "en": "Haven't seen her",
    "box": "choice"
   },
   {
    "id": "ev80:122",
    "jp": "#Kn[1,0]ピヨちゃん！#nこんなところに…",
-   "en": "",
+   "en": "#Kn[1,0]Piyo-chan! So this#nis where you were...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev80:124",
    "jp": "#Kn[1,9999]うう、マスターひどい～…",
-   "en": "",
+   "en": "#Kn[1,9999]Uuu, Master, you're so meeean...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev80:127",
    "jp": "あ、いたいた！",
-   "en": "",
+   "en": "Ah, there she is!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev80:136",
    "jp": "そうですか…",
-   "en": "",
+   "en": "I see...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev80:137",
    "jp": "ピヨちゃん、イタズラが#n過ぎたみたいで今みんなで#n探してるんです",
-   "en": "",
+   "en": "It looks like Piyo-chan went#ntoo far with her pranks, so#nwe're all out searching for her.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev80:138",
    "jp": "セレナさんがタワー中の#nピヨコ饅頭を差し押さえたので#nすぐ捕まるとおも…",
-   "en": "",
+   "en": "Serena-san has seized every#nPiyoko Bun in the tower, so#nI'm sure we'll catch her soo--",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev80:142",
    "jp": "ええ～！？　#nそんなのひどいよー！！　#n…あ",
-   "en": "",
+   "en": "Whaaaat!? That's so mean!! ...Oh.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev80:144",
    "jp": "#Kn[1,0]うわッ！？　#nピヨちゃんそんなところに！",
-   "en": "",
+   "en": "#Kn[1,0]Whoa!? Piyo-chan,#nthat's where you were!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev80:146",
    "jp": "#Kn[1,9999]わわ！　しまった！",
-   "en": "",
+   "en": "#Kn[1,9999]Waaah! Oh no!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev80:149",
    "jp": "いたわね！　ピヨ！！",
-   "en": "",
+   "en": "There you are! Piyo!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev80:153",
    "jp": "さあ、大人しくなさい！　#nマスターも会議室まで来て#nください",
-   "en": "",
+   "en": "Now come along quietly!#nMaster, please come to#nthe meeting room, too.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev80:155",
    "jp": "うぅ～…",
-   "en": "",
+   "en": "Uuuh...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev80:163",
    "jp": "本当はこんな大事にはしたく#nなかったのですが…残念です",
-   "en": "",
+   "en": "I truly did not wish to make such#na fuss over this... It is a shame.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev80:165",
    "jp": "ピヨは食べてないよ！　#nあ…一つしか食べてないよ！",
-   "en": "",
+   "en": "Piyo didn't eat them!#nOh... Piyo only ate one!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev80:166",
    "jp": "私は別に自分のオヤツが摘み#n食いされたから怒っているの#nではありません",
-   "en": "",
+   "en": "I am not angry simply#nbecause someone helped#nthemselves to my snack.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev80:170",
    "jp": "怒ってるわよね？",
-   "en": "",
+   "en": "She IS angry, right?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev80:172",
    "jp": "う、うん…",
-   "en": "",
+   "en": "Y-Yeah...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev80:176",
    "jp": "事件当時は丁度掃除した後、#n床には生乾きのワックス…",
-   "en": "",
+   "en": "At the time of the incident, the#nfloor had just been cleaned,#nand the wax was still half wet...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev80:177",
    "jp": "そこに残された一つだけの足跡#n消えたお饅頭…導き出される#n答えは一つです",
-   "en": "",
+   "en": "A single set of footprints, and#nthe vanished buns... They#npoint to only one answer.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev80:179",
    "jp": "た、確かに食べたよ！　#n…ごめんなさい。#nでも一つだけだもん！",
-   "en": "",
+   "en": "O-Okay, Piyo did!#n...Sorry. But only one!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev80:182",
    "jp": "でも足跡はピヨの物だけ#nだったのよ？",
-   "en": "",
+   "en": "But the only footprints#nthere were yours, Piyo.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev80:183",
    "jp": "うう…それは…",
-   "en": "",
+   "en": "Uuu... That's...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev80:186",
    "jp": "私が発見した時にはまだ#nワックスが乾いていません#nでした",
-   "en": "",
+   "en": "When I made the discovery,#nthe wax had not yet dried.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev80:187",
    "jp": "ですから乾いてから誰かが#n食べたという事はありえません#nそれこそ空を飛べでも…",
-   "en": "",
+   "en": "So they were eaten before#nit dried. To leave no prints,#none would have to fly...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev80:191",
    "jp": "あら、どうしたのみんな？",
-   "en": "",
+   "en": "Oh? What's going on, everyone?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev80:194",
    "jp": "………",
-   "en": "",
+   "en": "......",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev80:196",
    "jp": "………",
-   "en": "",
+   "en": "......",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev80:200",
    "jp": "………",
-   "en": "",
+   "en": "......",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev80:202",
    "jp": "と、飛んでる！　飛んでるよ！",
-   "en": "",
+   "en": "Sh-She's flying! She's flyiiing!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev80:205",
    "jp": "な、なによ？　#n別に昨日今日飛び始めた#n訳じゃないでしょ？",
-   "en": "",
+   "en": "Wh-What? It's not like I only#nstarted flying yesterday, is it?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev80:208",
    "jp": "クレット…少し聞きたい事が#nあるのですが",
-   "en": "",
+   "en": "Crett... There is something#nI would like to ask you.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev80:210",
    "jp": "ん？　なによ？",
-   "en": "",
+   "en": "Hm? What is it?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev80:211",
    "jp": "ここに置いてあったお饅頭を#n食べましたか？",
-   "en": "",
+   "en": "Did you eat the buns#nthat were left here?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev80:212",
    "jp": "ええ、全部食べたわよ？　#nあ、セレナのだったの？　#nごめんなさいね",
-   "en": "",
+   "en": "Yeah, I ate them all. Oh, were they#nyours, Serena? Sorry about that.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev80:215",
    "jp": "#Kn[0,14]ほらーーーー！　#nピヨじゃなかったじゃない！",
-   "en": "",
+   "en": "#Kn[0,14]Seeeeee!? It wasn't Piyo!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev80:217",
    "jp": "#Kn[0,9999]#Kn[1,6]う、ごめんなさい…#n少し頭に血が登ってたみたい…",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,6]Oh... I am sorry... It seems I let#nmy temper get the better of me...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev80:218",
    "jp": "#Kn[1,9999]みんな酷いよ！　#n違うっていってるのに全然#n信じてくれないの！",
-   "en": "",
+   "en": "#Kn[1,9999]You're all so mean! Piyo kept#nsaying it wasn't her, and#nnobody believed her at all!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev80:221",
    "jp": "え？　なに？　#nそんな話になってたの？",
-   "en": "",
+   "en": "Huh? What? Is that#nwhat this was about?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev80:224",
    "jp": "はい、もうちょっと早く来て#n欲しかったです、クレット…",
-   "en": "",
+   "en": "Yes. I wish you'd come#na little sooner, Crett...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev80:229",
    "jp": "#Kn[1,14]こらピヨ！　#n確かに今回は私達が悪いけど",
-   "en": "",
+   "en": "#Kn[1,14]Hey, Piyo! It's true that we were#nin the wrong this time, but...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev80:230",
    "jp": "#Kn[1,9999]#Kn[1,14]あんたの日頃の行いが悪い#nせいでもあるんだからね！",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[1,14]it's also because of the way#nyou always behave, you know!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev80:232",
    "jp": "#Kn[1,9999]う…",
-   "en": "",
+   "en": "#Kn[1,9999]Uuh...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev80:233",
    "jp": "#Kn[1,14]一日五食は当たり前で#nみんなのオヤツやご飯も#n摘み放題で…",
-   "en": "",
+   "en": "#Kn[1,14]Five meals a day is just normal#nfor you, and you help yourself to#neveryone's snacks and dinners, too...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev80:234",
    "jp": "#Kn[1,9999]そんなに意地汚く食べてると#nマスターに嫌われるわよ！",
-   "en": "",
+   "en": "#Kn[1,9999]Keep on being such a greedy pig#nand the Master's going to hate you!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev80:236",
    "jp": "嫌いにならない",
-   "en": "",
+   "en": "I won't hate her",
    "box": "choice"
   },
   {
    "id": "ev80:237",
    "jp": "嫌いになる",
-   "en": "",
+   "en": "I will hate her",
    "box": "choice"
   },
   {
    "id": "ev80:241",
    "jp": "うっうん！　#nマスター、ここは一つ心を#n鬼にして…",
-   "en": "",
+   "en": "Ahem! Master, this is the#ntime to harden your heart...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev80:248",
    "jp": "そ、それはヤダ！！　#n解った！！　#nピヨ、もう摘み食いしない！",
-   "en": "",
+   "en": "N-No, not that!! Okay!! Piyo#nwon't sneak any more food!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev80:251",
    "jp": "一件落着ね！",
-   "en": "",
+   "en": "And that's case closed!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev80:254",
    "jp": "なにを纏めに入っているの#nですか？　#nクレット…",
-   "en": "",
+   "en": "And why are you the one#nwrapping things up? Crett...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev80:256",
    "jp": "な、なによ！　#n謝ったじゃない！　#nちょ、ま、ニャーーー！",
-   "en": "",
+   "en": "Wh-What!? I said I was sorry!#nHey, w-wait, MROOOW!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev80:260",
    "jp": "はは…",
-   "en": "",
+   "en": "Ahaha...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   }
  ]
 }

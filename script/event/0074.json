@@ -3,380 +3,380 @@
   {
    "id": "ev74:76",
    "jp": "よし！　お料理をします！",
-   "en": "",
+   "en": "All right! I'm going to cook!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev74:78",
    "jp": "#Kn[1,0]おお！　突然どうしたの#nマヤちゃん？",
-   "en": "",
+   "en": "#Kn[1,0]Ooh! What's gotten into you#nall of a sudden, Maya-chan?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev74:79",
    "jp": "#Kn[1,9999]やっぱり手料理っていうのは#nポイントが凄く高いらしいん#nです！",
-   "en": "",
+   "en": "#Kn[1,9999]They say a home-cooked meal really#ndoes score you a whole lot of points!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev74:81",
    "jp": "ん？　なになに…#n『貴女の隠し味で彼も#nイチコロ』…なにこれ？",
-   "en": "",
+   "en": "Hm? Let's see... \"Your secret#ningredient will knock him#noff his feet!\" What's this?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev74:83",
    "jp": "#Kn[0,0]わわっ！　#nピヨちゃん見ちゃ駄目！",
-   "en": "",
+   "en": "#Kn[0,0]Waaah! Piyo-chan,#nyou can't look at that!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev74:85",
    "jp": "#Kn[0,9999]え！？　ああ、うん、#nよく判んないから見ないけど…#nマヤちゃんご飯作るの？",
-   "en": "",
+   "en": "#Kn[0,9999]Huh!? Oh, uh, okay. Piyo doesn't#nreally get it, so Piyo won't look...#nAre you making food, Maya-chan?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev74:87",
    "jp": "うん、腕によりをかけて#n凄いのを作るわ！",
-   "en": "",
+   "en": "Yep! I'll put everything I've got into#nit and make something amazing!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev74:88",
    "jp": "これでイチコロ…か、#nふふふ…",
-   "en": "",
+   "en": "This'll knock him off#nhis feet... Hehehe...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev74:96",
    "jp": "これとこれと…#nあ、これもだった！",
-   "en": "",
+   "en": "This one, and this one...#nOh, and this one, too!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev74:98",
    "jp": "今日は随分と買い込む#nじゃない。#n何かのお祝い？",
-   "en": "",
+   "en": "You're buying an awful lot#ntoday. Celebrating something?",
    "box": "dialogue",
    "speaker": "店員"
   },
   {
    "id": "ev74:100",
    "jp": "え？　う、うんそんな感じ…",
-   "en": "",
+   "en": "Huh? Y-Yeah, something like that...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev74:101",
    "jp": "なるほどね、それじゃあいつも#nご贔屓にして貰ってるお礼に…",
-   "en": "",
+   "en": "I see, I see. Then as thanks#nfor always shopping with us...",
    "box": "dialogue",
    "speaker": "店員"
   },
   {
    "id": "ev74:102",
    "jp": "こいつをオマケしちゃう！",
-   "en": "",
+   "en": "I'll throw this in for free!",
    "box": "dialogue",
    "speaker": "店員"
   },
   {
    "id": "ev74:104",
    "jp": "#Kn[1,6]な、なにこれ…#n人の形をしたお野菜？",
-   "en": "",
+   "en": "#Kn[1,6]Wh-What is this...? A vegetable#nshaped like a person?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev74:105",
    "jp": "#Kn[1,9999]ふふん、これは#nマンドラゴラっていってね。#n惚れ薬の材料なのよ",
-   "en": "",
+   "en": "#Kn[1,9999]Hmhm, this is what they#ncall a mandrake. It's an#ningredient for love potions.",
    "box": "dialogue",
    "speaker": "店員"
   },
   {
    "id": "ev74:107",
    "jp": "#Kn[1,0]惚れ薬ッ！？",
-   "en": "",
+   "en": "#Kn[1,0]A love potion!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev74:108",
    "jp": "#Kn[1,9999]そそ、まあ効果は眉唾だけど、#n試してみたかったり…#nするんじゃない？",
-   "en": "",
+   "en": "#Kn[1,9999]That's right. Well, whether it#nworks is anyone's guess, but...#ndon't you kinda want to try it?",
    "box": "dialogue",
    "speaker": "店員"
   },
   {
    "id": "ev74:109",
    "jp": "#Kn[1,0]ええっ！？　そ、そんなこと…",
-   "en": "",
+   "en": "#Kn[1,0]Whaaat!? I-I would never...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev74:110",
    "jp": "#Kn[1,9999]ふっふっふっ…まあ、そんなに#n高いものでもないから#n取っといてよ",
-   "en": "",
+   "en": "#Kn[1,9999]Heh heh heh... Well, it's not all#nthat pricey, so go on, keep it.",
    "box": "dialogue",
    "speaker": "店員"
   },
   {
    "id": "ev74:112",
    "jp": "う、うん…",
-   "en": "",
+   "en": "O-Okay...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev74:121",
    "jp": "#Kn[2,11]うう…どうしよう…#n入れちゃおうかな…",
-   "en": "",
+   "en": "#Kn[2,11]Ohh... What should I#ndo...? Should I put it in...?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev74:122",
    "jp": "#Kn[2,9999]でも…惚れ薬の力で、なんて#n卑怯だよね…？　#nや、やっぱり、やめ",
-   "en": "",
+   "en": "#Kn[2,9999]But... using the power of a#nlove potion is just unfair,#nisn't it...? I-I'd better not aft--",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev74:126",
    "jp": "#Kn[1,4]マヤちゃんできた～！？",
-   "en": "",
+   "en": "#Kn[1,4]Maya-chan, is it readyyy!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev74:128",
    "jp": "#Kn[1,9999]#Kn[0,0]う、わわわっ！？",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,0]Wh-Whoaaa!?",
    "box": "dialogue",
-   "speaker": "店員"
+   "speaker": "マヤ"
   },
   {
    "id": "ev74:130",
    "jp": "#Kn[0,9999]#Kn[0,0]あっ！？",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[0,0]Ah!?",
    "box": "dialogue",
-   "speaker": "店員"
+   "speaker": "マヤ"
   },
   {
    "id": "ev74:131",
    "jp": "#Kn[0,9999]#Kn[1,4]ん～良い匂い～…#nもうこれは完成だよね？　#nね？",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,4]Mmm, it smells so gooood... This#nis all done now, right? Right?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev74:133",
    "jp": "#Kn[1,9999]#Kn[0,11]う、うん…",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,11]Y-Yeah...",
    "box": "dialogue",
-   "speaker": "店員"
+   "speaker": "マヤ"
   },
   {
    "id": "ev74:134",
    "jp": "#Kn[0,9999]#Kn[1,4]じゃあマスター呼んで#nこなくちゃ！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,4]Then we've gotta go get the Master!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev74:135",
    "jp": "#Kn[1,9999]#Kn[0,11]そ、そうね、呼んでくる…",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,11]R-Right, I'll go call him...",
    "box": "dialogue",
-   "speaker": "店員"
+   "speaker": "マヤ"
   },
   {
    "id": "ev74:136",
    "jp": "#Kn[0,9999]は～い",
-   "en": "",
+   "en": "#Kn[0,9999]Okaaay!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev74:139",
    "jp": "んん～美味しそう…#nふっふっふ、これは味見…#n味見なんだよね～♪",
-   "en": "",
+   "en": "Mmm, looks yummy... Heh#nheh heh, this is just a taste#ntest... Just a taste test ♪",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev74:146",
    "jp": "#Kn[2,4]マスター？　今日のお昼は#n少し豪華な料理を作って#nみたんです。",
-   "en": "",
+   "en": "#Kn[2,4]Master? I tried making something#na little fancy for lunch today.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev74:147",
    "jp": "#Kn[2,9999]もう出来ていますから#n会議室で食べましょう？",
-   "en": "",
+   "en": "#Kn[2,9999]It's all ready, so shall we#neat in the meeting room?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev74:154",
    "jp": "あの…今日はマスターへの#n思いを込めて作りました！",
-   "en": "",
+   "en": "Um... I put all my feelings for#nyou into today's cooking, Master!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev74:155",
    "jp": "じっくりと味わって食べて#n頂けると、その…",
-   "en": "",
+   "en": "So if you could take your time#nand really savor it... um...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev74:165",
    "jp": "ピヨ！　ピヨ！！　#nしっかりしなさい！！",
-   "en": "",
+   "en": "Piyo! Piyo!! Stay with me!!",
    "box": "dialogue",
-   "speaker": "店員"
+   "speaker": "レイア"
   },
   {
    "id": "ev74:167",
    "jp": "ピヨちゃん！　#n聞こえますか！？　#n私が必ず助けます！",
-   "en": "",
+   "en": "Piyo-chan! Can you hear me!?#nI will save you, I promise!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev74:170",
    "jp": "見せてもらおうかッ！！　#n新型のコスチュームの性能と#nやらをッ！！",
-   "en": "",
+   "en": "Now show me!! Show me what this#nnew model of costume can do!!",
    "box": "dialogue",
-   "speaker": "店員"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev74:171",
    "jp": "一度胃を洗浄しなくちゃ#n駄目ね！　レイア！　#nバケツとホースを！",
-   "en": "",
+   "en": "We must pump her stomach at once!#nLeia! Bring a bucket and a hose!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev74:174",
    "jp": "はい！",
-   "en": "",
+   "en": "Right!",
    "box": "dialogue",
-   "speaker": "店員"
+   "speaker": "レイア"
   },
   {
    "id": "ev74:178",
    "jp": "#Kn[0,0]！！　心停止です！",
-   "en": "",
+   "en": "#Kn[0,0]!! Her heart has stopped!",
    "box": "dialogue",
-   "speaker": "店員"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev74:180",
    "jp": "#Kn[0,9999]ッ！！　#nカウンターショックを使うわ！　#nみんな離れて！",
-   "en": "",
+   "en": "#Kn[0,9999]Kh!! I am using the defibrillator!#nEveryone, stand clear!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev74:184",
    "jp": "１！　２！　３！！",
-   "en": "",
+   "en": "One! Two! Three!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev74:186",
    "jp": "ッぐあぅ！！　#nこんな石ころピヨが押し返して#nやるッ！！",
-   "en": "",
+   "en": "Ngwaaah!! It's just one lousy#nrock! Piyo will push it back!!",
    "box": "dialogue",
-   "speaker": "店員"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev74:190",
    "jp": "#Kn[1,6]こ、これは一体…",
-   "en": "",
+   "en": "#Kn[1,6]Wh-What in the world is going on...?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev74:192",
    "jp": "#Kn[1,9999]幻覚作用のあるものでも#n食べたんじゃない？　#nモグモグ…これ美味しいわね",
-   "en": "",
+   "en": "#Kn[1,9999]Maybe she ate something that#nmakes you see things? *Munch,#nmunch*... Hey, this is tasty.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev74:194",
    "jp": "#Kn[1,0]食べたって…#nま、まさか…",
-   "en": "",
+   "en": "#Kn[1,0]Ate something... Y-You don't mean...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev74:196",
    "jp": "#Kn[1,9999]…？　どうしたの？",
-   "en": "",
+   "en": "#Kn[1,9999]...? What's wrong?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev74:198",
    "jp": "い、いえ…#nこれ捨ててきます",
-   "en": "",
+   "en": "N-Nothing... I'll go throw this out.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev74:200",
    "jp": "#Kn[0,0]ええ！？　勿体無いわよ！　#n要らないなら頂戴？",
-   "en": "",
+   "en": "#Kn[0,0]Whaaat!? What a waste! If you#ndon't want it, can I have it?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev74:202",
    "jp": "#Kn[0,9999]#Kn[1,0]え！？　#nクレットは何とも無いの？",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,0]Huh!? Crett, don't you#nfeel anything strange?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev74:204",
    "jp": "#Kn[1,9999]…？　ええ、別に？",
-   "en": "",
+   "en": "#Kn[1,9999]...? No, not really. Why?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev74:205",
    "jp": "………",
-   "en": "",
+   "en": "......",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev74:209",
    "jp": "ボウヤッ！！　#n賢しいッ！！！　#n落ちろッ！！！！　ですぅ！",
-   "en": "",
+   "en": "Little boy!! Such a know-it-all!!!#nNow FALL!!!! Pretty please!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   }
  ]
 }

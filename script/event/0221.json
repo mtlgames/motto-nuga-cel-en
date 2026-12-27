@@ -3,107 +3,107 @@
   {
    "id": "ev221:77",
    "jp": "#Kn[1,11]や、やばい……このままじゃ#nここも占領されちゃう！#nどうしようッ！？",
-   "en": "",
+   "en": "#Kn[1,11]Th-This is bad... At this rate they'll#ntake this place too! What do we do!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev221:79",
    "jp": "拝啓、レナ姉さん#n今リオ姉さんのせいで#n領地が…",
-   "en": "",
+   "en": "\"Dear Rena-neesan, at this#nvery moment, because of#nRio-neesan, our territory is...\"",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev221:81",
    "jp": "ま、待ったッ！#nその手紙！待った！！",
-   "en": "",
+   "en": "W-Wait! That letter! Hold it!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev221:83",
    "jp": "#Kn[1,9999]#Kn[0,00]あふぅ…ふあぁぁ…#n現状は正しく報告#nしませんと～",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,00]*Yawn*... *yaaawn*... One#nmust report the situation#naccurately, you know~",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev221:85",
    "jp": "#Kn[0,9999]#Kn[1,11]あ、あのね、ロア？#n私達仲の良い姉妹……",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,11]L-Listen, Roa? We're#nsuch close sisters...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev221:87",
    "jp": "リオ姉さんは責任を#nとる気が無いようですっと…",
-   "en": "",
+   "en": "\"Rio-neesan appears to#nhave no intention of taking#nresponsibility...\" There we go.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev221:89",
    "jp": "あああああぁぁああ！#nそういう訳じゃなくて！#nえっと、なんていうかぁ…",
-   "en": "",
+   "en": "Aaaaaaaaargh! That's not what I#nmean! It's, um, how do I put this...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev221:91",
    "jp": "まあ、責任を追及しても#n始まりませんよねぇ…#n今は策を練りませんと",
-   "en": "",
+   "en": "Well, hunting for who's to blame#nwon't get us anywhere... We#nneed to think of a plan now.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev221:93",
    "jp": "そ、そうそう！そうよ！#nなんか凄い作戦で一発逆転！#nみたいな！",
-   "en": "",
+   "en": "Y-Yeah, yeah! Exactly! Like#nsome amazing plan that turns#nit all around in one shot!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev221:95",
    "jp": "#Kn[0,12]とりあえず、レナ姉さん#nに援軍要請ですかねぇ",
-   "en": "",
+   "en": "#Kn[0,12]For a start, we could ask Rena-neesan#nfor reinforcements, I suppose...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev221:97",
    "jp": "#Kn[0,9999]#Kn[1,06]エー……",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,06]Awww, come on...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev221:99",
    "jp": "#Kn[1,9999]#Kn[0,00]意地を張る場面ではありま#nせんよ？このまま報告せず#nに占領されたら…",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,00]This is no time to be stubborn,#nyou know. If we lose this#nplace without reporting it...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev221:101",
    "jp": "#Kn[0,9999]#Kn[1,10]そ、そうよね……わかった！#n姉さん達に応援を頼もう！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,10]Y-Yeah, you're right... Okay!#nLet's ask my sisters for backup!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev221:103",
    "jp": "#Kn[1,9999]では、お願い致しますね？",
-   "en": "",
+   "en": "#Kn[1,9999]Then I'm counting on you, all right?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev221:105",
    "jp": "うん！これからも頑張ろう！",
-   "en": "",
+   "en": "Yeah! Let's keep on doing our best!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   }
  ]
 }

@@ -3,546 +3,546 @@
   {
    "id": "OriginFacilities:0:0",
    "jp": "ダミー",
-   "en": "",
+   "en": "Dummy",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:0:32",
    "jp": "ダミー",
-   "en": "",
+   "en": "Dummy",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:1:0",
    "jp": "ミナトタワー",
-   "en": "",
+   "en": "Minato Tower",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:1:32",
    "jp": "ミナトのシンボル。",
-   "en": "",
+   "en": "The symbol of Minato.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:2:0",
    "jp": "ナナ公",
-   "en": "",
+   "en": "Nanako the Dog",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:2:32",
    "jp": "シブヤのシンボル。",
-   "en": "",
+   "en": "The symbol of Shibuya.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:3:0",
    "jp": "太陽ビル",
-   "en": "",
+   "en": "Sun Building",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:3:32",
    "jp": "トシマのシンボル。",
-   "en": "",
+   "en": "The symbol of Toshima.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:4:0",
    "jp": "大風車",
-   "en": "",
+   "en": "Great Windmill",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:4:32",
    "jp": "オオタのシンボル。",
-   "en": "",
+   "en": "The symbol of Ota.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:5:0",
    "jp": "チヨダ城",
-   "en": "",
+   "en": "Chiyoda Castle",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:5:32",
    "jp": "チヨダのシンボル。",
-   "en": "",
+   "en": "The symbol of Chiyoda.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:6:0",
    "jp": "キンザ",
-   "en": "",
+   "en": "Kinza",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:6:32",
    "jp": "チュウオウのシンボル。",
-   "en": "",
+   "en": "The symbol of Chuo.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:7:0",
    "jp": "ツインタワー",
-   "en": "",
+   "en": "Twin Towers",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:7:32",
    "jp": "シンジュクのシンボル。",
-   "en": "",
+   "en": "The symbol of Shinjuku.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:8:0",
    "jp": "ロストヴィレッジ",
-   "en": "",
+   "en": "Lost Village",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:8:32",
    "jp": "ブンキョウのシンボル。",
-   "en": "",
+   "en": "The symbol of Bunkyo.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:9:0",
    "jp": "泉瀧寺",
-   "en": "",
+   "en": "Senryuji",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:9:32",
    "jp": "効果：素材入手#nたまに普通の素材が#n手に入ります。",
-   "en": "",
+   "en": "Effect: finds materials#nSometimes turns up#nordinary materials.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:10:0",
    "jp": "テレッピア",
-   "en": "",
+   "en": "Tereppia",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:10:32",
    "jp": "効果：素材入手#nたまにちょっと良い#n素材が手に入ります。",
-   "en": "",
+   "en": "Effect: finds materials#nSometimes turns up#nslightly better materials.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:11:0",
    "jp": "１０８",
-   "en": "",
+   "en": "The 108",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:11:32",
    "jp": "効果：素材入手#nたまに良い素材が#n手に入ります。",
-   "en": "",
+   "en": "Effect: finds materials#nSometimes turns up#ngood materials.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:12:0",
    "jp": "谷円プロ",
-   "en": "",
+   "en": "Taniyen Pro",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:12:32",
    "jp": "効果：素材入手#nたまにとても良い#n素材が手に入ります。",
-   "en": "",
+   "en": "Effect: finds materials#nSometimes turns up#nvery good materials.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:13:0",
    "jp": "動物園",
-   "en": "",
+   "en": "Zoo",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:13:32",
    "jp": "効果：素材入手#nたまに凄く良い素材#nが手に入ります。",
-   "en": "",
+   "en": "Effect: finds materials#nSometimes turns up#namazingly good materials.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:14:0",
    "jp": "自然公園",
-   "en": "",
+   "en": "Nature Park",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:14:32",
    "jp": "効果：素材入手#nたまにレアな素材が#n手に入ります。",
-   "en": "",
+   "en": "Effect: finds materials#nSometimes turns up#nrare materials.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:15:0",
    "jp": "鉱山",
-   "en": "",
+   "en": "Mine",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:15:32",
    "jp": "たまに普通のアイテム#nが手に入ります。#n維持費５００Ｇ必要",
-   "en": "",
+   "en": "Sometimes turns up#nordinary items.#nUpkeep: 500 G",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:16:0",
    "jp": "西急百貨",
-   "en": "",
+   "en": "Seikyu Store",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:16:32",
    "jp": "たまに良いアイテムが#n手に入ります。#n維持費１０００Ｇ必要",
-   "en": "",
+   "en": "Sometimes turns up#ngood items.#nUpkeep: 1,000 G",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:17:0",
    "jp": "闇市",
-   "en": "",
+   "en": "Black Market",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:17:32",
    "jp": "たまにレアなアイテム#nが手に入ります。#n維持費１５００Ｇ必要",
-   "en": "",
+   "en": "Sometimes turns up#nrare items.#nUpkeep: 1,500 G",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:18:0",
    "jp": "バビロン",
-   "en": "",
+   "en": "Babylon",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:18:32",
    "jp": "黄金王の宝物庫の#nレプリカ。超レアな#nアイテムが手に入る？",
-   "en": "",
+   "en": "A replica of the Golden#nKing's treasury. Could it#nturn up ultra-rare items?",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:19:0",
    "jp": "水族館",
-   "en": "",
+   "en": "Aquarium",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:19:32",
    "jp": "効果：施設収入ＵＰ#n定番デートスポット。",
-   "en": "",
+   "en": "Effect: raises income#nA classic date spot.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:20:0",
    "jp": "虹の水館",
-   "en": "",
+   "en": "Rainbow Spa",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:20:32",
    "jp": "効果：施設収入ＵＰ#nおいしい水が飲める。",
-   "en": "",
+   "en": "Effect: raises income#nThe water is delicious.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:21:0",
    "jp": "天の博物館",
-   "en": "",
+   "en": "Star Museum",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:21:32",
    "jp": "効果：施設収入ＵＰ#n星を見ながら寝れる。",
-   "en": "",
+   "en": "Effect: raises income#nFall asleep stargazing.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:22:0",
    "jp": "雷神門",
-   "en": "",
+   "en": "Raijin Gate",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:22:32",
    "jp": "効果：施設収入ＵＰ#n雷の神様が住んでる？",
-   "en": "",
+   "en": "Effect: raises income#nHome of the thunder god?",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:23:0",
    "jp": "トイ烏",
-   "en": "",
+   "en": "Toy Crow",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:23:32",
    "jp": "効果：施設収入ＵＰ#n子供と行くと親が困る#n親泣かせな施設。",
-   "en": "",
+   "en": "Effect: raises income#nBring the kids and make#na grown parent weep.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:24:0",
    "jp": "スパクオラ",
-   "en": "",
+   "en": "Spa Kuora",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:24:32",
    "jp": "効果：施設収入ＵＰ#n温泉やレストランなど#n色々なお店の集まり。",
-   "en": "",
+   "en": "Effect: raises income#nHot springs, restaurants#nand all sorts of shops.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:25:0",
    "jp": "ＣＡＫＥ",
-   "en": "",
+   "en": "CAKE",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:25:32",
    "jp": "効果：施設収入ＵＰ#n頑固一徹の店主が営む#nケーキショップ。",
-   "en": "",
+   "en": "Effect: raises income#nA cake shop run by#na stubborn old owner.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:26:0",
    "jp": "元禄二九",
-   "en": "",
+   "en": "Genroku 29",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:26:32",
    "jp": "効果：施設収入ＵＰ#nおいしい蕎麦屋。#n昼間は超行列に！",
-   "en": "",
+   "en": "Effect: raises income#nA great soba restaurant.#nHuge lines at lunch!",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:27:0",
    "jp": "オトメ道",
-   "en": "",
+   "en": "Otome Road",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:27:32",
    "jp": "効果：施設収入ＵＰ#n乙女の聖地？#n特定商品だけが売れる#n場所。",
-   "en": "",
+   "en": "Effect: raises income#nA holy land for maidens?#nOnly one kind of product#nsells here.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:28:0",
    "jp": "美玉の蘭",
-   "en": "",
+   "en": "Jade Orchid",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:28:32",
    "jp": "効果：施設収入ＵＰ#n超人気エステサロン。#n完全予約制。",
-   "en": "",
+   "en": "Effect: raises income#nA hugely popular beauty#nsalon. By#nappointment only.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:29:0",
    "jp": "ネズミの国",
-   "en": "",
+   "en": "Mouse Land",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:29:32",
    "jp": "効果：施設収入ＵＰ#n偽りの夢を売る国。#nネズミがマスコット。",
-   "en": "",
+   "en": "Effect: raises income#nThe land that sells false#ndreams. Mascot: a mouse.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:30:0",
    "jp": "闇カジノ",
-   "en": "",
+   "en": "Secret Casino",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:30:32",
    "jp": "効果：施設収入ＵＰ#n完全会員制のカジノ。#n一見さんお断り。",
-   "en": "",
+   "en": "Effect: raises income#nA members-only casino.#nNo first-time guests.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:31:0",
    "jp": "教会通り",
-   "en": "",
+   "en": "Church Street",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:31:32",
    "jp": "効果：？？？#nお布施を強要される#n恐ろしい通り。",
-   "en": "",
+   "en": "Effect: ???#nA fearsome street where#nyou must make donations.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:32:0",
    "jp": "安宿",
-   "en": "",
+   "en": "Cheap Inn",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:32:32",
    "jp": "効果：ＨＰ回復#n超質素な宿。#n宿泊費は激安。",
-   "en": "",
+   "en": "Effect: restores HP#nAn extremely plain inn.#nDirt cheap.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:33:0",
    "jp": "Ｋ・バー",
-   "en": "",
+   "en": "K Bar",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:33:32",
    "jp": "効果：ＨＰ回復#n知る人ぞ知るバー。#n結構いい値段がする。",
-   "en": "",
+   "en": "Effect: restores HP#nA bar for those#nin the know.#nRather pricey.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:34:0",
    "jp": "帝王館",
-   "en": "",
+   "en": "Imperial Inn",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:34:32",
    "jp": "効果：ＨＰ回復#n由緒正しい老舗ホテル#n宿泊費は超高額。",
-   "en": "",
+   "en": "Effect: restores HP#nA grand old hotel with#nvery high prices.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:35:0",
    "jp": "黒湯温泉",
-   "en": "",
+   "en": "Kuroyu Spa",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:35:32",
    "jp": "効果：疲労度回復#n湯当たりのいい温泉。#n日帰りでもＯＫ。",
-   "en": "",
+   "en": "Effect: reduces fatigue#nA gentle hot spring.#nDay trips welcome.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:36:0",
    "jp": "竹渓苑 ",
-   "en": "",
+   "en": "Chikkeien",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:36:32",
    "jp": "効果：疲労度回復#n数少ない天然温泉。#n食事も素晴らしい。",
-   "en": "",
+   "en": "Effect: reduces fatigue#nA rare natural hot spring.#nThe food is superb, too.",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:37:0",
    "jp": "電気街",
-   "en": "",
+   "en": "Electric Town",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:37:32",
    "jp": "効果：服耐久度回復#n何でも揃う異常空間。#nけど観光客多すぎ！",
-   "en": "",
+   "en": "Effect: mends costumes#nA strange place that sells#neverything. Too many#ntourists, though!",
    "box": "OriginFacilities.32",
    "max": 63
   },
   {
    "id": "OriginFacilities:38:0",
    "jp": "ユキワザヤ",
-   "en": "",
+   "en": "Yukiwaza-ya",
    "box": "OriginFacilities.0",
    "max": 31
   },
   {
    "id": "OriginFacilities:38:32",
    "jp": "効果：服耐久度回復#n老舗の服飾店。#n服修理は是非ウチに！",
-   "en": "",
+   "en": "Effect: mends costumes#nAn old clothing store.#nLet us repair your outfit!",
    "box": "OriginFacilities.32",
    "max": 63
   }

@@ -3,282 +3,282 @@
   {
    "id": "ev218:77",
    "jp": "と、いう訳で、スギナミが#nレッドランスに#n占領されてしまいましたぁ",
-   "en": "",
+   "en": "And sooo, Suginami has been#ntaken over by Red Lance.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev218:79",
    "jp": "はぁ！？",
-   "en": "",
+   "en": "Whaaat!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev218:81",
    "jp": "#Kn[1,00]え………",
-   "en": "",
+   "en": "#Kn[1,00]Huh......?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev218:83",
    "jp": "#Kn[1,9999]#Kn[0,6]あふぅ……リオ姉さんが#n戦いたそうにしているって#n報告する前に……",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,6]*Yawn*... Before I could report that#nRio-neesan looked eager to fight...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev218:85",
    "jp": "#Kn[0,9999]スギナミ占領の知らせが#n届いてしまいましたぁ",
-   "en": "",
+   "en": "#Kn[0,9999]...the news arrived that#nSuginami had been taken.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev218:87",
    "jp": "あまりのスピード占領に#nロア、ビックリです…",
-   "en": "",
+   "en": "Such a speedy conquest.#nRoa is quite surprised...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev218:89",
    "jp": "まあ、お前の移動が遅すぎる#nってのもあるんだろうが#nなぁ……",
-   "en": "",
+   "en": "Well, I figure part of it's that you#ntravel way too slow, but still...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev218:91",
    "jp": "リオちゃんは無事、#nなんですか？",
-   "en": "",
+   "en": "Is Rio-chan... all right?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev218:93",
    "jp": "あふぅ…捕虜になったとは#n聞いておりませんので#n大丈夫なのでは～",
-   "en": "",
+   "en": "*Yawn*... I haven't heard#nthat she was captured,#nso I'm sure she's fiiine...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev218:95",
    "jp": "それにしては顔を#n見せないな",
-   "en": "",
+   "en": "Funny how she hasn't#nshown her face, then.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev218:97",
    "jp": "それは、きっと気まずい#nのよ…無力感と絶望で消え#n去りそうになってるのよ",
-   "en": "",
+   "en": "I'm sure she feels awkward...#nShe's so helpless and hopeless#nthat she's about to fade away...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev218:99",
    "jp": "#Kn[1,14]けっ！そんなしおらしい#n理由なもんか！俺達に怒ら#nれるのが嫌なだけだ！",
-   "en": "",
+   "en": "#Kn[1,14]Hah! Like she'd ever be#nthat meek! She just doesn't#nwant us yelling at her!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev218:101",
    "jp": "#Kn[1,9999]#Kn[0,10]そ、そうよね…ごめんなさい#n気がつかない姉でごめんね？",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,10]Y-You're right... I'm sorry.#nI'm sorry your big sister is#nso slow to notice things...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev218:103",
    "jp": "#Kn[0,9999]あ？いや……#nしまった……入っちまった",
-   "en": "",
+   "en": "#Kn[0,9999]Huh? No, I... Ah,#ndamn... There she goes.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev218:105",
    "jp": "#Kn[0,09]私、妹の心も思いやれない#n駄目な姉なんだわ…",
-   "en": "",
+   "en": "#Kn[0,09]I can't even understand my#nown little sisters' feelings.#nI'm a failure as a sister...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev218:107",
    "jp": "#Kn[1,06]なんでそこまで#nダイナミックに#n曲解するんだよ…",
-   "en": "",
+   "en": "#Kn[1,06]How the hell did you get#nTHAT outta what I said...?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev218:109",
    "jp": "#Kn[1,9999]ああ、消えてしまいたい…#n畳の目の数を数える#n日々に戻りたい…",
-   "en": "",
+   "en": "#Kn[1,9999]Aah, I want to disappear... I#nwant to go back to my days of#ncounting the weave in the tatami...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev218:111",
    "jp": "ストップ！ストーーップ！#n大丈夫！ルカ姉は#n上手くやってるよ！",
-   "en": "",
+   "en": "Stop! Stooop! It's okay!#nYou're doing great, Luka-nee!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev218:113",
    "jp": "#Kn[0,9999]そ、そう……？",
-   "en": "",
+   "en": "#Kn[0,9999]Y-You think...?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev218:115",
    "jp": "そうさ！２３区の内の４区を#n占領できたのもルカ姉の#nお陰だし！",
-   "en": "",
+   "en": "Damn right! It's thanks to#nyou, Luka-nee, that we#ntook 4 of the 23 wards!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev218:117",
    "jp": "ルカ姉さんが指示を出して#nくれるからロア達が動けるの#nですよ～",
-   "en": "",
+   "en": "Roa and the others can only#nact because you give us#nour orders, Luka-neesan.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev218:119",
    "jp": "そう…なのかな…",
-   "en": "",
+   "en": "Is that... really true...?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev218:121",
    "jp": "#Kn[1,00]そうそう！そうだって！",
-   "en": "",
+   "en": "#Kn[1,00]Yeah, yeah! Sure it is!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev218:123",
    "jp": "#Kn[1,9999]概ねそんな感じですよ～",
-   "en": "",
+   "en": "#Kn[1,9999]That's more or less how it is, yes~",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev218:125",
    "jp": "頼りにしてくれてるの？",
-   "en": "",
+   "en": "So you do rely on me?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev218:127",
    "jp": "#Kn[1,00]ああ、そうさ！",
-   "en": "",
+   "en": "#Kn[1,00]Yeah, you bet we do!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev218:129",
    "jp": "#Kn[1,9999]今、面倒な姉だな～って#n思ってない？",
-   "en": "",
+   "en": "#Kn[1,9999]You aren't thinking \"What a pain#nof a sister\" right now, are you?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev218:131",
    "jp": "………",
-   "en": "",
+   "en": "......",
    "box": "dialogue",
    "speaker": ""
   },
   {
    "id": "ev218:133",
    "jp": "………",
-   "en": "",
+   "en": "......",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev218:135",
    "jp": "#Kn[0,00]ああ！やっぱりっ！#nもう国に帰らせて#n頂きますっ！",
-   "en": "",
+   "en": "#Kn[0,00]Aah! I knew it! That does it,#nI'm going home to my family!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev218:137",
    "jp": "#Kn[0,9999]#Kn[1,10]国はここだろうがよ……",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,10]We ARE your family,#nand this IS home...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev218:139",
    "jp": "#Kn[1,9999]#Kn[0,00]そんな事は些細な事ですっ！",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,00]That is a trivial detail!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev218:141",
    "jp": "#Kn[0,9999]#Kn[1,06]えー、あー……#nわけわかんね～",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,06]Uhhh, ummm... I don't get it at all...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev218:143",
    "jp": "#Kn[1,9999]ルカ姉さん、リオ姉さんの#nスギナミが占領されて#nしまった今……",
-   "en": "",
+   "en": "#Kn[1,9999]Luka-neesan, now that Rio-neesan's#nSuginami has been taken...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev218:145",
    "jp": "レッドランスはイエロー#nフラウの完全占領を目指して#n攻めてくるでしょう",
-   "en": "",
+   "en": "...Red Lance will surely#ncome after us next, to take#nover Yellow Frau completely.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev218:147",
    "jp": "#Kn[1,00]そ、そうさ！このまま#n引っこんでたんじゃ駄目だ！",
-   "en": "",
+   "en": "#Kn[1,00]Th-That's right! We can't#njust stay holed up in here!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev218:149",
    "jp": "レッドランスをトーキョー#n統一の足掛かりにして#nやろうぜ！",
-   "en": "",
+   "en": "Let's make Red Lance our#nstepping stone to uniting Tokyo!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev218:151",
    "jp": "#Kn[1,9999]ルカ姉さん、#n私達だけでは不安です、#n一緒に頑張りましょう？",
-   "en": "",
+   "en": "#Kn[1,9999]Luka-neesan, we'd be uneasy#non our own. Won't you join us?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev218:153",
    "jp": "うん、解った……#n二人共、一緒に…#n一緒に頑張りましょう",
-   "en": "",
+   "en": "Okay, I understand... Let's do#nit, the two of you and me...#nLet's do our best together.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev218:157",
    "jp": "ふぅ……やれやれ",
-   "en": "",
+   "en": "Phew... Good grief.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   }
  ]
 }

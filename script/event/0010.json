@@ -3,170 +3,170 @@
   {
    "id": "ev10:76",
    "jp": "#Kn[1,4]ごほん～ごほん～",
-   "en": "",
+   "en": "#Kn[1,4]Book, book, booook!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev10:78",
    "jp": "#Kn[1,9999]ピヨ！？　#nあなた本を…よ、読む気…！？",
-   "en": "",
+   "en": "#Kn[1,9999]Piyo!? That book... D-Do#nyou intend to read it...!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev10:80",
    "jp": "#Kn[1,14]あー！　ルゥちゃんまで#nそんなこと言う～",
-   "en": "",
+   "en": "#Kn[1,14]Heeey! Not you too, Ruu-chan!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev10:82",
    "jp": "#Kn[1,9999]だって珍しいじゃない",
-   "en": "",
+   "en": "#Kn[1,9999]Well, it is a rare sight.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev10:83",
    "jp": "#Kn[1,14]私だって読書ぐらいするよ～",
-   "en": "",
+   "en": "#Kn[1,14]Even I read books#nsometimes, you knooow!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev10:84",
    "jp": "#Kn[1,9999]どれ、見せてみなさい…#nなんだ、童話じゃない",
-   "en": "",
+   "en": "#Kn[1,9999]Come, let me see it...#nWhy, it is only a fairy tale.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev10:86",
    "jp": "そうなの？",
-   "en": "",
+   "en": "Is it?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev10:87",
    "jp": "そうなの？　ってあなたが#n読もうとしてた本でしょうに",
-   "en": "",
+   "en": "\"Is it?\" You were the#none about to read it!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev10:88",
    "jp": "これは有名な女神と魔王という#nお話ですわ。あなた読んだこと#n無いの？",
-   "en": "",
+   "en": "This is a famous story called#nThe Goddess and the Demon#nKing. Have you never read it?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev10:89",
    "jp": "うーん、読んだことが#nあるような…ないような…",
-   "en": "",
+   "en": "Hmmm, maybe I have...#nor maybe I haven't...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev10:92",
    "jp": "#Kn[1,14]あーバカって思ってるでしょ～",
-   "en": "",
+   "en": "#Kn[1,14]Hey, you're thinking I'm#ndumb, aren't youuu!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev10:94",
    "jp": "#Kn[1,9999]よく解りましたわね？",
-   "en": "",
+   "en": "#Kn[1,9999]However did you guess?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev10:95",
    "jp": "#Kn[1,14]ピヨはバカじゃない～！",
-   "en": "",
+   "en": "#Kn[1,14]Piyo's not duuumb!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev10:96",
    "jp": "#Kn[1,9999]じゃあ、お話の内容を言って#nごらんなさい",
-   "en": "",
+   "en": "#Kn[1,9999]Then try telling me what#nhappens in the story.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev10:98",
    "jp": "#Kn[1,6]う！？　ええと…ま、魔王が…",
-   "en": "",
+   "en": "#Kn[1,6]Ugh!? Ummm... Th-The Demon King...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev10:99",
    "jp": "#Kn[1,9999]魔王が？",
-   "en": "",
+   "en": "#Kn[1,9999]The Demon King...?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev10:100",
    "jp": "笑顔に弱くて、喧嘩すると強く#nなるの",
-   "en": "",
+   "en": "...is weak against smiles and#ngets stronger when he fights!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev10:101",
    "jp": "…まあ、いいでしょ。#nそれで？",
-   "en": "",
+   "en": "...Well, that will do. And then?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev10:103",
    "jp": "#Kn[1,4]それで…ニコニコ女神様に#n懲らしめられて終わり！",
-   "en": "",
+   "en": "#Kn[1,4]And then... the smiley Goddess#nteaches him a lesson, the end!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev10:105",
    "jp": "#Kn[1,9999]#Kn[0,0]はやっ！　#n省略しすぎですわ！",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,0]That was fast! You#nleft out far too much!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev10:106",
    "jp": "#Kn[0,9999]#Kn[1,4]でも、覚えてたも～ん#n凄いでしょ！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,4]But I remembered iiit!#nAren't I amazing!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev10:108",
    "jp": "#Kn[1,9999]童話を５行に省略するのも#nある意味頭が良いってことなの#nかしら？",
-   "en": "",
+   "en": "#Kn[1,9999]I suppose boiling a whole#nfairy tale down to 5 lines#nis clever, in a sense...?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev10:109",
    "jp": "#Kn[1,4]さあ、お勉強は終わり！　#nお外に行こう～！",
-   "en": "",
+   "en": "#Kn[1,4]Okay, study time's#nover! Let's go outsiiide!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev10:111",
    "jp": "#Kn[1,9999]勉強でしたの！？　#nあ、待ちなさいピヨ！",
-   "en": "",
+   "en": "#Kn[1,9999]That was studying!? Ah,#nwait right there, Piyo!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   }
  ]
 }

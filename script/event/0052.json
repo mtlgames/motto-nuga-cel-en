@@ -3,545 +3,545 @@
   {
    "id": "ev52:72",
    "jp": "マスターっ！！",
-   "en": "",
+   "en": "Master!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:83",
    "jp": "あらら…ウェル、#n派手にやったわねぇ…",
-   "en": "",
+   "en": "Oh dearie me... Wel,#nyou really went all out...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev52:84",
    "jp": "これでレッドランス軍も全滅…#nか。あっけないものね…",
-   "en": "",
+   "en": "So that's the end of Red Lance,#ntoo... Well, that was quick...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev52:87",
    "jp": "パレットよ…",
-   "en": "",
+   "en": "Palette...",
    "box": "dialogue",
    "speaker": "ザンビ"
   },
   {
    "id": "ev52:89",
    "jp": "ザ、ザンビ様！！",
-   "en": "",
+   "en": "L-Lord Zanbi!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev52:91",
    "jp": "人間の最大勢力も滅んだ…。#nこれからは魔族のカオス#nカルチャーの新時代だ…",
-   "en": "",
+   "en": "The mightiest power of mankind#nhas fallen... Now dawns a new age,#nthe Chaos Culture of demonkind...",
    "box": "dialogue",
    "speaker": "ザンビ"
   },
   {
    "id": "ev52:92",
    "jp": "全軍に告げよ！　これから#n人間界を、我が力で#n屈服させる！",
-   "en": "",
+   "en": "Tell all my hosts! From this#nday, the human world shall#nkneel before my might!",
    "box": "dialogue",
    "speaker": "ザンビ"
   },
   {
    "id": "ev52:93",
    "jp": "攻めて攻めて攻めまくれ！！",
-   "en": "",
+   "en": "Attack, attack, and attack again!!",
    "box": "dialogue",
    "speaker": "ザンビ"
   },
   {
    "id": "ev52:95",
    "jp": "おお！！　#nザンビ！　ザンビ！　ザンビ！",
-   "en": "",
+   "en": "Yeaaah!! Zanbi! Zanbi! Zanbi!",
    "box": "dialogue",
    "speaker": "一同"
   },
   {
    "id": "ev52:104",
    "jp": "うぅ…",
-   "en": "",
+   "en": "Ohh...",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "マヤ"
   },
   {
    "id": "ev52:106",
    "jp": "目が覚めたようね…",
-   "en": "",
+   "en": "You are awake, I see...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev52:108",
    "jp": "#Kn[0,0]ルゥ…ちゃん…、っ！！　#nこ、ここは！？",
-   "en": "",
+   "en": "#Kn[0,0]Ruu-chan...? Ah!! Wh-Where are we!?",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "マヤ"
   },
   {
    "id": "ev52:109",
    "jp": "#Kn[0,9999]ここはシブヤ区の本拠地だった#nところよ",
-   "en": "",
+   "en": "#Kn[0,9999]This is what used to be the#nheadquarters of Shibuya Ward.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev52:112",
    "jp": "うう…#nどうやら私達はあの尋問の後…",
-   "en": "",
+   "en": "Ohh... It seems that after#nthe interrogation, we...",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "セレナ"
   },
   {
    "id": "ev52:115",
    "jp": "うぅ…",
-   "en": "",
+   "en": "Ugh...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev52:118",
    "jp": "ほえ？　ココは…",
-   "en": "",
+   "en": "Huh? Where are we...?",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev52:121",
    "jp": "ウェルの自爆でレッドランス軍#n本拠地は崩壊しましたわ",
-   "en": "",
+   "en": "Wel blew herself up, and the Red#nLance headquarters collapsed.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev52:124",
    "jp": "…マスターと…ムラサキは？",
-   "en": "",
+   "en": "...Where are the#nMaster... and Murasaki?",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "レイア"
   },
   {
    "id": "ev52:125",
    "jp": "それがどこにも…#n私達とは別の場所に飛ばされた#nようですわ",
-   "en": "",
+   "en": "They are nowhere to be found...#nIt seems they were blown to a#ndifferent place than we were.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev52:127",
    "jp": "そんな…！",
-   "en": "",
+   "en": "Oh, no...!",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "レイア"
   },
   {
    "id": "ev52:130",
    "jp": "#Kn[0,0]クレットもいない…！",
-   "en": "",
+   "en": "#Kn[0,0]Crett's not here either...!",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev52:131",
    "jp": "#Kn[0,9999]クレットは最近本拠地で姿を#n見なかったから無事だと思う#nけど…",
-   "en": "",
+   "en": "#Kn[0,9999]Crett had not been seen at#nheadquarters of late, so I#nshould think she is safe, but...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev52:134",
    "jp": "落ち着いてください皆さん",
-   "en": "",
+   "en": "Please calm down, everyone.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "千代"
   },
   {
    "id": "ev52:135",
    "jp": "#Kn[0,0]千代ちゃん！",
-   "en": "",
+   "en": "#Kn[0,0]Chiyo-chan!",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev52:136",
    "jp": "#Kn[0,9999]レッドランスの兵士さんたちが#nマスター達の消息を必死に#n探しています",
-   "en": "",
+   "en": "#Kn[0,9999]The Red Lance soldiers are#ndoing all they can to find#nthe Master and the others.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "千代"
   },
   {
    "id": "ev52:140",
    "jp": "だから今はお前達の#n身体の治療が先だ…",
-   "en": "",
+   "en": "So for now, treating your#ninjuries comes first...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev52:142",
    "jp": "リール…",
-   "en": "",
+   "en": "Riel...",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "レイア"
   },
   {
    "id": "ev52:143",
    "jp": "治療に専念するんだ。#nザンビ軍との決戦の為に",
-   "en": "",
+   "en": "Focus on getting well. For the#ndecisive battle with the Zanbi Army.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev52:145",
    "jp": "マスター、ムラサキ、#nクレット…無事でいてね…",
-   "en": "",
+   "en": "Master, Murasaki,#nCrett... Please be safe...",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "レイア"
   },
   {
    "id": "ev52:154",
    "jp": "うぅ…",
-   "en": "",
+   "en": "Ohh...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:156",
    "jp": "ああ！　マスター！　#nマスター！？　目を開けて！",
-   "en": "",
+   "en": "Ah! Master! Master!? Open your eyes!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:158",
    "jp": "寝たふりをする",
-   "en": "",
+   "en": "Pretend to be asleep",
    "box": "choice"
   },
   {
    "id": "ev52:159",
    "jp": "起きる",
-   "en": "",
+   "en": "Wake up",
    "box": "choice"
   },
   {
    "id": "ev52:163",
    "jp": "ま、マスター…？　#nお願いです！　#n目を開けて下さい！",
-   "en": "",
+   "en": "M-Master...? Please!#nPlease open your eyes!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:168",
    "jp": "よかった…#nよかったぁ…",
-   "en": "",
+   "en": "Thank goodness...#nOh, thank goodness...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:169",
    "jp": "マスターに何かあったら#n私…ゴホッ…あ、大丈夫！　#nもう大丈夫です",
-   "en": "",
+   "en": "If anything happened to#nyou, Master, I... *cough*...#nOh, I'm fine! I'm fine now.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:173",
    "jp": "…え、と",
-   "en": "",
+   "en": "...U-Um...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:174",
    "jp": "私達、ウェルさんが爆発して#nどうなったんでしょうか…",
-   "en": "",
+   "en": "Wel-san exploded, and then...#nwhat happened to us, I wonder...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:175",
    "jp": "マスターを庇ったところまでは#n覚えているのですが…",
-   "en": "",
+   "en": "I remember up to when I shielded#nyou, Master, but after that...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:176",
    "jp": "そういえば…空間がどう、とか#nおっしゃってましたし",
-   "en": "",
+   "en": "Come to think of it... she#ndid say something about#nspace, or spacetime...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:177",
    "jp": "それで遠くまで飛ばされたん#nですね、きっと",
-   "en": "",
+   "en": "So that must be how we#nwere thrown so far away.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:178",
    "jp": "みんなは…近くには居ない#nみたいですね…近くに居たら#nすぐに判ると思いますし",
-   "en": "",
+   "en": "The others... don't seem to#nbe nearby. If they were, I#nthink we'd know right away...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:180",
    "jp": "あ、みんなが騒がしいって#n意味ではなくて！　って　#n聞かれても無いのに私ったら…",
-   "en": "",
+   "en": "Oh, I don't mean that they're#nnoisy! ...Not that you even#nasked. What am I saying...?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:181",
    "jp": "こ、これはみんなには#n黙っておいて下さいね？",
-   "en": "",
+   "en": "P-Please don't tell the#nothers I said that, okay?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:183",
    "jp": "黙ってる",
-   "en": "",
+   "en": "I won't tell",
    "box": "choice"
   },
   {
    "id": "ev52:184",
    "jp": "喋る",
-   "en": "",
+   "en": "I'll tell them",
    "box": "choice"
   },
   {
    "id": "ev52:188",
    "jp": "ありがとうございます。#nあ、なんだか可笑しいですね、#nこんな時に",
-   "en": "",
+   "en": "Thank you very much. Oh, it's a bit#nfunny, isn't it? At a time like this...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:193",
    "jp": "そ、そんなぁ…#nマスター、意地悪です…#nあ、ゴメンなさい、こんな時に",
-   "en": "",
+   "en": "Oh, nooo... Master, you're mean...#nAh, I'm sorry, at a time like this...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:197",
    "jp": "さ、さあ！　では#nみんなを探しに行きましょう！",
-   "en": "",
+   "en": "W-Well, then! Let's go#nand look for everyone!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:206",
    "jp": "#Kn[2,6]………えっと、こっち…かな？",
-   "en": "",
+   "en": "#Kn[2,6]......Um, is it... this way?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:207",
    "jp": "#Kn[2,9999]………",
-   "en": "",
+   "en": "#Kn[2,9999]......",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:209",
    "jp": "……あ、あわわっ！",
-   "en": "",
+   "en": "...Ah, eep!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:212",
    "jp": "あ、ありがとうございます。#n支えて…というか掴まらせて#n頂いて…",
-   "en": "",
+   "en": "Th-Thank you for holding me up... or,#nwell, for letting me hold on to you...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:214",
    "jp": "………#n私って駄目ですよね、#nいつもこんな感じで…",
-   "en": "",
+   "en": "......I'm hopeless, aren't#nI? I'm always like this...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:216",
    "jp": "そうだね",
-   "en": "",
+   "en": "Yes, you are",
    "box": "choice"
   },
   {
    "id": "ev52:217",
    "jp": "そんなことはない",
-   "en": "",
+   "en": "No, not at all",
    "box": "choice"
   },
   {
    "id": "ev52:221",
    "jp": "あ、あうう…ゴメンなさい…#n甘えてました…#nぐすん",
-   "en": "",
+   "en": "Ohh... I'm sorry... I was taking your#nkindness for granted... *sniffle*",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:228",
    "jp": "ありがとうございます…#nマスター、優しいです",
-   "en": "",
+   "en": "Thank you very much...#nYou're so kind, Master.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:229",
    "jp": "…これでも前よりは転ばなく#nなってるんですよ？",
-   "en": "",
+   "en": "...I do fall down less than#nI used to, you know?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:230",
    "jp": "今のはちょっと根っこに#n躓いたんです",
-   "en": "",
+   "en": "Just now, I only#ntripped on a little root.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:231",
    "jp": "何もないところでは#nもう転びませんよ？",
-   "en": "",
+   "en": "I don't fall anymore when#nthere's nothing there, okay?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:232",
    "jp": "あ、#nそれが普通の事ですよね？　#nはは…",
-   "en": "",
+   "en": "Oh, but that's just#nnormal, isn't it? Haha...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:237",
    "jp": "私最初は…我侭言って#n戦わせてもらった事…#n後悔してたんです",
-   "en": "",
+   "en": "At first... I regretted it. Being selfish#nand asking you to let me fight...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:238",
    "jp": "戦って痛かったり、#n辛かったっていうのも#nあるんですが…",
-   "en": "",
+   "en": "It was partly because fighting hurt,#nand because it was hard, but...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:239",
    "jp": "人に向かって魔法を使うのが#n凄く嫌だったんです",
-   "en": "",
+   "en": "what I really hated was#nusing magic on other people.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:240",
    "jp": "死んじゃう事は無いはずですが#nやっぱり痛いと思いますし…",
-   "en": "",
+   "en": "It shouldn't ever kill anyone,#nbut I'm sure it still hurts them...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:241",
    "jp": "でも、千代さんと出会って、#n戦い続けてきて良かったと#n思えたんです",
-   "en": "",
+   "en": "But then I met Chiyo-san, and I#nfelt glad that I'd kept on fighting.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:242",
    "jp": "嫌だ、駄目だと自分を#n止めるんじゃなくて#n進んできてよかった、って",
-   "en": "",
+   "en": "Glad that I kept moving forward,#ninstead of stopping myself with#n'I don't want to' and 'I can't'.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:243",
    "jp": "だから、改めてお礼を#n言わせて下さい",
-   "en": "",
+   "en": "So please, let me#nthank you once again.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:245",
    "jp": "マスター、#nありがとうございます",
-   "en": "",
+   "en": "Thank you so much, Master.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:247",
    "jp": "どういたしまして",
-   "en": "",
+   "en": "You're welcome",
    "box": "choice"
   },
   {
    "id": "ev52:248",
    "jp": "たいした事はしてない",
-   "en": "",
+   "en": "I didn't do much",
    "box": "choice"
   },
   {
    "id": "ev52:252",
    "jp": "ふふ、言いたかった事が#nやっと言えました…",
-   "en": "",
+   "en": "Hehe, I finally said#nwhat I wanted to say...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:253",
    "jp": "これからも、宜しく#nお願いします。#nマスター",
-   "en": "",
+   "en": "I hope you'll keep#nlooking after me, Master.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:259",
    "jp": "ご謙遜しないでください。#n本当に感謝してるんです",
-   "en": "",
+   "en": "Please don't be so modest.#nI really am grateful to you.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:260",
    "jp": "これからも#n宜しくお願いしますねマスター",
-   "en": "",
+   "en": "I hope you'll keep#nlooking after me, Master.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:265",
    "jp": "#Kn[1,0]マスター！",
-   "en": "",
+   "en": "#Kn[1,0]Master!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev52:267",
    "jp": "#Kn[1,9999]#Kn[0,0]クレット！",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,0]Crett!",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev52:269",
    "jp": "#Kn[0,9999]マスター、よかった無事で…",
-   "en": "",
+   "en": "#Kn[0,9999]Master, thank goodness you're safe...",
    "box": "dialogue",
    "speaker": "クレット"
   }

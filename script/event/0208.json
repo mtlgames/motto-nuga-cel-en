@@ -3,41 +3,41 @@
   {
    "id": "ev208:78",
    "jp": "おお？！　この槍は？！",
-   "en": "",
+   "en": "Ooh?! This spear?!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev208:80",
    "jp": "怒りんぼのレイアちゃんにぴったり！#n持って行ってあ～げよっと♪",
-   "en": "",
+   "en": "It's perfect for hot-headed Leia-chan!#nI'm gonna take it to her ♪",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev208:83",
    "jp": "#X[-20]『#Color[3]火炎槍#Color[0]』を手に入れました。",
-   "en": "",
+   "en": "#X[-20]Obtained '#Color[3]Blazing Spear#Color[0]'.",
    "box": "tutorial"
   },
   {
    "id": "ev208:97",
    "jp": "えーっと…確かここら辺に…#nあった！！",
-   "en": "",
+   "en": "Let's see... It should be right#naround here... Found it!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev208:98",
    "jp": "…うん、まだ使えそうね。",
-   "en": "",
+   "en": "...Yep, looks like it still works.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev208:101",
    "jp": "#X[-20]『#Color[3]火炎槍#Color[0]』を手に入れました。",
-   "en": "",
+   "en": "#X[-20]Obtained '#Color[3]Blazing Spear#Color[0]'.",
    "box": "tutorial"
   }
  ]

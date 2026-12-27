@@ -3,254 +3,254 @@
   {
    "id": "ev19:76",
    "jp": "さて皆さん、長期休暇は#nいかがでしたか？",
-   "en": "",
+   "en": "Now then, everyone, how#nwas your nice long vacation?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev19:77",
    "jp": "リフレッシュした所で#n次の作戦を伝えます",
-   "en": "",
+   "en": "Since you're all refreshed, I'll tell#nyou about our next operation.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev19:78",
    "jp": "偵察隊の報告をセレナと#n検討した結果",
-   "en": "",
+   "en": "Serena and I have gone#nover the scouting party's#nreport, and as a result...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev19:79",
    "jp": "チヨダ区：オレンジネイル軍を#n攻めることにしました",
-   "en": "",
+   "en": "...we've decided to attack the#nOrange Nail army of Chiyoda Ward!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev19:80",
    "jp": "ぶっちゃけ、有力勢力は#nチヨダとシンジュクしか#n残ってなくて",
-   "en": "",
+   "en": "To be frank, the only major powers#nleft are Chiyoda and Shinjuku...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev19:81",
    "jp": "消去法で決めたってのも#nあるんだけどね",
-   "en": "",
+   "en": "...so it was partly just a#nprocess of elimination.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev19:83",
    "jp": "オレンジネイル…ですか？　#nあまり噂を聞きませんね",
-   "en": "",
+   "en": "Orange Nail... is it? I haven't#nheard many rumors about them.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev19:86",
    "jp": "そこが問題なのです",
-   "en": "",
+   "en": "That is exactly the problem.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev19:87",
    "jp": "どういうことですか？",
-   "en": "",
+   "en": "What do you mean?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev19:88",
    "jp": "あまりにも情報がなさすぎます",
-   "en": "",
+   "en": "There is far too little#ninformation about them.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev19:91",
    "jp": "…確かに不気味ね",
-   "en": "",
+   "en": "...That is kind of creepy.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev19:94",
    "jp": "用心した方が良い#nということですね…",
-   "en": "",
+   "en": "So you're saying we#nhad better be careful...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev19:98",
    "jp": "出撃は今から２時間後です。#n各自戦闘準備を怠らない#nように…",
-   "en": "",
+   "en": "We set out two hours from now.#nEach of you, see that you do#nnot neglect your preparations...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev19:100",
    "jp": "はい！",
-   "en": "",
+   "en": "Right!",
    "box": "dialogue",
    "speaker": "一同"
   },
   {
    "id": "ev19:108",
    "jp": "千代さんからのメールだ…",
-   "en": "",
+   "en": "It's a message from Chiyo-san...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev19:111",
    "jp": "ムラサキさん、こんにちは。#nあなたにお話したいことが#nあってメールを出しました",
-   "en": "",
+   "en": "Hello, Murasaki-san. I am sending#nyou this message because there#nis something I want to tell you.",
    "box": "dialogue",
    "speaker": "千代"
   },
   {
    "id": "ev19:114",
    "jp": "（#Kn[2,2]なんだろう？　また何か#n楽しいことがあったのかな？）",
-   "en": "",
+   "en": "(#Kn[2,2]I wonder what it is? Maybe#nsomething fun happened again?)",
    "box": "dialogue",
-   "speaker": "千代"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev19:115",
    "jp": "#Kn[2,9999]…",
-   "en": "",
+   "en": "#Kn[2,9999]...",
    "box": "dialogue",
-   "speaker": "千代"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev19:119",
    "jp": "#Kn[2,0]！！！",
-   "en": "",
+   "en": "#Kn[2,0]!!!",
    "box": "dialogue",
-   "speaker": "千代"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev19:121",
    "jp": "#Kn[2,9999]まさか…そんな…",
-   "en": "",
+   "en": "#Kn[2,9999]It can't be... No...",
    "box": "dialogue",
-   "speaker": "千代"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev19:130",
    "jp": "ラミュウ様！　#nラミュウ・ベリアス様！",
-   "en": "",
+   "en": "Lamyu-sama! Lamyu Belias-sama!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev19:132",
    "jp": "なんだい？",
-   "en": "",
+   "en": "What is it?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev19:133",
    "jp": "マスターの調整が#n完了いたしました",
-   "en": "",
+   "en": "The adjustments to the#nMaster have been completed.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev19:134",
    "jp": "そうか、ご苦労…",
-   "en": "",
+   "en": "Have they, now. Good work...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev19:142",
    "jp": "マスター…お体の調子は？",
-   "en": "",
+   "en": "Master... How is your body feeling?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev19:144",
    "jp": "良好…",
-   "en": "",
+   "en": "Satisfactory...",
    "box": "dialogue",
    "speaker": "マスター"
   },
   {
    "id": "ev19:145",
    "jp": "ご報告があります。#nレッドランス軍がわが軍の領土#nに侵入してくるようです",
-   "en": "",
+   "en": "I have a report. It seems Red Lance#nis about to invade our territory.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev19:146",
    "jp": "そうか…。#nならば、我が軍の力を見せて#nやろう…",
-   "en": "",
+   "en": "Is that so... Then I shall show#nthem the might of our army...",
    "box": "dialogue",
    "speaker": "マスター"
   },
   {
    "id": "ev19:147",
    "jp": "はい…",
-   "en": "",
+   "en": "Yes...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev19:149",
    "jp": "ククク…バケモノめ…#nその力…利用してやる…",
-   "en": "",
+   "en": "Heh heh heh... Monster...#nI'll be making good use#nof that power of yours...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev19:158",
    "jp": "（随分と上手く潜り込んだもの#nだな、ラミュウ…）",
-   "en": "",
+   "en": "(You've wormed your way#nin rather well, Lamyu...)",
    "box": "dialogue",
-   "speaker": "千代"
+   "speaker": "アン"
   },
   {
    "id": "ev19:159",
    "jp": "（オレンジネイルは魔科学を#n研究していた）",
-   "en": "",
+   "en": "(Orange Nail was researching#nmagical science.)",
    "box": "dialogue",
-   "speaker": "千代"
+   "speaker": "アン"
   },
   {
    "id": "ev19:160",
    "jp": "（これにラミュウが加わり、#nこの戦いで真の姿を現すこと#nだろう…）",
-   "en": "",
+   "en": "(With Lamyu involved, we'll likely#nsee its true form in this battle...)",
    "box": "dialogue",
-   "speaker": "千代"
+   "speaker": "アン"
   },
   {
    "id": "ev19:161",
    "jp": "（果たして偶然が生んだ産物#nなのか…）",
-   "en": "",
+   "en": "(Is it merely something#nborn of chance...)",
    "box": "dialogue",
-   "speaker": "千代"
+   "speaker": "アン"
   },
   {
    "id": "ev19:162",
    "jp": "（それとも未知なる#nエボリューションなのか…）",
-   "en": "",
+   "en": "(Or is it an evolution#nas yet unknown...)",
    "box": "dialogue",
-   "speaker": "千代"
+   "speaker": "アン"
   },
   {
    "id": "ev19:163",
    "jp": "彼女に連絡しておくか",
-   "en": "",
+   "en": "I'd better get in touch with her.",
    "box": "dialogue",
-   "speaker": "千代"
+   "speaker": "アン"
   }
  ]
 }

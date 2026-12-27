@@ -3,207 +3,207 @@
   {
    "id": "ev64:76",
    "jp": "そ、そんな！　#nマスター！　マスター！！",
-   "en": "",
+   "en": "N-No! Master! Master!!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev64:79",
    "jp": "うう…こんな、こんな結末…",
-   "en": "",
+   "en": "Ohh... For it to end#nlike this... like this...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev64:81",
    "jp": "な、なんで…",
-   "en": "",
+   "en": "Wh-Why...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev64:85",
    "jp": "うぐっえぐっ…",
-   "en": "",
+   "en": "*Sniff*... *hic*...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev64:87",
    "jp": "アン、再度封印することは#n出来るのですか？",
-   "en": "",
+   "en": "Ann, is it possible to#nseal him once more?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev64:90",
    "jp": "…無理よ。　流石にそこまで#n調べられなかった…",
-   "en": "",
+   "en": "...It's no use. Even I couldn't#nfind out that much...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "アン"
   },
   {
    "id": "ev64:93",
    "jp": "じゃ、じゃあ…",
-   "en": "",
+   "en": "Th-Then...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev64:97",
    "jp": "滅ぼすしか…ありません",
-   "en": "",
+   "en": "We have no choice...#nbut to destroy him.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev64:99",
    "jp": "！？",
-   "en": "",
+   "en": "!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev64:102",
    "jp": "そ、そこまでしなくても！",
-   "en": "",
+   "en": "Y-You don't have to go that far!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev64:103",
    "jp": "マ…この男は今までの#n暮らしを、思いを、否定し#n魔王として私達と戦いました",
-   "en": "",
+   "en": "The Mas... This man rejected the#nlife we shared, and our feelings,#nand fought us as the Demon King.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev64:104",
    "jp": "もう…#n私達のマスターは居ないのです",
-   "en": "",
+   "en": "Our Master... is no longer here.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev64:107",
    "jp": "そんな…",
-   "en": "",
+   "en": "No...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev64:111",
    "jp": "セレナ、私の魔術で…",
-   "en": "",
+   "en": "Serena, with my magic, I could...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "アン"
   },
   {
    "id": "ev64:113",
    "jp": "いいえ、私が決着をつけます",
-   "en": "",
+   "en": "No. I will be the one to end this.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev64:114",
    "jp": "そう…",
-   "en": "",
+   "en": "I see...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "アン"
   },
   {
    "id": "ev64:118",
    "jp": "…マスター…さようなら…",
-   "en": "",
+   "en": "...Master... Farewell...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev64:122",
    "jp": "ぐっ、がはっ！！！",
-   "en": "",
+   "en": "Ngh... Gahk!!!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev64:124",
    "jp": "なっ！？",
-   "en": "",
+   "en": "What!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev64:127",
    "jp": "#Kn[1,0]クレット！？",
-   "en": "",
+   "en": "#Kn[1,0]Crett!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev64:128",
    "jp": "#Kn[1,9999]マスター…もう独りは…#nお傍…に…",
-   "en": "",
+   "en": "#Kn[1,9999]Master... I can't be alone again...#nLet me stay... by your side...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev64:131",
    "jp": "こ、こんな…",
-   "en": "",
+   "en": "Th-This is just...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev64:140",
    "jp": "さようなら…#nミナト区のマスター。#nそして",
-   "en": "",
+   "en": "Farewell... Master of#nMinato Ward. And...",
    "box": "dialogue",
    "speaker": "アン"
   },
   {
    "id": "ev64:141",
    "jp": "クレット…魔王の婚約者…",
-   "en": "",
+   "en": "Crett... the Demon King's betrothed...",
    "box": "dialogue",
    "speaker": "アン"
   },
   {
    "id": "ev64:156",
    "jp": "クリアデータのセーブを行いますか？#n（クリアデータをロードする事で#n２週目をプレイする事ができます）",
-   "en": "",
+   "en": "Save your clear data? (Load the clear#ndata to play the game a second time.)",
    "box": "dialogue",
-   "speaker": "アン"
+   "speaker": ""
   },
   {
    "id": "ev64:158",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "box": "choice"
   },
   {
    "id": "ev64:159",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "box": "choice"
   },
   {
    "id": "ev64:183",
    "jp": "クリアデータはセーブされませんが#n本当によろしいですか？#nよろしければタイトルに戻ります。",
-   "en": "",
+   "en": "Your clear data will not be#nsaved. Are you sure? If so, you#nwill return to the title screen.",
    "box": "dialogue",
-   "speaker": "アン"
+   "speaker": ""
   },
   {
    "id": "ev64:185",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "box": "choice"
   },
   {
    "id": "ev64:186",
    "jp": "やっぱりセーブする",
-   "en": "",
+   "en": "Save after all",
    "box": "choice"
   }
  ]

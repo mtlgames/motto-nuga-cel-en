@@ -3,34 +3,34 @@
   {
    "id": "ev206:78",
    "jp": "これは…剣かしら？#nマヤが使えそうですので念のため#n持って行きましょう。",
-   "en": "",
+   "en": "Is this... a sword? Maya#ncould probably use it, so let#nus take it along, just in case.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev206:81",
    "jp": "#X[-20]『#Color[3]ビリビリソード#Color[0]』を手に入れました。",
-   "en": "",
+   "en": "#X[-20]Obtained '#Color[3]Zapzap Sword#Color[0]'.",
    "box": "tutorial"
   },
   {
    "id": "ev206:95",
    "jp": "あっ！？#nこれ、こんな所にあったんだ…#nすっかり忘れてた。",
-   "en": "",
+   "en": "Ah!? So this is where it was...#nI'd forgotten all about it.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev206:97",
    "jp": "マスター。#n今度からはこの武器も#n使えますからね。",
-   "en": "",
+   "en": "Master. From now on, I can#nuse this weapon too, okay?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev206:100",
    "jp": "#X[-20]『#Color[3]ビリビリソード#Color[0]』を手に入れました。",
-   "en": "",
+   "en": "#X[-20]Obtained '#Color[3]Zapzap Sword#Color[0]'.",
    "box": "tutorial"
   }
  ]

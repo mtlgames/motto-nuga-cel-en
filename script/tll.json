@@ -3,1909 +3,1909 @@
   {
    "id": "tll:1",
    "jp": "#Scale[1.0]#Speed[4.0]色々な場所に#n移動します",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]We can travel to#nall sorts of places.",
    "box": "tll"
   },
   {
    "id": "tll:2",
    "jp": "#Scale[1.0]#Speed[4.0]仲間の装備を整えたり#n回復したりできます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]We can change everyone's#ngear and heal them here.",
    "box": "tll"
   },
   {
    "id": "tll:3",
    "jp": "#Scale[1.0]#Speed[4.0]雑貨屋さん「赤槍」#nに移動します",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]We'll head over to the#ngeneral store, Red Spear.",
    "box": "tll"
   },
   {
    "id": "tll:4",
    "jp": "#Scale[1.0]#Speed[4.0]全体の情報を#n見ることができます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]You can look over all#nour information here.",
    "box": "tll"
   },
   {
    "id": "tll:5",
    "jp": "#Scale[1.0]#Speed[4.0]セーブとロードを#nするところです",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]This is where#nyou save and load.",
    "box": "tll"
   },
   {
    "id": "tll:6",
    "jp": "#Scale[1.0]#Speed[4.0]何もせずに過ごし、#n明日を迎えます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]We'll do nothing today#nand wait for tomorrow.",
    "box": "tll"
   },
   {
    "id": "tll:7",
    "jp": "#Scale[1.0]#Speed[3.0]何か異常がないか#n見て回るわよ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Let's make the rounds and#nsee if anything's wrong!",
    "box": "tll"
   },
   {
    "id": "tll:8",
    "jp": "#Scale[1.0]#Speed[3.0]仲間の装備、回復#n徴兵が行えるわ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Gear, healing, recruiting.#nIt's all done here.",
    "box": "tll"
   },
   {
    "id": "tll:9",
    "jp": "#Scale[1.0]#Speed[3.0]「赤槍」で装備を#n整えられるわ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]You can get your gear#nin order at Red Spear.",
    "box": "tll"
   },
   {
    "id": "tll:10",
    "jp": "#Scale[1.0]#Speed[3.0]自軍の情報を#nみれるわよ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]You can check up on#nour army here.",
    "box": "tll"
   },
   {
    "id": "tll:11",
    "jp": "#Scale[1.0]#Speed[3.0]セーブ、ロードが#nできるところよ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]This is the place to#nsave and load.",
    "box": "tll"
   },
   {
    "id": "tll:12",
    "jp": "#Scale[1.0]#Speed[3.0]ちょっと！#n何もしないつもり！？",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Hey! You're not planning#nto do nothing, are you!?",
    "box": "tll"
   },
   {
    "id": "tll:13",
    "jp": "#Scale[1.0]#Speed[4.0]どこまで行けるか#n探検しよー？",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Let's go exploring and#nsee how far we can get!",
    "box": "tll"
   },
   {
    "id": "tll:14",
    "jp": "#Scale[1.0]#Speed[4.0]みんなの装備とか#nを変えるところー",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]This is where we change#neverybody's gear and stuff!",
    "box": "tll"
   },
   {
    "id": "tll:15",
    "jp": "#Scale[1.0]#Speed[4.0]「赤槍」に遊びに#nいくよー",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Let's go hang out#nat Red Spear!",
    "box": "tll"
   },
   {
    "id": "tll:16",
    "jp": "#Scale[1.0]#Speed[4.0]いろいろなじょうほう#nがみれます…かな",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]You can see all kinds of#ninfor-may-tion... I think?",
    "box": "tll"
   },
   {
    "id": "tll:17",
    "jp": "#Scale[1.0]#Speed[4.0]セーブとロードって#nいうのができるよ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]You can do these things#ncalled \"save\" and \"load\"!",
    "box": "tll"
   },
   {
    "id": "tll:18",
    "jp": "#Scale[1.0]#Speed[4.0]何もしないのって#n贅沢だよね！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Doing nothing at all is#nsuch a treat, isn't it!",
    "box": "tll"
   },
   {
    "id": "tll:19",
    "jp": "#Scale[1.0]#Speed[4.0]各地区の事件の解決#n内政を行います",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]We settle incidents in each#nward and see to its affairs.",
    "box": "tll"
   },
   {
    "id": "tll:20",
    "jp": "#Scale[1.0]#Speed[4.0]仲間達の装備の変更#n等を行えます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Here we change our allies'#ngear, among other things.",
    "box": "tll"
   },
   {
    "id": "tll:21",
    "jp": "#Scale[1.0]#Speed[4.0]「赤槍」さんで服や#nアイテムを購入します",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]We purchase clothes and#nitems at the Red Spear.",
    "box": "tll"
   },
   {
    "id": "tll:22",
    "jp": "#Scale[1.0]#Speed[4.0]レッドランスの様々な#n情報を閲覧できます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Here you may view all manner#nof information on Red Lance.",
    "box": "tll"
   },
   {
    "id": "tll:23",
    "jp": "#Scale[1.0]#Speed[4.0]セーブ、ロードや#n各種設定ができます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Here you may save, load and#nadjust the various options.",
    "box": "tll"
   },
   {
    "id": "tll:24",
    "jp": "#Scale[1.0]#Speed[4.0]一日を終了します#n問題ありませんか？",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]This will end the day.#nIs that all right with you?",
    "box": "tll"
   },
   {
    "id": "tll:25",
    "jp": "#Scale[1.0]#Speed[5.0]移動して、内政を#n#Speed[2.0]…ゴホゴホッ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]We move around and govern#n#Speed[2.0]the... *cough cough*!",
    "box": "tll"
   },
   {
    "id": "tll:26",
    "jp": "#Scale[1.0]#Speed[5.0]みなの着替えや#nちょ#Speed[2.0]…ゴホッ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]We change everyone's clothes#nand recr#Speed[2.0]... *cough*!",
    "box": "tll"
   },
   {
    "id": "tll:27",
    "jp": "#Scale[1.0]#Speed[5.0]買い物をしま…#n#Speed[2.0]ゴホゴホッ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]We go shoppi...#n#Speed[2.0]*cough cough*!",
    "box": "tll"
   },
   {
    "id": "tll:28",
    "jp": "#Scale[1.0]#Speed[5.0]自軍の情報を見…#n#Speed[2.0]ゴホゴホッ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]We look over our army's in...#n#Speed[2.0]*cough cough*!",
    "box": "tll"
   },
   {
    "id": "tll:29",
    "jp": "#Scale[1.0]#Speed[5.0]セーブやロードを#nッ…します",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]This is where we save and#nlo-- ngh... load.",
    "box": "tll"
   },
   {
    "id": "tll:30",
    "jp": "#Scale[1.0]#Speed[5.0]無理をせずに#n休みましょう？",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]Let's not push too hard.#nShall we get some rest?",
    "box": "tll"
   },
   {
    "id": "tll:31",
    "jp": "#Scale[1.0]#Speed[3.0]さあ！巡回に出発よ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Now! Off we go on patrol!",
    "box": "tll"
   },
   {
    "id": "tll:32",
    "jp": "#Scale[1.0]#Speed[3.0]着替えたりする#nところですわ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]This is where one changes#nclothes and so forth!",
    "box": "tll"
   },
   {
    "id": "tll:33",
    "jp": "#Scale[1.0]#Speed[3.0]「赤槍」で買い物を#nするんですわね？",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]You wish to do some shopping#nat Red Spear, correct?",
    "box": "tll"
   },
   {
    "id": "tll:34",
    "jp": "#Scale[1.0]#Speed[3.0]情報を見れるけど、#n別に重要でもないわ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]You can see information here,#nnot that it matters much!",
    "box": "tll"
   },
   {
    "id": "tll:35",
    "jp": "#Scale[1.0]#Speed[3.0]セーブとロードが#nできますわよ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]You may save and load#nhere, you know.",
    "box": "tll"
   },
   {
    "id": "tll:36",
    "jp": "#Scale[1.0]#Speed[3.0]まさか…#n何もしないつもり？",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Surely you do not...#nmean to do nothing?",
    "box": "tll"
   },
   {
    "id": "tll:37",
    "jp": "#Scale[1.0]#Speed[4.0]仲間のステータスを#n見れます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]You can check#neveryone's status here.",
    "box": "tll"
   },
   {
    "id": "tll:38",
    "jp": "#Scale[1.0]#Speed[4.0]色々な服に着替え#nることができます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]You can change into all#nsorts of costumes.",
    "box": "tll"
   },
   {
    "id": "tll:39",
    "jp": "#Scale[1.0]#Speed[4.0]一緒に戦ってくれる#n人を募集します",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]We'll look for people#nwho will fight with us.",
    "box": "tll"
   },
   {
    "id": "tll:40",
    "jp": "#Scale[1.0]#Speed[4.0]悲しいけど、これ#n戦争なのよ…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]It's sad, but...#nthis is war, you know...",
    "box": "tll"
   },
   {
    "id": "tll:41",
    "jp": "#Scale[1.0]#Speed[4.0]仲間の体力や#n服を回復できます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]You can restore everyone's#nHP and mend their clothes.",
    "box": "tll"
   },
   {
    "id": "tll:42",
    "jp": "#Scale[1.0]#Speed[4.0]前のメニューに#nもどります",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]This goes back to#nthe previous menu.",
    "box": "tll"
   },
   {
    "id": "tll:43",
    "jp": "#Scale[1.0]#Speed[3.0]仲間の状態を#n確認できるわ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]You can check how#neveryone's doing here.",
    "box": "tll"
   },
   {
    "id": "tll:44",
    "jp": "#Scale[1.0]#Speed[3.0]有利な服に着替え#nさせてよ？",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Put me in something that#ngives us an edge, okay?",
    "box": "tll"
   },
   {
    "id": "tll:45",
    "jp": "#Scale[1.0]#Speed[3.0]人材を募集するわ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]We're recruiting new talent.",
    "box": "tll"
   },
   {
    "id": "tll:46",
    "jp": "#Scale[1.0]#Speed[3.0]部屋の数は有限なの！#n心を鬼にするのよ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]We only have so many rooms!#nYou have to harden your heart!",
    "box": "tll"
   },
   {
    "id": "tll:47",
    "jp": "#Scale[1.0]#Speed[3.0]お金をつかって#n色々回復できるわ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Spend some money here#nto patch everyone up.",
    "box": "tll"
   },
   {
    "id": "tll:48",
    "jp": "#Scale[1.0]#Speed[3.0]前のメニューに#nもどるわ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Going back to#nthe previous menu.",
    "box": "tll"
   },
   {
    "id": "tll:49",
    "jp": "#Scale[1.0]#Speed[4.0]みんながどんな人か#nわかるよー",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]You can find out what#neverybody's like!",
    "box": "tll"
   },
   {
    "id": "tll:50",
    "jp": "#Scale[1.0]#Speed[4.0]おっ着替え～♪#nおっ着替え～♪",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Dress-up time, yay~ ♪#nDress-up time, yay~ ♪",
    "box": "tll"
   },
   {
    "id": "tll:51",
    "jp": "#Scale[1.0]#Speed[4.0]お友達を#n増やすんだよ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]We're gonna make#nlots more friends!",
    "box": "tll"
   },
   {
    "id": "tll:52",
    "jp": "#Scale[1.0]#Speed[4.0]お別れなの…？",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Is it goodbye...?",
    "box": "tll"
   },
   {
    "id": "tll:53",
    "jp": "#Scale[1.0]#Speed[4.0]回復するところ！#n面白いよ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]This is where you get better!#nIt's fun!",
    "box": "tll"
   },
   {
    "id": "tll:54",
    "jp": "#Scale[1.0]#Speed[4.0]前のメニューに#nもどるよ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Back to the menu#nwe were just at!",
    "box": "tll"
   },
   {
    "id": "tll:55",
    "jp": "#Scale[1.0]#Speed[4.0]仲間の状態を確認し、#n策を練りましょう",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Let us check on our allies#nand devise a strategy.",
    "box": "tll"
   },
   {
    "id": "tll:56",
    "jp": "#Scale[1.0]#Speed[4.0]着替えをして、#n戦力を調整します",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]We change costumes to#nadjust our fighting strength.",
    "box": "tll"
   },
   {
    "id": "tll:57",
    "jp": "#Scale[1.0]#Speed[4.0]戦力が足りない場合は#nここで補充しましょう",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]If we lack strength, let us#nbring in more people here.",
    "box": "tll"
   },
   {
    "id": "tll:58",
    "jp": "#Scale[1.0]#Speed[4.0]残念なことですが、#n戦力外の方とはここで",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]It is a pity, but here we part#nwith those we can spare...",
    "box": "tll"
   },
   {
    "id": "tll:59",
    "jp": "#Scale[1.0]#Speed[4.0]お金を払えば、体力#n疲労等を回復できます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]For a fee, we can restore#nHP and relieve fatigue.",
    "box": "tll"
   },
   {
    "id": "tll:60",
    "jp": "#Scale[1.0]#Speed[4.0]メインメニューに#nもどります",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]This returns you to#nthe main menu.",
    "box": "tll"
   },
   {
    "id": "tll:61",
    "jp": "#Scale[1.0]#Speed[5.0]みんなのステータスを#n見…#Speed[2.0]ゴホゴホッ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]Here we check everyone's#nsta... #Speed[2.0]*cough cough*!",
    "box": "tll"
   },
   {
    "id": "tll:62",
    "jp": "#Scale[1.0]#Speed[5.0]着替えることが#nでき…#Speed[2.0]ゴホゴホッ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]We can change costumes#nhe... #Speed[2.0]*cough cough*",
    "box": "tll"
   },
   {
    "id": "tll:63",
    "jp": "#Scale[1.0]#Speed[5.0]新しい人員を募集#n…ッします",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]We recruit some new#npeo-- ngh... people.",
    "box": "tll"
   },
   {
    "id": "tll:64",
    "jp": "#Scale[1.0]#Speed[5.0]だれかと別れること#nが出来…ゴホ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]Here we can say#ngoodb... *cough*",
    "box": "tll"
   },
   {
    "id": "tll:65",
    "jp": "#Scale[1.0]#Speed[5.0]いつもお世話になって#nいます。回復できます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]I'm always in their care...#nWe can get healed here.",
    "box": "tll"
   },
   {
    "id": "tll:66",
    "jp": "#Scale[1.0]#Speed[5.0]前のメニューに#nもどります",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]We go back to#nthe previous menu.",
    "box": "tll"
   },
   {
    "id": "tll:67",
    "jp": "#Scale[1.0]#Speed[3.0]仲間の装備やらを#n見るところですわ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]This is where one inspects#neveryone's gear and such!",
    "box": "tll"
   },
   {
    "id": "tll:68",
    "jp": "#Scale[1.0]#Speed[3.0]服を着替える#nことができますわ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]One can change#nclothes here!",
    "box": "tll"
   },
   {
    "id": "tll:69",
    "jp": "#Scale[1.0]#Speed[3.0]新人を連れてきますわ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]I shall bring us#nsome new recruits!",
    "box": "tll"
   },
   {
    "id": "tll:70",
    "jp": "#Scale[1.0]#Speed[3.0]つかえない奴を#nリストラよ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]We are laying off#nthe useless ones!",
    "box": "tll"
   },
   {
    "id": "tll:71",
    "jp": "#Scale[1.0]#Speed[3.0]ダメージを受けすぎた#n時はここですわ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]When you have taken too much#ndamage, this is the place!",
    "box": "tll"
   },
   {
    "id": "tll:72",
    "jp": "#Scale[1.0]#Speed[3.0]前のメニューに#n戻りますわよ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]We are going back to#nthe previous menu!",
    "box": "tll"
   },
   {
    "id": "tll:73",
    "jp": "#Scale[1.0]#Speed[4.0]移動します…#nマスター大丈夫かな…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]We're moving out...#nI hope the Master's okay...",
    "box": "tll"
   },
   {
    "id": "tll:74",
    "jp": "#Scale[1.0]#Speed[4.0]仲間の装備を整え#n回復します",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]We'll sort out everyone's#ngear and heal them.",
    "box": "tll"
   },
   {
    "id": "tll:75",
    "jp": "#Scale[1.0]#Speed[4.0]雑貨屋さん「白槍」#nに移動します",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]We'll head over to the#ngeneral store, White Spear.",
    "box": "tll"
   },
   {
    "id": "tll:77",
    "jp": "#Scale[1.0]#Speed[4.0]セーブとロードを#nします",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]This is where#nwe save and load.",
    "box": "tll"
   },
   {
    "id": "tll:78",
    "jp": "#Scale[1.0]#Speed[4.0]お休みして#n明日を迎えます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]We'll get some rest#nand wait for tomorrow.",
    "box": "tll"
   },
   {
    "id": "tll:79",
    "jp": "#Scale[1.0]#Speed[3.0]色々な地区に移動#nするわね",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]We're heading out to#nthe different wards.",
    "box": "tll"
   },
   {
    "id": "tll:80",
    "jp": "#Scale[1.0]#Speed[3.0]仲間の装備、回復#n徴兵を行うわ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]We'll equip, heal and recruit.",
    "box": "tll"
   },
   {
    "id": "tll:81",
    "jp": "#Scale[1.0]#Speed[3.0]「白槍」で装備を#n整えられるわ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]We can get our gear#nin order at White Spear.",
    "box": "tll"
   },
   {
    "id": "tll:83",
    "jp": "#Scale[1.0]#Speed[3.0]セーブ、ロードを#nするわ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]I'm going to#nsave or load.",
    "box": "tll"
   },
   {
    "id": "tll:84",
    "jp": "#Scale[1.0]#Speed[3.0]マスター…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Master...",
    "box": "tll"
   },
   {
    "id": "tll:85",
    "jp": "#Scale[1.0]#Speed[4.0]うう、マスター#nどこいっちゃんだろう…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Uuu, where did#nthe Master go...?",
    "box": "tll"
   },
   {
    "id": "tll:86",
    "jp": "#Scale[1.0]#Speed[4.0]みんなの装備とか#nを変えようかな…？",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Maybe I should change#neverybody's gear and stuff...",
    "box": "tll"
   },
   {
    "id": "tll:87",
    "jp": "#Scale[1.0]#Speed[4.0]「白槍」にいくね",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]I'm going to White Spear, okay?",
    "box": "tll"
   },
   {
    "id": "tll:88",
    "jp": "#Scale[1.0]#Speed[4.0]いろいろなじょうほう#nがみれます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]You can see all kinds#nof infor-may-tion.",
    "box": "tll"
   },
   {
    "id": "tll:90",
    "jp": "#Scale[1.0]#Speed[4.0]明日また頑張ろう！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Let's try hard again tomorrow!",
    "box": "tll"
   },
   {
    "id": "tll:93",
    "jp": "#Scale[1.0]#Speed[4.0]「白槍」さんで服や#nアイテムを購入します",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]We purchase clothes and#nitems at the White Spear.",
    "box": "tll"
   },
   {
    "id": "tll:95",
    "jp": "#Scale[1.0]#Speed[4.0]セーブ、ロードをします#n慎重に…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]We save and load here.#nWith great care...",
    "box": "tll"
   },
   {
    "id": "tll:96",
    "jp": "#Scale[1.0]#Speed[4.0]本日はここまでとし#n明日に備えましょう",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Let us stop here for today#nand prepare for tomorrow.",
    "box": "tll"
   },
   {
    "id": "tll:97",
    "jp": "#Scale[1.0]#Speed[5.0]移動して、内政を#n行いましょう",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]Let's move around and#ngovern the wards.",
    "box": "tll"
   },
   {
    "id": "tll:98",
    "jp": "#Scale[1.0]#Speed[5.0]みなの着替え等#nができます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]We can change everyone's#nclothes and so on.",
    "box": "tll"
   },
   {
    "id": "tll:99",
    "jp": "#Scale[1.0]#Speed[5.0]買い物をします",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]We do our shopping.",
    "box": "tll"
   },
   {
    "id": "tll:100",
    "jp": "#Scale[1.0]#Speed[5.0]自軍の情報を見ます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]We look over our#narmy's information.",
    "box": "tll"
   },
   {
    "id": "tll:101",
    "jp": "#Scale[1.0]#Speed[5.0]セーブやロードを#します",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]We can save#nand load here.",
    "box": "tll"
   },
   {
    "id": "tll:102",
    "jp": "#Scale[1.0]#Speed[5.0]明日こそはマスター#nと合流しましょう",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]Tomorrow, let's meet up#nwith the Master for sure.",
    "box": "tll"
   },
   {
    "id": "tll:103",
    "jp": "#Scale[1.0]#Speed[3.0]さあ！行きますわよ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Now! Off we go!",
    "box": "tll"
   },
   {
    "id": "tll:104",
    "jp": "#Scale[1.0]#Speed[3.0]着替えをしますわ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]We are changing clothes!",
    "box": "tll"
   },
   {
    "id": "tll:105",
    "jp": "#Scale[1.0]#Speed[3.0]「白槍」で買い物よ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]We are shopping#nat White Spear!",
    "box": "tll"
   },
   {
    "id": "tll:107",
    "jp": "#Scale[1.0]#Speed[3.0]セーブとロードを#nしますわよ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]We shall save#nand load!",
    "box": "tll"
   },
   {
    "id": "tll:108",
    "jp": "#Scale[1.0]#Speed[3.0]むむ…早く合流したい#nところですわね…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Mmm... I should like us#nto be reunited soon...",
    "box": "tll"
   },
   {
    "id": "tll:109",
    "jp": "#Scale[1.0]#Speed[4.0]仲間のステータスを#n見ます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]We'll look at#neveryone's status.",
    "box": "tll"
   },
   {
    "id": "tll:110",
    "jp": "#Scale[1.0]#Speed[4.0]色々な服に着替え#nます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]We'll change into all#nsorts of costumes.",
    "box": "tll"
   },
   {
    "id": "tll:113",
    "jp": "#Scale[1.0]#Speed[4.0]仲間の体力や#n服を回復します",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]We'll restore everyone's#nHP and mend their clothes.",
    "box": "tll"
   },
   {
    "id": "tll:115",
    "jp": "#Scale[1.0]#Speed[3.0]仲間の状態を#n確認するわ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]I'm checking how#neveryone's doing.",
    "box": "tll"
   },
   {
    "id": "tll:116",
    "jp": "#Scale[1.0]#Speed[3.0]着替えて戦闘を#n有利にするわよ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]We'll change clothes and#nget an edge in battle.",
    "box": "tll"
   },
   {
    "id": "tll:118",
    "jp": "#Scale[1.0]#Speed[3.0]部屋の数は有限なの！#n仕方ないのよ…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]We only have so many rooms!#nThere's no way around it...",
    "box": "tll"
   },
   {
    "id": "tll:119",
    "jp": "#Scale[1.0]#Speed[3.0]回復しようかな…#n悩むわ…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Should we heal up...?#nI can't decide...",
    "box": "tll"
   },
   {
    "id": "tll:121",
    "jp": "#Scale[1.0]#Speed[4.0]みんながどんな人か#nみようかな",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Maybe I'll see what#neverybody's like.",
    "box": "tll"
   },
   {
    "id": "tll:123",
    "jp": "#Scale[1.0]#Speed[4.0]お友達を#n増やそうかな…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Maybe we should make#nsome more friends...",
    "box": "tll"
   },
   {
    "id": "tll:125",
    "jp": "#Scale[1.0]#Speed[4.0]回復しようかな！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Maybe we should get all better!",
    "box": "tll"
   },
   {
    "id": "tll:133",
    "jp": "#Scale[1.0]#Speed[5.0]みんなのステータスを#n見ます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]We check#neveryone's status.",
    "box": "tll"
   },
   {
    "id": "tll:134",
    "jp": "#Scale[1.0]#Speed[5.0]着替えることが#nできます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]We can change#ncostumes here.",
    "box": "tll"
   },
   {
    "id": "tll:135",
    "jp": "#Scale[1.0]#Speed[5.0]新しい人員を募集#nします",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]We recruit#nsome new people.",
    "box": "tll"
   },
   {
    "id": "tll:136",
    "jp": "#Scale[1.0]#Speed[5.0]だれかと別れること#nが出来ます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]We can say goodbye#nto someone here.",
    "box": "tll"
   },
   {
    "id": "tll:137",
    "jp": "#Scale[1.0]#Speed[5.0]お金を払って#n回復できます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]We can pay money#nto be healed.",
    "box": "tll"
   },
   {
    "id": "tll:139",
    "jp": "#Scale[1.0]#Speed[3.0]仲間の装備やらを#n見るところ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]This is where you look at#neveryone's gear and such!",
    "box": "tll"
   },
   {
    "id": "tll:140",
    "jp": "#Scale[1.0]#Speed[3.0]服を着替える#nことができるわ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]You can change#nclothes here!",
    "box": "tll"
   },
   {
    "id": "tll:141",
    "jp": "#Scale[1.0]#Speed[3.0]新人を連れてくるわ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]I will bring in new recruits!",
    "box": "tll"
   },
   {
    "id": "tll:143",
    "jp": "#Scale[1.0]#Speed[3.0]ダメージを受けすぎた#n時はここよ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Taken too much damage?#nThis is the place!",
    "box": "tll"
   },
   {
    "id": "tll:144",
    "jp": "#Scale[1.0]#Speed[3.0]前のメニューに戻るわよ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Back to the previous menu!",
    "box": "tll"
   },
   {
    "id": "tll:145",
    "jp": "#Scale[1.0]#Speed[4.0]むむむ…こう、かな？",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Hmmm... Like this, maybe?",
    "box": "tll"
   },
   {
    "id": "tll:146",
    "jp": "#Scale[1.0]#Speed[4.0]えっと…えっと…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Um... Ummm...",
    "box": "tll"
   },
   {
    "id": "tll:147",
    "jp": "#Scale[1.0]#Speed[4.0]あっ！？#n当て布はどこ！？",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Oh!? Where did#nthe patch go!?",
    "box": "tll"
   },
   {
    "id": "tll:148",
    "jp": "#Scale[1.0]#Speed[4.0]よし、なんだかコツが…#nん？あれ…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Okay, I'm getting the hang...#nHm? Wait...",
    "box": "tll"
   },
   {
    "id": "tll:149",
    "jp": "#Scale[1.0]#Speed[4.0]えいっ…よし、#nこれなら…あ…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]There...! Okay, now this#nshould... Oh...",
    "box": "tll"
   },
   {
    "id": "tll:150",
    "jp": "#Scale[1.0]#Speed[4.0]っ！？危なかった…#n大丈夫、大丈夫…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Eek!? That was close...#nIt's fine, it's fine...",
    "box": "tll"
   },
   {
    "id": "tll:151",
    "jp": "#Scale[1.0]#Speed[4.0]もう任せて下さい！#nはっ…やぁっ…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Just leave it to me!#nHah... Yah...",
    "box": "tll"
   },
   {
    "id": "tll:152",
    "jp": "#Scale[1.0]#Speed[4.0]よしっと、こうして…#nうん、良い感じ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]There, and now like this...#nYes, looking good!",
    "box": "tll"
   },
   {
    "id": "tll:153",
    "jp": "#Scale[1.0]#Speed[4.0]～♪#n縫い止めはタワーの形です",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Hm-hm~ ♪ My last#nstitch is a tower!",
    "box": "tll"
   },
   {
    "id": "tll:154",
    "jp": "#Scale[1.0]#Speed[3.0]ええと…あれ？#nこういう時って…あれ？",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Let's see... Huh? What do you#ndo when it goes... Huh?",
    "box": "tll"
   },
   {
    "id": "tll:155",
    "jp": "#Scale[1.0]#Speed[3.0]これで…良い…よね？",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]This should... be okay... right?",
    "box": "tll"
   },
   {
    "id": "tll:156",
    "jp": "#Scale[1.0]#Speed[3.0]うわわっ！？穴が！#nこ、こうして塞いで…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Whoa!? There's a hole!#nI-I'll just close it up...",
    "box": "tll"
   },
   {
    "id": "tll:157",
    "jp": "#Scale[1.0]#Speed[3.0]よっと…よし…#nくっついたよ…ね？",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]And there... okay...#nIt's holding... right?",
    "box": "tll"
   },
   {
    "id": "tll:158",
    "jp": "#Scale[1.0]#Speed[3.0]うん、これで良いはず#n…このまま…このまま…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Yeah, this should do it...#nSteady... steady...",
    "box": "tll"
   },
   {
    "id": "tll:159",
    "jp": "#Scale[1.0]#Speed[3.0]お、私もやればできる#nじゃない…はは…ん？",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Hey, I can do it when I try!#nHa ha... Hm?",
    "box": "tll"
   },
   {
    "id": "tll:160",
    "jp": "#Scale[1.0]#Speed[3.0]ちょいちょいっと…#nよし、これでＯＫよ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Nip here, tuck there...#nOkay, that'll do it!",
    "box": "tll"
   },
   {
    "id": "tll:161",
    "jp": "#Scale[1.0]#Speed[3.0]ふふん…任せてよ！#nこういうのはこう…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Heh... Leave it to me!#nFor this, you just go...",
    "box": "tll"
   },
   {
    "id": "tll:162",
    "jp": "#Scale[1.0]#Speed[3.0]私も慣れたものよね…#nうん、完璧！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]I've got this down#nnow... Yep, perfect!",
    "box": "tll"
   },
   {
    "id": "tll:163",
    "jp": "#Scale[1.0]#Speed[4.0]えいっ！#nくっついたから良いよね！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Hi-yah!#nIt stuck, so it's all good!",
    "box": "tll"
   },
   {
    "id": "tll:164",
    "jp": "#Scale[1.0]#Speed[4.0]あれ、袖が３つ…？#n切っとこ…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Huh? Three sleeves...?#nSnip, snip...",
    "box": "tll"
   },
   {
    "id": "tll:165",
    "jp": "#Scale[1.0]#Speed[4.0]うわわっ！頭が出ない！#n…これ面白いかも",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Waah! My head won't come out!#n...This might be fun.",
    "box": "tll"
   },
   {
    "id": "tll:166",
    "jp": "#Scale[1.0]#Speed[4.0]む！…むむ？#nおお！なんか出来た！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Mm! ...Mmm?#nOoh! I made something!",
    "box": "tll"
   },
   {
    "id": "tll:167",
    "jp": "#Scale[1.0]#Speed[4.0]ふっふふ～ん♪#nこれで最強！あ、とれた",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Hm-hm-hmmm~ ♪#nThe strongest! Oh, it fell off.",
    "box": "tll"
   },
   {
    "id": "tll:168",
    "jp": "#Scale[1.0]#Speed[4.0]完璧！#n前だけだけどね！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Perfect!#nJust the front, though!",
    "box": "tll"
   },
   {
    "id": "tll:169",
    "jp": "#Scale[1.0]#Speed[4.0]ええ！？なんだか…#n普通にできちゃった",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Whaaat!? It came out...#nkinda normal.",
    "box": "tll"
   },
   {
    "id": "tll:170",
    "jp": "#Scale[1.0]#Speed[4.0]あれれ？なんでだろ…#nどこも取れないや",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Huh? How come...?#nNothing's coming off.",
    "box": "tll"
   },
   {
    "id": "tll:171",
    "jp": "#Scale[1.0]#Speed[4.0]おお！凄いよ！#n一回も糸切らずに出来た！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Ooh! Wow! I did it without#nsnapping the thread once!",
    "box": "tll"
   },
   {
    "id": "tll:172",
    "jp": "#Scale[1.0]#Speed[4.0]私、お裁縫得意なんです#nあら？針がどこかに…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]I am quite good at sewing.#nOh? Where is that needle...",
    "box": "tll"
   },
   {
    "id": "tll:173",
    "jp": "#Scale[1.0]#Speed[4.0]はい、これで完成…え？#nなんでバラバラに…？",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]There, all fini... Hm?#nWhy is it in pieces...?",
    "box": "tll"
   },
   {
    "id": "tll:174",
    "jp": "#Scale[1.0]#Speed[4.0]うーーん…針が通り難い#nので金槌を使いますね",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Hmm... The needle will not go#nthrough. I shall use a hammer.",
    "box": "tll"
   },
   {
    "id": "tll:175",
    "jp": "#Scale[1.0]#Speed[4.0]やりました！今回は糸を#n２リールで作業終了です",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]I did it! Only two reels#nof thread this time.",
    "box": "tll"
   },
   {
    "id": "tll:176",
    "jp": "#Scale[1.0]#Speed[4.0]できたんですが…#n布が余ってしまいました",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]It is finished, but...#nI have cloth left over.",
    "box": "tll"
   },
   {
    "id": "tll:177",
    "jp": "#Scale[1.0]#Speed[4.0]塞いでも塞いでも…#nなんで次々と穴が…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]However many I close,#nmore holes keep appearing...",
    "box": "tll"
   },
   {
    "id": "tll:178",
    "jp": "#Scale[1.0]#Speed[4.0]あら、アレンジした所が#nわからなく…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Oh my, I cannot tell where#nI added my own touches...",
    "box": "tll"
   },
   {
    "id": "tll:179",
    "jp": "#Scale[1.0]#Speed[4.0]なんだか普通に#nできてしまいました…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]It somehow came out#nperfectly ordinary...",
    "box": "tll"
   },
   {
    "id": "tll:180",
    "jp": "#Scale[1.0]#Speed[4.0]最近無難に完成して#nつまらないですね…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]They all turn out fine lately.#nHow very dull...",
    "box": "tll"
   },
   {
    "id": "tll:181",
    "jp": "#Scale[1.0]#Speed[5.0]頑張ります！あっ！？#n指を刺しちゃいました…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]I'll do my best! Oh!?#nI pricked my finger...",
    "box": "tll"
   },
   {
    "id": "tll:182",
    "jp": "#Scale[1.0]#Speed[5.0]な、なんとか…あっ！？#nボタンが…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]I-I think I've got... Oh!?#nThe button...",
    "box": "tll"
   },
   {
    "id": "tll:183",
    "jp": "#Scale[1.0]#Speed[5.0]よいしょ…あっ！？#n袖が塞がっちゃいました…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]Heave-ho... Oh!? I've sewn#nthe sleeve shut...",
    "box": "tll"
   },
   {
    "id": "tll:184",
    "jp": "#Scale[1.0]#Speed[5.0]あっ！？だ、大丈夫！#nまだ大丈夫です！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]Oh!? I-It's all right!#nIt's still all right!",
    "box": "tll"
   },
   {
    "id": "tll:185",
    "jp": "#Scale[1.0]#Speed[5.0]あっ！？こ、これ…#n付け足せばなんとか…！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]Oh!? M-Maybe if I#nadd a bit more here...!",
    "box": "tll"
   },
   {
    "id": "tll:186",
    "jp": "#Scale[1.0]#Speed[5.0]あっ！？………#nお金は私が出します…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]Oh!? .........#nI'll pay for it...",
    "box": "tll"
   },
   {
    "id": "tll:187",
    "jp": "#Scale[1.0]#Speed[5.0]どうにか…あっ！？#nまたやっちゃいました…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]Somehow or oth... Oh!?#nI did it again...",
    "box": "tll"
   },
   {
    "id": "tll:188",
    "jp": "#Scale[1.0]#Speed[5.0]上手く…できそう…#nあっ！？うう…そんな…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]It's going... well...#nOh!? Uuu... Oh, no...",
    "box": "tll"
   },
   {
    "id": "tll:189",
    "jp": "#Scale[1.0]#Speed[5.0]え！？あれ？…#nできちゃいました…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]Huh!? What? ...#nI actually did it...",
    "box": "tll"
   },
   {
    "id": "tll:190",
    "jp": "#Scale[1.0]#Speed[3.0]なんで私がこんな…#nブツブツ…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Why must I of all people...#n*grumble, grumble*",
    "box": "tll"
   },
   {
    "id": "tll:191",
    "jp": "#Scale[1.0]#Speed[3.0]こ、こうかしら？#nむむ…キーーーーー！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]L-Like this, perhaps?#nMmgh... Kyeeeeeh!",
    "box": "tll"
   },
   {
    "id": "tll:192",
    "jp": "#Scale[1.0]#Speed[3.0]ああ、もう……#nうぐ…解けちゃった…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Oh, for heaven's sake...#nUgh... It came undone...",
    "box": "tll"
   },
   {
    "id": "tll:193",
    "jp": "#Scale[1.0]#Speed[3.0]ふふ…ここをこう…#nほら！出来、て…ない…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Hee hee... This goes here...#nThere! All done... or... not...",
    "box": "tll"
   },
   {
    "id": "tll:194",
    "jp": "#Scale[1.0]#Speed[3.0]おかしいですわ！こんなに#nガッチリ縫ってるのに！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]How absurd! After I have#nsewn it so very tightly!",
    "box": "tll"
   },
   {
    "id": "tll:195",
    "jp": "#Scale[1.0]#Speed[3.0]やっ！ふんっ！そりゃ！#nよし！失敗ですわ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Yah! Hmph! Take that!#nGood! It is a failure!",
    "box": "tll"
   },
   {
    "id": "tll:196",
    "jp": "#Scale[1.0]#Speed[3.0]うぬ…むむ…#nあ、できた？できましたわ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Grr... Mmgh...#nOh, is it done? It is done!",
    "box": "tll"
   },
   {
    "id": "tll:197",
    "jp": "#Scale[1.0]#Speed[3.0]よし！よーーーし！#nできましたわーーー！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Yes! Yesss!#nI have done iiit!",
    "box": "tll"
   },
   {
    "id": "tll:198",
    "jp": "#Scale[1.0]#Speed[3.0]この程度、おちゃのこ#n茶飯ですわ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]A trifle like this is#na piece of pie for me!",
    "box": "tll"
   },
   {
    "id": "tll:199",
    "jp": "#Scale[1.0]#Speed[4.0]普通にお買い物をして#n頂けます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Here you can simply#nbuy what you like.",
    "box": "tll"
   },
   {
    "id": "tll:200",
    "jp": "#Scale[1.0]#Speed[4.0]性能を確かめてから#nお買い上げ頂けます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Try it on and see what it#ndoes before you buy.",
    "box": "tll"
   },
   {
    "id": "tll:201",
    "jp": "#Scale[1.0]#Speed[4.0]不要なもの#nを買取りいたしますよ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]We'll buy whatever#nyou don't need.",
    "box": "tll"
   },
   {
    "id": "tll:202",
    "jp": "#Scale[1.0]#Speed[4.0]お客さん自身が#nコスチュームを作ります",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Here our customers craft#ncostumes for themselves.",
    "box": "tll"
   },
   {
    "id": "tll:203",
    "jp": "#Scale[1.0]#Speed[4.0]破れたコスチュームを#n直すサービスです",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]We offer a service that#nmends torn costumes.",
    "box": "tll"
   },
   {
    "id": "tll:204",
    "jp": "#Scale[1.0]#Speed[4.0]一人一人丁寧に#n直…治します",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]I mend... I mean, heal each#nperson with great care.",
    "box": "tll"
   },
   {
    "id": "tll:205",
    "jp": "#Scale[1.0]#Speed[4.0]怪我をしている人#n全員を一気に治します",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]I'll heal everyone who's#nhurt, all in one go.",
    "box": "tll"
   },
   {
    "id": "tll:206",
    "jp": "#Scale[1.0]#Speed[4.0]疲れが吹っ飛ぶ良い#n薬があるの…ふふふ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]I have a lovely medicine that#nblows fatigue away... Hehehe.",
    "box": "tll"
   },
   {
    "id": "tll:207",
    "jp": "#Scale[1.0]#Speed[4.0]色々考えるのが面倒な#n方はこれで決まりです",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]If thinking it over is a bore,#nthis is the one for you.",
    "box": "tll"
   },
   {
    "id": "tll:208",
    "jp": "#Scale[1.0]#Speed[4.0]毎度ありがとうございます#nふふふ…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Thank you for your business.#nHehehe...",
    "box": "tll"
   },
   {
    "id": "tll:209",
    "jp": "#Scale[1.0]#Speed[4.0]お金が無いんですか？#n貧乏なことで…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]You haven't any money?#nMy, such poverty...",
    "box": "tll"
   },
   {
    "id": "tll:210",
    "jp": "#Scale[1.0]#Speed[4.0]皆元気じゃないですか…#nつまんない…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]But you're all healthy...#nHow boring...",
    "box": "tll"
   },
   {
    "id": "tll:216",
    "jp": "#Scale[0.75]#Speed[0]このイベントを発生させますか？",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]Shall we start this event?",
    "box": "tll"
   },
   {
    "id": "tll:217",
    "jp": "#Scale[0.75]#Speed[0]このダンジョンを探索しますか？",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]Shall we explore this dungeon?",
    "box": "tll"
   },
   {
    "id": "tll:218",
    "jp": "#Scale[0.75]#Speed[0]攻撃をしかけますよ？",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We're going to attack, okay?",
    "box": "tll"
   },
   {
    "id": "tll:219",
    "jp": "#Scale[0.75]#Speed[0]防衛に出ます…よね？",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We're going to defend... right?",
    "box": "tll"
   },
   {
    "id": "tll:220",
    "jp": "#Scale[1.0]#Speed[4.0]進行状況をセーブします",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]This saves your progress.",
    "box": "tll"
   },
   {
    "id": "tll:221",
    "jp": "#Scale[1.0]#Speed[4.0]セーブしてあるデータを#nロードします",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]This loads your#nsaved data.",
    "box": "tll"
   },
   {
    "id": "tll:222",
    "jp": "#Scale[1.0]#Speed[4.0]色々な設定を変更できる#n…はずです",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]You can change all kinds of#noptions... I'm pretty sure.",
    "box": "tll"
   },
   {
    "id": "tll:223",
    "jp": "#Scale[1.0]#Speed[4.0]一つ前のメニューに#nもどります",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]This goes back to#nthe previous menu.",
    "box": "tll"
   },
   {
    "id": "tll:224",
    "jp": "#Scale[1.0]#Speed[4.0]持っている服を合成して#n強くできます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Use crafting to make#nyour costumes stronger.",
    "box": "tll"
   },
   {
    "id": "tll:225",
    "jp": "#Scale[1.0]#Speed[4.0]色々なアイテムを合成で#n作ります",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Here we craft all#nsorts of items.",
    "box": "tll"
   },
   {
    "id": "tll:226",
    "jp": "#Scale[0.75]#Speed[0]イベントを発生させるわね？",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We're starting the event, right?",
    "box": "tll"
   },
   {
    "id": "tll:227",
    "jp": "#Scale[0.75]#Speed[0]この迷宮を探索するわよ？",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We're exploring this dungeon, okay?",
    "box": "tll"
   },
   {
    "id": "tll:228",
    "jp": "#Scale[0.75]#Speed[0]この区に攻め込むのね？",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]So we're invading this ward?",
    "box": "tll"
   },
   {
    "id": "tll:229",
    "jp": "#Scale[0.75]#Speed[0]防衛に出るわよね？",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We're going out to defend, right?",
    "box": "tll"
   },
   {
    "id": "tll:230",
    "jp": "#Scale[1.0]#Speed[3.0]セーブができるわ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]You can save here.",
    "box": "tll"
   },
   {
    "id": "tll:231",
    "jp": "#Scale[1.0]#Speed[3.0]やっちゃった時は#nここでロードね",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]When you've messed up,#nthis is where you load.",
    "box": "tll"
   },
   {
    "id": "tll:232",
    "jp": "#Scale[1.0]#Speed[3.0]色々環境設定できるわ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]You can set all sorts of options.",
    "box": "tll"
   },
   {
    "id": "tll:233",
    "jp": "#Scale[1.0]#Speed[3.0]前の画面に戻るわ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Back to the previous screen.",
    "box": "tll"
   },
   {
    "id": "tll:234",
    "jp": "#Scale[1.0]#Speed[3.0]服を合成して#nパワーアップよ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Craft costumes and#npower them up!",
    "box": "tll"
   },
   {
    "id": "tll:235",
    "jp": "#Scale[1.0]#Speed[3.0]有効なアイテムを#n作りましょうね",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Let's make some#nuseful items.",
    "box": "tll"
   },
   {
    "id": "tll:236",
    "jp": "#Scale[0.75]#Speed[0]ここに移動するね？",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We're going here, right?",
    "box": "tll"
   },
   {
    "id": "tll:237",
    "jp": "#Scale[0.75]#Speed[0]おお！ここを探検だね？",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]Ooh! We're exploring here, right?",
    "box": "tll"
   },
   {
    "id": "tll:238",
    "jp": "#Scale[0.75]#Speed[0]攻撃するんだね？",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We're gonna attack, right?",
    "box": "tll"
   },
   {
    "id": "tll:239",
    "jp": "#Scale[0.75]#Speed[0]うわ！？防御しなきゃ！",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]Waaah!? We gotta defend!",
    "box": "tll"
   },
   {
    "id": "tll:240",
    "jp": "#Scale[1.0]#Speed[4.0]セーブっていうのが#nできるみたいだよ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Looks like you can do#nthis \"save\" thing!",
    "box": "tll"
   },
   {
    "id": "tll:241",
    "jp": "#Scale[1.0]#Speed[4.0]ロードができます…#nだって",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]You can load here...#nThat's what it says!",
    "box": "tll"
   },
   {
    "id": "tll:242",
    "jp": "#Scale[1.0]#Speed[4.0]変更できるらしいけど#nやらなくても大丈夫だよ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]They say you can change stuff,#nbut you don't have to!",
    "box": "tll"
   },
   {
    "id": "tll:243",
    "jp": "#Scale[1.0]#Speed[4.0]前にもどるね",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Let's go back, okay?",
    "box": "tll"
   },
   {
    "id": "tll:244",
    "jp": "#Scale[1.0]#Speed[4.0]お裁縫で服を#nパワーアップだよ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]We power up clothes#nwith some sewing!",
    "box": "tll"
   },
   {
    "id": "tll:245",
    "jp": "#Scale[1.0]#Speed[4.0]アイテムを作るの#nこれ好きなんだ～♪",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Making items...#nI love this part~ ♪",
    "box": "tll"
   },
   {
    "id": "tll:246",
    "jp": "#Scale[0.75]#Speed[0]このイベントを発生させますね？",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We shall start this event, yes?",
    "box": "tll"
   },
   {
    "id": "tll:247",
    "jp": "#Scale[0.75]#Speed[0]この迷宮を探索しますか？",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]Shall we explore this dungeon?",
    "box": "tll"
   },
   {
    "id": "tll:248",
    "jp": "#Scale[0.75]#Speed[0]戦闘準備致しますね？",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]Shall I prepare us for battle?",
    "box": "tll"
   },
   {
    "id": "tll:249",
    "jp": "#Scale[0.75]#Speed[0]防衛準備を致しますね？",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]Shall I prepare our defenses?",
    "box": "tll"
   },
   {
    "id": "tll:250",
    "jp": "#Scale[1.0]#Speed[4.0]セーブができます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]You may save here.",
    "box": "tll"
   },
   {
    "id": "tll:251",
    "jp": "#Scale[1.0]#Speed[4.0]ロードができます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]You may load here.",
    "box": "tll"
   },
   {
    "id": "tll:252",
    "jp": "#Scale[1.0]#Speed[4.0]各種設定が可能です",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Here you may#nadjust the options.",
    "box": "tll"
   },
   {
    "id": "tll:254",
    "jp": "#Scale[1.0]#Speed[4.0]服を強化します#n私得意なんですよ♪",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]I strengthen our clothes.#nIt is a talent of mine. ♪",
    "box": "tll"
   },
   {
    "id": "tll:255",
    "jp": "#Scale[1.0]#Speed[4.0]アイテムを合成し#n新しい物を作り出します",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Items are crafted into#nsomething entirely new.",
    "box": "tll"
   },
   {
    "id": "tll:256",
    "jp": "#Scale[0.75]#Speed[0]これを発生させますか？",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]Shall we start this one?",
    "box": "tll"
   },
   {
    "id": "tll:257",
    "jp": "#Scale[0.75]#Speed[0]ここを探索しますか？",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]Shall we explore here?",
    "box": "tll"
   },
   {
    "id": "tll:258",
    "jp": "#Scale[0.75]#Speed[0]この区を攻めますか？",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]Shall we attack this ward?",
    "box": "tll"
   },
   {
    "id": "tll:259",
    "jp": "#Scale[0.75]#Speed[0]防衛しますよね？",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We're going to defend, aren't we?",
    "box": "tll"
   },
   {
    "id": "tll:260",
    "jp": "#Scale[1.0]#Speed[5.0]セーブします#nしないと大変です",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]This is for saving.#nIt's awful if you don't...",
    "box": "tll"
   },
   {
    "id": "tll:261",
    "jp": "#Scale[1.0]#Speed[5.0]ロードします#n失敗したらこっちです",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]This is for loading.#nIt's for when you fail...",
    "box": "tll"
   },
   {
    "id": "tll:262",
    "jp": "#Scale[1.0]#Speed[5.0]設定変更できます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]You can change the options.",
    "box": "tll"
   },
   {
    "id": "tll:263",
    "jp": "#Scale[1.0]#Speed[5.0]前のメニューに#n戻ることができます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]You can go back to#nthe previous menu.",
    "box": "tll"
   },
   {
    "id": "tll:264",
    "jp": "#Scale[1.0]#Speed[5.0]服を合成します#n強くなるはずです",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]We craft costumes here.#nThey should get stronger.",
    "box": "tll"
   },
   {
    "id": "tll:265",
    "jp": "#Scale[1.0]#Speed[5.0]アイテムを合成します#n良い物が出来るといいな…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]We craft items here. I hope#nwe get something good...",
    "box": "tll"
   },
   {
    "id": "tll:266",
    "jp": "#Scale[0.75]#Speed[0]さあ！行きますわよ！",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]Now! Off we go!",
    "box": "tll"
   },
   {
    "id": "tll:267",
    "jp": "#Scale[0.75]#Speed[0]探索開始ですわね？",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We begin exploring, correct?",
    "box": "tll"
   },
   {
    "id": "tll:268",
    "jp": "#Scale[0.75]#Speed[0]攻撃をしかけるんですの？",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]Do you intend to attack?",
    "box": "tll"
   },
   {
    "id": "tll:269",
    "jp": "#Scale[0.75]#Speed[0]もちろん防衛しますわよね？",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]Naturally we shall defend, yes?",
    "box": "tll"
   },
   {
    "id": "tll:270",
    "jp": "#Scale[1.0]#Speed[3.0]セーブしますわ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]I shall save!",
    "box": "tll"
   },
   {
    "id": "tll:271",
    "jp": "#Scale[1.0]#Speed[3.0]ロードができますわ！",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]You may load here!",
    "box": "tll"
   },
   {
    "id": "tll:272",
    "jp": "#Scale[1.0]#Speed[3.0]なんだか色々設定#nできるようですわ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]It seems one can adjust#nall sorts of options.",
    "box": "tll"
   },
   {
    "id": "tll:273",
    "jp": "#Scale[1.0]#Speed[3.0]前にもどります",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]This goes back.",
    "box": "tll"
   },
   {
    "id": "tll:274",
    "jp": "#Scale[1.0]#Speed[3.0]服を強化しますわ#nまあ、なんとかなるでしょ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]I shall strengthen the clothes.#nOh, it will work out somehow.",
    "box": "tll"
   },
   {
    "id": "tll:275",
    "jp": "#Scale[1.0]#Speed[3.0]アイテムをちゃちゃっと#n作りますわ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]I shall whip up#nsome items in a jiffy.",
    "box": "tll"
   },
   {
    "id": "tll:276",
    "jp": "#Scale[0.75]#Speed[0]イベントを見ますか？",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]Shall we watch the event?",
    "box": "tll"
   },
   {
    "id": "tll:277",
    "jp": "#Scale[0.75]#Speed[0]探索を始めますか？",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]Shall we start exploring?",
    "box": "tll"
   },
   {
    "id": "tll:278",
    "jp": "#Scale[0.75]#Speed[0]攻撃をしかけます",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We're going to attack.",
    "box": "tll"
   },
   {
    "id": "tll:279",
    "jp": "#Scale[0.75]#Speed[0]防衛に出ますか？",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]Shall we go out and defend?",
    "box": "tll"
   },
   {
    "id": "tll:282",
    "jp": "#Scale[1.0]#Speed[4.0]設定を変更できます",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]You can change the options.",
    "box": "tll"
   },
   {
    "id": "tll:286",
    "jp": "#Scale[0.75]#Speed[0]イベントを発生させるわ",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]I'm starting the event.",
    "box": "tll"
   },
   {
    "id": "tll:287",
    "jp": "#Scale[0.75]#Speed[0]この迷宮を探索するわ",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We're exploring this dungeon.",
    "box": "tll"
   },
   {
    "id": "tll:288",
    "jp": "#Scale[0.75]#Speed[0]この区に攻め込むわね？",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We're invading this ward, right?",
    "box": "tll"
   },
   {
    "id": "tll:289",
    "jp": "#Scale[0.75]#Speed[0]防衛に出るわ！",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We're going out to defend!",
    "box": "tll"
   },
   {
    "id": "tll:294",
    "jp": "#Scale[1.0]#Speed[3.0]服を合成して#nパワーアップするわね",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]We'll craft costumes and#npower them up.",
    "box": "tll"
   },
   {
    "id": "tll:295",
    "jp": "#Scale[1.0]#Speed[3.0]有効なアイテムを#n作りましょ…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]Let's make some#nuseful items...",
    "box": "tll"
   },
   {
    "id": "tll:297",
    "jp": "#Scale[0.75]#Speed[0]ここを探検だね？",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We're exploring here, right?",
    "box": "tll"
   },
   {
    "id": "tll:299",
    "jp": "#Scale[0.75]#Speed[0]防御しなきゃ！",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We gotta defend!",
    "box": "tll"
   },
   {
    "id": "tll:300",
    "jp": "#Scale[1.0]#Speed[4.0]セーブします…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]We save here...",
    "box": "tll"
   },
   {
    "id": "tll:301",
    "jp": "#Scale[1.0]#Speed[4.0]ロードができます…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]We can load here...",
    "box": "tll"
   },
   {
    "id": "tll:302",
    "jp": "#Scale[1.0]#Speed[4.0]設定が#n変更できるらしいよ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]They say you can#nchange the options.",
    "box": "tll"
   },
   {
    "id": "tll:304",
    "jp": "#Scale[1.0]#Speed[4.0]お裁縫で服を#nパワーアップするよ",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]We're powering up clothes#nwith some sewing.",
    "box": "tll"
   },
   {
    "id": "tll:305",
    "jp": "#Scale[1.0]#Speed[4.0]アイテムを作るの#n…マスター…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]Making items...#n...Master...",
    "box": "tll"
   },
   {
    "id": "tll:306",
    "jp": "#Scale[0.75]#Speed[0]イベントを発生させます",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We shall start the event.",
    "box": "tll"
   },
   {
    "id": "tll:307",
    "jp": "#Scale[0.75]#Speed[0]この迷宮を探索します",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We shall explore this dungeon.",
    "box": "tll"
   },
   {
    "id": "tll:308",
    "jp": "#Scale[0.75]#Speed[0]戦闘準備を開始します",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We begin preparing for battle.",
    "box": "tll"
   },
   {
    "id": "tll:309",
    "jp": "#Scale[0.75]#Speed[0]防衛準備を致します",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]I shall prepare our defenses.",
    "box": "tll"
   },
   {
    "id": "tll:310",
    "jp": "#Scale[1.0]#Speed[4.0]セーブをします",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]I shall save.",
    "box": "tll"
   },
   {
    "id": "tll:311",
    "jp": "#Scale[1.0]#Speed[4.0]ロードをします",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]I shall load.",
    "box": "tll"
   },
   {
    "id": "tll:314",
    "jp": "#Scale[1.0]#Speed[4.0]服を強化します",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]I strengthen our clothes.",
    "box": "tll"
   },
   {
    "id": "tll:319",
    "jp": "#Scale[0.75]#Speed[0]防衛します",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We're going to defend.",
    "box": "tll"
   },
   {
    "id": "tll:320",
    "jp": "#Scale[1.0]#Speed[5.0]セーブします",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]We save here.",
    "box": "tll"
   },
   {
    "id": "tll:321",
    "jp": "#Scale[1.0]#Speed[5.0]ロードします",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]We load here.",
    "box": "tll"
   },
   {
    "id": "tll:324",
    "jp": "#Scale[1.0]#Speed[5.0]服を合成します",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]We craft costumes.",
    "box": "tll"
   },
   {
    "id": "tll:325",
    "jp": "#Scale[1.0]#Speed[5.0]アイテムを合成します",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[5.0]We craft items.",
    "box": "tll"
   },
   {
    "id": "tll:326",
    "jp": "#Scale[0.75]#Speed[0]さあ！行きますわ！",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]Now! We are off!",
    "box": "tll"
   },
   {
    "id": "tll:327",
    "jp": "#Scale[0.75]#Speed[0]探索開始ですわ！",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We begin exploring!",
    "box": "tll"
   },
   {
    "id": "tll:328",
    "jp": "#Scale[0.75]#Speed[0]攻撃をしかけますわ！",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We are launching an attack!",
    "box": "tll"
   },
   {
    "id": "tll:329",
    "jp": "#Scale[0.75]#Speed[0]防衛しますわよね！？",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We are defending, are we not!?",
    "box": "tll"
   },
   {
    "id": "tll:334",
    "jp": "#Scale[1.0]#Speed[3.0]服を強化しますわ#nまあ、なんとかなるでしょう…",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[3.0]I shall strengthen the clothes.#nWell, it will work out... surely.",
    "box": "tll"
   },
   {
    "id": "tll:336",
    "jp": "#Scale[0.75]#Speed[0]イベントを発生させます#n星がメインシナリオで#nハートが個別シナリオ#nだそうです",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]This starts an event.#nStars are the main scenario,#nhearts are personal scenarios,#nor so I'm told.",
    "box": "tll"
   },
   {
    "id": "tll:337",
    "jp": "#Scale[0.75]#Speed[0]この区にある迷宮を#n探索できます#nアイテムが手に入ったり#nレベルアップできるかも…",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We can explore the dungeon#nin this ward. We might find#nitems or gain some#nlevels...",
    "box": "tll"
   },
   {
    "id": "tll:338",
    "jp": "#Scale[0.75]#Speed[0]この区で戦い#n支配力を奪う事ができます#n支配力が０になると#nその区を占領できます",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We fight here to take control#nfrom the enemy. When enemy#ncontrol hits 0, the ward is ours.",
    "box": "tll"
   },
   {
    "id": "tll:339",
    "jp": "#Scale[0.75]#Speed[0]この区にお金を使うことで#n収入を増やせます#n一日毎の収入が増える#nってことらしいです",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We can spend money on this#nward to raise its income.#nThat means we earn more#nevery day, it seems.",
    "box": "tll"
   },
   {
    "id": "tll:340",
    "jp": "#Scale[0.75]#Speed[0]この区の支配力をお金で#n回復する事ができます#n私達が占領している区のみ#nできる荒業…です",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We can restore this ward's#ncontrol with money. It's a#ndrastic measure, just for#nwards we occupy...",
    "box": "tll"
   },
   {
    "id": "tll:341",
    "jp": "#Scale[0.75]#Speed[0]重要文化財が無い区#nでは建物を建てたり壊したり#nできます#n色々な効果がありますよ",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]In wards without a cultural#ntreasure, we can put up and#ntear down buildings. They#nhave all kinds of effects!",
    "box": "tll"
   },
   {
    "id": "tll:342",
    "jp": "#Scale[0.75]#Speed[0]イベントを発生させるわ#n星がメインシナリオで#nハートが個別シナリオ#nってことみたい",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]This starts an event.#nStars are the main scenario,#nhearts are personal scenarios.#nThat's the idea, I guess.",
    "box": "tll"
   },
   {
    "id": "tll:343",
    "jp": "#Scale[0.75]#Speed[0]この区にある迷宮を#n探索できるわ#nアイテムが手に入れたり#n修行もできるわ",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We can explore the dungeon#nin this ward. We can pick up#nitems and get some#ntraining in, too.",
    "box": "tll"
   },
   {
    "id": "tll:344",
    "jp": "#Scale[0.75]#Speed[0]この区で戦闘して#n私達の支配力を増やせるわ#n支配力が０になると#nその区を完全に占領できるの",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We fight here to raise#nour control. When the#nenemy's control hits 0,#nthe whole ward is ours.",
    "box": "tll"
   },
   {
    "id": "tll:345",
    "jp": "#Scale[0.75]#Speed[0]この区にお金で色々して#n収入を増やせるわ#n一日毎の収入が増える#nってことね",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We do this and that with#nmoney in this ward to raise#nits income. That means more#nevery single day, see?",
    "box": "tll"
   },
   {
    "id": "tll:346",
    "jp": "#Scale[0.75]#Speed[0]この区の支配力をお金で#n回復する事ができるわ#n私達が占領している区だけで#n実行可能なのよ",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We can restore this ward's#ncontrol with money. It only#nworks in wards that we#noccupy, you know.",
    "box": "tll"
   },
   {
    "id": "tll:347",
    "jp": "#Scale[0.75]#Speed[0]重要文化財が無い区#nでは建物を建てたり壊したり#nできるの#n色々有利な事が起きるわよ",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]In wards without a cultural#ntreasure, we can put up and#ntear down buildings. It gives#nus all sorts of advantages.",
    "box": "tll"
   },
   {
    "id": "tll:348",
    "jp": "#Scale[0.75]#Speed[0]イベントが発生するよ！#n星がメインシナリオで#nハートが個別シナリオ#nなんだって！",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]An event's gonna start!#nStars are the main scenario#nand hearts are personal#nscenarios! That's what I heard!",
    "box": "tll"
   },
   {
    "id": "tll:349",
    "jp": "#Scale[0.75]#Speed[0]この区にある迷宮を#n探検するよ！#nお宝を手に入れたり#nモンスターと戦うの！",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We're gonna explore the#ndungeon in this ward! We get#ntreasure and fight#nmonsters!",
    "box": "tll"
   },
   {
    "id": "tll:350",
    "jp": "#Scale[0.75]#Speed[0]この区で戦って#nピヨ達の支配力を増やすの！#n支配力ゼロ！で#n完全に占領だよ！",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We fight here and get#nmore control for Piyo and#nfriends! Enemy control#nzero! Then it's all, all ours!",
    "box": "tll"
   },
   {
    "id": "tll:351",
    "jp": "#Scale[0.75]#Speed[0]この区にお金を使って#n収入を増やせるの#n長い目でみるとお得…#nなんだって！",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We use money on this ward and#nits income goes up! It's a#ngood deal in the long run...#nThat's what they say!",
    "box": "tll"
   },
   {
    "id": "tll:352",
    "jp": "#Scale[0.75]#Speed[0]お金の力で支配力を#n回復できるんだよ！#nピヨ達の区だけで#nできる必殺技なんだよ！",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We can restore control with#nthe power of money! It's a#nspecial move just for wards#nof Piyo and friends!",
    "box": "tll"
   },
   {
    "id": "tll:353",
    "jp": "#Scale[0.75]#Speed[0]有名なものが建って無い#n区に建物を建てたり壊したり#nできるんだよ！#n色々な効果があるんだよ！",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]If a ward's got nothing#nfamous, we can put up#nbuildings and knock 'em down!#nThey do all kinds of stuff!",
    "box": "tll"
   },
   {
    "id": "tll:354",
    "jp": "#Scale[0.75]#Speed[0]イベントを発生させます#n星がメインシナリオで#nハートが個別シナリオ#nになります",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]This starts an event.#nStars mark the main scenario;#nhearts mark personal#nscenarios.",
    "box": "tll"
   },
   {
    "id": "tll:355",
    "jp": "#Scale[0.75]#Speed[0]この区にある迷宮を#n探索します#nアイテムを入手できますし#nレベル上げも可能です",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We explore the dungeon in#nthis ward. We can obtain#nitems, and gain levels#nas well.",
    "box": "tll"
   },
   {
    "id": "tll:356",
    "jp": "#Scale[0.75]#Speed[0]この区で戦闘して#n自軍の支配力を増加させます#n支配力が０になると#nその区を完全に占領できます",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We fight in this ward to increase#nour control. When enemy control#nhits 0, the ward is entirely ours.",
    "box": "tll"
   },
   {
    "id": "tll:357",
    "jp": "#Scale[0.75]#Speed[0]この区に投資して#n収入を増やす事ができます#n長期的に見て非常に#nお得ですよ",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We can invest in this ward#nto raise its income. In the#nlong term, it is a very#ngood bargain.",
    "box": "tll"
   },
   {
    "id": "tll:358",
    "jp": "#Scale[0.75]#Speed[0]この区に根回しして#n支配力を回復します#n占領している区だけで#n実行可能です",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We pull strings in this ward#nto restore our control. This#nis possible only in wards#nwe occupy.",
    "box": "tll"
   },
   {
    "id": "tll:359",
    "jp": "#Scale[0.75]#Speed[0]重要文化財が無い区#nでは建物を建てたり壊したり#nできます#n色々有利な効果がありますよ",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]In wards without a cultural#ntreasure, we may raise and#ndemolish buildings. They have#nvarious useful effects.",
    "box": "tll"
   },
   {
    "id": "tll:360",
    "jp": "#Scale[0.75]#Speed[0]イベントを発生させます#n星がメインシナリオで#nハートが個別シナリオ#nです",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]This starts an event.#nStars are for the main#nscenario, and hearts are#nfor personal scenarios.",
    "box": "tll"
   },
   {
    "id": "tll:361",
    "jp": "#Scale[0.75]#Speed[0]この区にある迷宮を#n探索可能です#nアイテムを入手したり#nできます",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We can explore the dungeon#nin this ward. We can find#nitems there, and so on.",
    "box": "tll"
   },
   {
    "id": "tll:362",
    "jp": "#Scale[0.75]#Speed[0]この区で戦闘して#nこちらの支配力を増やします#n相手の支配力が０になると#n区を完全に占領したことに…",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We fight in this ward to#nbuild up our control. If the#nenemy's control reaches 0,#nthe ward is all ours...",
    "box": "tll"
   },
   {
    "id": "tll:363",
    "jp": "#Scale[0.75]#Speed[0]この区に投資して#n収入を増やせます#n後々効いてきますよ",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We can invest in this ward#nto raise its income. It#nreally pays off later on.",
    "box": "tll"
   },
   {
    "id": "tll:364",
    "jp": "#Scale[0.75]#Speed[0]この区の支配力を#n回復する事ができます#nお金が必要です",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We can restore our control#nof this ward. It does take#nmoney, though.",
    "box": "tll"
   },
   {
    "id": "tll:365",
    "jp": "#Scale[0.75]#Speed[0]重要文化財が無い区#nでは建物を建てたり壊したり#nできるようです#n回復施設を…ケホッ",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]In wards without a cultural#ntreasure, it seems we can#nbuild and demolish. Perhaps#na healing place... *cough*",
    "box": "tll"
   },
   {
    "id": "tll:366",
    "jp": "#Scale[0.75]#Speed[0]イベントが発生しますわ#n星がメインシナリオで#nハートが個別シナリオ#nらしいですわ",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]An event shall begin. Stars#nare the main scenario, and#nhearts are the personal#nscenarios, it would seem.",
    "box": "tll"
   },
   {
    "id": "tll:367",
    "jp": "#Scale[0.75]#Speed[0]この区の迷宮を探検#nしますわ！#nアイテムをゲットしたり#nモンスターと戦うのです！",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We shall explore this ward's#ndungeon! We acquire items#nand do battle with monsters!",
    "box": "tll"
   },
   {
    "id": "tll:368",
    "jp": "#Scale[0.75]#Speed[0]この区で戦闘して#n支配力を奪いますわ！#n相手の支配力が０になると#n区を完全に掌握できるのよ！",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We fight in this ward and#nwrest control from the#nenemy! When theirs reaches#n0, the ward is wholly ours!",
    "box": "tll"
   },
   {
    "id": "tll:369",
    "jp": "#Scale[0.75]#Speed[0]この区に投資して#n収入を増やす事ができますわ#nお金は大事ですわよ…",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We can invest in this ward#nto raise its income. Money#nis important, you know...",
    "box": "tll"
   },
   {
    "id": "tll:370",
    "jp": "#Scale[0.75]#Speed[0]この区の人間に働きかけて#n支配力を回復しますわ#n占領している区だけで#nできる技ですわ",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]We appeal to the people of#nthis ward to restore control.#nIt is a technique only for#nwards we occupy.",
    "box": "tll"
   },
   {
    "id": "tll:371",
    "jp": "#Scale[0.75]#Speed[0]重要文化財が無い区#nでは建物を建てたり壊したり#nできますわ！#nシブヤには無理ってことね！",
-   "en": "",
+   "en": "#Scale[0.75]#Speed[0]In wards without a cultural#ntreasure, we can raise and#ndemolish buildings! Which#nrules out Shibuya!",
    "box": "tll"
   },
   {
    "id": "tll:372",
    "jp": "#Scale[1.0]#Speed[4.0]最近布が足りなくて#n直せないんです……},[cr][cr][lf]/*373*/{",
-   "en": "",
+   "en": "#Scale[1.0]#Speed[4.0]We've been short on cloth#nlately, so I can't mend...",
    "box": "tll"
   }
  ]

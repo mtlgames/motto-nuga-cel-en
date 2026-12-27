@@ -3,573 +3,573 @@
   {
    "id": "ev37:72",
    "jp": "マスター危ないっ！！",
-   "en": "",
+   "en": "Master, look out!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev37:83",
    "jp": "あらら…ウェル、#n派手にやったわねぇ…",
-   "en": "",
+   "en": "Oh dearie me... Wel,#nyou really went all out...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev37:84",
    "jp": "これでレッドランス軍も全滅…#nか。あっけないものね…",
-   "en": "",
+   "en": "So that's the end of Red Lance,#ntoo... Well, that was quick...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev37:87",
    "jp": "パレットよ…",
-   "en": "",
+   "en": "Palette...",
    "box": "dialogue",
    "speaker": "ザンビ"
   },
   {
    "id": "ev37:89",
    "jp": "ザ、ザンビ様！！",
-   "en": "",
+   "en": "L-Lord Zanbi!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev37:91",
    "jp": "人間の最大勢力も滅んだ…。#nこれからは魔族のカオス#nカルチャーの新時代だ…",
-   "en": "",
+   "en": "The mightiest power of mankind#nhas fallen... Now dawns a new age,#nthe Chaos Culture of demonkind...",
    "box": "dialogue",
    "speaker": "ザンビ"
   },
   {
    "id": "ev37:92",
    "jp": "全軍に告げよ！　これから#n人間界を、我が力で#n屈服させる！",
-   "en": "",
+   "en": "Tell all my hosts! From this#nday, the human world shall#nkneel before my might!",
    "box": "dialogue",
    "speaker": "ザンビ"
   },
   {
    "id": "ev37:93",
    "jp": "攻めて攻めて攻めまくれ！！",
-   "en": "",
+   "en": "Attack, attack, and attack again!!",
    "box": "dialogue",
    "speaker": "ザンビ"
   },
   {
    "id": "ev37:95",
    "jp": "おお！！　#nザンビ！　ザンビ！　ザンビ！",
-   "en": "",
+   "en": "Yeaaah!! Zanbi! Zanbi! Zanbi!",
    "box": "dialogue",
    "speaker": "一同"
   },
   {
    "id": "ev37:104",
    "jp": "うぅ…",
-   "en": "",
+   "en": "Ohh...",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "マヤ"
   },
   {
    "id": "ev37:106",
    "jp": "目が覚めたようね…",
-   "en": "",
+   "en": "You are awake, I see...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev37:108",
    "jp": "#Kn[0,0]ルゥ…ちゃん…、っ！！　#nこ、ここは！？",
-   "en": "",
+   "en": "#Kn[0,0]Ruu-chan...? Ah!! Wh-Where are we!?",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "マヤ"
   },
   {
    "id": "ev37:109",
    "jp": "#Kn[0,9999]ここはシブヤ区の本拠地だった#nところよ",
-   "en": "",
+   "en": "#Kn[0,9999]This is what used to be the#nheadquarters of Shibuya Ward.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev37:112",
    "jp": "うう…#nどうやら私達はあの尋問の後…",
-   "en": "",
+   "en": "Ohh... It seems that after#nthe interrogation, we...",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "セレナ"
   },
   {
    "id": "ev37:118",
    "jp": "ほえ？　ココは…",
-   "en": "",
+   "en": "Huh? Where are we...?",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev37:121",
    "jp": "ウェルの自爆でレッドランス軍#n本拠地は崩壊しましたわ",
-   "en": "",
+   "en": "Wel blew herself up, and the Red#nLance headquarters collapsed.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev37:124",
    "jp": "…マスターと…レイアは？",
-   "en": "",
+   "en": "...Where are the Master... and Leia?",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "マヤ"
   },
   {
    "id": "ev37:126",
    "jp": "それがどこにも…#n私達とは別の場所に飛ばされた#nようですわ",
-   "en": "",
+   "en": "They are nowhere to be found...#nIt seems they were blown to a#ndifferent place than we were.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev37:128",
    "jp": "そんな…！",
-   "en": "",
+   "en": "Oh, no...!",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "マヤ"
   },
   {
    "id": "ev37:131",
    "jp": "#Kn[0,0]クレットもいない…！",
-   "en": "",
+   "en": "#Kn[0,0]Crett's not here either...!",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev37:132",
    "jp": "#Kn[0,9999]クレットは最近本拠地で姿を#n見なかったから無事だと思う#nけど…",
-   "en": "",
+   "en": "#Kn[0,9999]Crett had not been seen at#nheadquarters of late, so I#nshould think she is safe, but...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev37:135",
    "jp": "落ち着いてください皆さん",
-   "en": "",
+   "en": "Please calm down, everyone.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "千代"
   },
   {
    "id": "ev37:138",
    "jp": "#Kn[0,0]千代さん！",
-   "en": "",
+   "en": "#Kn[0,0]Chiyo-san!",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev37:139",
    "jp": "#Kn[0,9999]レッドランスの兵士さんたちが#nマスター達の消息を必死に#n探しています",
-   "en": "",
+   "en": "#Kn[0,9999]The Red Lance soldiers are#ndoing all they can to find#nthe Master and the others.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "千代"
   },
   {
    "id": "ev37:143",
    "jp": "だから今はお前達の身体の#n治療が先だ…",
-   "en": "",
+   "en": "So for now, treating your#ninjuries comes first...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev37:145",
    "jp": "リールさん…",
-   "en": "",
+   "en": "Riel-san...",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "マヤ"
   },
   {
    "id": "ev37:146",
    "jp": "治療に専念するんだ。#nザンビ軍との決戦の為に",
-   "en": "",
+   "en": "Focus on getting well. For the#ndecisive battle with the Zanbi Army.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev37:148",
    "jp": "マスター、レイア、クレット…#n無事でいてね…",
-   "en": "",
+   "en": "Master, Leia, Crett...#nPlease be safe...",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "マヤ"
   },
   {
    "id": "ev37:157",
    "jp": "うぅ…",
-   "en": "",
+   "en": "Ugh...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:159",
    "jp": "！？　マスター！　大丈夫！？　#n目を開けて！　マスター！",
-   "en": "",
+   "en": "!? Master! Are you okay!?#nOpen your eyes! Master!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:161",
    "jp": "寝たふりをする",
-   "en": "",
+   "en": "Pretend to be asleep",
    "box": "choice"
   },
   {
    "id": "ev37:162",
    "jp": "起きる",
-   "en": "",
+   "en": "Wake up",
    "box": "choice"
   },
   {
    "id": "ev37:166",
    "jp": "え、ええっ…！？　#nちょっとねぇ！　マスター！　#n起きて！　起きてよ！",
-   "en": "",
+   "en": "Wh-What...!? Hey, come on!#nMaster! Wake up! Please, wake up!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:171",
    "jp": "ああ、良かった…#nマスターが無事で…私…っ！？",
-   "en": "",
+   "en": "Oh, thank goodness... Master,#nyou're safe... I was... Ah!?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:173",
    "jp": "#Kn[2,10]は、早くマスターが起きない#nから大声出して疲れちゃった#nわよ！",
-   "en": "",
+   "en": "#Kn[2,10]Y-You took so long to wake up,#nMaster, I wore myself out yelling!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:174",
    "jp": "#Kn[2,9999]何ですぐに起きないの！　#nもうっ！",
-   "en": "",
+   "en": "#Kn[2,9999]Why couldn't you wake#nup right away? Honestly!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:175",
    "jp": "……それで…#nどこか痛かったりとか…する？",
-   "en": "",
+   "en": "...So... does it, um... hurt anywhere?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:177",
    "jp": "ある",
-   "en": "",
+   "en": "It does",
    "box": "choice"
   },
   {
    "id": "ev37:178",
    "jp": "大丈夫",
-   "en": "",
+   "en": "I'm fine",
    "box": "choice"
   },
   {
    "id": "ev37:182",
    "jp": "#Kn[2,0]ホントに！？　#nあ、大丈夫！　大丈夫よ？　#nセレナさんに色々教わったから",
-   "en": "",
+   "en": "#Kn[2,0]Really!? Oh, don't worry! It'll#nbe okay, okay? Serena-san's#ntaught me all sorts of things.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:184",
    "jp": "#Kn[2,9999]ああ…ええとケガしたところを#n見せて",
-   "en": "",
+   "en": "#Kn[2,9999]Right... Um, show me#nwhere you're hurt.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:186",
    "jp": "あ…じ、じっとしてなさいよ。#nここを…こうして…こうで…#nよし出来たわよ！",
-   "en": "",
+   "en": "Ah... H-Hold still, will you?#nThis goes here... and this#nlike so... There, all done!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:187",
    "jp": "これでとりあえずは動ける#nようになったわね…",
-   "en": "",
+   "en": "That should at least let#nyou move around for now...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:192",
    "jp": "そ、そう！　#nまあ、ミナトの連中はみんな#n頑丈だものね！",
-   "en": "",
+   "en": "R-Right! Well, everyone from#nMinato is built tough, after all!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:193",
    "jp": "自爆に巻き込まれたぐらい#n何だってのよ！　#nはは…",
-   "en": "",
+   "en": "What's one little explosion#nto us, anyway!? Haha...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:194",
    "jp": "よかった…",
-   "en": "",
+   "en": "Thank goodness...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:196",
    "jp": "私達、ウェルの自爆で、#n吹っ飛ばされたみたいね",
-   "en": "",
+   "en": "Looks like Wel's#nexplosion sent us flying.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:197",
    "jp": "ここってどこかしら…？　#n他のみんなは見当たらないし#nバラバラになったのかな…",
-   "en": "",
+   "en": "Where is this, anyway...? I#ndon't see any of the others.#nMaybe we all got split up...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:198",
    "jp": "心配だけど…みんなきっと#nケロッとしてるわよね？　#nうん、きっとそうよ…",
-   "en": "",
+   "en": "I'm worried, but... they're probably all#njust fine, right? Yeah, I'm sure of it...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:203",
    "jp": "よし！　ここで待ってても#n助けがくるか解らないわ！　#n人里を探しましょ！",
-   "en": "",
+   "en": "Okay! There's no telling if#nhelp will come if we wait#nhere! Let's look for a town!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:211",
    "jp": "ねぇ、マスター…いつも大勢の#n兵士に守られてるから",
-   "en": "",
+   "en": "Hey, Master... You've always got#nloads of soldiers guarding you, so...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:212",
    "jp": "この状況にビビってたり#nしない？",
-   "en": "",
+   "en": "you're not scared stiff#nright now, are you?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:214",
    "jp": "ビビってる",
-   "en": "",
+   "en": "I'm scared stiff",
    "box": "choice"
   },
   {
    "id": "ev37:215",
    "jp": "大丈夫",
-   "en": "",
+   "en": "I'm fine",
    "box": "choice"
   },
   {
    "id": "ev37:219",
    "jp": "ははっ！　大丈夫よ！　#nミナトのエースの私が#nついてるんだから！",
-   "en": "",
+   "en": "Haha! Don't worry! You've got#nme, the ace of Minato, with you!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:220",
    "jp": "ザンビ軍の一人や二人…",
-   "en": "",
+   "en": "A Zanbi Army soldier#nor two? No sweat...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:227",
    "jp": "本当にぃ～？　#n強がってるんじゃないの？　#n実はガクガクブルブルとか！",
-   "en": "",
+   "en": "Reeeally? You're not just#nacting tough? I bet you're#nactually shaking in your boots!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:228",
    "jp": "もし、そうでも私には話て#nくれても大丈夫よ？　#n別に…ほら…",
-   "en": "",
+   "en": "Even if you are, you can#ntell me, okay? I mean...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:229",
    "jp": "馬鹿にしたりとか、しないし…",
-   "en": "",
+   "en": "I wouldn't make fun#nof you or anything...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:232",
    "jp": "ねぇ、手を…",
-   "en": "",
+   "en": "Hey... Your hand... Can I...?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:234",
    "jp": "な、なんでも無いっ！",
-   "en": "",
+   "en": "N-Never mind!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:238",
    "jp": "ねぇ…ちょっと話していい？　#n駄目って言っても勝手に#n話すけどね…ふふ",
-   "en": "",
+   "en": "Hey... mind if I talk a little? I'm going#nto even if you say no, though... Hehe.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:239",
    "jp": "私、元々ミナトの人間じゃない#nでしょ？",
-   "en": "",
+   "en": "I'm not from Minato originally, right?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:240",
    "jp": "レッドランスに入った時、#n実は結構気にしてたんだぁ…",
-   "en": "",
+   "en": "When I joined Red Lance, that#nactually bothered me quite a bit...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:241",
    "jp": "リールの事もあったしちょっと#n弱ってた時期だったのも#nあってね",
-   "en": "",
+   "en": "There was that whole thing#nwith Riel, and I was in kind#nof a low place back then.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:242",
    "jp": "やっていけるのかな？　#nとか、また逃げちゃうんじゃ#nないかって…",
-   "en": "",
+   "en": "I kept wondering if I could make it#nhere, or if I'd just run away again...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:244",
    "jp": "ウジウジしてたっ！",
-   "en": "",
+   "en": "I was such a mope!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:245",
    "jp": "でもね、#n全然心配する必要なかったの",
-   "en": "",
+   "en": "But you know, I didn't#nhave to worry at all.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:246",
    "jp": "マヤは良い子だし、#nピヨはバカだし、セレナさんは#nしっかりしてるし…",
-   "en": "",
+   "en": "Maya's a sweetheart, Piyo's an idiot,#nSerena-san's got it all together...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:247",
    "jp": "ムラサキはね？　ああ見えて#n凄く人を見てるの",
-   "en": "",
+   "en": "And Murasaki? You wouldn't#nthink so, but she really#nnotices how people feel.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:248",
    "jp": "私が落ち込んでたりすると#n『どうしたんですか？』って、#nすぐに近くに来てくれて…",
-   "en": "",
+   "en": "Whenever I was feeling down,#nshe'd come right over and#nask, 'Is something wrong?'",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:249",
    "jp": "で、あの子の方が具合悪く#nなって私が看病する事に#nなったりしてね…",
-   "en": "",
+   "en": "Then she'd be the one who got#nsick, and I'd end up nursing her...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:250",
    "jp": "へへ…",
-   "en": "",
+   "en": "Hehe...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:251",
    "jp": "みんな、大丈夫かな…#n大丈夫だよね？",
-   "en": "",
+   "en": "I wonder if they're all#nokay... They are, right?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:253",
    "jp": "大丈夫",
-   "en": "",
+   "en": "They're okay",
    "box": "choice"
   },
   {
    "id": "ev37:254",
    "jp": "わからない",
-   "en": "",
+   "en": "I don't know",
    "box": "choice"
   },
   {
    "id": "ev37:257",
    "jp": "そ、そうよね！　ピヨとか#n絶対にうわービックリした！",
-   "en": "",
+   "en": "Y-Yeah, of course! I bet Piyo just#nwent, 'Whoa, that surprised me!'",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:258",
    "jp": "で、済ませてるわよ！　#nふふふっ",
-   "en": "",
+   "en": "And that was the end of it! Hahaha!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:264",
    "jp": "#Kn[2,14]な、なんでそんな事言うのよ！　#nもうっ！！",
-   "en": "",
+   "en": "#Kn[2,14]Wh-Why would you say#nsomething like that!? Honestly!!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:265",
    "jp": "#Kn[2,9999]（絶対そんな事無いから！　#nさ、早く合流しましょ！）",
-   "en": "",
+   "en": "#Kn[2,9999](They've gotta be okay! Come#non, let's hurry up and find them!)",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:270",
    "jp": "#Kn[1,0]マスター！",
-   "en": "",
+   "en": "#Kn[1,0]Master!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev37:272",
    "jp": "#Kn[1,9999]クレット！　無事だったの！　#n良かった…",
-   "en": "",
+   "en": "#Kn[1,9999]Crett! You're all right!#nThank goodness...",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "レイア"
   },
   {
    "id": "ev37:274",
    "jp": "マスター、よかった無事で…",
-   "en": "",
+   "en": "Master, thank goodness you're safe...",
    "box": "dialogue",
    "speaker": "クレット"
   }

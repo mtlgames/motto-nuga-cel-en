@@ -3,55 +3,55 @@
   {
    "id": "ev211:78",
    "jp": "あ！　これルゥちゃんが欲しいって#n言ってたやつだ～♪",
-   "en": "",
+   "en": "Ah! This is that thing#nRuu-chan said she wanted~ ♪",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev211:80",
    "jp": "ルゥちゃん喜ぶかな～",
-   "en": "",
+   "en": "Will Ruu-chan like it, I wonder~?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev211:83",
    "jp": "#X[-20]『#Color[3]うぉーぴっく#Color[0]』を手に入れました。",
-   "en": "",
+   "en": "#X[-20]Obtained '#Color[3]War Pick#Color[0]'.",
    "box": "tutorial"
   },
   {
    "id": "ev211:97",
    "jp": "さあ！　ミナトのマスター！！#nこちらへ行きますわよ！！",
-   "en": "",
+   "en": "Come now! Master of Minato!!#nWe are going this way!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev211:104",
    "jp": "ここは…物置のようですわね。",
-   "en": "",
+   "en": "This would appear#nto be... a storeroom.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev211:106",
    "jp": "こっ…これは！？#nか、かわいいですわ！！",
-   "en": "",
+   "en": "Th-This is...!? It is s-so adorable!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev211:108",
    "jp": "マスター！#n今度の戦闘からこれが使えますわ。#nよく覚えておきなさいですわ！！",
-   "en": "",
+   "en": "Master! I can use this from#nthe next battle on. See#nthat you remember it well!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev211:111",
    "jp": "#X[-20]『#Color[3]うぉーぴっく#Color[0]』を手に入れました。",
-   "en": "",
+   "en": "#X[-20]Obtained '#Color[3]War Pick#Color[0]'.",
    "box": "tutorial"
   }
  ]

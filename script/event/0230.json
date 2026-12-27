@@ -3,240 +3,240 @@
   {
    "id": "ev230:77",
    "jp": "#Kn[1,06]あう………",
-   "en": "",
+   "en": "#Kn[1,06]Awww...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev230:79",
    "jp": "#Kn[1,9999]負けてしまいましたねぇ",
-   "en": "",
+   "en": "#Kn[1,9999]We lost, didn't we...?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev230:81",
    "jp": "まあ、精一杯やった結果だ#n仕方ないさ…なあ？#nルカ姉？",
-   "en": "",
+   "en": "Well, we gave it all we had. Can't#nbe helped... Right, Luka-nee?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev230:83",
    "jp": "おしまいだわ……",
-   "en": "",
+   "en": "It's all over...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev230:85",
    "jp": "んん？",
-   "en": "",
+   "en": "Hm?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev230:87",
    "jp": "#Kn[0,08]もうお終いよぉあぁあお#nお～～～～～～～ッ！！！！",
-   "en": "",
+   "en": "#Kn[0,08]It's all over#nnowwwaaaAAAaaaOOOooohhh!!!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev230:89",
    "jp": "#Kn[0,9999]う、うわッ！？",
-   "en": "",
+   "en": "#Kn[0,9999]Wh-Whoa!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev230:91",
    "jp": "あ、壊れた",
-   "en": "",
+   "en": "Oh, she broke.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev230:93",
    "jp": "#Kn[1,09]もう駄目世界は闇に閉ざされ#nるのバッドエンドなのタイト#nルに戻るの",
-   "en": "",
+   "en": "#Kn[1,09]It's over the world is swallowed#nby darkness it's the bad ending#nit's back to the title screen",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev230:95",
    "jp": "#Kn[0,06]る、ルカ姉……？",
-   "en": "",
+   "en": "#Kn[0,06]L-Luka-nee...?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev230:97",
    "jp": "#Kn[0,9999]これから捕まってあんな事や#nこんな事をされてしまうんだ#nわもう駄目もう駄目",
-   "en": "",
+   "en": "#Kn[0,9999]Now they'll capture me and do this#nand that to me oh it's over it's over",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev230:99",
    "jp": "#Kn[0,10]な、何いきなり元に戻ってる#nんだよ！おい！しっかり#nしろ！",
-   "en": "",
+   "en": "#Kn[0,10]Wh-Why're you suddenly back to#nnormal!? Hey! Pull yourself together!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev230:101",
    "jp": "#Kn[0,9999]レナちゃん達だけでも逃げて#n逃げて逃げて駄目な私でも足#n止めぐらいは出来るかもかも",
-   "en": "",
+   "en": "#Kn[0,9999]Rena-chan at least you and the others#nrun run run even a failure like me#nmight hold them off maybe maybe",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev230:103",
    "jp": "#Kn[0,00]てい",
-   "en": "",
+   "en": "#Kn[0,00]Hyah.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev230:105",
    "jp": "#Kn[0,9999]#Kn[1,9999]うっ",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,9999]Urk.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev230:109",
    "jp": "#Kn[1,06]緊張の糸が切れちゃった#nのかね～？",
-   "en": "",
+   "en": "#Kn[1,06]Guess she finally came undone, huh?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev230:111",
    "jp": "#Kn[1,9999]でしょうねぇ#nこれからどうしましょうか？",
-   "en": "",
+   "en": "#Kn[1,9999]So it would seem...#nWhat shall we do now?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev230:113",
    "jp": "ミナトの奴ら、特に悪事を働#nく訳でもないし、投降も有り#nかと思ってたんだけどなぁ",
-   "en": "",
+   "en": "Those Minato folks don't really do#nanything bad, so I was thinking#nwe could just surrender...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev230:115",
    "jp": "目が覚めた時にミナトの施設#nに居たらルカ姉さん、どう#nなるか解りませんね",
-   "en": "",
+   "en": "If Luka-neesan woke up and found#nherself in some Minato building,#nthere's no telling what she'd do.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev230:117",
    "jp": "だねぇ",
-   "en": "",
+   "en": "Yeah, true.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev230:119",
    "jp": "じゃあ、ルカ姉が正気に戻る#nまでしばらくはどこかに身を#n隠すか",
-   "en": "",
+   "en": "Then we'll lie low somewhere#nfor a while, till Luka-nee#ncomes back to her senses.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev230:121",
    "jp": "#Kn[1,04]それが良いですかねぇ",
-   "en": "",
+   "en": "#Kn[1,04]That might be for the best~",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev230:123",
    "jp": "#Kn[1,9999]んふふ～レナ姉？",
-   "en": "",
+   "en": "#Kn[1,9999]Hmhmhmmm. Hey, Rena-nee?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev230:125",
    "jp": "なんだよ？",
-   "en": "",
+   "en": "What?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev230:127",
    "jp": "#Kn[0,02]ミナトのマスターに会いに#n行けなくて残念だったねぇ？",
-   "en": "",
+   "en": "#Kn[0,02]Too bad you didn't get to go see#nthe Master of Minato, huuuh?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev230:129",
    "jp": "#Kn[0,9999]#Kn[1,15]っ！まだ言いやがるのか！#n待て！記憶が曖昧になるほど#n折檻してやるッ！！！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,15]Ngh! You're STILL on about#nthat!? Get back here! I'll beat you#ntill your memory goes fuzzy!!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev230:131",
    "jp": "待たないよ～～だ！#nレナ姉の色ボケ～～！",
-   "en": "",
+   "en": "Nope, not waiting! Rena-nee's#ngot looove on the brain!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev230:133",
    "jp": "でぇえりゃあ！",
-   "en": "",
+   "en": "Raaaaagh!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev230:136",
    "jp": "ひゃあ！レナ姉！？#nマジ得物はシャレに……#nうおわぁっ！",
-   "en": "",
+   "en": "Eek! Rena-nee!? A real#nweapon is NOT funn-- Uwaaah!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev230:138",
    "jp": "動くなぁ！",
-   "en": "",
+   "en": "Hold still!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev230:141",
    "jp": "#Kn[1,9999]止まる訳ないだろ～！",
-   "en": "",
+   "en": "#Kn[1,9999]Like I'm gonna stop for thaaat!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev230:145",
    "jp": "#Kn[2,06]もう、逃げるって話をした#nのに、呑気にじゃれ#nあって……",
-   "en": "",
+   "en": "#Kn[2,06]Honestly. We were just talking about#nrunning away, and here they are,#nfooling around without a care...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev230:147",
    "jp": "#Kn[2,9999]しょうがない姉さん達ですね#n…ルカ姉さん？",
-   "en": "",
+   "en": "#Kn[2,9999]What hopeless sisters#nI have... Luka-neesan?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev230:151",
    "jp": "う～ん………#nあんな事やこんな事～…",
-   "en": "",
+   "en": "Mmmgh... This and that~...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   }
  ]
 }

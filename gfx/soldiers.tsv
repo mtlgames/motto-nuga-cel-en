@@ -1,0 +1,27 @@
+# Placeholder pictures of rank-and-file soldiers (03_cg): faces 128x64 and 64x32, figures 512x272
+02a82eec59,7f81a9df86,c074f9502d,cec18c97d2	42,20,69,28	fill:#ffffff	Soldier\nSword	sign	size=15 gap=14 at=42,17,69,34
+0144114b22,537806c58a,e43b94e0c1,f82458e4d5	9,8,17,3	fill:#ffffff		sign	
+0144114b22,537806c58a,e43b94e0c1,f82458e4d5	25,5,32,19	fill:#ffffff	Soldier\nSword	sign	size=10 gap=9 at=17,3,42,22
+fe18e2716f,cd97fd572b,9079a8efae,98004bee6c	42,20,69,28	fill:#ffffff	Soldier\nFist	sign	size=15 gap=14 at=42,17,69,34
+412488af2c,c774daa2eb,c62482c2ab,73eda8a9b1	9,8,17,3	fill:#ffffff		sign	
+412488af2c,c774daa2eb,c62482c2ab,73eda8a9b1	25,5,32,19	fill:#ffffff	Soldier\nFist	sign	size=10 gap=9 at=17,3,42,22
+11ee3e6c13,bf80224ba1,d19ca1fdee,38e3d42a2f	42,20,69,28	fill:#ffffff	Soldier\nSpear	sign	size=15 gap=14 at=42,17,69,34
+ad1b678caa,31436ef739,e06b0abd25,2c3502c4ff	9,8,17,3	fill:#ffffff		sign	
+ad1b678caa,31436ef739,e06b0abd25,2c3502c4ff	25,5,32,19	fill:#ffffff	Soldier\nSpear	sign	size=10 gap=9 at=17,3,42,22
+4800f19c66,5463f980d8,1a43ea8855,32ffeef0b7	42,20,69,28	fill:#ffffff	Soldier\nHammer	sign	size=15 gap=14 at=42,17,69,34
+e97cbdd530,e38311f0de,528a2f034f,afa2e593ac	9,8,17,3	fill:#ffffff		sign	
+e97cbdd530,e38311f0de,528a2f034f,afa2e593ac	25,5,32,19	fill:#ffffff	Soldier\nHammer	sign	size=10 gap=9 at=17,3,42,22
+7276471894,8dec350be2,25764e67da,1afdb7c254	42,20,69,28	fill:#ffffff	Soldier\nNeedles	sign	size=15 gap=14 at=42,17,69,34
+c1ae251947,9ff754ab98,b3ab5ca6ed,2a6b8d8582	9,8,17,3	fill:#ffffff		sign	
+c1ae251947,9ff754ab98,b3ab5ca6ed,2a6b8d8582	17,15,8,8	fill:#ffffff		sign	align=c
+c1ae251947,9ff754ab98,b3ab5ca6ed,2a6b8d8582	57,9,2,3	fill:#ffffff		sign	align=c
+c1ae251947,9ff754ab98,b3ab5ca6ed,2a6b8d8582	25,5,32,19	fill:#ffffff	Soldier\nNeedles	sign	size=10 gap=9 at=17,3,42,22
+59f77b1607,a3708a006b,94e07fa673,3a9b278a50	42,20,69,28	fill:#ffffff	Soldier\nStaff	sign	size=15 gap=14 at=42,17,69,34
+38eb7627d9,be68930177,66de2a8bb4,536bcaa5dd	9,8,17,3	fill:#ffffff		sign	
+38eb7627d9,be68930177,66de2a8bb4,536bcaa5dd	25,5,32,19	fill:#ffffff	Soldier\nStaff	sign	size=10 gap=9 at=17,3,42,22
+8fc0850b9d,383d6cf957,2ab24bbaea,11d8244c01	250,76,34,43	fill:#ffffff	Soldier\nSword	sign	size=10 gap=12
+03d979c68f,a1f6ba0852,1ffc7ffdfb,a47c3fe347	250,76,34,43	fill:#ffffff	Soldier\nFist	sign	size=10 gap=12
+c8d70799b4,e03fadc2f5,b46511ba98	250,76,34,43	fill:#ffffff	Soldier\nSpear	sign	size=10 gap=12
+7bc1b438c4,4055a1c78d,91191ce712,d3a60557fb	250,76,34,43	fill:#ffffff	Soldier\nHammer	sign	size=10 gap=12
+af66d144ac,fd59a1d9f6,7a51753d5d,8e5c2c88d2	250,76,34,43	fill:#ffffff	Soldier\nNeedles	sign	size=10 gap=12
+baba9c31f0,493dfad166,2ef86ccf82	250,76,34,43	fill:#ffffff	Soldier\nStaff	sign	size=10 gap=12

@@ -3,303 +3,303 @@
   {
    "id": "ev8:76",
    "jp": "（細胞の活性化によって運動#n限度を２０％向上することは#n可能になった）",
-   "en": "",
+   "en": "(By activating the cells, it#nis now possible to raise the#nbody's physical limits by 20%.)",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev8:77",
    "jp": "（一時的なものだが、やはり#n邪法は魔医学に適応できる…）",
-   "en": "",
+   "en": "(It's only temporary, but#nevil arts can be adapted to#nmagical medicine after all...)",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev8:78",
    "jp": "（平和の為にもこの技術…#n進めていかねば…）",
-   "en": "",
+   "en": "(For the sake of peace... I must#ntake this technique further...)",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev8:82",
    "jp": "リール様、パレット様が#nお見えになりました",
-   "en": "",
+   "en": "Riel-sama, Palette-sama#nis here to see you.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev8:83",
    "jp": "通せ…",
-   "en": "",
+   "en": "Let her in...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev8:84",
    "jp": "はっ…",
-   "en": "",
+   "en": "Yes, ma'am...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev8:87",
    "jp": "#Kn[1,4]お久しぶりね、リール様、#nご機嫌うるわしゅう～",
-   "en": "",
+   "en": "#Kn[1,4]It's been a while, Riel-sama! I trust#nyou're in the very best of spiiirits?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev8:88",
    "jp": "#Kn[1,9999]相変わらず勉強熱心ね！　#nどう？#n私達の提供した邪の力は…",
-   "en": "",
+   "en": "#Kn[1,9999]As studious as ever, I see!#nSo? How do you like the#nevil power we gave you...?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev8:89",
    "jp": "すこぶる良い調子だ…。#n役に立つ…",
-   "en": "",
+   "en": "It's working extremely#nwell... It's useful...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev8:90",
    "jp": "#Kn[1,4]まぁよかった！　#nリール様がそんなに喜んで#nくださるなんて！",
-   "en": "",
+   "en": "#Kn[1,4]Oh my, I'm so glad! To think that#nyou'd be this delighted, Riel-sama!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev8:91",
    "jp": "#Kn[1,9999]さすが魔医学の第一人者、#n飲み込みが早いですわ！",
-   "en": "",
+   "en": "#Kn[1,9999]Just what one expects of the#ntop name in magical medicine.#nYou're such a quick study!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev8:92",
    "jp": "見え透いた世辞はやめろ。#n何のようだ？",
-   "en": "",
+   "en": "Spare me the transparent#nflattery. What do you want?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev8:93",
    "jp": "まぁー冷たいわネェ。#nそんな言い方しなくても#nいいじゃない",
-   "en": "",
+   "en": "My, how cooold. You don't#nhave to put it like that, do you?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev8:94",
    "jp": "私はお前達と違って#n暇ではない",
-   "en": "",
+   "en": "Unlike you people, I'm not idle.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev8:95",
    "jp": "つまらない用事なら帰れ。#n実験のジャマだ",
-   "en": "",
+   "en": "If it's something trivial, go home.#nYou're interrupting my experiment.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev8:96",
    "jp": "ふふん…あのお方からご命令よ",
-   "en": "",
+   "en": "Hmhm... I bring an#norder from that person.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev8:97",
    "jp": "#Kn[0,0]！",
-   "en": "",
+   "en": "#Kn[0,0]!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev8:98",
    "jp": "#Kn[0,9999]レッドランス軍を必ずつぶせ…#nと",
-   "en": "",
+   "en": "#Kn[0,9999]\"Crush the Red Lance army#nwithout fail\"... or so I'm told.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev8:100",
    "jp": "#Kn[0,14]言われなくとも！　#n平和のために、私は戦う！",
-   "en": "",
+   "en": "#Kn[0,14]I don't need to be told! I#nfight for the sake of peace!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev8:101",
    "jp": "#Kn[0,9999]#Kn[1,4]まぁ、勇ましいこと♪",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,4]Oh my, how very brave ♪",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev8:102",
    "jp": "#Kn[1,9999]パレット…#n私がお前達の命令を聞く理由…#nわかっているな？",
-   "en": "",
+   "en": "#Kn[1,9999]Palette... You do understand#nwhy I take orders from#nyou people, don't you?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev8:103",
    "jp": "#Kn[1,4]はいはい、わかってますよ♪",
-   "en": "",
+   "en": "#Kn[1,4]Yes, yes, I understand ♪",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev8:104",
    "jp": "#Kn[1,9999]ならいい…",
-   "en": "",
+   "en": "#Kn[1,9999]Then fine...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev8:105",
    "jp": "#Kn[1,4]おお怖！　そんな目で#n見ないでよもう～ちゃんと#n約束のモノはあげるから♪",
-   "en": "",
+   "en": "#Kn[1,4]Ooh, scary! Don't look at me#nlike that, now~ You'll get#nwhat we promised you ♪",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev8:106",
    "jp": "#Kn[1,9999]…",
-   "en": "",
+   "en": "#Kn[1,9999]...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev8:107",
    "jp": "じゃ、任務はちゃんと#nはたしてね！",
-   "en": "",
+   "en": "Well, do be sure to#ncarry out your mission!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev8:111",
    "jp": "#Kn[0,14]悪の根源どもが！",
-   "en": "",
+   "en": "#Kn[0,14]The root of all evil, the lot of you!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev8:112",
    "jp": "#Kn[0,9999]お前達のその技術を#n盗み終えた時が#nお前達の最後だ…",
-   "en": "",
+   "en": "#Kn[0,9999]The moment I finish stealing your#ntechnique will be your last...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev8:113",
    "jp": "そしてあの書物の#n謎を解いたとき…",
-   "en": "",
+   "en": "And when I've solved#nthe riddle of that book...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev8:115",
    "jp": "#Kn[1,0]ん？　なんだきさまは！　#nいつの間にここへ！",
-   "en": "",
+   "en": "#Kn[1,0]Hm? Who are you!? When#ndid you get in here!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev8:117",
    "jp": "#Kn[1,9999]誰だ！　貴様！？",
-   "en": "",
+   "en": "#Kn[1,9999]You there! Who are you!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev8:120",
    "jp": "私はアングレット。#n心配しないで、あなたの敵じゃ#nないわ…",
-   "en": "",
+   "en": "I am Annglet. Don't worry,#nI'm not your enemy...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "アン"
   },
   {
    "id": "ev8:121",
    "jp": "少しお話しない？",
-   "en": "",
+   "en": "Shall we have a little talk?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "アン"
   },
   {
    "id": "ev8:123",
    "jp": "いきなり現われて敵じゃないと#n言われても…信用するのは#n無理だと思うが…",
-   "en": "",
+   "en": "You appear out of nowhere#nand say you're no enemy... You#ncan't expect me to trust that.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev8:124",
    "jp": "そうね…あなたの言う通りだわ",
-   "en": "",
+   "en": "True... You're quite right.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "アン"
   },
   {
    "id": "ev8:125",
    "jp": "だが、わざわざココまで来た#nというのは余程重要な用が#nあるのだろう",
-   "en": "",
+   "en": "Still, if you came all the way#nhere, you must have some#nvery important business.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev8:126",
    "jp": "話は聞いてやる。#n無論内容によってはそれなりの#n対応を取らせてもらうが…",
-   "en": "",
+   "en": "I'll hear you out. Of course,#ndepending on what you say,#nI'll respond accordingly...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev8:127",
    "jp": "平和主義と言ってる割には、#nずいぶんと好戦的なのね#nあなた…",
-   "en": "",
+   "en": "For someone who calls herself a#npacifist, you're awfully belligerent...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "アン"
   },
   {
    "id": "ev8:129",
    "jp": "#Kn[0,14]…",
-   "en": "",
+   "en": "#Kn[0,14]...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev8:130",
    "jp": "#Kn[0,9999]おお怖い…#n『#Color[3]欠落たる異聞書#Color[0]』についての#n話よ",
-   "en": "",
+   "en": "#Kn[0,9999]Ooh, scary... It's about#nthe '#Color[3]Lost Apocrypha#Color[0]'.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "アン"
   },
   {
    "id": "ev8:132",
    "jp": "#Kn[0,0]！！",
-   "en": "",
+   "en": "#Kn[0,0]!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev8:134",
    "jp": "#Kn[0,9999]フフ、興味をもったようね…",
-   "en": "",
+   "en": "#Kn[0,9999]Heh, I see that caught your interest...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "アン"
   },
   {
    "id": "ev8:136",
    "jp": "聞かせてもらおうか…",
-   "en": "",
+   "en": "Let's hear it...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   }
  ]
 }

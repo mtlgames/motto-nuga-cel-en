@@ -3,210 +3,210 @@
   {
    "id": "ev229:77",
    "jp": "#Kn[0,10]ミナトは……強いですね",
-   "en": "",
+   "en": "#Kn[0,10]Minato is... strong, isn't it?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev229:79",
    "jp": "#Kn[0,9999]#Kn[1,06]うん、正直ここまで強い#nとは思わなかった",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,06]Yeah. Honestly, I didn't#nthink they'd be THIS strong.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev229:81",
    "jp": "#Kn[1,9999]でも、厳しい戦いの中で#n見えてきた事もあるでしょう",
-   "en": "",
+   "en": "#Kn[1,9999]But surely these hard battles#nhave taught us something too.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev229:83",
    "jp": "#Kn[1,04]うんうん！",
-   "en": "",
+   "en": "#Kn[1,04]Yeah, yeah!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev229:85",
    "jp": "#Kn[1,9999]戦いの事になると嬉しそう#nですね～リオ姉さん",
-   "en": "",
+   "en": "#Kn[1,9999]You always sound so happy when#nit's about fighting, Rio-neesan.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev229:87",
    "jp": "相手も苦しい思いをして#nいるはずです",
-   "en": "",
+   "en": "Our opponents must#nbe suffering as well.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev229:89",
    "jp": "#Kn[0,00]つまり、ここで踏ん張れるか#nどうかが勝負の分かれ目",
-   "en": "",
+   "en": "#Kn[0,00]In other words, whether we can hold#nour ground here will decide it all.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev229:91",
    "jp": "#Kn[0,9999]#Kn[1,00]おお！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,00]Ooh!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev229:93",
    "jp": "#Kn[1,9999]ここで勝利すればトーキョー#nを統一したも同然です",
-   "en": "",
+   "en": "#Kn[1,9999]If we win here, Tokyo#nis as good as united.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev229:95",
    "jp": "#Kn[0,00]我らに勝利を！#nイエローフラウに栄光を！",
-   "en": "",
+   "en": "#Kn[0,00]Victory to us! Glory to Yellow Frau!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルカ"
   },
   {
    "id": "ev229:97",
    "jp": "#Kn[0,9999]#Kn[1,00]勝利を～！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,00]To victoryyy!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev229:99",
    "jp": "#Kn[1,9999]#Kn[0,00]勝利を～～",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,00]To victoryyy~",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev229:101",
    "jp": "#Kn[0,9999]しょ、勝利をっ",
-   "en": "",
+   "en": "#Kn[0,9999]T-To victory.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev229:103",
    "jp": "なあ、ロア、ロア…！",
-   "en": "",
+   "en": "Hey, Roa. Roa...!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev229:105",
    "jp": "あふぅ…はぁい？",
-   "en": "",
+   "en": "*Yawn*... Yeees?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev229:107",
    "jp": "ルカ姉、最近どうしたんだ？",
-   "en": "",
+   "en": "What's gotten into Luka-nee lately?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev229:109",
    "jp": "どうって……#nいつも通りじゃないですか",
-   "en": "",
+   "en": "What do you mean...? She's#nthe same as ever, isn't she?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev229:111",
    "jp": "#Kn[1,10]はぁ！？お前なに言って…",
-   "en": "",
+   "en": "#Kn[1,10]Huh!? What're you talking about...?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev229:113",
    "jp": "#Kn[1,9999]ルカ姉さんはいつも私達の事#nを考えていてくれて#nますよね？",
-   "en": "",
+   "en": "#Kn[1,9999]Luka-neesan is always#nthinking about us, isn't she?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev229:115",
    "jp": "あ、ああ、それは…確かに",
-   "en": "",
+   "en": "Y-Yeah, well... that's true.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev229:117",
    "jp": "#Kn[0,04]今はいつもの調子よりも#n私達の為に頑張ろうって気持#nが勝ってるのだと思います～",
-   "en": "",
+   "en": "#Kn[0,04]I think that right now, her wish#nto do her best for us is just#nwinning out over her usual mood~",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev229:119",
    "jp": "#Kn[0,9999]………………",
-   "en": "",
+   "en": "#Kn[0,9999].........",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev229:121",
    "jp": "レナ姉さん？",
-   "en": "",
+   "en": "Rena-neesan?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev229:123",
    "jp": "いや、良く見てるっていうか#n考えてるなって、よ",
-   "en": "",
+   "en": "Nah, it's just... you really watch#npeople. You really think about things.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev229:125",
    "jp": "末っ子ですから～",
-   "en": "",
+   "en": "I'm the youngest, after all~",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev229:127",
    "jp": "#Kn[1,06]いや、訳わからん…",
-   "en": "",
+   "en": "#Kn[1,06]No, that makes no sense...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev229:129",
    "jp": "#Kn[1,9999]#Kn[0,04]ふふふ……",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,04]Hehehe...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev229:131",
    "jp": "#Kn[0,9999]まあ、ともかく……#nちょっくら頑張るとするかね",
-   "en": "",
+   "en": "#Kn[0,9999]Well, anyway... Guess I'll go#nput my back into it a little.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レナ"
   },
   {
    "id": "ev229:133",
    "jp": "はい～",
-   "en": "",
+   "en": "Okaaay~",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev229:137",
    "jp": "リオ、ロア、レナ、ルカの#n体力、疲労度、服が回復しました",
-   "en": "",
+   "en": "Rio, Roa, Rena and Luka#nregained HP, shed fatigue and#nhad their costumes mended.",
    "box": "dialogue",
    "speaker": ""
   }

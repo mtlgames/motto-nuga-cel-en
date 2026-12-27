@@ -3,539 +3,539 @@
   {
    "id": "ev62:75",
    "jp": "ぎゃああああ！　#nやられたぁ～！　これで#nザンビ軍は・・・ぎゃあああ！",
-   "en": "",
+   "en": "Gyaaaaah! You got meee! This is the#nend of the Zanbi Army... Gyaaaah!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:80",
    "jp": "やった！",
-   "en": "",
+   "en": "We did it!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev62:82",
    "jp": "ザンビをたおした～！",
-   "en": "",
+   "en": "We beat Zanbiii!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev62:86",
    "jp": "ククク",
-   "en": "",
+   "en": "Heheheh.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:88",
    "jp": "#Kn[1,0]！",
-   "en": "",
+   "en": "#Kn[1,0]!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev62:89",
    "jp": "#Kn[1,9999]あははははははは！！　#nな～んちゃって！",
-   "en": "",
+   "en": "#Kn[1,9999]Ahahahahahahaha!! Juuust kidding!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:92",
    "jp": "#Kn[1,0]…！",
-   "en": "",
+   "en": "#Kn[1,0]...!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev62:93",
    "jp": "#Kn[1,9999]さすがだわ！　#nすばらしい！",
-   "en": "",
+   "en": "#Kn[1,9999]Impressive! Simply marvelous!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:96",
    "jp": "負け惜しみですか？　#nしかしもうあなたに逃げ場は#nありませんよ",
-   "en": "",
+   "en": "Are you being a sore#nloser? In any case, there is#nnowhere left for you to run.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev62:99",
    "jp": "あら、別に逃げないわよ…",
-   "en": "",
+   "en": "Oh, I'm not going to run...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:100",
    "jp": "ねぇ、あなた達、アタシを#n倒せばザンビ軍は滅びるとでも#n思った？",
-   "en": "",
+   "en": "Tell me, girls, did you think the Zanbi#nArmy would fall if you just beat me?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:101",
    "jp": "私を倒しても、な～んにも#n解決しないわよ？",
-   "en": "",
+   "en": "Beating me won't solve a#nsingle thing, you know.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:102",
    "jp": "そうですね…まだ解けてない#n問題があります…",
-   "en": "",
+   "en": "That is so... There are still#nquestions left unanswered...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev62:103",
    "jp": "さすがねセレナ。#nじゃあ、レクチャーして#nあげるわ…",
-   "en": "",
+   "en": "Clever as ever, Serena. All right,#nI'll give you girls a little lecture...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:107",
    "jp": "第１問。#nザンビ軍はなぜ人々を#n戦わせたのでしょうか？",
-   "en": "",
+   "en": "Question one. Why did the Zanbi#nArmy make people fight each other?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:110",
    "jp": "人々の憎悪などの負の#nエネルギーを集めるため…",
-   "en": "",
+   "en": "To gather negative energy,#nlike people's hatred...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev62:111",
    "jp": "せいか～い！",
-   "en": "",
+   "en": "Correeect!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:112",
    "jp": "じゃあ第２問。#n『#Color[3]欠落たる異聞書#Color[0]』を人間に#n簡単に渡したのはなぜ？",
-   "en": "",
+   "en": "Then question two. Why#nwas the '#Color[3]Lost Apocrypha#Color[0]'#nhanded to humans so easily?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:115",
    "jp": "…力が手に入るという情報を#n流して、人間が争う動機を#n作るため？",
-   "en": "",
+   "en": "...To spread word that it#nwould bring power, and give#nhumans a motive to fight?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev62:118",
    "jp": "それしか無いな。#n自分達の真意を悟られるとも#n考えて無かったのだろう",
-   "en": "",
+   "en": "That has to be it. You never thought#nanyone would see through your plan.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "アン"
   },
   {
    "id": "ev62:119",
    "jp": "あら、さすが賢いわね、#nお二人さん♪",
-   "en": "",
+   "en": "My, aren't you two clever ♪",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:120",
    "jp": "じゃあ、第３問！　#n本物のザンビは誰でしょう！",
-   "en": "",
+   "en": "Then here's question three!#nWho is the REAL Zanbi?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:123",
    "jp": "えっ！？　#nクレットはザンビじゃない！？",
-   "en": "",
+   "en": "What!? Crett isn't Zanbi!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev62:126",
    "jp": "それじゃ、#nザンビっていったい…誰？",
-   "en": "",
+   "en": "Then who in the world... is Zanbi?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev62:129",
    "jp": "うぅ…わかんない…",
-   "en": "",
+   "en": "Ohhh... Piyo doesn't know...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev62:132",
    "jp": "それらしき該当する人物は…#nまさか！？",
-   "en": "",
+   "en": "The only person who would#nseem to fit is... It cannot be!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev62:136",
    "jp": "ふふん",
-   "en": "",
+   "en": "Hmhm.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:138",
    "jp": "ザンビの正体…#nそれはレッドランス軍マスター#n#Swap[0]！",
-   "en": "",
+   "en": "Zanbi's true identity... is the Master#nof the Red Lance army, #Swap[0]!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "アン"
   },
   {
    "id": "ev62:144",
    "jp": "#Kn[0,0]まさか！　マスターが！",
-   "en": "",
+   "en": "#Kn[0,0]It can't be! The Master!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev62:146",
    "jp": "#Kn[0,9999]そんな…",
-   "en": "",
+   "en": "#Kn[0,9999]No way...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev62:150",
    "jp": "せいか～い！　#nあはははははは！",
-   "en": "",
+   "en": "Correeect! Ahahahahaha!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:151",
    "jp": "もう、私もザンビの影武者役#n疲れたわよ",
-   "en": "",
+   "en": "Honestly, I was getting tired#nof playing Zanbi's double.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:154",
    "jp": "ふふ、ミナト区の方針は#nあなた達のマスターによる、#n世界制覇…",
-   "en": "",
+   "en": "Hmhm, Minato Ward's whole policy#nwas world conquest by your Master...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:155",
    "jp": "それはザンビ軍の世界って#nことなのよ！",
-   "en": "",
+   "en": "And that means a world that#nbelongs to the Zanbi Army!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:156",
    "jp": "今まで一生懸命戦ってくれて#nご苦労様♪",
-   "en": "",
+   "en": "Thank you for fighting so#nvery hard all this time ♪",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:162",
    "jp": "#Kn[0,0]そんな…そんなことって！",
-   "en": "",
+   "en": "#Kn[0,0]No... That can't be true!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev62:164",
    "jp": "#Kn[0,9999]おちついてマヤ…。#nマスターはザンビであって#nザンビにあらず…",
-   "en": "",
+   "en": "#Kn[0,9999]Calm down, Maya... The Master is#nZanbi, and yet he is not Zanbi...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "アン"
   },
   {
    "id": "ev62:165",
    "jp": "そうでしょう？　クレット…",
-   "en": "",
+   "en": "Isn't that right, Crett...?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "アン"
   },
   {
    "id": "ev62:168",
    "jp": "フン！　お見通しってわけね",
-   "en": "",
+   "en": "Hmph! So you've seen through it all.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:171",
    "jp": "むにょ？　どういうこと？",
-   "en": "",
+   "en": "Hmmee? What does that mean?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev62:175",
    "jp": "今から遠い昔マスターの血族は#nある存在と共に魔王ザンビを#n封印した…",
-   "en": "",
+   "en": "Long ago, the Master's ancestors#njoined forces with a certain being#nto seal the Demon King Zanbi...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "アン"
   },
   {
    "id": "ev62:176",
    "jp": "魔科学の最高施術…#n『転移封印』をつかって…",
-   "en": "",
+   "en": "They used the highest art of magical#nscience... the 'Transfer Seal'...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "アン"
   },
   {
    "id": "ev62:178",
    "jp": "転移封印？",
-   "en": "",
+   "en": "The Transfer Seal?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev62:179",
    "jp": "そう、対象を一つの物ではなく#n一族の血、遺伝子、そういった#nモノの内に封印したのだ",
-   "en": "",
+   "en": "Yes. It sealed him not in a#nsingle object, but within a#nfamily's very blood and genes.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "アン"
   },
   {
    "id": "ev62:180",
    "jp": "そして封印を解くカギが#n『#Color[3]欠落たる異聞書#Color[0]』",
-   "en": "",
+   "en": "And the key that undoes the#nseal is the '#Color[3]Lost Apocrypha#Color[0]'.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "アン"
   },
   {
    "id": "ev62:181",
    "jp": "私は…そのことを知ったから#nレッドランスを離れたんだ…",
-   "en": "",
+   "en": "I... left Red Lance because#nI had learned of this...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "アン"
   },
   {
    "id": "ev62:182",
    "jp": "独自で動いた方が情報を#n集めるのが楽だったからな",
-   "en": "",
+   "en": "It was easier to gather#ninformation if I moved on my own.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "アン"
   },
   {
    "id": "ev62:183",
    "jp": "だからあなたは…#nザンビが復活しない為に…",
-   "en": "",
+   "en": "So that's why you... To keep#nZanbi from being revived...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev62:186",
    "jp": "ということは、あんた、#nマスターがザンビだって#n知ってたの？",
-   "en": "",
+   "en": "Wait, so you knew that#nthe Master was Zanbi?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev62:187",
    "jp": "いや…#nそこまでは解らなかった…",
-   "en": "",
+   "en": "No... I didn't know that back then...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "アン"
   },
   {
    "id": "ev62:192",
    "jp": "あらあら、泣ける苦労話ね…#nふふふ♪",
-   "en": "",
+   "en": "My, my, what a touching tale#nof hardship... Hmhmhm ♪",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:193",
    "jp": "ところで最後の質問だけど…#n３つめの『#Color[3]欠落たる異聞書#Color[0]』は#n何かわかったの？",
-   "en": "",
+   "en": "By the way, one last question...#nDid you find out what the#nthird '#Color[3]Lost Apocrypha#Color[0]' is?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:194",
    "jp": "ああ…３つ目のカギは…#nマスター自身だ",
-   "en": "",
+   "en": "Yes... The third key#nis... the Master himself.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "アン"
   },
   {
    "id": "ev62:196",
    "jp": "にゃんだ…#nあっさり当てちゃって…#nつまらないコねぇ…",
-   "en": "",
+   "en": "Aww... You got it just like#nthat... You're no fun at all...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:199",
    "jp": "ん～…なんかややこしくて#nわかんなくなってきたよ～",
-   "en": "",
+   "en": "Hmmm... This is getting so#ncomplicated, Piyo's all mixed uuup...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev62:202",
    "jp": "読み手は転移封印をされし者。#n読む本は『#Color[3]欠落たる異聞書#Color[0]』",
-   "en": "",
+   "en": "The reader bears the Transfer Seal.#nThe book is the '#Color[3]Lost Apocrypha#Color[0]'.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "アン"
   },
   {
    "id": "ev62:203",
    "jp": "そして真実なる記述を映し#n出すのが、この魔光石の光…",
-   "en": "",
+   "en": "And what reveals the true text is#nthe light of this Magelight Stone...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "アン"
   },
   {
    "id": "ev62:204",
    "jp": "この３つが揃ったとき、#n封印は解かれる…",
-   "en": "",
+   "en": "When these three come together,#nthe seal will be undone...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "アン"
   },
   {
    "id": "ev62:206",
    "jp": "負のエネルギーはこの地に#n満ち溢れ、完全なる復活の#n準備も成った！！",
-   "en": "",
+   "en": "Negative energy overflows#nthis land, and all is ready#nfor the complete revival!!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:207",
    "jp": "さぁマスター！　#n今こそ封印の解除を！！",
-   "en": "",
+   "en": "Come, Master! Now is the#ntime to release the seal!!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:211",
    "jp": "マスター！",
-   "en": "",
+   "en": "Master!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev62:213",
    "jp": "マスター！",
-   "en": "",
+   "en": "Master!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev62:217",
    "jp": "マスター！",
-   "en": "",
+   "en": "Master!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev62:219",
    "jp": "マスター！",
-   "en": "",
+   "en": "Master!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev62:223",
    "jp": "マスター！",
-   "en": "",
+   "en": "Master!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev62:225",
    "jp": "マスター！",
-   "en": "",
+   "en": "Master!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ルール"
   },
   {
    "id": "ev62:229",
    "jp": "封印を解く",
-   "en": "",
+   "en": "Break the seal",
    "box": "choice"
   },
   {
    "id": "ev62:230",
    "jp": "封印を解かない",
-   "en": "",
+   "en": "Don't break the seal",
    "box": "choice"
   },
   {
    "id": "ev62:234",
    "jp": "さすがマスター！　#nいえ、ザンビ様！！",
-   "en": "",
+   "en": "I knew you would,#nMaster! No... Lord Zanbi!!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:236",
    "jp": "マスターどうして！",
-   "en": "",
+   "en": "Master, why!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev62:244",
    "jp": "#Kn[0,14]お黙りなさい人間！　#nあなた達人間のしてきたこと#n…わかりますか！",
-   "en": "",
+   "en": "#Kn[0,14]Silence, human! Do you understand...#nwhat you humans have done!?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:246",
    "jp": "#Kn[0,9999]！",
-   "en": "",
+   "en": "#Kn[0,9999]!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev62:248",
    "jp": "#Kn[0,14]見なさい！　#nこの荒れ果てた世界を！",
-   "en": "",
+   "en": "#Kn[0,14]Look! Look at this ravaged world!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:249",
    "jp": "#Kn[0,9999]#Kn[0,14]人間どもの欲望がもたらした#n結果がこの戦争なの！　#n魔族が悪ではないのです！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[0,14]This war is what the greed of#nyou humans has brought about!#nDemons are not the evil ones!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:250",
    "jp": "#Kn[0,9999]#Kn[0,14]この地の悪は…人間！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[0,14]The evil of this land... is mankind!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev62:252",
    "jp": "#Kn[0,9999]それでも…私たちは！",
-   "en": "",
+   "en": "#Kn[0,9999]Even so... we...!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev62:255",
    "jp": "く！　戦うしかないの！？",
-   "en": "",
+   "en": "Gh! Do we really have to fight!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   }
  ]
 }

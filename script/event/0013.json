@@ -3,247 +3,247 @@
   {
    "id": "ev13:76",
    "jp": "あの、セレナさんちょっと#n気になることが…",
-   "en": "",
+   "en": "Um, Serena-san, there's something#nthat's been bothering me...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev13:78",
    "jp": "どうしました？",
-   "en": "",
+   "en": "What is it?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev13:79",
    "jp": "トシマ区はイタバシ区方面#nよりもブンキョウ区方面の方が#n手薄なようなのですが…",
-   "en": "",
+   "en": "It looks like Toshima Ward is more#nthinly held on the Bunkyo Ward side#nthan on the Itabashi Ward side...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev13:80",
    "jp": "なぜブンキョウ区から#n攻めないのですか？",
-   "en": "",
+   "en": "So why aren't we attacking#nfrom Bunkyo Ward?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev13:81",
    "jp": "流石ですね。#n確かにブンキョウ区の方が#n手薄で攻めやすくみえます",
-   "en": "",
+   "en": "Very sharp of you. The Bunkyo#nside does indeed look more#nthinly held and easier to attack.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev13:82",
    "jp": "はい",
-   "en": "",
+   "en": "Yes.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev13:83",
    "jp": "ですが、実はトシマ区に限らず#nブンキョウ区に隣接する区は#n全てそちら側が手薄なのです",
-   "en": "",
+   "en": "However, it is not only Toshima.#nEvery ward that borders on Bunkyo#nWard is thinly held on that side.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev13:85",
    "jp": "え？　そうなんですか？",
-   "en": "",
+   "en": "Huh? Is that so?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev13:86",
    "jp": "ええ、その訳は大昔にあった#n魔族との戦争にあります",
-   "en": "",
+   "en": "Yes. The reason lies in the war#nwith the demons, long, long ago.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev13:87",
    "jp": "ブンキョウ区はトーキョーの#n中心部に位置し、交通の便も#n良かった為…",
-   "en": "",
+   "en": "Bunkyo Ward lies at the very#ncenter of Tokyo, and it was easy#nto reach from anywhere, so...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev13:88",
    "jp": "激しい戦闘が毎日のように#n行われ、荒れ果て人の住めない#n土地になってしまったのです…",
-   "en": "",
+   "en": "...fierce battles raged there#nday after day, until it became a#nwasteland where no one could live...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev13:91",
    "jp": "………ふ～ん",
-   "en": "",
+   "en": "......Hmmm.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev13:94",
    "jp": "昔の事なのに今でも人が#n住めないの？",
-   "en": "",
+   "en": "That was ages ago, and#npeople still can't live there?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev13:95",
    "jp": "それは大丈夫のはずですが…#nやはり禁忌の地だという認識が#nあるのでしょう…",
-   "en": "",
+   "en": "It should be safe by now... But#nI suppose people still think#nof it as forbidden ground...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev13:96",
    "jp": "中心部のロストヴィレッジを#n初め、今でも多くの街が廃墟の#nままのようです",
-   "en": "",
+   "en": "Many of its towns still lie in#nruins even now, starting with#nthe Lost Village at its center.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev13:99",
    "jp": "なるほど…それは確かに出来る#nなら通りたくないですね…",
-   "en": "",
+   "en": "I see... Then I'd certainly rather not#ngo through there if we can help it...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev13:100",
    "jp": "そういえば、マスターもここと#n少しだけ縁がありますね",
-   "en": "",
+   "en": "Come to think of it, the Master#nhas a slight connection#nto this place as well.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev13:102",
    "jp": "え？",
-   "en": "",
+   "en": "Huh?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev13:103",
    "jp": "ブンキョウ区の激戦の中、#n当時猛威を振るっていた魔王が#n討たれたのですが",
-   "en": "",
+   "en": "In the fierce fighting in Bunkyo Ward,#nthe Demon King, who was wreaking#nhavoc at the time, was slain.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev13:104",
    "jp": "その時に魔王を倒した中心人物#nがマスターのご先祖様だという#n話ですよ",
-   "en": "",
+   "en": "And they say that the central#nfigure in defeating the Demon King#nwas an ancestor of our Master.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev13:108",
    "jp": "#Kn[0,0]へぇ！　マスターって凄い人が#nご先祖様なのね！",
-   "en": "",
+   "en": "#Kn[0,0]Wow! So the Master's got#nsomebody amazing for an ancestor!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev13:110",
    "jp": "#Kn[0,9999]倒された、んじゃなくて封印#nされたの間違いじゃない？",
-   "en": "",
+   "en": "#Kn[0,9999]Not defeated. Sealed. Isn't#nthat what you meant to say?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev13:113",
    "jp": "え？　ああ、確かに倒された#n訳ではない、という文献もある#nようですね",
-   "en": "",
+   "en": "Pardon? Ah, yes, it seems some#ndocuments do say that the Demon#nKing was not actually defeated.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev13:116",
    "jp": "クレットは物知りね～",
-   "en": "",
+   "en": "You know so much, Crett~",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev13:118",
    "jp": "まあね",
-   "en": "",
+   "en": "You bet I do.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev13:122",
    "jp": "ところで、さっきから妙に#n静かな人が…",
-   "en": "",
+   "en": "By the way, somebody's been#nstrangely quiet for a while now...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev13:124",
    "jp": "ぐぅ……",
-   "en": "",
+   "en": "Zzz......",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev13:126",
    "jp": "こら！　ピヨ！　#n何一人だけ寝てるの！　#n起きなさい！",
-   "en": "",
+   "en": "Hey! Piyo! Everyone#nelse is awake! Get up!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev13:130",
    "jp": "#Kn[1,0]うわわッ！！　じ、地震！？　#n隠れなきゃ！！",
-   "en": "",
+   "en": "#Kn[1,0]Waaah!! A-An#nearthquake!? Gotta hide!!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev13:131",
    "jp": "#Kn[1,9999]#Kn[0,14]地震じゃないわよまったく！　#n寝ぼけてないで座りなさい",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,14]It's not an earthquake, for crying out#nloud! Quit dreaming and sit down!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev13:132",
    "jp": "#Kn[0,9999]#Kn[0,14]途中から御伽噺チックになった#nけど、一応作戦会議中なのよ？",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[0,14]It did turn into a bit of a fairy#ntale partway through, but this IS#na strategy meeting, you know?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev13:134",
    "jp": "#Kn[0,9999]うう…ゴメンなさい～",
-   "en": "",
+   "en": "#Kn[0,9999]Uuu... I'm sorryyy...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev13:138",
    "jp": "さて、納得して頂けた#nようですね？",
-   "en": "",
+   "en": "Now then, it seems#nyou are all satisfied?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev13:139",
    "jp": "では、予定は変更せずイタバシ#nからトシマへ侵攻します",
-   "en": "",
+   "en": "In that case, our plans remain#nunchanged. We shall advance#non Toshima from Itabashi.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev13:141",
    "jp": "はい！",
-   "en": "",
+   "en": "Right!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   }
  ]
 }

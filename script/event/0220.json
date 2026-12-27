@@ -3,44 +3,44 @@
   {
    "id": "ev220:77",
    "jp": "なんだか戦う事に#nなってしまいましたねぇ",
-   "en": "",
+   "en": "It seems we've ended up#nhaving to fight, somehow...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev220:79",
    "jp": "#Kn[1,02]ふふん！私達のコンビに#n敵は居ないわよ！",
-   "en": "",
+   "en": "#Kn[1,02]Hmhm! Nobody can stand up#nto the two of us as a team!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev220:81",
    "jp": "#Kn[1,9999]#Kn[0,06]……あふぅ",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,06]......*Yawn*...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev220:83",
    "jp": "#Kn[0,9999]#Kn[1,14]ちょっと……#nやる気出しなさいよ？",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,14]Hey... Show some#nfighting spirit, will you?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev220:85",
    "jp": "#Kn[1,9999]ええ、まぁ、ほどほどに～",
-   "en": "",
+   "en": "#Kn[1,9999]Yes, well, in moderation~",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ロア"
   },
   {
    "id": "ev220:87",
    "jp": "ま、まぁ、いいわ！#nいくわよ！",
-   "en": "",
+   "en": "W-Well, fine! Here we go!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   }
  ]
 }

@@ -3,23 +3,23 @@
   {
    "id": "ev217:76",
    "jp": "#Kn[2,11]あ、あわわ…なんてこと…#nどうしよう……#nどうしよう……",
-   "en": "",
+   "en": "#Kn[2,11]A-Aaah... This is awful...#nWhat do I do... What do I do...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev217:78",
    "jp": "え、えっと……逃げなきゃ！#nと、とりあえず！",
-   "en": "",
+   "en": "U-Um... I gotta run!#nF-For now, anyway!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   },
   {
    "id": "ev217:80",
    "jp": "#Kn[2,9999]お、覚えてろ！",
-   "en": "",
+   "en": "#Kn[2,9999]I... I'll remember this!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リオ"
   }
  ]
 }

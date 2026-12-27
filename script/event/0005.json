@@ -3,72 +3,72 @@
   {
    "id": "ev5:77",
    "jp": "あれ？　#nピヨちゃんどうしたの？",
-   "en": "",
+   "en": "Huh? Piyo-chan, what's the matter?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev5:79",
    "jp": "あ！　マヤちゃん！#nえ、えっと…えへへ",
-   "en": "",
+   "en": "Ah! Maya-chan! U-Um... Eh heh heh.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev5:81",
    "jp": "#Kn[1,0]本！？　ピヨちゃん…#n勉強してた…の？",
-   "en": "",
+   "en": "#Kn[1,0]A book!? Piyo-chan...#nwere you... studying?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev5:83",
    "jp": "#Kn[1,9999]#Kn[0,4]あ、これは…",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,4]Oh, this is...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev5:84",
    "jp": "#Kn[0,9999]ピヨちゃんが勉強…",
-   "en": "",
+   "en": "#Kn[0,9999]Piyo-chan is studying...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev5:86",
    "jp": "#Kn[1,10]大変！　えっと…どうすれば#n頭を心臓よりも高くして#n横になる、だったかな",
-   "en": "",
+   "en": "#Kn[1,10]Oh no! Um... What was I supposed#nto do? Lay her down with her#nhead above her heart, I think?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev5:88",
    "jp": "#Kn[1,9999]#Kn[0,6]え？",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,6]Huh?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev5:89",
    "jp": "#Kn[0,9999]#Kn[1,10]ピヨちゃん待っててね#nすぐにセレナさんを#n呼んでくるから！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,10]Wait right there, Piyo-chan! I'll go#nand get Serena-san right away!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev5:90",
    "jp": "#Kn[1,9999]大丈夫！　大丈夫だから！　#nすぐに良くなるからね？",
-   "en": "",
+   "en": "#Kn[1,9999]It's okay! It'll be okay! You'll#nbe all better soon, all right?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev5:93",
    "jp": "えーーと…#n自分の部屋で読もっと",
-   "en": "",
+   "en": "Ummm... I guess I'll#ngo read in my room.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   }
  ]
 }

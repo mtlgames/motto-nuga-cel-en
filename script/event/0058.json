@@ -3,37 +3,37 @@
   {
    "id": "ev58:76",
    "jp": "ザンビ軍が攻めて来ました！",
-   "en": "",
+   "en": "The Zanbi Army is attacking!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev58:79",
    "jp": "ザンビ軍の猛威がここまで…",
-   "en": "",
+   "en": "So the fury of the Zanbi Army#nhas reached even here...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev58:81",
    "jp": "ここは絶対に死守して#nみせるわ！",
-   "en": "",
+   "en": "We'll hold this place no#nmatter what it takes!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev58:85",
    "jp": "私達は負けるわけには#nいかないのですから！",
-   "en": "",
+   "en": "We simply can't afford to lose!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev58:87",
    "jp": "うん！　負けない！",
-   "en": "",
+   "en": "Yeah! We won't lose!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   }
  ]
 }

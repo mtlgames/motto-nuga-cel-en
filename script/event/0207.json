@@ -3,41 +3,41 @@
   {
    "id": "ev207:78",
    "jp": "このひよこのついた凶器は…#n…まあ確実にあの子の武器よね？#n仕方ない、持って行ってあげましょう",
-   "en": "",
+   "en": "This deadly weapon with a chick#non it... Well, it's got to be hers,#nright? Oh, fine, I'll take it to her.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev207:81",
    "jp": "#X[-20]『#Color[3]まさかり#Color[0]』を手に入れました。",
-   "en": "",
+   "en": "#X[-20]Obtained '#Color[3]Broadaxe#Color[0]'.",
    "box": "tutorial"
   },
   {
    "id": "ev207:95",
    "jp": "ん？",
-   "en": "",
+   "en": "Hm?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev207:97",
    "jp": "あっ！？　これピヨのだ！！#nなんでここにあるんだろう？",
-   "en": "",
+   "en": "Aah!? This is Piyo's!!#nWhat's it doing here?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev207:99",
    "jp": "まっいっか！#nもって帰ろう♪",
-   "en": "",
+   "en": "Oh well! I'm taking it home ♪",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev207:102",
    "jp": "#X[-20]『#Color[3]まさかり#Color[0]』を手に入れました。",
-   "en": "",
+   "en": "#X[-20]Obtained '#Color[3]Broadaxe#Color[0]'.",
    "box": "tutorial"
   }
  ]

@@ -3,30 +3,30 @@
   {
    "id": "ev104:76",
    "jp": "う！　マ…うぐぐ…",
-   "en": "",
+   "en": "Urk! Mas... Mmmgh...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev104:78",
    "jp": "う、うぅ…#nぐぐ…",
-   "en": "",
+   "en": "Ugh, uuugh... Mmmph...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev104:80",
    "jp": "っけほけほっ！！　#nああ…お饅頭に殺されるところ#nだったよぉ…",
-   "en": "",
+   "en": "*Hack, cough*! Whew...#nThat bun almost got meee...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev104:82",
    "jp": "マスター、気をつけて！　#nピヨコ饅頭は一度に５つまで#nしか食べたら駄目だよ！",
-   "en": "",
+   "en": "Be careful, Master! You can't eat#nmore than five Piyoko Buns at once!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   }
  ]
 }

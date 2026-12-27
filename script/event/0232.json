@@ -3,161 +3,161 @@
   {
    "id": "ev232:77",
    "jp": "効果はイマイチねぇ…#nもうちょっと苦しむかと#n思ってたんだけど…",
-   "en": "",
+   "en": "It isn't working terribly#nwell... I had thought they#nwould suffer a little more...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "魔璃亜"
   },
   {
    "id": "ev232:79",
    "jp": "ここまで領土を拡大してきた#n実力は本物ですね",
-   "en": "",
+   "en": "The strength that let them#nexpand their land this far#nis the real thing, isn't it?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev232:81",
    "jp": "#Kn[0,14]あなた…なんで、#n敵を褒めたりしてるの？",
-   "en": "",
+   "en": "#Kn[0,14]You there... Why are#nyou praising the enemy?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "魔璃亜"
   },
   {
    "id": "ev232:83",
    "jp": "#Kn[0,9999]#Kn[1,10]え？褒めると言いますか、#nその…事実というか",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,10]Huh? I wouldn't say praising,#nit's just... um, a fact...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev232:85",
    "jp": "#Kn[1,9999]相手を強いと感じるって事は#nあなたのいやがらせが上手く#nいってないってことよ",
-   "en": "",
+   "en": "#Kn[1,9999]If they strike you as#nstrong, that means your#nharassment is not going well.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "魔璃亜"
   },
   {
    "id": "ev232:87",
    "jp": "#Kn[1,06]そんな！",
-   "en": "",
+   "en": "#Kn[1,06]Oh, no!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev232:89",
    "jp": "#Kn[1,9999]#Kn[0,15]あなた、口答えが多いわよ",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,15]You talk back a great deal, don't you?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "魔璃亜"
   },
   {
    "id": "ev232:91",
    "jp": "#Kn[0,9999]#Kn[1,06]も、申し訳ありません……",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,06]I-I'm terribly sorry...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev232:93",
    "jp": "#Kn[1,9999]まあ、これから更なる#nいやがらせをして頂けるらし#nいので、別にいいですけど…",
-   "en": "",
+   "en": "#Kn[1,9999]Well, I hear you will kindly be#nharassing them even more from#nnow on, so I don't really mind...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "魔璃亜"
   },
   {
    "id": "ev232:95",
    "jp": "#Kn[1,10]え…ええ！？#nいつそんな話に！？",
-   "en": "",
+   "en": "#Kn[1,10]Huh...? Whaaat!? Since when!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev232:97",
    "jp": "#Kn[1,9999]……………………",
-   "en": "",
+   "en": "#Kn[1,9999].........",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "魔璃亜"
   },
   {
    "id": "ev232:99",
    "jp": "はい、いかせて頂きます",
-   "en": "",
+   "en": "Yes, ma'am. It would#nbe my pleasure to go.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev232:101",
    "jp": "よろしい、では#nミナトタワーの食糧に#n毒を盛って来なさい",
-   "en": "",
+   "en": "Very good. Then go and put poison#nin the food at Minato Tower.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "魔璃亜"
   },
   {
    "id": "ev232:103",
    "jp": "………へ？",
-   "en": "",
+   "en": "......Huh?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev232:105",
    "jp": "毒よ毒",
-   "en": "",
+   "en": "Poison, I said. Poison.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "魔璃亜"
   },
   {
    "id": "ev232:107",
    "jp": "#Kn[1,11]ええええええ～～～！！",
-   "en": "",
+   "en": "#Kn[1,11]Whaaaaaaat!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev232:109",
    "jp": "#Kn[0,15]なによ五月蠅いわね、#nすぐ死なれたらつまらない#nから弱いやつよ",
-   "en": "",
+   "en": "#Kn[0,15]What? You are so noisy. It#nwould be no fun if they died#nright away, so it is a weak one.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "魔璃亜"
   },
   {
    "id": "ev232:111",
    "jp": "#Kn[0,9999]駄目ですよ！#n毒その他の状態異常攻撃は#n女神条約で禁止されて…！",
-   "en": "",
+   "en": "#Kn[0,9999]We can't! Poison and all other#nstatus attacks are banned by#nthe Goddess Convention...!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev232:113",
    "jp": "この前、あたくしは#nいやがらせについて、#nなんと言いましたか？",
-   "en": "",
+   "en": "And what was it that I told you#nthe other day about harassment?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "魔璃亜"
   },
   {
    "id": "ev232:115",
    "jp": "#Kn[1,9999]ば、ばれなければいい…",
-   "en": "",
+   "en": "#Kn[1,9999]Th-That it's all right as#nlong as nobody finds out...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev232:117",
    "jp": "理解しているようね？#nじゃあいってらっしゃいな",
-   "en": "",
+   "en": "So you do understand.#nThen off you go, my dear.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "魔璃亜"
   },
   {
    "id": "ev232:119",
    "jp": "はい……",
-   "en": "",
+   "en": "Yes, ma'am...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev232:123",
    "jp": "マヤ、レイア、ピヨ、#nセレナ、ムラサキ、ルールが#n重傷を負いました",
-   "en": "",
+   "en": "Maya, Leia, Piyo, Serena, Murasaki#nand Ruru have been badly injured.",
    "box": "dialogue",
    "speaker": ""
   }

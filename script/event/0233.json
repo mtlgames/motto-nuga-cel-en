@@ -3,77 +3,77 @@
   {
    "id": "ev233:77",
    "jp": "なかなか頑張るものね",
-   "en": "",
+   "en": "They do hold out#nrather well, don't they?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "魔璃亜"
   },
   {
    "id": "ev233:79",
    "jp": "はい",
-   "en": "",
+   "en": "Yes, ma'am.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev233:81",
    "jp": "でも、まあ…いやがらせは#nかなり効いているでしょう…#n出ますよ",
-   "en": "",
+   "en": "But, well... by now the#nharassment must be taking#nquite a toll... We march.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "魔璃亜"
   },
   {
    "id": "ev233:83",
    "jp": "は？",
-   "en": "",
+   "en": "Pardon?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev233:85",
    "jp": "ブラックロックは正式に#nレッドランスに宣戦布告する、#nという事です",
-   "en": "",
+   "en": "I mean that Black Rock is formally#ndeclaring war on Red Lance.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "魔璃亜"
   },
   {
    "id": "ev233:87",
    "jp": "#Kn[1,6]………",
-   "en": "",
+   "en": "#Kn[1,6]......",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev233:89",
    "jp": "#Kn[1,9999]#Kn[0,14]なんですか？#nその疑いの目は？",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,14]What is it? Why are you#ngiving me that doubtful look?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "魔璃亜"
   },
   {
    "id": "ev233:91",
    "jp": "#Kn[0,9999]いえ、なんでもありません",
-   "en": "",
+   "en": "#Kn[0,9999]No, it's nothing at all.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev233:93",
    "jp": "そう？ふふふ……ああ、#n楽しみだわ…補給不足で#nフラフラの敵兵を嬲るの！",
-   "en": "",
+   "en": "Is that so? Hmhmhm... Aah, I can't#nwait... to torment enemy soldiers#nreeling from lack of supplies!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "魔璃亜"
   },
   {
    "id": "ev233:95",
    "jp": "なるほど、#nそういう事ですか…",
-   "en": "",
+   "en": "I see. So that's what this is about...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev233:100",
    "jp": "赤槍で服を繕える様になりました",
-   "en": "",
+   "en": "Costumes can be mended#nat the Red Spear again.",
    "box": "dialogue",
    "speaker": ""
   }

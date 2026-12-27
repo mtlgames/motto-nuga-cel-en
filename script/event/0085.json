@@ -3,304 +3,304 @@
   {
    "id": "ev85:76",
    "jp": "…以上です。#n定例作戦会議はこれで#n終了となります",
-   "en": "",
+   "en": "...And that is all. This concludes#nour regular strategy meeting.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev85:78",
    "jp": "おわったーーー！！　#nルゥちゃん家に行って#nくるねっ！",
-   "en": "",
+   "en": "It's oooover!!! I'm going#nto Ruu-chan's house!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev85:82",
    "jp": "#Kn[1,0]はやっ！",
-   "en": "",
+   "en": "#Kn[1,0]That was fast!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev85:84",
    "jp": "#Kn[1,9999]３秒前までは寝てたのに…",
-   "en": "",
+   "en": "#Kn[1,9999]She was asleep until 3 seconds ago...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev85:88",
    "jp": "クレット、マスターちょっと#nお時間宜しいですか？",
-   "en": "",
+   "en": "Crett, Master, might I have#na moment of your time?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev85:90",
    "jp": "ん？　ええ、いいわよ",
-   "en": "",
+   "en": "Hm? Sure, that's fine.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev85:98",
    "jp": "なんの相談かしら？",
-   "en": "",
+   "en": "I wonder what they need to discuss?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev85:100",
    "jp": "レッドランスの軍師二人と#n指導者ですから、色々と#n込み入った話もあるのでは？",
-   "en": "",
+   "en": "They are Red Lance's two strategists#nand its leader, so they must have#nsome complicated matters to go over.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev85:102",
    "jp": "まあ、そりゃそうよね",
-   "en": "",
+   "en": "Yeah, I guess they would.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev85:110",
    "jp": "…以上により、シブヤから#nコスチューム資源の買い入れと#n食料輸出は順調といえます",
-   "en": "",
+   "en": "...So we can say that buying costume#nmaterials from Shibuya and exporting#nfood are both going smoothly.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev85:112",
    "jp": "シブヤへは一方的な援助に#nなるかと思ってたけど、#n結構良い感じなのねぇ",
-   "en": "",
+   "en": "I figured we'd just be handing#nShibuya aid, but this is#ngoing pretty nicely, huh?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev85:113",
    "jp": "ええ、なんとか対等な立場を#n保っております",
-   "en": "",
+   "en": "Yes. We are managing to keep#nourselves on an equal footing.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev85:115",
    "jp": "そこまでしなくても…#nとも、ちょっと思っちゃうわ",
-   "en": "",
+   "en": "Part of me kinda wonders if we#nneed to go that far, though...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev85:116",
    "jp": "今後のこともあります。#n私達は侵略者ではないと周囲の#n区に喧伝もしませんと",
-   "en": "",
+   "en": "We have the future to consider.#nWe must also show the wards#naround us that we are not invaders.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev85:118",
    "jp": "あなたも気苦労が絶えない#nわねぇ",
-   "en": "",
+   "en": "You never run out of things#nto worry about, do you?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev85:119",
    "jp": "苦労だなんてそんな…",
-   "en": "",
+   "en": "Oh, I would hardly call it worry...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev85:120",
    "jp": "私の前々からやりたかった事を#nやれているのです。#n苦労なんて思っておりません",
-   "en": "",
+   "en": "I am able to do what I have wanted#nto do for a long time. I do not#nthink of it as a hardship at all.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev85:121",
    "jp": "関心な心がけね。#nね？　マスター",
-   "en": "",
+   "en": "Now that's an admirable attitude.#nDon't you think, Master?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev85:123",
    "jp": "ご苦労様",
-   "en": "",
+   "en": "Thanks for your hard work",
    "box": "choice"
   },
   {
    "id": "ev85:124",
    "jp": "当然の事",
-   "en": "",
+   "en": "That's only to be expected",
    "box": "choice"
   },
   {
    "id": "ev85:127",
    "jp": "はい…ありがとうございます",
-   "en": "",
+   "en": "Yes... Thank you very much.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev85:128",
    "jp": "今後も一層マスターのお力に#nなれるように努力致します",
-   "en": "",
+   "en": "I will strive to be of even greater#nhelp to you from now on, Master.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev85:129",
    "jp": "硬いわねぇ…",
-   "en": "",
+   "en": "You're so stiff...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev85:131",
    "jp": "性格ですので、こればっかりは#n…ふふふ",
-   "en": "",
+   "en": "It is my nature, so that is one thing#nI cannot help... Heh heh heh.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev85:138",
    "jp": "ええ、おっしゃる通りです。#n軍師としてはこれぐらい当然#nです…",
-   "en": "",
+   "en": "Yes, it is just as you say.#nFor a strategist, this much#nis only to be expected...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev85:139",
    "jp": "と、言いつつもなんだか#n悲しそうね…？",
-   "en": "",
+   "en": "You say that, but you#nlook kinda sad about it...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev85:141",
    "jp": "いえ、そんなことは…",
-   "en": "",
+   "en": "No, not at all...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev85:145",
    "jp": "…ところでクレット",
-   "en": "",
+   "en": "...By the way, Crett.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev85:146",
    "jp": "なによ？",
-   "en": "",
+   "en": "What?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev85:147",
    "jp": "毛が生え揃うのが随分早いん#nですね",
-   "en": "",
+   "en": "Your coat has grown back#nrather quickly, hasn't it?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev85:149",
    "jp": "#Kn[1,0]ニャッ！？　#nま、まさか、またあたしの毛を#n狙って…！？",
-   "en": "",
+   "en": "#Kn[1,0]Mrow!? Y-You're not after#nmy fur again, are you...!?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev85:150",
    "jp": "#Kn[1,9999]#Kn[0,4]そんなことは…ふふふ",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,4]Why, I would never... Heh heh heh.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev85:152",
    "jp": "#Kn[0,9999]ニャ！　ニャー！？",
-   "en": "",
+   "en": "#Kn[0,9999]Mrow! MROOOW!?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev85:157",
    "jp": "本当に冗談だったのに…",
-   "en": "",
+   "en": "And I really was only joking...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev85:158",
    "jp": "…さて、マスター？　クレット#nにはああ言いましたが…",
-   "en": "",
+   "en": "...Now then, Master? I know#nwhat I said to Crett, but...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev85:159",
    "jp": "やっぱり、ちょっと疲れて#nしまいました",
-   "en": "",
+   "en": "I find that I am a little tired, after all.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev85:160",
    "jp": "ですので、少しだけご褒美を#n頂けませんか？",
-   "en": "",
+   "en": "So, might I have just a small reward?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev85:162",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "box": "choice"
   },
   {
    "id": "ev85:163",
    "jp": "ダメ",
-   "en": "",
+   "en": "No",
    "box": "choice"
   },
   {
    "id": "ev85:167",
    "jp": "ありがとうございます…では、#n背中を貸して頂けますか？",
-   "en": "",
+   "en": "Thank you very much... Then may#nI lean on your back for a while?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev85:174",
    "jp": "そうですか…我侭を言って#nしまい申し訳ありませんでした",
-   "en": "",
+   "en": "I see... I am sorry for making#nsuch a selfish request.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev85:175",
    "jp": "それでは次の作戦の準備が#nありますのでこれで…",
-   "en": "",
+   "en": "I must prepare for our next#noperation, so if you will excuse me...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev85:179",
    "jp": "それでは失礼します…",
-   "en": "",
+   "en": "Then... pardon me...",
    "box": "dialogue",
    "speaker": ""
   },
   {
    "id": "ev85:182",
    "jp": "ふぅ…",
-   "en": "",
+   "en": "*Sigh*...",
    "box": "dialogue",
    "speaker": "セレナ"
   }

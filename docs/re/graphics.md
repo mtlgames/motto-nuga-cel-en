@@ -27,6 +27,18 @@ Notes by kind:
 - **Sound effects** (`11_Effect`): kana and single kanji (斬 水 火 脱).
 - **Font:** `01_Minku cdb5f6b07a` is a half-width kana/Latin charset (**guess**: debug text).
 
+## Redrawing
+
+`gfx/<group>.tsv` holds one row per label (texture, box, how the Japanese is cleared, English, style); the format is in
+the docstring of `tools/gfx.py`, the working rules in `docs/graphics-brief.md`. `tools/build.py` redraws from the
+original at build time and puts the result into every copy, also those inside STCM2L data blocks.
+`tools/gfx.py check` proves every texture of the two lists is redrawn or has a reason in `gfx/kept.tsv`;
+`tools/gfx.py render GROUP` makes before/after sheets. It cannot see leftover strokes: look at the sheets zoomed.
+
+Survey corrections found while redrawing: `89f25ebba7` is ミューテル, `580994fa59` マリア, `5281279f7b` most likely アン.
+Several sound effects are drawn mirrored (`mirror=1` in `gfx/sfx.tsv`): flipped, `df6b4ff5cf` reads ド, `7594f50290` ガ,
+`85627a3056` ぱし, `1d966141ce` ズバ. `a407ca31f5` and `a9576ca743` are loose strokes of ズ, cleared: check in battle.
+
 ## Outside ART2
 
 | Item | Japanese | Plan |

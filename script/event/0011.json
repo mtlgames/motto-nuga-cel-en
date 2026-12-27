@@ -3,779 +3,779 @@
   {
    "id": "ev11:76",
    "jp": "さすがだな…",
-   "en": "",
+   "en": "Impressive...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev11:78",
    "jp": "リール、#nあなたの暴走を止めるわ！",
-   "en": "",
+   "en": "Riel, I'm going to stop#nthis rampage of yours!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev11:80",
    "jp": "フフフフ…#nあははははは！！！",
-   "en": "",
+   "en": "Heh heh heh heh...#nAh ha ha ha ha ha!!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev11:82",
    "jp": "#Kn[1,0]！？",
-   "en": "",
+   "en": "#Kn[1,0]!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev11:83",
    "jp": "#Kn[1,9999]本気で勝ったと思っている#nのか？",
-   "en": "",
+   "en": "#Kn[1,9999]Do you seriously think you've won?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev11:85",
    "jp": "ど、どういうこと？",
-   "en": "",
+   "en": "Wh-What do you mean?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev11:86",
    "jp": "フン！　見るが良い！　#nコレが…魔の医学！　#n理の時よ！　今、我が手に！！",
-   "en": "",
+   "en": "Hmph! Behold! This is... the#nmedicine of magic! O hour of#ntruth! Come, into my hands!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev11:88",
    "jp": "#Kn[1,0]…っ！？　#n今、何かカプセルを…っ！",
-   "en": "",
+   "en": "#Kn[1,0]...!? She just took some#nkind of capsule...!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev11:90",
    "jp": "#Kn[1,9999]ごく…。…ふ、ふふ#nさぁ、いくぞ！　#nレイアァアア！！",
-   "en": "",
+   "en": "#Kn[1,9999]*Gulp*... Heh, heh heh. Now,#nhere I come! LEIAAAAA!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev11:139",
    "jp": "勝負あったわねリール！",
-   "en": "",
+   "en": "It's over, Riel!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev11:143",
    "jp": "なぜなの？　なぜあなたは#nシンジュクと手を組んだの！？",
-   "en": "",
+   "en": "Why? Why did you team#nup with Shinjuku!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev11:145",
    "jp": "他にいくらだってやり方は#nあったはずよ！",
-   "en": "",
+   "en": "There must have been any#nnumber of other ways!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev11:149",
    "jp": "#Kn[1,0]シンジュクと手を組んでた！？",
-   "en": "",
+   "en": "#Kn[1,0]She teamed up with Shinjuku!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev11:151",
    "jp": "#Kn[1,9999]…シンジュク…",
-   "en": "",
+   "en": "#Kn[1,9999]...Shinjuku...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev11:155",
    "jp": "お前達はこの世界のことを#n何も知らな過ぎる…",
-   "en": "",
+   "en": "You people know far too#nlittle about this world...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:156",
    "jp": "必要だったのだ、#n魔の力と…そして…",
-   "en": "",
+   "en": "I needed it. The power#nof magic... and...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:159",
    "jp": "『#Color[3]欠落たる異聞書#Color[0]』…#n知っているだろう",
-   "en": "",
+   "en": "...the '#Color[3]Lost Apocrypha#Color[0]'.#nYou've heard of it, I'm sure.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:162",
    "jp": "世界に３冊あるという#n本のことね",
-   "en": "",
+   "en": "You mean the books. They say#nthere are three of them in the world.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev11:165",
    "jp": "３つ揃えて解読すれば#n世界の覇者になれるって#n言う奴でしょ？",
-   "en": "",
+   "en": "That thing where you get all#nthree and figure them out, and#nthen you rule the world, right?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev11:166",
    "jp": "ホントなのそれ？",
-   "en": "",
+   "en": "Is that for real?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev11:167",
    "jp": "信じる信じないは#nお前達の勝手だ…だが#n『#Color[3]欠落たる異聞書#Color[0]』は実在する",
-   "en": "",
+   "en": "Believe it or don't, that's up to you...#nBut the '#Color[3]Lost Apocrypha#Color[0]' does exist.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:168",
    "jp": "なぜなら…#nここにひとつあるのだからな",
-   "en": "",
+   "en": "And I know that because...#nI have one right here.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:176",
    "jp": "本物？",
-   "en": "",
+   "en": "The real thing?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev11:179",
    "jp": "なぜあなたが持っているの？　#nまさか",
-   "en": "",
+   "en": "Why do you have it? Don't tell me...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev11:180",
    "jp": "そう…。シンジュク軍から#n貰ったんだよ。#n交換条件…としてね…",
-   "en": "",
+   "en": "Yes... The Shinjuku army gave it#nto me. As part of... an exchange...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:183",
    "jp": "交換条件？",
-   "en": "",
+   "en": "An exchange?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev11:184",
    "jp": "奴らにとって#n『#Color[3]欠落たる異聞書#Color[0]』は偶像…#n興味は無いんだそうだ…",
-   "en": "",
+   "en": "They say the '#Color[3]Lost Apocrypha#Color[0]'#nis just an empty symbol...#nThey've no interest in it...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:188",
    "jp": "シンジュクにとって欲しい#nモノは『#Color[3]欠落たる異聞書#Color[0]』#nなどではなく、戦力…",
-   "en": "",
+   "en": "What Shinjuku wants isn't the '#Color[3]Lost#nApocrypha#Color[0]'. It's military strength...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:189",
    "jp": "そう、戦える兵士だ",
-   "en": "",
+   "en": "That's right. Soldiers who can fight.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:192",
    "jp": "邪法の技術を教えて貰う代わり#nに兵士をシンジュクに送って#nいた？",
-   "en": "",
+   "en": "So you were sending soldiers#nto Shinjuku, and in return#nthey taught you evil arts?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev11:193",
    "jp": "そういうことだ…",
-   "en": "",
+   "en": "That's about it...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:196",
    "jp": "…それがあなたの目指していた#n平和なの？",
-   "en": "",
+   "en": "...Is that the peace#nyou were aiming for?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev11:198",
    "jp": "医学で平和な世の中を模索して#nいたあなたはどうしたの！",
-   "en": "",
+   "en": "What happened to the#nRiel who wanted to bring#npeace through medicine!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev11:199",
    "jp": "制圧して統一しなくては…#nこの後永遠に平和など訪れは#nしない",
-   "en": "",
+   "en": "Unless the world is conquered#nand united... peace will never#ncome, not in all eternity.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:201",
    "jp": "本当にそうすれば平和が来ると#n思ってたの？",
-   "en": "",
+   "en": "Did you really think that#ndoing this would bring peace?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev11:202",
    "jp": "まずは世界を統一…#nそれからだ始まりは",
-   "en": "",
+   "en": "First, unite the world...#nOnly then does it begin.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:203",
    "jp": "シンジュクは…#nそのあと叩けば良い",
-   "en": "",
+   "en": "As for Shinjuku... I could#ncrush them afterward.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:204",
    "jp": "私がただ黙って手を#n貸していたと思っていたのか？",
-   "en": "",
+   "en": "Did you think I was lending them#na hand without a plan of my own?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:205",
    "jp": "薄々あなたのやろうとしていた#nことは想像がついてたわ。#nでもそのやり方は間違ってる",
-   "en": "",
+   "en": "I had a vague idea of what you were#ntrying to do. But that way is wrong.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev11:206",
    "jp": "力で制圧しても…それは恐怖#nであり真の平和ではない",
-   "en": "",
+   "en": "Even if you conquer by force...#nthat's only fear. It isn't true peace.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:207",
    "jp": "そんなものには#n誰もついてこない…#nそういいたいのだろ？",
-   "en": "",
+   "en": "Nobody will follow you that way...#nThat's what you want to say, isn't it?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:208",
    "jp": "リール…それをわかっていて…",
-   "en": "",
+   "en": "Riel... If you knew that...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev11:210",
    "jp": "そんなこと…お前が我が軍を#n出て行った時に、身に染みて#n解ったよ…",
-   "en": "",
+   "en": "I learned that the hard way... the#nday you walked out of our army...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:211",
    "jp": "リール…ごめんなさい…",
-   "en": "",
+   "en": "Riel... I'm sorry...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev11:212",
    "jp": "なんでお前が謝るんだ…？　#n謝らなくてはいけないのは…#nたぶん私の方だ…",
-   "en": "",
+   "en": "Why are you apologizing...?#nThe one who has to#napologize... is probably me...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:213",
    "jp": "動き出した自分を止める事が#n出来なかった私は愚か者だ。#n済まなかった…",
-   "en": "",
+   "en": "Once I'd started down that path, I#ncouldn't stop. I'm a fool. I'm sorry...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:215",
    "jp": "そして、ありがとう、レイア",
-   "en": "",
+   "en": "And thank you, Leia.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:217",
    "jp": "リール…",
-   "en": "",
+   "en": "Riel...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev11:224",
    "jp": "#Kn[1,4]はいはい、そこまでそこまで♪",
-   "en": "",
+   "en": "#Kn[1,4]Okay, okay, that's#nquite enough of that ♪",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev11:226",
    "jp": "#Kn[1,9999]誰？",
-   "en": "",
+   "en": "#Kn[1,9999]Who's that?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev11:227",
    "jp": "レッドランス軍の皆さん#nご機嫌よう♪",
-   "en": "",
+   "en": "Good day to you, ladies#nof the Red Lance army ♪",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev11:231",
    "jp": "#Kn[0,4]ご機嫌よう♪",
-   "en": "",
+   "en": "#Kn[0,4]Good day to you ♪",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev11:233",
    "jp": "#Kn[0,9999]ピヨちゃん、ちょっと静かにね",
-   "en": "",
+   "en": "#Kn[0,9999]Piyo-chan, hush for a moment, okay?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev11:237",
    "jp": "#Kn[0,0]パレット！",
-   "en": "",
+   "en": "#Kn[0,0]Palette!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:239",
    "jp": "#Kn[0,9999]#Kn[1,4]はいはい、まずは自己紹介♪　#n私はザ…っおっとっと、#nシンジュクのパープルメイス",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,4]Now, now, introductions first#n♪ I'm with Za-- whoopsie,#nwith Shinjuku's Purple Mace.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev11:240",
    "jp": "#Kn[1,9999]ぽけっとナイツっていう名称の#n攻撃部隊の参謀、パレットよ♪",
-   "en": "",
+   "en": "#Kn[1,9999]Palette, staff officer of a strike force#nby the name of the Pocket Knights ♪",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev11:243",
    "jp": "私はレッドランス軍、ただの#n下っ端兵士のピヨです。#n好きな食べ物はピヨコ饅頭です",
-   "en": "",
+   "en": "I'm Piyo, just a lowly foot soldier#nin the Red Lance army. My#nfavorite food is Piyoko Buns.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev11:246",
    "jp": "ピヨちゃん…",
-   "en": "",
+   "en": "Piyo-chan...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev11:250",
    "jp": "シンジュクの#nパープルメイス軍…",
-   "en": "",
+   "en": "Shinjuku's Purple Mace army...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev11:252",
    "jp": "ブルーセイル軍も大したこと#nないわねぇ…",
-   "en": "",
+   "en": "So the Blue Sail army#nisn't up to much, either...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev11:253",
    "jp": "ま、なんとなくこーなるとは#n思ってたけどネ～",
-   "en": "",
+   "en": "Well, I kinda figured#nit'd turn out like this~",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev11:257",
    "jp": "しかしリールさん、#nあからさまに裏切ったこと#n言ってくれますわねぇー",
-   "en": "",
+   "en": "My, Riel-san, you're awfully open#nabout betraying us, aren't you~?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev11:259",
    "jp": "裏切り者には…死を！　#nなんちゃって～♪",
-   "en": "",
+   "en": "And to traitors... death!#nJust kidding~ ♪",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev11:264",
    "jp": "リール！　下がって！",
-   "en": "",
+   "en": "Riel! Get back!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev11:266",
    "jp": "#Kn[0,0]レイア！",
-   "en": "",
+   "en": "#Kn[0,0]Leia!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:267",
    "jp": "#Kn[0,9999]今のあなたの状態じゃ#n戦えないでしょ！",
-   "en": "",
+   "en": "#Kn[0,9999]You can't fight in the state you're in!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev11:271",
    "jp": "あれれ？　何々？　#n美しい友情ね！　いいわー、#n相手をしてあげる♪",
-   "en": "",
+   "en": "Oh? What's this, what's this?#nWhat beautiful friendship!#nLovely! I'll play with you ♪",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev11:315",
    "jp": "ブルーセイル軍を倒した実力、#nなかなかですねぇ～",
-   "en": "",
+   "en": "So this is the strength that beat the#nBlue Sail army. Not baaad at all.",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev11:317",
    "jp": "逃げるの！？",
-   "en": "",
+   "en": "Are you running away!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev11:318",
    "jp": "フフフ…、一時撤退って奴よ。#n次に会う時ってことで～す。#nじゃあね！　バイバ～イ",
-   "en": "",
+   "en": "Hee hee... This is what#nthey call a tactical retreat.#nUntil next time! Toodle-oo~!",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev11:321",
    "jp": "バイバ～イ！　またねー",
-   "en": "",
+   "en": "Toodle-oo! See you agaaain!",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev11:325",
    "jp": "レイア…",
-   "en": "",
+   "en": "Leia...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:327",
    "jp": "リール…",
-   "en": "",
+   "en": "Riel...",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev11:328",
    "jp": "お前にコレを渡そう…",
-   "en": "",
+   "en": "I'll give you this...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:329",
    "jp": "レッドランス軍…#nお前達に後を託そう…#nふふふ…",
-   "en": "",
+   "en": "Red Lance army... I leave the rest#nin your hands... Heh heh heh...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:330",
    "jp": "リール…？",
-   "en": "",
+   "en": "Riel...?",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev11:331",
    "jp": "自分の思うようには、世の中#nうまく行かないものだな…",
-   "en": "",
+   "en": "The world never does go the#nway you want it to, does it...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:332",
    "jp": "そうだよ…",
-   "en": "",
+   "en": "No, it doesn't...",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev11:333",
    "jp": "そうだな…",
-   "en": "",
+   "en": "No, I suppose not...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:334",
    "jp": "だから頑張るんだよ、みんな…",
-   "en": "",
+   "en": "That's why we do our best, all of us...",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev11:335",
    "jp": "…戻るとしようか…あの頃に…",
-   "en": "",
+   "en": "...I think I'll go back...#nto how things were...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:336",
    "jp": "戻る？",
-   "en": "",
+   "en": "Go back?",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev11:337",
    "jp": "魔医学さ…",
-   "en": "",
+   "en": "To magical medicine...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:341",
    "jp": "まいがく？　ってなぁに？",
-   "en": "",
+   "en": "Magical medi-what? What's thaaat?",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev11:343",
    "jp": "魔術を応用した医学のことよ",
-   "en": "",
+   "en": "It's medicine that#nmakes use of magic.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev11:348",
    "jp": "もう一度、やってみるよ。#nそして今度こそ平和な世の中に#nなるように努力してみるさ…",
-   "en": "",
+   "en": "I'll give it one more try. And#nthis time, I'll work to make#nthe world a peaceful one...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:349",
    "jp": "じゃあな#nさよならは言わないでおく…",
-   "en": "",
+   "en": "See you. I won't say goodbye...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "リール"
   },
   {
    "id": "ev11:352",
    "jp": "リール、あんたの出来なかった#nこと…私達がやって見せるよ、#n必ず…",
-   "en": "",
+   "en": "Riel, what you couldn't do...#nwe'll do it for you. I promise...",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev11:354",
    "jp": "『#Color[3]欠落たる異聞書#Color[0]』そして#nシンジュク軍…。やらなきゃ#nいけないことが増えましたね",
-   "en": "",
+   "en": "The '#Color[3]Lost Apocrypha#Color[0]', and now#nthe Shinjuku army... We have#nmore and more to do, don't we...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev11:357",
    "jp": "大丈夫です。ひとつひとつ…#nやっていきましょう！",
-   "en": "",
+   "en": "We'll be all right. Let's take#nthings... one at a time!",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev11:360",
    "jp": "#Kn[1,4]うん！　そうだよ！　急がば#nネコも棒に当たるだよ！！",
-   "en": "",
+   "en": "#Kn[1,4]Yeah! That's right! Haste makes#nthe cat bark up the wrong tree!!",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev11:362",
    "jp": "#Kn[1,9999]ピヨちゃん、それは意味が#nわからないわ…",
-   "en": "",
+   "en": "#Kn[1,9999]Piyo-chan, that one#ndoesn't make any sense...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev11:366",
    "jp": "私達の目的は世界統一！　#nマスターの治める理想国家の#n実現です！",
-   "en": "",
+   "en": "Our goal is to unite the#nworld! To build an ideal#nnation, ruled by our Master!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev11:367",
    "jp": "皆さん！　#nがんばりましょう！　",
-   "en": "",
+   "en": "Everyone! Let's do our best!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev11:370",
    "jp": "ええ…",
-   "en": "",
+   "en": "Yeah...",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev11:372",
    "jp": "そう…理想国家のために。#nそしてマスターのために…#n私は、時間をつかいたい…",
-   "en": "",
+   "en": "Yes... For that ideal nation.#nAnd for the Master... That's#nhow I want to use my time...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev11:373",
    "jp": "ムラサキ？　どうしたの？　#nぼっとしちゃって",
-   "en": "",
+   "en": "Murasaki? What's wrong?#nYou're spacing out.",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev11:374",
    "jp": "ううん、なんでもない！　#nがんばろうネ",
-   "en": "",
+   "en": "Oh, no, it's nothing!#nLet's do our best, okay?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev11:379",
    "jp": "理想国家か…",
-   "en": "",
+   "en": "An ideal nation...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev11:389",
    "jp": "『#Color[3]欠落たる異聞書#Color[0]』は#nレッドランスの手に渡った…。#n予想通りといえば予想通りか…",
-   "en": "",
+   "en": "The '#Color[3]Lost Apocrypha#Color[0]' has#npassed to Red Lance... Just#nas expected, I suppose...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "アン"
   },
   {
    "id": "ev11:397",
    "jp": "残りの『#Color[3]欠落たる異聞書#Color[0]』が#nどこにあるか知っている…と？",
-   "en": "",
+   "en": "You're saying you know... where#nthe rest of the '#Color[3]Lost Apocrypha#Color[0]' is?",
    "box": "dialogue",
    "speaker": "リール"
   },
   {
    "id": "ev11:398",
    "jp": "ええ。といっても２つではなく#n１つだけど…",
-   "en": "",
+   "en": "Yes. Though only one#nof them, not both...",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "アン"
   },
   {
    "id": "ev11:399",
    "jp": "…ただで教えるわけでは#nないのだろう？",
-   "en": "",
+   "en": "...I take it you won't tell me for free?",
    "box": "dialogue",
    "speaker": "リール"
   },
   {
    "id": "ev11:400",
    "jp": "いいえ、ただで教えてあげても#nいいわ…",
-   "en": "",
+   "en": "On the contrary, I don't#nmind telling you for free...",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "アン"
   },
   {
    "id": "ev11:401",
    "jp": "ただし…レッドランス軍に#n勝つことが出来たらね",
-   "en": "",
+   "en": "But only... if you can#ndefeat the Red Lance army.",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "アン"
   },
   {
    "id": "ev11:402",
    "jp": "貴様もシンジュク軍と同じ事を#n言うな…それほどレッドランス#n軍は目障りなのか？",
-   "en": "",
+   "en": "You say the same thing as the#nShinjuku army... Is Red Lance#nthat much of an eyesore?",
    "box": "dialogue",
    "speaker": "リール"
   },
   {
    "id": "ev11:403",
    "jp": "さぁ…そこまでは答える必要は#n無いわ",
-   "en": "",
+   "en": "Who knows... I have no#nneed to answer that.",
    "box": "dialogue",
-   "speaker": "パレット"
+   "speaker": "アン"
   },
   {
    "id": "ev11:404",
    "jp": "…わかった。倒したらその話、#n聞かせてもらおう",
-   "en": "",
+   "en": "...Fine. Once I've beaten them,#nyou'll tell me what you know.",
    "box": "dialogue",
    "speaker": "リール"
   },
   {
    "id": "ev11:412",
    "jp": "（『#Color[3]欠落たる異聞書#Color[0]』のこと、#n話し損ねてしまったわね…）",
-   "en": "",
+   "en": "(I never got to tell her about#nthe other '#Color[3]Lost Apocrypha#Color[0]'...)",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "アン"
   },
   {
    "id": "ev11:413",
    "jp": "（やはり予想外の強さを持って#nいるわね、レッドランス軍…）",
-   "en": "",
+   "en": "(The Red Lance army really is#nstronger than I expected...)",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "アン"
   },
   {
    "id": "ev11:415",
    "jp": "（さて…作戦は次の段階に#n移行した方がいいようね…#nあのコに動いてもらうか…フフ）",
-   "en": "",
+   "en": "(Now... I had better move the#nplan to its next stage... I'll have#nthat girl make her move... Heh.)",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "アン"
   }
  ]
 }

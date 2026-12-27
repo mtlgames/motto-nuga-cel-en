@@ -3,372 +3,372 @@
   {
    "id": "ev79:75",
    "jp": "ん？　チラシ…なになに…#nこれは…使えるかも…",
-   "en": "",
+   "en": "Hm? A flyer... Let's see...#nThis... might be just the thing...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev79:82",
    "jp": "マスター失礼します",
-   "en": "",
+   "en": "Excuse me, Master.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev79:83",
    "jp": "今日、近くでお祭りが#nあるみたいなのですが、#nみんなでいきませんか？",
-   "en": "",
+   "en": "It seems there's a festival#nnearby today. Would you#nlike to go with all of us?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev79:85",
    "jp": "行く",
-   "en": "",
+   "en": "I'll go",
    "box": "choice"
   },
   {
    "id": "ev79:86",
    "jp": "行かない",
-   "en": "",
+   "en": "I won't go",
    "box": "choice"
   },
   {
    "id": "ev79:89",
    "jp": "#Kn[2,4]流石です、マスター。#nたまには休息も必要ですよね",
-   "en": "",
+   "en": "#Kn[2,4]I knew you would, Master. We all#nneed a rest now and then, don't we?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev79:90",
    "jp": "#Kn[2,9999]では、私はみんなに声を#nかけてきますので",
-   "en": "",
+   "en": "#Kn[2,9999]Then I'll go and let everyone know.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev79:91",
    "jp": "マスターはレイアに声を#n掛けてもらっていいですか？",
-   "en": "",
+   "en": "Master, could I ask you to invite Leia?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev79:92",
    "jp": "良いように使ってしまって#n申し訳ありません…",
-   "en": "",
+   "en": "I'm so sorry for making#nyou run my errands...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev79:97",
    "jp": "そ、そうですか…失礼します…",
-   "en": "",
+   "en": "O-Oh, I see... Please excuse me...",
    "box": "dialogue",
    "speaker": ""
   },
   {
    "id": "ev79:109",
    "jp": "は～い、開いてるわよ",
-   "en": "",
+   "en": "Yeees, it's open.",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev79:116",
    "jp": "！？　ええッ！　#nマスターなんで…",
-   "en": "",
+   "en": "!? Whaaat!? Master, why are you...",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev79:118",
    "jp": "一緒にお祭りに行かない？",
-   "en": "",
+   "en": "Come to the festival with me?",
    "box": "choice"
   },
   {
    "id": "ev79:119",
    "jp": "特に用は無い",
-   "en": "",
+   "en": "No reason, really",
    "box": "choice"
   },
   {
    "id": "ev79:122",
    "jp": "え？　お祭り…に私？",
-   "en": "",
+   "en": "Huh? The festival...? Me?",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev79:123",
    "jp": "そ、え…？　えぇぇぇっ！？",
-   "en": "",
+   "en": "Wh-Wha...? Whaaaaat!?",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev79:128",
    "jp": "え、はぁ…？",
-   "en": "",
+   "en": "Huh? Oh... okay...?",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev79:133",
    "jp": "#Kn[2,11]そ、そうですねっきょ、今日は#n特に予定も無いので、#n大丈夫です！！",
-   "en": "",
+   "en": "#Kn[2,11]Y-Yes, well, t-today, I don't have any#nparticular plans, so that'd be fine!!",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev79:134",
    "jp": "#Kn[2,9999]ああ、良い暇つぶしのネタが#n出来ましたよ！　#nあははははは！",
-   "en": "",
+   "en": "#Kn[2,9999]Oh, what a great way to kill#nsome time! Ahahahahaha!",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev79:143",
    "jp": "へへ…#n思ったよりもにぎやかで、#n楽しいですね…",
-   "en": "",
+   "en": "Hehe... It's livelier than#nI expected. This is fun...",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev79:146",
    "jp": "#Kn[0,4]おおーーわた飴だ！　#nピヨこれ買う！",
-   "en": "",
+   "en": "#Kn[0,4]Ooooh, cotton candy!#nPiyo's buying one!",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev79:148",
    "jp": "#Kn[0,9999]ふふん、お子様ですわね#nピヨ！　私はリンゴ飴ですわ！",
-   "en": "",
+   "en": "#Kn[0,9999]Hmhm, what a child you are,#nPiyo! I shall have a candy apple!",
    "box": "dialogue",
    "speaker": "ルール"
   },
   {
    "id": "ev79:152",
    "jp": "あの二人はいつも通りね…#nあ、あのお面可愛い…",
-   "en": "",
+   "en": "Those two never change...#nOh, that mask is cute...",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev79:153",
    "jp": "ねね、ちょっと見ていかない？　#n買わなくても良いから…",
-   "en": "",
+   "en": "Hey, hey, want to stop and look?#nWe don't have to buy anything...",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev79:160",
    "jp": "上手くいったようです…",
-   "en": "",
+   "en": "It seems to have worked...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev79:162",
    "jp": "ご苦労様です、ムラサキ",
-   "en": "",
+   "en": "Well done, Murasaki.",
    "box": "dialogue",
    "speaker": "セレナ"
   },
   {
    "id": "ev79:165",
    "jp": "うう…私もマスターと回り#nたかったな…",
-   "en": "",
+   "en": "Ohh... I wanted to go around#nwith the Master, too...",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev79:166",
    "jp": "まあまあ、最近レイアは色々#nありましたし、ここは譲って#nあげてください",
-   "en": "",
+   "en": "Now, now. Leia has been#nthrough a lot lately, so#nplease let her have this one.",
    "box": "dialogue",
    "speaker": "セレナ"
   },
   {
    "id": "ev79:168",
    "jp": "……はい",
-   "en": "",
+   "en": "......Okay.",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev79:169",
    "jp": "セレナさんは余裕だな…#nこれが大人の魅力って#nやつなのかな…",
-   "en": "",
+   "en": "Serena-san is so composed...#nI wonder if that's what they#ncall grown-up charm...",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev79:177",
    "jp": "#Kn[2,4]これ！　#nなんか、ピヨに似てない！？　#nはははッ…あ",
-   "en": "",
+   "en": "#Kn[2,4]Look at this! Doesn't it kind of#nlook like Piyo!? Hahaha... Oh.",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev79:179",
    "jp": "#Kn[2,9999]あ、ご、ごめんなさい。#n馴れなれしいですよ…ね？",
-   "en": "",
+   "en": "#Kn[2,9999]Oh, s-sorry. I'm being way#ntoo familiar... aren't I?",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev79:181",
    "jp": "馴れ馴れしい",
-   "en": "",
+   "en": "Yes, too familiar",
    "box": "choice"
   },
   {
    "id": "ev79:182",
    "jp": "そっちのほうがいい",
-   "en": "",
+   "en": "I like it better that way",
    "box": "choice"
   },
   {
    "id": "ev79:186",
    "jp": "ご、ごめんなさい…#nみんなの所に行きますね…",
-   "en": "",
+   "en": "I-I'm sorry... I'll go#nback to the others...",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev79:194",
    "jp": "そ、そう…良かった…",
-   "en": "",
+   "en": "O-Oh... Good...",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev79:200",
    "jp": "あ、花火が始まったみたい…",
-   "en": "",
+   "en": "Oh, I think the#nfireworks are starting...",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev79:202",
    "jp": "うわぁ…",
-   "en": "",
+   "en": "Wow...",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev79:204",
    "jp": "綺麗…",
-   "en": "",
+   "en": "They're beautiful...",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev79:206",
    "jp": "（どうしよう…#n良い…雰囲気よね？）",
-   "en": "",
+   "en": "(What do I do...? The#nmood's right... isn't it?)",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev79:207",
    "jp": "（言っちゃう？#n雰囲気に流されたって#n軽く思われないかしら…）",
-   "en": "",
+   "en": "(Do I say it? Would he think#nI'm shallow, just getting#nswept up in the mood...?)",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev79:208",
    "jp": "（#Kn[2,11]で、でも今を逃したら…#nよ…よし！）",
-   "en": "",
+   "en": "(#Kn[2,11]B-But if I let this chance#nslip away... O... Okay!)",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev79:210",
    "jp": "#Kn[2,9999]あ、あの…マスター…#n私、あなたのことがっ",
-   "en": "",
+   "en": "#Kn[2,9999]U-Um... Master... The truth is, I l--",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev79:213",
    "jp": "#Kn[2,4]ははっ…#nなんだか可笑しい…#n敵なんだか味方なんだか…",
-   "en": "",
+   "en": "#Kn[2,4]Haha... This is just too funny... I#ncan't tell if they're on my side or not...",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev79:214",
    "jp": "#Kn[2,9999]ねえ、マスター？　今日は#n誘ってくれてありがとう…",
-   "en": "",
+   "en": "#Kn[2,9999]Hey, Master? Thank you#nfor asking me out today...",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev79:215",
    "jp": "#Kn[2,4]丁度良い暇つぶしになったわ！　#nふふ…",
-   "en": "",
+   "en": "#Kn[2,4]It was just the thing for#nkilling some time! Hehe...",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev79:217",
    "jp": "#Kn[2,9999]………いいや、もう一回っ#nあの！　マスター！",
-   "en": "",
+   "en": "#Kn[2,9999].........No, one more try! Um! Master!",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev79:220",
    "jp": "#Kn[1,4]あー！　こんなところに居た！　#n探したんだよ～いい年して#n迷子になっちゃ駄目だよ～",
-   "en": "",
+   "en": "#Kn[1,4]Aaah! There you are! We#nlooked all over! You're way#ntoo old to go getting looost!",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev79:222",
    "jp": "#Kn[1,9999]#Kn[0,0]ちょっ！？　こら！！　#n空気読みなさいよピヨ！",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,0]Wha--!? Hey!! Read the room, Piyo!",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev79:224",
    "jp": "#Kn[0,9999]うわああ！？　#n見つけてあげたのになんで#n怒るのーー！",
-   "en": "",
+   "en": "#Kn[0,9999]Whoaaa!? Piyo went and found#nyou, so why are you maaad!?",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev79:228",
    "jp": "#Kn[0,6]押さえ切れませんでした…",
-   "en": "",
+   "en": "#Kn[0,6]I couldn't hold her back...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev79:230",
    "jp": "#Kn[0,9999]手強かったですね…",
-   "en": "",
+   "en": "#Kn[0,9999]She was a formidable foe...",
    "box": "dialogue",
    "speaker": "セレナ"
   },
   {
    "id": "ev79:234",
    "jp": "マスター！",
-   "en": "",
+   "en": "Master!",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev79:236",
    "jp": "大好き！！",
-   "en": "",
+   "en": "I love you!!",
    "box": "dialogue",
    "speaker": "レイア"
   }

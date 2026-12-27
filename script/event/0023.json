@@ -3,79 +3,79 @@
   {
    "id": "ev23:77",
    "jp": "ウェル！",
-   "en": "",
+   "en": "Wel!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev23:78",
    "jp": "あら、やっぱり取り返しに#n来たんですね",
-   "en": "",
+   "en": "Oh my, so you did#ncome to take it back.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ウェル"
   },
   {
    "id": "ev23:79",
    "jp": "当たり前よ！",
-   "en": "",
+   "en": "Of course we did!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev23:82",
    "jp": "借りた物は返さないと#nドロボウなんだよー！",
-   "en": "",
+   "en": "If you borrow something and#ndon't give it back, that makes#nyou a thief, you knooow!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev23:85",
    "jp": "#Kn[1,6]さ、最初からドロボウ#nっていうか、強盗？",
-   "en": "",
+   "en": "#Kn[1,6]W-Well, she was a thief from#nthe start. Or more like a robber?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev23:87",
    "jp": "#Kn[1,9999]あらあら、それは困りました…#n返すと私が怒られるんですが",
-   "en": "",
+   "en": "#Kn[1,9999]Oh my, my, that is a#nproblem... If I give it back, I#nshall be scolded, you see...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ウェル"
   },
   {
    "id": "ev23:90",
    "jp": "#Kn[1,0]ピヨのボケを真面目に#n受け取っている！？",
-   "en": "",
+   "en": "#Kn[1,0]She is taking Piyo's#nsilliness seriously!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev23:92",
    "jp": "#Kn[1,9999]では、ドロボウになりたく#nありませんのでー…",
-   "en": "",
+   "en": "#Kn[1,9999]Well then, since I do not#nwant to be a thief~...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ウェル"
   },
   {
    "id": "ev23:96",
    "jp": "口封じをさせて頂きますね",
-   "en": "",
+   "en": "I shall just have to silence you all.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ウェル"
   },
   {
    "id": "ev23:99",
    "jp": "な、なにそれ！？",
-   "en": "",
+   "en": "Wh-What kind of logic is that!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev23:102",
    "jp": "…この人が色々と裏で糸を#n引いていたとは思えない…#nどういうこと？",
-   "en": "",
+   "en": "...I cannot believe that this person#nwas pulling all those strings from the#nshadows... What does this mean?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   }
  ]
 }

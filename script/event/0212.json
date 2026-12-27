@@ -3,128 +3,128 @@
   {
    "id": "ev212:76",
    "jp": "ふっふっふっふっふ",
-   "en": "",
+   "en": "Heh heh heh heh heh.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev212:78",
    "jp": "どうしたのクレット？",
-   "en": "",
+   "en": "What's wrong, Crett?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev212:80",
    "jp": "#Kn[0,14]あなたたち！#nよくもチュートリアルで#nタコ殴りにしてくれたわね！",
-   "en": "",
+   "en": "#Kn[0,14]You lot! How dare you gang up and#nbeat me to a pulp in the tutorial!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev212:82",
    "jp": "#Kn[0,9999]#Kn[1,0]ええ！？",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,0]Whaaat!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev212:84",
    "jp": "#Kn[1,9999]#Kn[1,6]い、意外に執念深いのね…",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[1,6]Y-You really know how#nto hold a grudge...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev212:85",
    "jp": "#Kn[1,9999]今度は本気で相手を#nしてあげるわ！",
-   "en": "",
+   "en": "#Kn[1,9999]This time I'll take you on for real!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev212:89",
    "jp": "ふっふっふ。#nこの姿になった私は手加減#nできないわよ",
-   "en": "",
+   "en": "Heh heh heh. Once I'm in this#nform, I can't go easy on you.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev212:91",
    "jp": "#Kn[1,0]えー！？#nちょっと待ってクレット！！",
-   "en": "",
+   "en": "#Kn[1,0]Whaaat!? Wait a second, Crett!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev212:93",
    "jp": "#Kn[1,9999]問答無用！　ちなみに負けたら#nＧＡＭＥＯＶＥＲだから！",
-   "en": "",
+   "en": "#Kn[1,9999]No more talk! And by the way,#nlose and it's GAME OVER!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev212:140",
    "jp": "そ、そんな…#nこの姿でも負けるなんて…#n奴らは化け物か！",
-   "en": "",
+   "en": "N-No way... I lost, even in this#nform... What are they, monsters!?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev212:142",
    "jp": "突然襲い掛かってきた癖に#nずいぶんな言い方ですね？",
-   "en": "",
+   "en": "That is quite a thing to#nsay, when you are the one#nwho suddenly attacked us.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev212:144",
    "jp": "#Kn[0,10]にゃっ！？　こ、これは…#nそう！#nちょっとしたサプライズよ！",
-   "en": "",
+   "en": "#Kn[0,10]Mrow!? Th-This was... Right!#nIt was just a little surprise!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev212:145",
    "jp": "#Kn[0,9999]その割にはかなりの殺気が#nこもってましたが？",
-   "en": "",
+   "en": "#Kn[0,9999]For a surprise, you seemed#nrather intent on killing us.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev212:146",
    "jp": "#Kn[0,6]セ、セレナ？　#nそ、その手はまさか…",
-   "en": "",
+   "en": "#Kn[0,6]S-Serena? Th-That#nhand... You don't mean...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev212:147",
    "jp": "#Kn[0,9999]さあ、行きましょうかクレット？",
-   "en": "",
+   "en": "#Kn[0,9999]Now then, shall we be going, Crett?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev212:151",
    "jp": "ちょまっ、いやーーーー！！",
-   "en": "",
+   "en": "Wai--! Noooooooo!!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev212:153",
    "jp": "ほんと懲りないわねー",
-   "en": "",
+   "en": "She really never learns...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev212:155",
    "jp": "あはははは…",
-   "en": "",
+   "en": "Ahahahaha...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   }
  ]
 }

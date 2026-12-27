@@ -3,370 +3,370 @@
   {
    "id": "ev89:78",
    "jp": "うぎゅ！",
-   "en": "",
+   "en": "Oof!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev89:86",
    "jp": "あうっ！",
-   "en": "",
+   "en": "Ouch!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev89:94",
    "jp": "ひぃあっ！",
-   "en": "",
+   "en": "Hyaah!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev89:102",
    "jp": "わぷっ！",
-   "en": "",
+   "en": "Wapf!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev89:109",
    "jp": "マスター、ムラサキの事で#nお話があります…",
-   "en": "",
+   "en": "Master, I must speak with#nyou about Murasaki...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev89:110",
    "jp": "ご存知かもしれませんが、#n最近、ムラサキがよく転びます",
-   "en": "",
+   "en": "You may already be aware of#nthis, but Murasaki has been#nfalling over a great deal of late.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev89:111",
    "jp": "ただのドジなのかと思って#nいたのですが、医療班から#n気になる話が…",
-   "en": "",
+   "en": "I had thought that she was merely#nclumsy, but the medical team#ntold me something troubling...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev89:112",
    "jp": "ムラサキは持病があるとの#nことですが、それが悪化し…",
-   "en": "",
+   "en": "They say that Murasaki has a chronic#nillness, and that it has grown worse...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev89:113",
    "jp": "目が見えなくなりつつあるの#nではないか、と",
-   "en": "",
+   "en": "They fear she may be losing her sight.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev89:114",
    "jp": "神経に影響が出るとの事で…#n手足も思うように動かなく#nなっている可能性もあるとか",
-   "en": "",
+   "en": "They say that it affects the nerves...#nHer arms and legs may no longer#nmove as she wishes, either.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev89:115",
    "jp": "私から精密検査を受けるように#n説得したのですが、聞き入れて#nもらえず…",
-   "en": "",
+   "en": "I tried to persuade her to have#na thorough examination, but#nshe would not listen to me...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev89:116",
    "jp": "どうかマスターからも言って#n頂けないでしょうか？　#nもしかしたら命にも…",
-   "en": "",
+   "en": "Could I ask you to speak to#nher as well, Master? It might#neven be a matter of life and...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev89:118",
    "jp": "説得する",
-   "en": "",
+   "en": "Persuade her",
    "box": "choice"
   },
   {
    "id": "ev89:119",
    "jp": "断る",
-   "en": "",
+   "en": "Refuse",
    "box": "choice"
   },
   {
    "id": "ev89:123",
    "jp": "ありがとうございます。どうか#n宜しくお願いしますね？",
-   "en": "",
+   "en": "Thank you very much. I#nleave it in your hands, then.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev89:130",
    "jp": "そう、ですか…#n解りました、失礼します",
-   "en": "",
+   "en": "Is that... so...? I understand.#nPlease excuse me.",
    "box": "dialogue",
    "speaker": ""
   },
   {
    "id": "ev89:142",
    "jp": "はい、どうぞ",
-   "en": "",
+   "en": "Yes, come in.",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:149",
    "jp": "マスター？　#nどうしたんですか？",
-   "en": "",
+   "en": "Master? What brings you here?",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:151",
    "jp": "検査を受けるように言う",
-   "en": "",
+   "en": "Tell her to get examined",
    "box": "choice"
   },
   {
    "id": "ev89:152",
    "jp": "大丈夫か聞く",
-   "en": "",
+   "en": "Ask if she's okay",
    "box": "choice"
   },
   {
    "id": "ev89:156",
    "jp": "あ、はい…セレナさんにも#n言われました…",
-   "en": "",
+   "en": "Oh, yes... Serena-san#ntold me that, too...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:158",
    "jp": "#Kn[2,0]マスター、みんな誤解#nしてるんです！　確かに#n私は病気がちですが",
-   "en": "",
+   "en": "#Kn[2,0]Master, everyone has got it wrong!#nIt's true that I get sick a lot, but...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:159",
    "jp": "#Kn[2,9999]そんな命にかかわるような#n病気にはかかっていません#nただの風邪ですよ？",
-   "en": "",
+   "en": "#Kn[2,9999]I don't have any illness#nthat could cost me my life.#nIt's just a cold, you see?",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:160",
    "jp": "大丈夫！　#n大丈夫なんです！",
-   "en": "",
+   "en": "I'm fine! I'm really fine!",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:165",
    "jp": "あ、はい…#nご心配かけてすみません",
-   "en": "",
+   "en": "Oh, yes... I'm sorry#nto make you worry.",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:166",
    "jp": "みんなにも心配をかけて#nしまってますよね？　#n本当にごめんなさい",
-   "en": "",
+   "en": "I'm making everyone else worry,#ntoo, aren't I? I'm truly sorry.",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:167",
    "jp": "私、最近風邪をひいちゃって#nますけど…#nすぐに治りますから",
-   "en": "",
+   "en": "I've caught a cold lately, that's#nall... It'll be gone in no time.",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:171",
    "jp": "今も大事をとって大人しくして#nますし…ケホケホッ…",
-   "en": "",
+   "en": "Even now, I'm resting quietly, just#nto be safe... *Cough cough*...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:173",
    "jp": "あ、本当に…#n本当に大丈夫ですから",
-   "en": "",
+   "en": "Oh, really... I really am fine.",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:175",
    "jp": "おでこで熱を計る",
-   "en": "",
+   "en": "Touch foreheads to check",
    "box": "choice"
   },
   {
    "id": "ev89:176",
    "jp": "食べる物を作ってくる",
-   "en": "",
+   "en": "Make her something to eat",
    "box": "choice"
   },
   {
    "id": "ev89:182",
    "jp": "#Kn[2,10]あ、あの触れられるの…#n少し恥ずかしいです、#nマスター…",
-   "en": "",
+   "en": "#Kn[2,10]U-Um, being touched is... a#nlittle embarrassing, Master...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:183",
    "jp": "#Kn[2,9999]それに…あの…あんまり長く#n触れられていると、#n熱くなっちゃ…う…",
-   "en": "",
+   "en": "#Kn[2,9999]And... um... if you keep touching#nme for so long, I'll get all... hot...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:184",
    "jp": "ふうぅ…",
-   "en": "",
+   "en": "Fwooo...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:191",
    "jp": "そ、そんな、悪いですよ#nマスター？　あのっ",
-   "en": "",
+   "en": "N-No, I couldn't let you#ndo that, Master! Um--!",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:200",
    "jp": "おかえりなさい…あ、本当に…",
-   "en": "",
+   "en": "Welcome back... Oh, you really did...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:202",
    "jp": "凄い…マスター凄いですね、#nお料理もできるなんて",
-   "en": "",
+   "en": "Wow... You're amazing,#nMaster. You can even cook.",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:204",
    "jp": "食べさせてあげる",
-   "en": "",
+   "en": "Feed it to her",
    "box": "choice"
   },
   {
    "id": "ev89:205",
    "jp": "冷ましてから…",
-   "en": "",
+   "en": "Blow on it first...",
    "box": "choice"
   },
   {
    "id": "ev89:210",
    "jp": "#Kn[2,0]ええ！？　そ、そんな…#nど、あ、あの…",
-   "en": "",
+   "en": "#Kn[2,0]Whaaat!? Y-You can't... Wh-- U-Um...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:212",
    "jp": "#Kn[2,9999]あ、あーーんっ",
-   "en": "",
+   "en": "#Kn[2,9999]A-Aaaahm...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:213",
    "jp": "お、美味しいです。#nでも…それ以上に恥ずかしい…",
-   "en": "",
+   "en": "I-It's delicious. But... I'm so#nembarrassed I can hardly tell...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:214",
    "jp": "も、もういいです！　本当に#n自分で食べられますから！",
-   "en": "",
+   "en": "Th-That's enough! Really,#nI can eat by myself!",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:220",
    "jp": "#Kn[2,0]え…ええ～～！？　#nあ、あのあのっ！？　#n流石に恥ずかし過ぎます！",
-   "en": "",
+   "en": "#Kn[2,0]Wh... Whaaaat!? U-Um, um!?#nThat really is TOO embarrassing!",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:222",
    "jp": "#Kn[2,9999]それに、こんなところ#nレイア達に見られたら、#nあ、え？　あ、あ～～ん",
-   "en": "",
+   "en": "#Kn[2,9999]And if Leia and the others saw us#nlike this... Ah, huh? A-Aaaahm...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:223",
    "jp": "はぁぁ～………恥ずかしい…",
-   "en": "",
+   "en": "Haaah......... I'm so embarrassed...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:224",
    "jp": "#Kn[2,10]あ！　もういいです！　#nもういいです！　#n一人で食べれます！",
-   "en": "",
+   "en": "#Kn[2,10]Ah! That's enough! That's enough#nnow! I can eat on my own!",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:225",
    "jp": "#Kn[2,9999]ふう…",
-   "en": "",
+   "en": "#Kn[2,9999]Phew...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:230",
    "jp": "…あの、気を使って頂いて#nありがとうございました",
-   "en": "",
+   "en": "...Um, thank you very much#nfor being so considerate.",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:231",
    "jp": "みんな、よくしてくれて…#n私は本当に幸せです",
-   "en": "",
+   "en": "Everyone is so good to#nme... I really am lucky.",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:232",
    "jp": "今はちょっと調子が悪いです#nけど…マスターが看病して#nくれたんです",
-   "en": "",
+   "en": "I'm not feeling very well right now...#nBut you nursed me yourself, Master.",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:234",
    "jp": "#Kn[2,4]きっとすぐに良くなります！",
-   "en": "",
+   "en": "#Kn[2,4]I'm sure I'll be better in no time!",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:235",
    "jp": "#Kn[2,9999]それでは、今日はありがとう#nございました…",
-   "en": "",
+   "en": "#Kn[2,9999]Well then, thank you#nvery much for today...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev89:244",
    "jp": "ゲホゲホッ…うぅ…",
-   "en": "",
+   "en": "*Hack, cough*... Uuu...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   }

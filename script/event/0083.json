@@ -3,423 +3,423 @@
   {
    "id": "ev83:76",
    "jp": "#Kn[0,6]ねぇ…あれ、なに？",
-   "en": "",
+   "en": "#Kn[0,6]Hey... What is THAT?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev83:78",
    "jp": "#Kn[0,9999]さ、さぁ…健康法、かな？",
-   "en": "",
+   "en": "#Kn[0,9999]W-Well... A health routine, maybe?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev83:82",
    "jp": "ヒューーー！　#nコホーーーーー！",
-   "en": "",
+   "en": "Hwoooo! Kohoooooo!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev83:84",
    "jp": "#Kn[1,6]は、はは…",
-   "en": "",
+   "en": "#Kn[1,6]Aha, ahaha...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev83:85",
    "jp": "#Kn[1,9999]アップ、ダウン…#nらいとさーくるっ！",
-   "en": "",
+   "en": "#Kn[1,9999]Up, down... Wax on, wax off!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev83:88",
    "jp": "あまりやり過ぎると拙いかも#nしれませんのでそれぐらいで…",
-   "en": "",
+   "en": "If you go too far, we may#nfind ourselves in trouble, so#nperhaps that is enough...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev83:89",
    "jp": "ピヨは綺麗にならなきゃ#nいけないの！",
-   "en": "",
+   "en": "Piyo HAS to get beautiful!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev83:92",
    "jp": "#Kn[1,0]おお！？",
-   "en": "",
+   "en": "#Kn[1,0]Whoa!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev83:93",
    "jp": "#Kn[1,9999]ルゥちゃんには負けない！",
-   "en": "",
+   "en": "#Kn[1,9999]I won't lose to Ruu-chan!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev83:97",
    "jp": "ねぇ、なにがあったの？",
-   "en": "",
+   "en": "Say, what happened to her?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev83:99",
    "jp": "それが…#n………ごにょごにょごにょ…#nって事があって",
-   "en": "",
+   "en": "Well... Psst, psst, psst... And#nso that's how it happened.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev83:102",
    "jp": "#Kn[0,5]ぷっははははっ！",
-   "en": "",
+   "en": "#Kn[0,5]Pff, ahahahaha!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev83:104",
    "jp": "#Kn[0,9999]ふ、ふふ…可愛い",
-   "en": "",
+   "en": "#Kn[0,9999]Hee, heehee... That's so cute.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev83:107",
    "jp": "#Kn[1,4]微笑ましいですね",
-   "en": "",
+   "en": "#Kn[1,4]How very heartwarming.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev83:108",
    "jp": "#Kn[1,9999]方向性が間違ってる気がする#nけど、そういう事を意識する#nのは良いんじゃない？",
-   "en": "",
+   "en": "#Kn[1,9999]I think she's going in the wrong#ndirection, but isn't it good that#nshe's thinking about that stuff?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev83:111",
    "jp": "#Kn[1,4]確かにそうですね…",
-   "en": "",
+   "en": "#Kn[1,4]That's certainly true...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev83:112",
    "jp": "#Kn[1,9999]でも意外ですね、ピヨちゃん#nあまりそういう意識が#n無いのかと思ってました",
-   "en": "",
+   "en": "#Kn[1,9999]But it's surprising. I didn't#nthink Piyo-chan had much#ninterest in that sort of thing.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev83:113",
    "jp": "#Kn[0,5]ライバル出現ね、マヤ？",
-   "en": "",
+   "en": "#Kn[0,5]Looks like you've got#na rival, huh, Maya?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev83:115",
    "jp": "#Kn[0,9999]え、別に私は…！",
-   "en": "",
+   "en": "#Kn[0,9999]Huh? N-No, I'm not...!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev83:120",
    "jp": "皆さんお揃いですわね……#nなにやってますのピヨ？",
-   "en": "",
+   "en": "I see that everyone is here...#nWhat are you doing, Piyo?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev83:122",
    "jp": "シュッ！　シュシュッ！！",
-   "en": "",
+   "en": "Swish! Swish, swish!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev83:125",
    "jp": "#Kn[1,6]このピヨの奇行は何ですの？",
-   "en": "",
+   "en": "#Kn[1,6]What is the meaning of#nPiyo's bizarre behavior?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev83:127",
    "jp": "#Kn[1,9999]ああ、ルゥさん丁度良い#nところに…",
-   "en": "",
+   "en": "#Kn[1,9999]Oh, Ruu-san, you've come#nat just the right time...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev83:129",
    "jp": "私はルールです！",
-   "en": "",
+   "en": "I am Ruru!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev83:132",
    "jp": "#Kn[0,0]あっ！　ルゥちゃん！",
-   "en": "",
+   "en": "#Kn[0,0]Ah! Ruu-chan!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev83:134",
    "jp": "#Kn[0,9999]#Kn[1,14]私はルールだってば！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,14]I keep TELLING you, I am Ruru!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev83:136",
    "jp": "#Kn[1,9999]今は私のルートなんだから#nあんまり話しちゃ駄目だよ！",
-   "en": "",
+   "en": "#Kn[1,9999]This is MY route right now, so#nyou're not allowed to talk too much!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev83:138",
    "jp": "ぬ、ぬぬ！　妙に対決姿勢#nですわね…一体なにが？",
-   "en": "",
+   "en": "Nngh! She seems oddly combative...#nWhat in the world happened?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev83:141",
    "jp": "実はね…ごにょごにょ",
-   "en": "",
+   "en": "Well, you see... Psst, psst...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev83:143",
    "jp": "#Kn[1,0]な、ななななななななな#nなんですってーーーーッ！",
-   "en": "",
+   "en": "#Kn[1,0]Wh-Wh-Wh-Wh-Wh-WHAT#ndid you saaaay!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev83:145",
    "jp": "#Kn[1,9999]#Kn[0,5]落ち着いてよ…別にあなたの#nことじゃないでしょ？",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,5]Calm down... It's not like#nit's about YOU, right?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev83:147",
    "jp": "#Kn[0,9999]ぬ、ぬぐッ！",
-   "en": "",
+   "en": "#Kn[0,9999]Ngh, nnngh!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev83:150",
    "jp": "負けないからね！",
-   "en": "",
+   "en": "I'm not gonna lose!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev83:152",
    "jp": "#Kn[1,0]ちょっとピヨ！　#n真に受けてるんじゃ#nありません！",
-   "en": "",
+   "en": "#Kn[1,0]Now see here, Piyo! Do#nnot go taking it seriously!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev83:154",
    "jp": "#Kn[1,9999]負けな…はふぅ…",
-   "en": "",
+   "en": "#Kn[1,9999]Not gonna lo... Hafuu...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev83:158",
    "jp": "#Kn[1,0]ちょっ！？　ピヨ！！",
-   "en": "",
+   "en": "#Kn[1,0]Wha--!? Piyo!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev83:160",
    "jp": "#Kn[1,9999]ピヨちゃん！？",
-   "en": "",
+   "en": "#Kn[1,9999]Piyo-chan!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev83:169",
    "jp": "マスター、すいませんわざわざ#n来て頂いて…",
-   "en": "",
+   "en": "Master, I'm sorry to make#nyou come all this way...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev83:171",
    "jp": "変な訓練の他にも食事制限を#nしてたみたいで…",
-   "en": "",
+   "en": "It seems that on top of that#nweird training, she was#ncutting back on food, too...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev83:174",
    "jp": "まさか…#n飲まず食わずでですか？",
-   "en": "",
+   "en": "You cannot mean... that she#nhad nothing to eat or drink?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev83:175",
    "jp": "…一日三食しか食べてなかった#nみたい",
-   "en": "",
+   "en": "...Apparently she only#nate three meals a day.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev83:177",
    "jp": "三食しかって…普通に#n食べてるじゃありませんこと？",
-   "en": "",
+   "en": "ONLY three...? But that is#nsimply eating normally, is it not?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev83:180",
    "jp": "ピヨちゃんには過酷な事#nなんです…",
-   "en": "",
+   "en": "For Piyo-chan, that's#na terrible ordeal...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev83:184",
    "jp": "私達から言っても聞きません#nので、マスターから少し注意#nして頂けませんか？",
-   "en": "",
+   "en": "She will not listen to any of#nus, so would you please have#na word with her, Master?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev83:186",
    "jp": "注意する",
-   "en": "",
+   "en": "Talk to her",
    "box": "choice"
   },
   {
    "id": "ev83:187",
    "jp": "断る",
-   "en": "",
+   "en": "Refuse",
    "box": "choice"
   },
   {
    "id": "ev83:191",
    "jp": "ありがとうございます。#nそれでは私達は会議室に#n居ますので…",
-   "en": "",
+   "en": "Thank you very much. We will#nbe in the meeting room, then...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev83:196",
    "jp": "そうですか…それでは後で私が#n注意しておきます。#nご足労をお掛けしました…",
-   "en": "",
+   "en": "I see... Then I will have a word#nwith her myself later. I am sorry#nto have brought you all this way...",
    "box": "dialogue",
    "speaker": ""
   },
   {
    "id": "ev83:203",
    "jp": "………",
-   "en": "",
+   "en": "......",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev83:204",
    "jp": "…ん",
-   "en": "",
+   "en": "...Mm.",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev83:206",
    "jp": "あ、マスター…",
-   "en": "",
+   "en": "Ah, Master...",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev83:208",
    "jp": "優しく注意する",
-   "en": "",
+   "en": "Talk to her kindly",
    "box": "choice"
   },
   {
    "id": "ev83:209",
    "jp": "厳しく注意する",
-   "en": "",
+   "en": "Speak to her sternly",
    "box": "choice"
   },
   {
    "id": "ev83:213",
    "jp": "はい、無茶してごめんなさい…#n結婚もピヨの勘違いだったん#nだよね？",
-   "en": "",
+   "en": "Okay. I'm sorry I overdid it...#nAnd Piyo just got it wrong#nabout the wedding, too, right?",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev83:214",
    "jp": "えへへ…#nなんだか安心しちゃった",
-   "en": "",
+   "en": "Ehehe... I kinda feel better now.",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev83:219",
    "jp": "うぅ、ごめんなさい…#nなんだか訳がわからなく#nなっちゃって…",
-   "en": "",
+   "en": "Uuu, I'm sorry... I got all mixed up,#nand I didn't know what I was doing...",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev83:220",
    "jp": "これからは気をつけます…",
-   "en": "",
+   "en": "I'll be careful from now on...",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev83:224",
    "jp": "ねぇ…マスター？　#nマスターはどこにも行ったり#nしないよね？",
-   "en": "",
+   "en": "Hey... Master? You're not#ngonna leave, are you?",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev83:225",
    "jp": "ずっと一緒に居てくれるん#nだよね？　ピヨは…",
-   "en": "",
+   "en": "You'll stay with me forever#nand ever, won't you? Piyo...",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev83:226",
    "jp": "ピヨ…は…",
-   "en": "",
+   "en": "Piyo... wants...",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev83:227",
    "jp": "すぅ…",
-   "en": "",
+   "en": "Zzz...",
    "box": "dialogue",
    "speaker": "ピヨ"
   }

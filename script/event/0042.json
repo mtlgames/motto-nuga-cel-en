@@ -3,477 +3,477 @@
   {
    "id": "ev42:72",
    "jp": "マスターっ！！",
-   "en": "",
+   "en": "Master!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:83",
    "jp": "あらら…ウェル、#n派手にやったわねぇ…",
-   "en": "",
+   "en": "Oh dearie me... Wel,#nyou really went all out...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev42:84",
    "jp": "これでレッドランス軍も全滅…#nか。あっけないものね…",
-   "en": "",
+   "en": "So that's the end of Red Lance,#ntoo... Well, that was quick...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev42:87",
    "jp": "パレットよ…",
-   "en": "",
+   "en": "Palette...",
    "box": "dialogue",
    "speaker": "ザンビ"
   },
   {
    "id": "ev42:89",
    "jp": "ザ、ザンビ様！！",
-   "en": "",
+   "en": "L-Lord Zanbi!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "パレット"
   },
   {
    "id": "ev42:91",
    "jp": "人間の最大勢力も滅んだ…。#nこれからは魔族のカオス#nカルチャーの新時代だ…",
-   "en": "",
+   "en": "The mightiest power of mankind#nhas fallen... Now dawns a new age,#nthe Chaos Culture of demonkind...",
    "box": "dialogue",
    "speaker": "ザンビ"
   },
   {
    "id": "ev42:92",
    "jp": "全軍に告げよ！　これから#n人間界を、我が力で#n屈服させる！",
-   "en": "",
+   "en": "Tell all my hosts! From this#nday, the human world shall#nkneel before my might!",
    "box": "dialogue",
    "speaker": "ザンビ"
   },
   {
    "id": "ev42:93",
    "jp": "攻めて攻めて攻めまくれ！！",
-   "en": "",
+   "en": "Attack, attack, and attack again!!",
    "box": "dialogue",
    "speaker": "ザンビ"
   },
   {
    "id": "ev42:95",
    "jp": "おお！！　#nザンビ！　ザンビ！　ザンビ！",
-   "en": "",
+   "en": "Yeaaah!! Zanbi! Zanbi! Zanbi!",
    "box": "dialogue",
    "speaker": "一同"
   },
   {
    "id": "ev42:104",
    "jp": "うぅ…",
-   "en": "",
+   "en": "Ugh...",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "レイア"
   },
   {
    "id": "ev42:106",
    "jp": "目が覚めたようね…",
-   "en": "",
+   "en": "You are awake, I see...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev42:108",
    "jp": "#Kn[0,0]ルゥ……、っ！！　#nこ、ここは！？",
-   "en": "",
+   "en": "#Kn[0,0]Ruu...? Ah!! Wh-Where are we!?",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "レイア"
   },
   {
    "id": "ev42:109",
    "jp": "#Kn[0,9999]ここはシブヤ区の本拠地だった#nところよ",
-   "en": "",
+   "en": "#Kn[0,9999]This is what used to be the#nheadquarters of Shibuya Ward.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev42:112",
    "jp": "うう…#nどうやら私達はあの尋問の後…",
-   "en": "",
+   "en": "Ohh... It seems that after#nthe interrogation, we...",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "セレナ"
   },
   {
    "id": "ev42:118",
    "jp": "うう…こ、ここは？",
-   "en": "",
+   "en": "Ohh... Wh-Where are we?",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "マヤ"
   },
   {
    "id": "ev42:121",
    "jp": "ウェルの自爆でレッドランス軍#n本拠地は崩壊しましたわ",
-   "en": "",
+   "en": "Wel blew herself up, and the Red#nLance headquarters collapsed.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev42:124",
    "jp": "マスターは？　ピヨは？",
-   "en": "",
+   "en": "Where's the Master? Where's Piyo?",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "レイア"
   },
   {
    "id": "ev42:126",
    "jp": "それがどこにも…#n私達とは別の場所に飛ばされた#nようですわ",
-   "en": "",
+   "en": "They are nowhere to be found...#nIt seems they were blown to a#ndifferent place than we were.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev42:128",
    "jp": "そんな…！",
-   "en": "",
+   "en": "Oh, no...!",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "レイア"
   },
   {
    "id": "ev42:131",
    "jp": "クレットもいない…！",
-   "en": "",
+   "en": "Crett isn't here, either...!",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "マヤ"
   },
   {
    "id": "ev42:133",
    "jp": "クレットは最近本拠地で姿を#n見なかったから無事だと思う#nけど…",
-   "en": "",
+   "en": "Crett had not been seen at#nheadquarters of late, so I#nshould think she is safe, but...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルゥ"
   },
   {
    "id": "ev42:136",
    "jp": "落ち着いてください皆さん",
-   "en": "",
+   "en": "Please calm down, everyone.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "千代"
   },
   {
    "id": "ev42:139",
    "jp": "#Kn[0,0]千代さん！",
-   "en": "",
+   "en": "#Kn[0,0]Chiyo-san!",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev42:140",
    "jp": "#Kn[0,9999]レッドランスの兵士さんたちが#nマスター達の消息を必死に#n探しています",
-   "en": "",
+   "en": "#Kn[0,9999]The Red Lance soldiers are#ndoing all they can to find#nthe Master and the others.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "千代"
   },
   {
    "id": "ev42:144",
    "jp": "だから今はお前達の身体の#n治療が先だ…",
-   "en": "",
+   "en": "So for now, treating your#ninjuries comes first...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev42:146",
    "jp": "リール…",
-   "en": "",
+   "en": "Riel...",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "レイア"
   },
   {
    "id": "ev42:147",
    "jp": "治療に専念するんだ。#nザンビ軍との決戦の為に",
-   "en": "",
+   "en": "Focus on getting well. For the#ndecisive battle with the Zanbi Army.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "リール"
   },
   {
    "id": "ev42:149",
    "jp": "マスター、ピヨ、クレット…#n無事でいてね…",
-   "en": "",
+   "en": "Master, Piyo, Crett...#nPlease be safe...",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "レイア"
   },
   {
    "id": "ev42:158",
    "jp": "うぅ…",
-   "en": "",
+   "en": "Uuugh...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:160",
    "jp": "！？　マスター！　#nわわっ！　大丈夫！？　#nマスター！　マスター！",
-   "en": "",
+   "en": "!? Master! Waaah! Are you#nokay!? Master! Master!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:162",
    "jp": "寝たふりをする",
-   "en": "",
+   "en": "Pretend to be asleep",
    "box": "choice"
   },
   {
    "id": "ev42:163",
    "jp": "起きる",
-   "en": "",
+   "en": "Wake up",
    "box": "choice"
   },
   {
    "id": "ev42:167",
    "jp": "お、おお？　#n寝たふり…だよね？　#nマスター？",
-   "en": "",
+   "en": "Oh? Ohhh? You're just pretending#nto sleep... right? Master?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:172",
    "jp": "よかった～、生きてた～…#nどっかから血が出たり#n無くなってたりする？",
-   "en": "",
+   "en": "Yaaay, you're alive... Are#nyou bleeding anywhere?#nIs anything missing?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:174",
    "jp": "ある",
-   "en": "",
+   "en": "Yes",
    "box": "choice"
   },
   {
    "id": "ev42:175",
    "jp": "大丈夫",
-   "en": "",
+   "en": "I'm fine",
    "box": "choice"
   },
   {
    "id": "ev42:179",
    "jp": "#Kn[2,0]うわっ！　大変だ！　#nどこ！？　見せて！！　#nツバつけてあげる！",
-   "en": "",
+   "en": "#Kn[2,0]Whoa! That's bad! Where!? Show#nme!! I'll put some spit on it!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:180",
    "jp": "#Kn[2,9999]むぐむぐ…",
-   "en": "",
+   "en": "#Kn[2,9999]Mgh, mgh...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:182",
    "jp": "へへぇ…",
-   "en": "",
+   "en": "Hehehe...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:187",
    "jp": "流石マスター丈夫だね！　#nピヨもなんともないよ！",
-   "en": "",
+   "en": "That's our Master, you're so#ntough! Piyo's perfectly fine, too!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:189",
    "jp": "…よかったっ！",
-   "en": "",
+   "en": "...I'm so glad!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:194",
    "jp": "んん？　ん～…",
-   "en": "",
+   "en": "Hmm? Hmmm...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:195",
    "jp": "うーん…ここ、どこだろね？　#nウェルちゃんが爆発してから…#nそれから…う～ん",
-   "en": "",
+   "en": "Hmmm... Where are we,#nanyway? Wel-chan went#nboom, and then... ummm...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:197",
    "jp": "あれ？　みんな…どこかな？　#nおーーーーい！　#nヤッホーーーー！！",
-   "en": "",
+   "en": "Huh? Where's everybody#nelse? Heeeey! Yoo-hoooo!!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:199",
    "jp": "………返事が無い、ただの…#nおっとっとっとっと！",
-   "en": "",
+   "en": "......No reply. It's just a#ncorp-- whoa, whoa, whoopsie!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:200",
    "jp": "じっとしてるのも退屈だから#nみんなを探しに行こ？　#nささ、多分こっちだよ！",
-   "en": "",
+   "en": "It's boring just sitting still, so#nlet's go look for everybody!#nCome on, it's probably this way!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:208",
    "jp": "ふう……",
-   "en": "",
+   "en": "Phew...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:209",
    "jp": "………",
-   "en": "",
+   "en": "......",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:210",
    "jp": "ねぇ、マスター…#nみんなが居なくて寂しい？",
-   "en": "",
+   "en": "Hey, Master... Are you lonely#nwithout everybody here?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:212",
    "jp": "寂しい",
-   "en": "",
+   "en": "I'm lonely",
    "box": "choice"
   },
   {
    "id": "ev42:213",
    "jp": "大丈夫",
-   "en": "",
+   "en": "I'm fine",
    "box": "choice"
   },
   {
    "id": "ev42:217",
    "jp": "やっぱり？　#nピヨもなんだか寂しいなぁ…",
-   "en": "",
+   "en": "I thought so... Piyo's#nkinda lonely, too...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:218",
    "jp": "レイアちゃんもルゥちゃんも#nどうしてるかなぁ…",
-   "en": "",
+   "en": "I wonder how Leia-chan#nand Ruu-chan are doing...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:224",
    "jp": "マスターは強いね。#nピヨは寂しいよ…",
-   "en": "",
+   "en": "You're strong, Master. Piyo's lonely...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:225",
    "jp": "みんな変なところに飛ばされ#nちゃったりしてないかな",
-   "en": "",
+   "en": "I hope nobody got blown#naway to someplace weird...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:226",
    "jp": "…ウェルちゃん、#n大丈夫かな？",
-   "en": "",
+   "en": "...I wonder if Wel-chan's okay.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:227",
    "jp": "仲良くなれると、#n思ったんだけどな…",
-   "en": "",
+   "en": "I really thought we could be friends...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:232",
    "jp": "あ、あははっ…#nなんかピヨらしくないよね？",
-   "en": "",
+   "en": "Ah, ahaha... This isn't#nlike Piyo at all, is it?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:233",
    "jp": "どうしたんだろ？",
-   "en": "",
+   "en": "I wonder what's wrong with me.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:235",
    "jp": "…戦うのってやだよ。#nやっぱり怖い",
-   "en": "",
+   "en": "...I don't like fighting.#nIt really is scary.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:236",
    "jp": "みんな痛いのや悲しいのは#n嫌なはずなのに",
-   "en": "",
+   "en": "Nobody likes it when things#nhurt or make them sad.",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:237",
    "jp": "なんで最初から仲良く#nできないんだろう…",
-   "en": "",
+   "en": "So why can't we all just be#nfriends from the start...?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:239",
    "jp": "ん？　そういう世界にする為に#nマスターが戦おうって言ったん#nだっけ？",
-   "en": "",
+   "en": "Hm? Wait, didn't you say#nwe'd fight so we could make#nthe world like that, Master?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:241",
    "jp": "あ、そうだよね！　#n思い出した！　#nゴメンね肝心なこと忘れてて！",
-   "en": "",
+   "en": "Oh, that's right! I remember now!#nSorry I forgot the most important part!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:242",
    "jp": "マスターは初めからこういう#n風に感じて、考えてたんだ、#n凄いなぁ…",
-   "en": "",
+   "en": "So you felt this way and thought#nabout it right from the start,#nMaster. You're amazing...",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:243",
    "jp": "よし！　急ごう！　#n多分こっちだよ！",
-   "en": "",
+   "en": "Okay! Let's hurry! It's#nprobably this way!",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:246",
    "jp": "#Kn[1,0]マスター！",
-   "en": "",
+   "en": "#Kn[1,0]Master!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev42:248",
    "jp": "#Kn[1,9999]#Kn[0,4]クレット！　無事だったんだ！　#nよかったぁ…",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,4]Crett! You're all right!#nOh, I'm so glad...",
    "box": "dialogue",
-   "speaker": "ザンビ"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev42:250",
    "jp": "#Kn[0,9999]マスター、よかった無事で…",
-   "en": "",
+   "en": "#Kn[0,9999]Master, thank goodness you're safe...",
    "box": "dialogue",
    "speaker": "クレット"
   }

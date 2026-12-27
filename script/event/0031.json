@@ -3,226 +3,226 @@
   {
    "id": "ev31:77",
    "jp": "さて、尋問だ！　#nウェルちゃんガタガタ震えて#n命乞いする準備はＯＫ？",
-   "en": "",
+   "en": "Okay, interrogation time!#nWel-chan, are you ready to#ntremble and beg for your life?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev31:81",
    "jp": "ピ、ピヨ！？",
-   "en": "",
+   "en": "P-Piyo!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev31:83",
    "jp": "ああ、昨日変な漫画読んでると#n思ったら…思いっきり影響#nされてますわね",
-   "en": "",
+   "en": "Ah, I did see her reading some#nodd manga yesterday... It has#ncertainly rubbed off on her.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev31:86",
    "jp": "根が単純だからね…",
-   "en": "",
+   "en": "She's a simple soul at heart...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev31:89",
    "jp": "みなさん昨日はご迷惑を#nお掛けしました…",
-   "en": "",
+   "en": "Everyone, I'm so sorry for all the#ntrouble I caused yesterday...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev31:92",
    "jp": "やっと正気に戻ったのね",
-   "en": "",
+   "en": "So you've finally come#nback to your senses.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev31:94",
    "jp": "しょ、正気ってそんな…",
-   "en": "",
+   "en": "M-My senses? That's a bit much...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev31:99",
    "jp": "さて、ウェルさん。#nお話の続きです",
-   "en": "",
+   "en": "Now then, Wel-san. Let#nus continue our talk.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev31:101",
    "jp": "#Kn[0,8]うう…",
-   "en": "",
+   "en": "#Kn[0,8]Ohhh...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ウェル"
   },
   {
    "id": "ev31:102",
    "jp": "#Kn[0,9999]あなたは魔法の心得が無い#nようですが、邪法の研究は#nどなたがされていたのですか？",
-   "en": "",
+   "en": "#Kn[0,9999]You do not appear to have any#nknowledge of magic. Who was#nit that studied the evil arts?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev31:103",
    "jp": "#Kn[0,8]うううぅ…",
-   "en": "",
+   "en": "#Kn[0,8]Ohhhhh...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ウェル"
   },
   {
    "id": "ev31:104",
    "jp": "#Kn[0,9999]オオタ区のリールさんから#nシンジュクは異聞書に興味は#n無いと聞いていますが",
-   "en": "",
+   "en": "#Kn[0,9999]Riel-san of Ota Ward told#nus that Shinjuku had no#ninterest in the Apocrypha.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev31:105",
    "jp": "こちらの本拠地に奇襲をかける#nなんて、大胆な方法で奪って#n行ったのは何故です？",
-   "en": "",
+   "en": "Why, then, go so far as to raid our#nheadquarters by surprise to steal it?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev31:106",
    "jp": "#Kn[0,10]ううううぅ…",
-   "en": "",
+   "en": "#Kn[0,10]Ohhhhhhh...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ウェル"
   },
   {
    "id": "ev31:107",
    "jp": "#Kn[0,9999]実は大体見当はついている#nのです…",
-   "en": "",
+   "en": "#Kn[0,9999]To tell the truth, I already#nhave a fair idea...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev31:108",
    "jp": "黒幕は魔族たちの軍勢、#nザンビ軍…違いますか？",
-   "en": "",
+   "en": "The one behind this is#nan army of demons, the#nZanbi Army... Am I wrong?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev31:110",
    "jp": "ううっ！？",
-   "en": "",
+   "en": "Ohh!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ウェル"
   },
   {
    "id": "ev31:113",
    "jp": "ま、魔族！？",
-   "en": "",
+   "en": "D-Demons!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev31:116",
    "jp": "ええ、アンさんは少し前から#n感づいていたようです…",
-   "en": "",
+   "en": "Yes. It seems Ann-san has#nsuspected it for some time...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev31:117",
    "jp": "彼女の予想はシンジュク＝#nザンビ軍でしたが…",
-   "en": "",
+   "en": "Though in her theory, Shinjuku#nitself was the Zanbi Army...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev31:119",
    "jp": "#Kn[0,10]うううううぅ…だめ、このまま#nでは喋ってしまいます…",
-   "en": "",
+   "en": "#Kn[0,10]Ohhhhhhhh... Oh no, at this rate#nI'm going to tell you everything...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ウェル"
   },
   {
    "id": "ev31:121",
    "jp": "#Kn[0,9999]？",
-   "en": "",
+   "en": "#Kn[0,9999]?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev31:124",
    "jp": "#Kn[1,4]いいじゃん、喋っちゃえ～♪",
-   "en": "",
+   "en": "#Kn[1,4]Why not? Just spill it~ ♪",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev31:127",
    "jp": "#Kn[1,9999]こうなったら…最後の手段です",
-   "en": "",
+   "en": "#Kn[1,9999]Then I have no choice...#nIt's time for my last resort.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ウェル"
   },
   {
    "id": "ev31:130",
    "jp": "！？",
-   "en": "",
+   "en": "!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev31:134",
    "jp": "#Kn[1,0]この人、…全身が機械！？",
-   "en": "",
+   "en": "#Kn[1,0]Her... her whole body is a machine!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev31:137",
    "jp": "#Kn[1,9999]自爆、します。#n１０…",
-   "en": "",
+   "en": "#Kn[1,9999]I will now self-destruct. 10...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ウェル"
   },
   {
    "id": "ev31:140",
    "jp": "なっ！？",
-   "en": "",
+   "en": "What!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev31:143",
    "jp": "#Kn[1,0]う、嘘ッ！？",
-   "en": "",
+   "en": "#Kn[1,0]Y-You're kidding!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev31:144",
    "jp": "#Kn[1,9999]９…８…時空振動爆弾ですので#n防御不可能です。喋ってる間に#n３…２",
-   "en": "",
+   "en": "#Kn[1,9999]9... 8... It is a spacetime quake#nbomb, so there is no defense.#nAnd while I was talking, 3... 2...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ウェル"
   },
   {
    "id": "ev31:147",
    "jp": "#Kn[1,0]にげっ！！",
-   "en": "",
+   "en": "#Kn[1,0]Ru--!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev31:149",
    "jp": "#Kn[1,9999]０、ザンビ様バンザ～イ",
-   "en": "",
+   "en": "#Kn[1,9999]0. Long live Lord Zanbiii~",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ウェル"
   }
  ]
 }

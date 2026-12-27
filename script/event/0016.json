@@ -3,1050 +3,1050 @@
   {
    "id": "ev16:75",
    "jp": "#Kn[0,4]気持ちいい～♪",
-   "en": "",
+   "en": "#Kn[0,4]This feels sooo good ♪",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev16:77",
    "jp": "#Kn[0,9999]たまにはこうしてのんびり#nするのもいいものよね…",
-   "en": "",
+   "en": "#Kn[0,9999]It's nice to just take it easy#nlike this once in a while...",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev16:84",
    "jp": "それ！",
-   "en": "",
+   "en": "Take that!",
    "box": "dialogue",
    "speaker": "ルゥ"
   },
   {
    "id": "ev16:86",
    "jp": "#Kn[1,0]うひゃあ！",
-   "en": "",
+   "en": "#Kn[1,0]Eeeek!",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:87",
    "jp": "#Kn[1,9999]ところで今日はなんでこうして#n遊んでますの？",
-   "en": "",
+   "en": "#Kn[1,9999]By the way, why is it that we#nare out playing like this today?",
    "box": "dialogue",
    "speaker": "ルゥ"
   },
   {
    "id": "ev16:88",
    "jp": "#Kn[1,4]え？　#nああ、サービス回だよきっと！",
-   "en": "",
+   "en": "#Kn[1,4]Huh? Oh, it's gotta be#nthe fan-service episode!",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:89",
    "jp": "#Kn[1,9999]はぁ？",
-   "en": "",
+   "en": "#Kn[1,9999]I beg your pardon?",
    "box": "dialogue",
    "speaker": "ルゥ"
   },
   {
    "id": "ev16:96",
    "jp": "#Kn[1,4]みなさん楽しそうですね",
-   "en": "",
+   "en": "#Kn[1,4]Everyone looks like#nthey're having fun.",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev16:98",
    "jp": "#Kn[1,9999]あなたは入らないの？",
-   "en": "",
+   "en": "#Kn[1,9999]You are not going in?",
    "box": "dialogue",
    "speaker": "セレナ"
   },
   {
    "id": "ev16:99",
    "jp": "え？　私は…その…こうして#n休んでいるのが好きだから…#nあはは…",
-   "en": "",
+   "en": "Huh? Well, I... um... I like just#nresting here like this, so... Aha ha...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev16:102",
    "jp": "泳げないのね",
-   "en": "",
+   "en": "You can't swim, can you.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev16:103",
    "jp": "泳げないのね",
-   "en": "",
+   "en": "You can't swim, can you.",
    "box": "dialogue",
    "speaker": "セレナ"
   },
   {
    "id": "ev16:111",
    "jp": "#Kn[0,4]ふぅ…気持ちよかったわ…",
-   "en": "",
+   "en": "#Kn[0,4]Phew... That felt great...",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev16:113",
    "jp": "#Kn[0,9999]お疲れ様です♪",
-   "en": "",
+   "en": "#Kn[0,9999]Welcome back ♪",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev16:118",
    "jp": "どうしたの？",
-   "en": "",
+   "en": "What's wrong?",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev16:122",
    "jp": "セレナさん…",
-   "en": "",
+   "en": "Serena-san...",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev16:125",
    "jp": "前から聞きたかったんですが…#nどうすればそんな見事なプロ#nポーションになれるんですか？",
-   "en": "",
+   "en": "I've been wanting to ask#nyou this... How do you get a#nfigure as gorgeous as that?",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev16:126",
    "jp": "え？　別に意識してるわけでは#nないけど…自然というか…",
-   "en": "",
+   "en": "Pardon? It is not as though#nI try for it... It simply comes#nnaturally, I suppose...",
    "box": "dialogue",
    "speaker": "セレナ"
   },
   {
    "id": "ev16:132",
    "jp": "私の胸は…うぅ…セレナさんと#n比べると…",
-   "en": "",
+   "en": "My chest is... uuu...#nnext to Serena-san's...",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev16:134",
    "jp": "はぁ…うらやましいわ…",
-   "en": "",
+   "en": "Haah... I'm so jealous...",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev16:135",
    "jp": "私なんか好きな食べ物を#n我慢してもぜんぜんスリムに#nならないし…",
-   "en": "",
+   "en": "Even when I give up my#nfavorite foods, I don't get#nthe least bit slimmer...",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev16:138",
    "jp": "#Kn[1,4]そんなことないよ、#nレイアだって十分ステキな#nプロポーションよ！",
-   "en": "",
+   "en": "#Kn[1,4]That's not true. You have a#nperfectly lovely figure too, Leia!",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev16:140",
    "jp": "#Kn[1,9999]ほんとに？",
-   "en": "",
+   "en": "#Kn[1,9999]Really?",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev16:143",
    "jp": "ぷに…",
-   "en": "",
+   "en": "Squish...",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:144",
    "jp": "ぷに？",
-   "en": "",
+   "en": "Squish?",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev16:146",
    "jp": "#Kn[1,4]レイアちゃんのお腹#nつまんじゃった♪",
-   "en": "",
+   "en": "#Kn[1,4]I pinched Leia-chan's tummy ♪",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:148",
    "jp": "#Kn[1,9999]#Kn[0,14]…あっちで遊んでろ～！",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,14]...Go and play over theeere!",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev16:150",
    "jp": "#Kn[0,9999]ひゃー！　#nレイアちゃんが怒ったー！",
-   "en": "",
+   "en": "#Kn[0,9999]Eeeek! Leia-chan got maaad!",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:154",
    "jp": "#Kn[1,6]そりゃ怒るわよ…",
-   "en": "",
+   "en": "#Kn[1,6]Well, of course she got mad...",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev16:156",
    "jp": "#Kn[1,9999]そりゃ怒るわよ…",
-   "en": "",
+   "en": "#Kn[1,9999]Well, of course she got mad...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev16:159",
    "jp": "プロポーションなんてそんな#n気にすることじゃないわよ",
-   "en": "",
+   "en": "There is no need to worry#nso much about your figure.",
    "box": "dialogue",
    "speaker": "セレナ"
   },
   {
    "id": "ev16:161",
    "jp": "#Kn[1,2]でも…#n好きな人の前ではすこしでも…#nその…綺麗でいたいというか…",
-   "en": "",
+   "en": "#Kn[1,2]But... In front of someone I#nlike, I'd want to... um... look#nat least a little prettier...",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev16:162",
    "jp": "#Kn[1,9999]あら？#nマヤはそういった人がいるの？",
-   "en": "",
+   "en": "#Kn[1,9999]Oh? Do you have#nsomeone like that, Maya?",
    "box": "dialogue",
    "speaker": "セレナ"
   },
   {
    "id": "ev16:164",
    "jp": "え！？　いや！　#nそのっ、私は例えで…",
-   "en": "",
+   "en": "Huh!? No! I, um, I only#nmeant it as an example...",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev16:169",
    "jp": "#Kn[1,6]ど、どうしたのレイア…はは…",
-   "en": "",
+   "en": "#Kn[1,6]Wh-What is it, Leia... Ha ha...",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev16:170",
    "jp": "#Kn[1,9999]怪しいわ…#nマヤの好きな人って誰なの？",
-   "en": "",
+   "en": "#Kn[1,9999]Fishy... So, Maya,#nwho is it that you like?",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev16:171",
    "jp": "#Kn[1,8]え？　ちょっと#nいきなりなんの話？",
-   "en": "",
+   "en": "#Kn[1,8]Huh? Wait, where#ndid that come from!?",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev16:172",
    "jp": "#Kn[1,9999]ねぇ…誰？",
-   "en": "",
+   "en": "#Kn[1,9999]Come on... Who?",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev16:173",
    "jp": "そ、それは…",
-   "en": "",
+   "en": "Th-That's...",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev16:175",
    "jp": "#Kn[1,6]…と、特にい、いないよ！",
-   "en": "",
+   "en": "#Kn[1,6]...N-Nobody! There's#nn-nobody in particular!",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev16:176",
    "jp": "#Kn[1,9999]ほんとにぃ～？",
-   "en": "",
+   "en": "#Kn[1,9999]Reeeally?",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev16:177",
    "jp": "ほ、ほんとよ。#nそ、そういうレイアは#nどうなのよ！",
-   "en": "",
+   "en": "R-Really. A-And what#nabout you, Leia!?",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev16:179",
    "jp": "え？　私？　私は",
-   "en": "",
+   "en": "Huh? Me? I'm...",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev16:182",
    "jp": "#Kn[1,4]レイアちゃんは#nマスターだよね！！",
-   "en": "",
+   "en": "#Kn[1,4]Leia-chan likes the Master!!",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:184",
    "jp": "#Kn[1,9999]#Kn[0,14]ピ～ヨ～！！",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,14]Piiiyooo!!",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev16:186",
    "jp": "#Kn[0,9999]ひゃあああ！　#nほんとのこと言っただけ#nなのに～～～～～っ！！",
-   "en": "",
+   "en": "#Kn[0,9999]Eeeeek! But I only#ntold the truuuuuth!!",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:188",
    "jp": "って、ばか～！　#nまちなさ～～～～～いッ！！",
-   "en": "",
+   "en": "Wha-- You dummy!#nGet back heeeeere!!",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev16:191",
    "jp": "若いっていいわね、フフ",
-   "en": "",
+   "en": "How nice it is to be young. Heh heh.",
    "box": "dialogue",
    "speaker": "セレナ"
   },
   {
    "id": "ev16:193",
    "jp": "あんただってまだ若いでしょ",
-   "en": "",
+   "en": "You're still young yourself, you know.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev16:196",
    "jp": "好きな…人か…#n私もマスターのような…",
-   "en": "",
+   "en": "Someone special... For me,#ntoo... someone like the Master...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev16:198",
    "jp": "？　どうしたのムラサキ、#n顔を赤らめて。#n熱でも出たの？",
-   "en": "",
+   "en": "Hm? What is the matter,#nMurasaki? Your face is red. Have#nyou come down with a fever?",
    "box": "dialogue",
    "speaker": "セレナ"
   },
   {
    "id": "ev16:200",
    "jp": "#Kn[1,0]あ、ち、違うんです！　#nこれは…",
-   "en": "",
+   "en": "#Kn[1,0]Ah, n-no, it's not that! This is...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev16:201",
    "jp": "#Kn[1,9999]わ、私、顔を洗ってきます！　#nって、きゃあ！",
-   "en": "",
+   "en": "#Kn[1,9999]I-I'm going to go wash#nmy face! Oh-- Eeep!",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev16:205",
    "jp": "あらあら…",
-   "en": "",
+   "en": "Oh dear...",
    "box": "dialogue",
    "speaker": "セレナ"
   },
   {
    "id": "ev16:208",
    "jp": "大丈夫ですか？",
-   "en": "",
+   "en": "Are you all right?",
    "box": "dialogue",
    "speaker": "千代"
   },
   {
    "id": "ev16:210",
    "jp": "は、はい…",
-   "en": "",
+   "en": "Y-Yes...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev16:212",
    "jp": "#Kn[1,0]よいしょ！　#nわ、わわわっ！",
-   "en": "",
+   "en": "#Kn[1,0]Up we go! W-Wah, waaah!",
    "box": "dialogue",
    "speaker": "千代"
   },
   {
    "id": "ev16:214",
    "jp": "#Kn[1,9999]きゃ",
-   "en": "",
+   "en": "#Kn[1,9999]Eep!",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev16:222",
    "jp": "ごめんなさい！　#n私までコケちゃって！",
-   "en": "",
+   "en": "I'm so sorry! Now I've#ngone and fallen over, too!",
    "box": "dialogue",
    "speaker": "千代"
   },
   {
    "id": "ev16:224",
    "jp": "いいえ、私こそ…",
-   "en": "",
+   "en": "No, no, I'm the one who should...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev16:232",
    "jp": "#Kn[1,4]おお！　これだよこれ！　#nこういうシチュエーションが#n大切なんだよね",
-   "en": "",
+   "en": "#Kn[1,4]Ooh! This is it! This right#nhere! This kind of situation is#nsuper important, you know!",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:233",
    "jp": "#Kn[1,9999]#Kn[1,4]期待に応えるっていうか、#nうんうん",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[1,4]It's like, giving the people#nwhat they want! Yep, yep!",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:235",
    "jp": "#Kn[1,9999]あんた、何わけのわからない#nこと言ってるの…",
-   "en": "",
+   "en": "#Kn[1,9999]What kind of nonsense#nare you talking now...",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev16:243",
    "jp": "#Kn[1,4]それで、あまりにもおかしく#nって私、おなかが痛くなる#nぐらい笑っちゃったんです！",
-   "en": "",
+   "en": "#Kn[1,4]And it was so terribly funny that#nI laughed until my tummy hurt!",
    "box": "dialogue",
    "speaker": "千代"
   },
   {
    "id": "ev16:245",
    "jp": "#Kn[1,9999]#Kn[0,4]はは…千代さん、笑うのが#n大好きなんですね",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,4]Ha ha... You really love to#nlaugh, don't you, Chiyo-san?",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev16:246",
    "jp": "#Kn[0,9999]#Kn[1,4]はい！　笑顔ってとっても#nステキだと思うんです！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,4]Yes! I think a smile is#na truly lovely thing!",
    "box": "dialogue",
    "speaker": "千代"
   },
   {
    "id": "ev16:247",
    "jp": "#Kn[1,9999]笑顔のある生活って…#nすばらしいと思いませんか？",
-   "en": "",
+   "en": "#Kn[1,9999]A life full of smiles... Isn't#nthat a wonderful thing?",
    "box": "dialogue",
    "speaker": "千代"
   },
   {
    "id": "ev16:248",
    "jp": "千代さん…私もそう思います。#nそういう世界になったら#nいいなって",
-   "en": "",
+   "en": "Chiyo-san... I think so, too.#nIt would be so nice if the#nworld became like that.",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev16:249",
    "jp": "だから私、早くそんな世界が#nこないかって望んでいるんです#nあたたかい笑顔の世界が",
-   "en": "",
+   "en": "That's why I'm hoping such#na world will come soon.#nA world of warm smiles.",
    "box": "dialogue",
    "speaker": "千代"
   },
   {
    "id": "ev16:250",
    "jp": "#Kn[0,4]千代さん…すばらしいです！　#n私もその意見に大賛成です！！",
-   "en": "",
+   "en": "#Kn[0,4]Chiyo-san... That's wonderful!#nI'm all for that idea, too!!",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev16:251",
    "jp": "#Kn[0,9999]ムラサキさん…",
-   "en": "",
+   "en": "#Kn[0,9999]Murasaki-san...",
    "box": "dialogue",
    "speaker": "千代"
   },
   {
    "id": "ev16:252",
    "jp": "ムラサキさん、よければ…#nその、お友達になって#nくれませんか？",
-   "en": "",
+   "en": "Murasaki-san, if you wouldn't#nmind... um, would you be my friend?",
    "box": "dialogue",
    "speaker": "千代"
   },
   {
    "id": "ev16:253",
    "jp": "え？　…はい。#n私でよければ",
-   "en": "",
+   "en": "Huh? ...Yes. If you'll have me.",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev16:254",
    "jp": "ありがとうムラサキさん！　#n私…いろいろあったせいで#nお友達がほとんどいなくて…",
-   "en": "",
+   "en": "Thank you, Murasaki-san!#nWith one thing and another...#nI have hardly any friends...",
    "box": "dialogue",
    "speaker": "千代"
   },
   {
    "id": "ev16:255",
    "jp": "#Kn[1,4]だから…うれしいんです",
-   "en": "",
+   "en": "#Kn[1,4]So... I'm very happy.",
    "box": "dialogue",
    "speaker": "千代"
   },
   {
    "id": "ev16:256",
    "jp": "#Kn[1,9999]今日はたくさんステキなことが#n出来て…良かった",
-   "en": "",
+   "en": "#Kn[1,9999]So many lovely things#nhappened today... I'm glad.",
    "box": "dialogue",
    "speaker": "千代"
   },
   {
    "id": "ev16:264",
    "jp": "#Kn[0,4]ムラサキと千代さん、#nすごく気があってるみたいね！",
-   "en": "",
+   "en": "#Kn[0,4]Murasaki and Chiyo-san#nreally seem to be hitting it off!",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev16:266",
    "jp": "#Kn[0,9999]それはいいとして私達なんで#n隠れてコソコソ覗かないと#nいけないのよ！",
-   "en": "",
+   "en": "#Kn[0,9999]That's nice and all, but#nwhy do we have to hide#nand sneak peeks at them!?",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev16:269",
    "jp": "ちっちっち！　わかってない#nなぁレイアちゃんは…",
-   "en": "",
+   "en": "Tsk, tsk, tsk! You just#ndon't get it, Leia-chan...",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:271",
    "jp": "なにがよ？",
-   "en": "",
+   "en": "Get what?",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev16:273",
    "jp": "ステキだと思わない？",
-   "en": "",
+   "en": "Don't you think it's lovely?",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:274",
    "jp": "へ？",
-   "en": "",
+   "en": "Huh?",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev16:275",
    "jp": "乙女と乙女が手をつないで#n仲良くして…ああ！　#nもうステキだわ！",
-   "en": "",
+   "en": "Two maidens, holding hands#nand being good friends...#nAah! It's just so lovely!",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:277",
    "jp": "だからジャマしちゃダメ！　#nこれからもっとすごいことが#nあるかもしれないから！",
-   "en": "",
+   "en": "So you can't get in their#nway! Something even more#namazing might happen next!",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:280",
    "jp": "#Kn[1,2]す、すごいことって…#nな、なに？",
-   "en": "",
+   "en": "#Kn[1,2]S-Something amazing... L-Like what?",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev16:282",
    "jp": "#Kn[1,9999]#Kn[0,4]それは言いたいけど、言ったら#n怒られるからヒ・ミ・ツ♪",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,4]I wanna say it, but I'd get in#ntrouble if I did, so it's a se-cret ♪",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:284",
    "jp": "#Kn[0,9999]#Kn[1,0]怒られるって…誰に？",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,0]In trouble... with who?",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev16:285",
    "jp": "#Kn[1,9999]しかし何だね！　#nこのまま戦闘がなく物語りが#n進みそうだね！",
-   "en": "",
+   "en": "#Kn[1,9999]But hey, you know what? It#nlooks like the story's gonna#ngo on without any battles!",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:288",
    "jp": "あー、#nそうは行かないみたいよ…",
-   "en": "",
+   "en": "Uh, I don't think we're#ngetting off that easy...",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev16:294",
    "jp": "#Kn[1,0]パレット！",
-   "en": "",
+   "en": "#Kn[1,0]Palette!",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev16:295",
    "jp": "#Kn[1,9999]…",
-   "en": "",
+   "en": "#Kn[1,9999]...",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev16:298",
    "jp": "#Kn[1,0]シンジュク軍がなんでここに！",
-   "en": "",
+   "en": "#Kn[1,0]What's the Shinjuku army doing here!?",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev16:299",
    "jp": "#Kn[1,9999]…",
-   "en": "",
+   "en": "#Kn[1,9999]...",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev16:302",
    "jp": "#Kn[1,0]意味もなくピヨ達と闘う？　#n…はっ！　ま、まさか！",
-   "en": "",
+   "en": "#Kn[1,0]She's gonna fight us for no reason#nat all? ...Ah! C-Could it be!?",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:303",
    "jp": "#Kn[1,9999]…",
-   "en": "",
+   "en": "#Kn[1,9999]...",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev16:304",
    "jp": "見えない意思で#n水着シーンを出すために#n登場させられたのね！",
-   "en": "",
+   "en": "Some unseen force made her show up#njust to squeeze in a swimsuit scene!",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:307",
    "jp": "なんじゃそりゃ",
-   "en": "",
+   "en": "What the heck is that#nsupposed to mean?",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev16:310",
    "jp": "さっきからどうしたんだろう…",
-   "en": "",
+   "en": "I wonder what's been wrong#nwith her this whole time...",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev16:314",
    "jp": "#Kn[1,14]ちょっとあなた！　#nさっきから何だまってるのよ！",
-   "en": "",
+   "en": "#Kn[1,14]Hey, you! Why haven't you#nsaid a word all this time!?",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev16:315",
    "jp": "#Kn[1,9999]う、うるさい！",
-   "en": "",
+   "en": "#Kn[1,9999]Sh-Shut up!",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev16:318",
    "jp": "#Kn[1,4]あ～！　わかったぁ～♪",
-   "en": "",
+   "en": "#Kn[1,4]Aaah! I get iiit ♪",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:320",
    "jp": "#Kn[1,9999]#Kn[0,0]ぎくぅ！",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,0]Urk!",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev16:321",
    "jp": "#Kn[0,9999]#Kn[1,4]水着姿が恥ずかしいんでしょ！　",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,4]You're embarrassed to#nbe seen in a swimsuit!",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:323",
    "jp": "#Kn[1,9999]#Kn[0,10]な！　なに言ってるのよ！　#n恥ずかしいわけないでしょ！",
-   "en": "",
+   "en": "#Kn[1,9999]#Kn[0,10]Wha--! What are you talking about!?#nWhy would I be embarrassed!?",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev16:324",
    "jp": "#Kn[0,9999]みなさい！　#nこのキュートなボディをっ！",
-   "en": "",
+   "en": "#Kn[0,9999]Feast your eyes! On this#ncute little bod of mine!",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev16:334",
    "jp": "な、なによ！",
-   "en": "",
+   "en": "Wh-What!?",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev16:336",
    "jp": "ちっちゃいわね…",
-   "en": "",
+   "en": "They're tiny...",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev16:339",
    "jp": "ええ…",
-   "en": "",
+   "en": "Yeah...",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev16:342",
    "jp": "私よりも…",
-   "en": "",
+   "en": "Smaller than mine...",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:344",
    "jp": "なっ！",
-   "en": "",
+   "en": "Wha--!",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev16:345",
    "jp": "なにが言いたいのよッ！！",
-   "en": "",
+   "en": "Just what are you trying to say!?",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev16:347",
    "jp": "ぺったんこ",
-   "en": "",
+   "en": "Flat as a board.",
    "box": "dialogue",
    "speaker": "一同"
   },
   {
    "id": "ev16:348",
    "jp": "ひゃあ～！",
-   "en": "",
+   "en": "Eeeeek!",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev16:356",
    "jp": "どうしたのみんな…っ！？　#nシンジュク軍のパレット！",
-   "en": "",
+   "en": "What is the matter, everyone...!?#nPalette, of the Shinjuku army!",
    "box": "dialogue",
    "speaker": "セレナ"
   },
   {
    "id": "ev16:358",
    "jp": "#Kn[0,0]うぅ…で、デカイ！",
-   "en": "",
+   "en": "#Kn[0,0]Urgh... Th-They're huge!",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev16:360",
    "jp": "#Kn[0,9999]あうぅぅ…",
-   "en": "",
+   "en": "#Kn[0,9999]Awuuu...",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev16:361",
    "jp": "あうう？",
-   "en": "",
+   "en": "Awuu?",
    "box": "dialogue",
    "speaker": "セレナ"
   },
   {
    "id": "ev16:362",
    "jp": "うわあああああああん！",
-   "en": "",
+   "en": "Waaaaaaaaaah!",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev16:365",
    "jp": "あちゃあ～、#n泣いちゃったよこのコ",
-   "en": "",
+   "en": "Oh, boy. Now we've made the girl cry.",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev16:368",
    "jp": "セレナちゃんの胸がとどめね",
-   "en": "",
+   "en": "Serena-chan's chest was#nthe finishing blow, huh.",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:369",
    "jp": "ひっく…",
-   "en": "",
+   "en": "*Sniffle*...",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev16:371",
    "jp": "大丈夫よパレットちゃん！",
-   "en": "",
+   "en": "It's okay, Palette-chan!",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:372",
    "jp": "あう？",
-   "en": "",
+   "en": "Awu?",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev16:373",
    "jp": "世の中にはぺたんこ大好き人間#nがたぁ～くさんいるんだから！",
-   "en": "",
+   "en": "There are looots and lots of people in#nthe world who just love a flat chest!",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:377",
    "jp": "ああ、なぜかわからないけど、#n凄い問題発言な気がするわ…",
-   "en": "",
+   "en": "Aah, I don't know why, but I#nget the feeling that was a very#nproblematic thing to say...",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev16:381",
    "jp": "…ほんと？",
-   "en": "",
+   "en": "...Really?",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev16:382",
    "jp": "ほんとよ！！　#nだからそのペタンコな胸に#n自信を持つのよ！",
-   "en": "",
+   "en": "Really!! So you've gotta be#nproud of that flat chest of yours!",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:384",
    "jp": "#Kn[0,4]うんっ！　私もう泣かない！　#nぺたんこの魅力でかんばる！",
-   "en": "",
+   "en": "#Kn[0,4]Okay! No more crying! I'll win them#nover with my flat-chested charm!",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev16:385",
    "jp": "#Kn[0,9999]…",
-   "en": "",
+   "en": "#Kn[0,9999]...",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev16:386",
    "jp": "……",
-   "en": "",
+   "en": "...",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev16:388",
    "jp": "………",
-   "en": "",
+   "en": "......",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev16:390",
    "jp": "ブチ？",
-   "en": "",
+   "en": "Snap?",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:392",
    "jp": "#Kn[0,14]くわあああああああッ！！！　#nてめぇら、全員生きて帰れると#nおもうなよッ！！",
-   "en": "",
+   "en": "#Kn[0,14]GRAAAAAAAAH!!! Don't you#nbrats think a single damn one#nof you is getting home alive!!",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev16:394",
    "jp": "#Kn[0,9999]#Kn[1,0]ひゃああ！　おこったぁー！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[1,0]Eeeek! She got maaad!",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:395",
    "jp": "#Kn[1,9999]でかい乳はみんな#n消えうせろぉぉぉぉぉ！！",
-   "en": "",
+   "en": "#Kn[1,9999]Every last pair of big boobs#ncan just DISAPPEEEEAR!!",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev16:398",
    "jp": "ああ、なんか違うノリの#nゲームになってきたわ…",
-   "en": "",
+   "en": "Aah, I feel like this is turning into#na whole different sort of game...",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev16:445",
    "jp": "#Kn[1,4]ぺたんこの負け！",
-   "en": "",
+   "en": "#Kn[1,4]Flat-chest loses!",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:447",
    "jp": "#Kn[1,9999]キィ～ッ！",
-   "en": "",
+   "en": "#Kn[1,9999]Eeeeergh!",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev16:450",
    "jp": "あんたもぺたんこだろ…",
-   "en": "",
+   "en": "You're pretty flat yourself, you know...",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev16:453",
    "jp": "#Kn[0,14]なによなによ！　#nこれで勝ったと思うなよ！",
-   "en": "",
+   "en": "#Kn[0,14]Oh, big deal! Don't you#ngo thinking you've won!",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev16:454",
    "jp": "#Kn[0,9999]#Kn[0,14]ぺたんこパワーをみせて#nやるわ！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[0,14]I'll show you my Flat Power!",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev16:456",
    "jp": "#Kn[0,9999]開き直った！？",
-   "en": "",
+   "en": "#Kn[0,9999]Now she's owning it!?",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:499",
    "jp": "フフフ！　ぺたんこパワーの#n力、思い知ったか！　#nあはははは！！うん、満足満足♪",
-   "en": "",
+   "en": "Hee hee hee! How do you like#nthe might of Flat Power!? Ah#nha ha ha!! Mm, I'm satisfied ♪",
    "box": "dialogue",
    "speaker": "パレット"
   },
   {
    "id": "ev16:502",
    "jp": "自分の胸を認めて、#n行ってしまった…",
-   "en": "",
+   "en": "She came to terms with her#nown chest, and off she went...",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev16:504",
    "jp": "むむむ…#n恐るべし、ぺたんこパワー…",
-   "en": "",
+   "en": "Hmmm... Flat Power is a scary thing...",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:507",
    "jp": "す、凄く意味の無い#n戦いをした気がするわ…",
-   "en": "",
+   "en": "I-I feel like we just fought#nan awfully pointless battle...",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev16:510",
    "jp": "#Kn[0,0]みんな！　どうしたの！",
-   "en": "",
+   "en": "#Kn[0,0]Everyone! What happened!?",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev16:512",
    "jp": "#Kn[0,9999]大丈夫よ！　#nあなたのいない間にぺたんこ#n星人は追い払ったわ！",
-   "en": "",
+   "en": "#Kn[0,9999]It's okay! While you were gone, we#nchased off the Flat-chested alien!",
    "box": "dialogue",
    "speaker": "ピヨ"
   },
   {
    "id": "ev16:514",
    "jp": "ぺたんこ星人…ですか？",
-   "en": "",
+   "en": "The Flat-chested alien...?",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev16:517",
    "jp": "あはははは",
-   "en": "",
+   "en": "Aha ha ha ha...",
    "box": "dialogue",
    "speaker": "マヤ"
   }

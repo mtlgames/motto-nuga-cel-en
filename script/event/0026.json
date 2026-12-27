@@ -3,72 +3,72 @@
   {
    "id": "ev26:78",
    "jp": "あああ…………#n私たちのミナトタワーが#n壊れちゃうぅ…",
-   "en": "",
+   "en": "Aaah... Our Minato Tower...#nIt's going to breeeak...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev26:81",
    "jp": "#Kn[0,6]な、なんかマヤちゃんの様子が#nおかしいよ？",
-   "en": "",
+   "en": "#Kn[0,6]U-Um, isn't Maya-chan#nacting kinda funny?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev26:83",
    "jp": "#Kn[0,9999]マヤはミナトタワーが大好き#nだからね…",
-   "en": "",
+   "en": "#Kn[0,9999]Well, Maya does love Minato Tower...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev26:84",
    "jp": "あちこちに置いてあるタワーの#n置物もマヤの私物よ",
-   "en": "",
+   "en": "You know those tower#nornaments all over the place?#nThose are Maya's, too.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev26:87",
    "jp": "そうだったの？　じゃあ電灯が#nタワー型なのも…",
-   "en": "",
+   "en": "Are they? Then the#ntower-shaped lamp is also...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev26:88",
    "jp": "そそ、あの子が改造したの。#n機械に弱いのにあの時だけは#n随分頑張ってたわ",
-   "en": "",
+   "en": "Yep, she modified it herself.#nShe's hopeless with machines,#nbut she sure tried hard that time.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev26:89",
    "jp": "そ、そうでしたの…",
-   "en": "",
+   "en": "I-I see...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev26:94",
    "jp": "#Kn[0,0]うわわっ！　#nのんびり話してる場合では#nありませんわね！",
-   "en": "",
+   "en": "#Kn[0,0]Eeek! This is no time#nfor a leisurely chat!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev26:96",
    "jp": "#Kn[0,9999]そうね！　#nさっさとシンジュクを#n占領しましょう！",
-   "en": "",
+   "en": "#Kn[0,9999]Right! Let's hurry up#nand take Shinjuku!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev26:102",
    "jp": "ああああぁぁ…",
-   "en": "",
+   "en": "Aaaaaaah...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   }
  ]
 }

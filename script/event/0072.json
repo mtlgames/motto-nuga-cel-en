@@ -3,286 +3,286 @@
   {
    "id": "ev72:76",
    "jp": "あ、マスター。#nおはようございます",
-   "en": "",
+   "en": "Oh, Master. Good morning.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:77",
    "jp": "あふうぅ",
-   "en": "",
+   "en": "*Yaaawn*...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:78",
    "jp": "あ、ごめんなさい",
-   "en": "",
+   "en": "Oh, I'm sorry.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:79",
    "jp": "マスターは昨日の夜中に目が#n覚めたりしませんでした？",
-   "en": "",
+   "en": "Master, did you happen to wake#nup in the middle of last night?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:81",
    "jp": "覚めた",
-   "en": "",
+   "en": "I woke up",
    "box": "choice"
   },
   {
    "id": "ev72:82",
    "jp": "気づかなかった",
-   "en": "",
+   "en": "Didn't notice a thing",
    "box": "choice"
   },
   {
    "id": "ev72:86",
    "jp": "#Kn[2,6]ああ、やっぱり…#n昨日ピヨちゃんとレイアが#n新発売のゲームをやってて",
-   "en": "",
+   "en": "#Kn[2,6]Oh, I knew it... Last night,#nPiyo-chan and Leia were playing#na game that just came out.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:87",
    "jp": "#Kn[2,9999]大騒ぎだったんですよ",
-   "en": "",
+   "en": "#Kn[2,9999]They were making such a racket.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:92",
    "jp": "#Kn[2,4]ふふ、それは良かったです。#n昨日はピヨちゃんとレイアが#n大騒ぎしてたんですよ",
-   "en": "",
+   "en": "#Kn[2,4]Hehe, I'm glad to hear it.#nPiyo-chan and Leia were#nmaking such a racket last night.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:93",
    "jp": "#Kn[2,9999]私は目が覚めちゃって…#nあふぅ",
-   "en": "",
+   "en": "#Kn[2,9999]It woke me right up... *Yawn*...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:97",
    "jp": "それで、その時ピヨちゃんが#n割っちゃった花瓶を買いに#n赤槍に行くんですけど…",
-   "en": "",
+   "en": "So, Piyo-chan broke a vase#nwhile they were at it, and I'm off#nto the Red Spear to buy one...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:99",
    "jp": "あ、その…い、一緒に",
-   "en": "",
+   "en": "Oh, um... T-Together...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:101",
    "jp": "一緒に行くよ",
-   "en": "",
+   "en": "I'll go with you",
    "box": "choice"
   },
   {
    "id": "ev72:102",
    "jp": "ピヨに行かせれば？",
-   "en": "",
+   "en": "Why not send Piyo?",
    "box": "choice"
   },
   {
    "id": "ev72:106",
    "jp": "#Kn[2,4]あ、ありがとうございます！　#n一人で行くのも寂しいなぁって#n思ってたんです！",
-   "en": "",
+   "en": "#Kn[2,4]Th-Thank you so much! I#nwas just thinking how lonely#nit'd be to go by myself!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:107",
    "jp": "#Kn[2,9999]さあ、早速行きましょう",
-   "en": "",
+   "en": "#Kn[2,9999]Come on, let's get going!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:113",
    "jp": "#Kn[2,4]ふふふ、今ピヨちゃんは#nセレナさんとレイアに#n叱られてるところなんです",
-   "en": "",
+   "en": "#Kn[2,4]Hehehe, Piyo-chan is getting#na scolding from Serena-san#nand Leia right now.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:114",
    "jp": "#Kn[2,9999]その間、ずっとバケツじゃ#nお花が可愛そうだから買って#n来ようと思って",
-   "en": "",
+   "en": "#Kn[2,9999]I'd feel sorry for the flowers,#nstuck in a bucket all that time,#nso I thought I'd go and buy one.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:116",
    "jp": "だから、一緒にその…#nお買い物に行きませんか？",
-   "en": "",
+   "en": "So, um... would you like#nto go shopping with me?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:118",
    "jp": "行く",
-   "en": "",
+   "en": "Let's go",
    "box": "choice"
   },
   {
    "id": "ev72:119",
    "jp": "行かない",
-   "en": "",
+   "en": "I'll pass",
    "box": "choice"
   },
   {
    "id": "ev72:126",
    "jp": "そ、そうですか…#nじゃあ、一人で行ってきます",
-   "en": "",
+   "en": "O-Oh, I see... Then I'll#nbe off on my own...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:138",
    "jp": "#Kn[2,4]ああ、晴れてて良かった！　#nいいお天気だと気持ち良い#nですね",
-   "en": "",
+   "en": "#Kn[2,4]Oh, I'm glad it's sunny! It#nfeels so good when the#nweather's nice, doesn't it?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:139",
    "jp": "#Kn[2,9999]あ、ふふ…まずお天気の#n話なんて我ながら普通ですよね",
-   "en": "",
+   "en": "#Kn[2,9999]Ah, hehe... Starting off#nwith the weather... Even I#nthink that's pretty ordinary.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:141",
    "jp": "普通だね",
-   "en": "",
+   "en": "Yes, ordinary",
    "box": "choice"
   },
   {
    "id": "ev72:142",
    "jp": "そうでもない",
-   "en": "",
+   "en": "Not really",
    "box": "choice"
   },
   {
    "id": "ev72:146",
    "jp": "…もう、気にしてるのに～",
-   "en": "",
+   "en": "...Oh, you! You know I#nworry about thaaat...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:148",
    "jp": "あ、ごめんなさい。#nマスターに対して気安く#n言い過ぎました",
-   "en": "",
+   "en": "Oh, I'm sorry. That was far too#nfamiliar a way to talk to you, Master.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:153",
    "jp": "ありがとうございます。#nでも、よくレイア達から#n普通って言われてるんです",
-   "en": "",
+   "en": "Thank you. But Leia and the others#nare always telling me I'm ordinary.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:154",
    "jp": "あ、レイア達には悪気は#n無いんだと思うんです！　#n私もそうだと思いますし！",
-   "en": "",
+   "en": "Oh, I'm sure Leia-san and#nthe others mean no harm!#nI think I'm ordinary, too!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:155",
    "jp": "でも、なんとかしなきゃとも#n思ってて…じゃないと…#nマスターの…",
-   "en": "",
+   "en": "But I also think I have to#ndo something about it...#nor else... the Master's...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:157",
    "jp": "あッ…な、なんでもない！#nなんでもないです！",
-   "en": "",
+   "en": "Ah... I-It's nothing! It's nothing at all!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:161",
    "jp": "こうしてお買い物に行くの#n久しぶり…",
-   "en": "",
+   "en": "It's been so long since we#nwent shopping like this...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:162",
    "jp": "あなたがマスターになってから#n色々あって、昔みたいに二人で#n居る事が少なくなって",
-   "en": "",
+   "en": "So much has happened since you#nbecame the Master, and it's not#noften just the two of us anymore...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:164",
    "jp": "その…",
-   "en": "",
+   "en": "Um...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:165",
    "jp": "寂しかっ",
-   "en": "",
+   "en": "I've been so lone--",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:169",
    "jp": "あら？　#nどうしたの二人して？",
-   "en": "",
+   "en": "Oh? What are you two up to?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev72:171",
    "jp": "#Kn[0,0]！？",
-   "en": "",
+   "en": "#Kn[0,0]!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:173",
    "jp": "#Kn[0,9999]#Kn[0,11]な、なんでもない！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[0,11]I-It's nothing!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:174",
    "jp": "#Kn[0,9999]私、花瓶買ってくるから！　#nじゃ、じゃあね！",
-   "en": "",
+   "en": "#Kn[0,9999]I'm going to go buy#nthat vase! S-See you!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev72:177",
    "jp": "#Kn[1,6]な、なんなの・・・？",
-   "en": "",
+   "en": "#Kn[1,6]Wh-What was that all about...?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev72:178",
    "jp": "#Kn[1,9999]あ、ご、ゴメン…ね？",
-   "en": "",
+   "en": "#Kn[1,9999]Oh, uh, s-sorry... I guess?",
    "box": "dialogue",
    "speaker": "クレット"
   }

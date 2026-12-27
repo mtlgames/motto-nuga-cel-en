@@ -3,1806 +3,1806 @@
   {
    "id": "OriginCostume:0:0",
    "jp": "無装備",
-   "en": "",
+   "en": "No Costume",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:0:32",
    "jp": "コスチュームを#n着ていない状態",
-   "en": "",
+   "en": "Not wearing a costume.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:1:0",
    "jp": "ブレザー",
-   "en": "",
+   "en": "Blazer",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:1:32",
    "jp": "お金だけは掛かっている#nマヤ専用服#n秘められた力がある…のか？",
-   "en": "",
+   "en": "Made for Maya alone,#nand it cost plenty. It has#nhidden power... maybe?",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:2:0",
    "jp": "鉄壁セーラー",
-   "en": "",
+   "en": "Ironclad Sailor",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:2:32",
    "jp": "仕立てはやたら丁寧な#nレイア専用服#n凄みを感じたり感じる…？",
-   "en": "",
+   "en": "Made for Leia alone, with very#ncareful tailoring. Does it look#nfearsome, or fearsome...?",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:3:0",
    "jp": "チュニック",
-   "en": "",
+   "en": "Tunic",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:3:32",
    "jp": "無駄に良い生地の#nピヨ専用服#n着心地は抜群",
-   "en": "",
+   "en": "Made for Piyo alone, from#nfabric far too good for it.#nWonderfully comfortable.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:4:0",
    "jp": "アオザイ",
-   "en": "",
+   "en": "Ao Dai",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:4:32",
    "jp": "重厚な割りに能力は並な#nセレナ専用服#nん？オーラが…気のせい？",
-   "en": "",
+   "en": "Made for Serena alone. It looks#nimposing, but its power is average.#nHm? That aura... Imagination?",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:5:0",
    "jp": "パジャマ",
-   "en": "",
+   "en": "Pajamas",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:5:32",
    "jp": "着心地だけは抜群の#nムラサキ専用服#n快眠できるそうです",
-   "en": "",
+   "en": "Made for Murasaki alone. Comfort#nis its one strong point. Said#nto give a good night's sleep.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:6:0",
    "jp": "魔女見習い服",
-   "en": "",
+   "en": "Witch Apprentice",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:6:32",
    "jp": "クレットと同じ所で買った#nルール専用服#nこだわりが詰まった一品",
-   "en": "",
+   "en": "Made for Ruru alone, bought#nat the same place as Crett's. A#npiece full of fussy little details.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:7:0",
    "jp": "特注ドレス",
-   "en": "",
+   "en": "Custom Dress",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:7:32",
    "jp": "ルゥ専用服",
-   "en": "",
+   "en": "Made for Ruu alone.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:8:0",
    "jp": "妖艶スーツ",
-   "en": "",
+   "en": "Bewitching Suit",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:8:32",
    "jp": "ラミュウ専用服",
-   "en": "",
+   "en": "Made for Lamyu alone.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:9:0",
    "jp": "将校専用制服",
-   "en": "",
+   "en": "Officer's Uniform",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:9:32",
    "jp": "リール専用服",
-   "en": "",
+   "en": "Made for Riel alone.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:10:0",
    "jp": "東陣織",
-   "en": "",
+   "en": "East Camp Brocade",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:10:32",
    "jp": "流瀬千代専用服",
-   "en": "",
+   "en": "Made for Chiyo Ryuse alone.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:11:0",
    "jp": "ミニチャイナ",
-   "en": "",
+   "en": "Mini China Dress",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:11:32",
    "jp": "メレナ専用服",
-   "en": "",
+   "en": "Made for Melena alone.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:12:0",
    "jp": "ディノプロテクタ",
-   "en": "",
+   "en": "Dino Protector",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:12:32",
    "jp": "ウェルディ専用服",
-   "en": "",
+   "en": "Made for Weldy alone.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:13:0",
    "jp": "隠者のフード",
-   "en": "",
+   "en": "Hermit's Hood",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:13:32",
    "jp": "アングレット専用服",
-   "en": "",
+   "en": "Made for Annglet alone.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:14:0",
    "jp": "炎王衣",
-   "en": "",
+   "en": "Flame King Robe",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:14:32",
    "jp": "ザンビ・ザンバ専用服",
-   "en": "",
+   "en": "Made for Zanbi Zanba alone.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:15:0",
    "jp": "ブレードドレス",
-   "en": "",
+   "en": "Blade Dress",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:15:32",
    "jp": "パレット専用服",
-   "en": "",
+   "en": "Made for Palette alone.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:16:0",
    "jp": "巫女服",
-   "en": "",
+   "en": "Shrine Maiden",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:16:32",
    "jp": "ある意味基本形#n神秘的な力により#n魔力が強化されます",
-   "en": "",
+   "en": "The basic outfit, in a sense. Mystic#nforces strengthen your magic.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:17:0",
    "jp": "大巫女服",
-   "en": "",
+   "en": "High Priestess",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:17:32",
    "jp": "高級な巫女服#nおいそれと着れるものでは#nありませんよ？",
-   "en": "",
+   "en": "A high-class shrine maiden#noutfit. It is not something just#nanyone can wear, you know?",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:18:0",
    "jp": "巫女姫服",
-   "en": "",
+   "en": "Priestess Princess",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:18:32",
    "jp": "フリフリパワーが注入され#n死角無しの巫女服#n魔力にも死角無し",
-   "en": "",
+   "en": "A shrine maiden outfit infused#nwith frilly power. No blind spots,#nand none in its magic, either.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:19:0",
    "jp": "素鎧",
-   "en": "",
+   "en": "Plain Armor",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:19:32",
    "jp": "凄く強くなった気になる#n鎧セットです#nたぶん気のせい",
-   "en": "",
+   "en": "An armor set that makes#nyou feel much stronger. It's#nprobably your imagination.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:20:0",
    "jp": "盾付き鎧",
-   "en": "",
+   "en": "Shielded Armor",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:20:32",
    "jp": "本当に強くなる鎧セット#n良い仕事しましたね",
-   "en": "",
+   "en": "An armor set that really does#nmake you stronger. That's#nsome fine workmanship.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:21:0",
    "jp": "角付き鎧",
-   "en": "",
+   "en": "Horned Armor",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:21:32",
    "jp": "角がついて#nさらに強化された鎧セット#n物理はこれでバッチリ",
-   "en": "",
+   "en": "An armor set made even#nstronger by adding a horn.#nPhysical attacks? Not a problem.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:22:0",
    "jp": "下忍装束",
-   "en": "",
+   "en": "Genin Garb",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:22:32",
    "jp": "素早く動ける上に攻撃力も#nあるステキ服#nだけど装甲は紙！",
-   "en": "",
+   "en": "A lovely outfit that lets you#nmove fast and hit hard. The#narmor is paper, though!",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:23:0",
    "jp": "中忍装束",
-   "en": "",
+   "en": "Chunin Garb",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:23:32",
    "jp": "さらに攻撃的になった#n忍者服#n防御無用の貴方にこの一着",
-   "en": "",
+   "en": "An even more aggressive#nninja outfit. For those of#nyou with no use for defense.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:24:0",
    "jp": "上忍装束",
-   "en": "",
+   "en": "Jonin Garb",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:24:32",
    "jp": "マスターニンジャも太鼓判#nこれを着れば君も忍者！#nかもしれない",
-   "en": "",
+   "en": "Approved by master ninjas.#nPut this on and you're#na ninja, too! Possibly.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:25:0",
    "jp": "ポリ混合浴衣",
-   "en": "",
+   "en": "Poly-Blend Yukata",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:25:32",
    "jp": "大人しいデザインの浴衣#nどこからこんな力が沸いて#nくるのかは謎",
-   "en": "",
+   "en": "A yukata with a modest#ndesign. Where all this power#ncomes from is a mystery.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:26:0",
    "jp": "麻混合浴衣",
-   "en": "",
+   "en": "Linen-Blend Yukata",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:26:32",
    "jp": "更に攻撃力が上がった浴衣#n短い裾がパワーの源に#nなっている…？",
-   "en": "",
+   "en": "A yukata with even more#nattack. Could the short hem#nbe the source of its power...?",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:27:0",
    "jp": "木綿浴衣",
-   "en": "",
+   "en": "Cotton Yukata",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:27:32",
    "jp": "限界まで強化しました#n色々ギリギリです#nもうこれ以上は無理",
-   "en": "",
+   "en": "Strengthened to the limit, and#nin every sense borderline.#nThis is as far as it goes.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:28:0",
    "jp": "新スク水",
-   "en": "",
+   "en": "New Swimsuit",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:28:32",
    "jp": "ロマンの力で防御力が上がる#n不思議な水着#n新しいデザインを採用",
-   "en": "",
+   "en": "A strange swimsuit whose#ndefense is raised by the power of#nromance. Uses the new design.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:29:0",
    "jp": "旧スク水",
-   "en": "",
+   "en": "Old Swimsuit",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:29:32",
    "jp": "古のデザインに戻す事で#n更なるロマンを得た水着#n防御力もアップ",
-   "en": "",
+   "en": "Going back to the ancient#ndesign won it even more#nromance. More defense, too.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:30:0",
    "jp": "旧スク水名札付",
-   "en": "",
+   "en": "Name Tag Swimsuit",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:30:32",
    "jp": "胸に名札を追加する事で#n完成した最強水着#n至高のロマンを貴方に",
-   "en": "",
+   "en": "The strongest swimsuit, completed#nby adding a name tag. The#nheight of romance, just for you.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:31:0",
    "jp": "ストＹシャツ",
-   "en": "",
+   "en": "Striped Shirt",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:31:32",
    "jp": "布地が少ないから早い訳では#nありません#n本当だよ？",
-   "en": "",
+   "en": "It isn't fast because#nthere's less fabric. Honest!",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:32:0",
    "jp": "黒Ｙシャツ",
-   "en": "",
+   "en": "Black Dress Shirt",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:32:32",
    "jp": "黒くなる事で更に速度を得る#n事ができました#n強そうでしょ？",
-   "en": "",
+   "en": "Turning black made it even#nfaster. Looks strong, doesn't it?",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:33:0",
    "jp": "Ｙシャツのみ",
-   "en": "",
+   "en": "Just a Dress Shirt",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:33:32",
    "jp": "付属品を少なくし素材の良さ#nを生かす事でついでに速度も#nアップ",
-   "en": "",
+   "en": "Fewer accessories bring out the#nquality of the material, and the#nspeed goes up along with it.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:34:0",
    "jp": "セーラー夏",
-   "en": "",
+   "en": "Summer Sailor",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:34:32",
    "jp": "お堅い雰囲気で何者も#n寄せ付けません#nぴっしり",
-   "en": "",
+   "en": "A prim air that lets no one#nnear. Neat and proper.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:35:0",
    "jp": "セーラー冬",
-   "en": "",
+   "en": "Winter Sailor",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:35:32",
    "jp": "さらにお堅くなりました#n長袖になり防寒対策も#nバッチリです",
-   "en": "",
+   "en": "Even more prim. With long sleeves,#nit's ready for the cold as well.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:36:0",
    "jp": "セーラー会長",
-   "en": "",
+   "en": "President Sailor",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:36:32",
    "jp": "最強にお堅い会長の称号を#n得たセーラー服#nメガネで更に死角無し",
-   "en": "",
+   "en": "The sailor outfit that won the title#nof primmest president of all. The#nglasses leave no blind spots.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:37:0",
    "jp": "ナース",
-   "en": "",
+   "en": "Nurse",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:37:32",
    "jp": "優しげなオーラが守って#nくれます#n癒しの技が身につくかも？",
-   "en": "",
+   "en": "A kindly aura protects you. Might#nyou pick up some healing skills?",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:38:0",
    "jp": "天使ナース",
-   "en": "",
+   "en": "Angel Nurse",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:38:32",
    "jp": "羽が付きましたが#n飛べません#n天使的な演出ってやつです",
-   "en": "",
+   "en": "It has wings now, but you#ncan't fly. They're there for the#nangelic effect, as they say.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:39:0",
    "jp": "ナイチンゲール",
-   "en": "",
+   "en": "Nightingale",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:39:32",
    "jp": "伝説の看護士の名前を冠した#n最高のナース服#nやだ、凄い守備力…",
-   "en": "",
+   "en": "The finest nurse outfit, named#nafter a legendary nurse. Oh#nmy, what amazing defense...",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:40:0",
    "jp": "質素メイド",
-   "en": "",
+   "en": "Simple Maid",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:40:32",
    "jp": "これが無ければ始まりません#n更なる高みへ！",
-   "en": "",
+   "en": "Nothing can begin without this.#nOnward to greater heights!",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:41:0",
    "jp": "リボンメイド",
-   "en": "",
+   "en": "Ribbon Maid",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:41:32",
    "jp": "リボンの力で能力がアップ#nまだまだいけるね！",
-   "en": "",
+   "en": "The power of ribbons#nraises its stats. And#nthere's still further to go!",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:42:0",
    "jp": "ネコ耳メイド",
-   "en": "",
+   "en": "Cat-Ear Maid",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:42:32",
    "jp": "最早なにも言うことは無い#n至高の一品です#nやり過ぎたかも…？",
-   "en": "",
+   "en": "Nothing more need be#nsaid. This is the supreme#noutfit. Did we go too far...?",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:43:0",
    "jp": "一等兵",
-   "en": "",
+   "en": "Private",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:43:32",
    "jp": "まだまだ下っ端ですが#nそこそこ頑張れますよ？#n軍人だから",
-   "en": "",
+   "en": "Still at the bottom of the#nladder, but quite capable.#nThat's a soldier for you.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:44:0",
    "jp": "曹長",
-   "en": "",
+   "en": "Sergeant Major",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:44:32",
    "jp": "鬼と付けたくなるかも#nしれないですが、あれは軍曹#nですからね？",
-   "en": "",
+   "en": "You may want to add \"drill\"#nto the name, but that's the#nplain sergeant, all right?",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:45:0",
    "jp": "大佐",
-   "en": "",
+   "en": "Colonel",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:45:32",
    "jp": "着てる人と話す時は最初と#n最後にサーをつけないと#nいけません",
-   "en": "",
+   "en": "When you speak to the wearer,#nthe first and last word out#nof your mouth must be \"sir.\"",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:46:0",
    "jp": "黒ボンテージ",
-   "en": "",
+   "en": "Black Bondage",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:46:32",
    "jp": "形から入って攻撃力が上がり#nまくりです#n女王様とお呼び！",
-   "en": "",
+   "en": "Dressing the part sends#nattack through the roof.#nCall me your queen!",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:47:0",
    "jp": "赤ボンテージ",
-   "en": "",
+   "en": "Red Bondage",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:47:32",
    "jp": "赤になり速度が３倍に#nなりました#n残念ながら角はありません",
-   "en": "",
+   "en": "Now that it's red, it goes three#ntimes as fast. Sadly, it has no horn.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:48:0",
    "jp": "トゲボンテージ",
-   "en": "",
+   "en": "Spiked Bondage",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:48:32",
    "jp": "トゲトゲが付いて攻撃力が#n上がったけど、着こなすのが#n難しい",
-   "en": "",
+   "en": "Now with spikes for higher attack,#nbut it takes skill to carry it off.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:49:0",
    "jp": "カウボーイ",
-   "en": "",
+   "en": "Cowboy",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:49:32",
    "jp": "残念ながら銃は撃てませんが#n格好いいよ！　いいよ！",
-   "en": "",
+   "en": "Sadly, you can't fire a gun in it,#nbut it looks cool! Really cool!",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:50:0",
    "jp": "ハットカウボーイ",
-   "en": "",
+   "en": "Hat Cowboy",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:50:32",
    "jp": "帽子を被って気分も最高に#nノッてきます#n帽子の先で狙いを…？",
-   "en": "",
+   "en": "Put on the hat and you're#nin high spirits. Taking#naim with the brim...?",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:51:0",
    "jp": "マントカウボーイ",
-   "en": "",
+   "en": "Cloak Cowboy",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:51:32",
    "jp": "これで貴方も最強ガンマン！#nマントがボロいのはデザイン#nです",
-   "en": "",
+   "en": "Now you're the greatest#ngunman around! The#ncloak is ragged by design.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:52:0",
    "jp": "ドレス",
-   "en": "",
+   "en": "Dress",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:52:32",
    "jp": "いつもドレスで注目の的！#n華麗な足取りで速度も#n上がっちゃう？",
-   "en": "",
+   "en": "In a dress, all eyes are on#nyou! Might those graceful#nsteps make you faster, too?",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:53:0",
    "jp": "ティアラドレス",
-   "en": "",
+   "en": "Tiara Dress",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:53:32",
    "jp": "キラキラ度がアップし、#n能力もアップしました#n冠がカギです",
-   "en": "",
+   "en": "More sparkle, and higher stats#nto match. The tiara is the key.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:54:0",
    "jp": "フェアリードレス",
-   "en": "",
+   "en": "Fairy Dress",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:54:32",
    "jp": "最高に強まったドレス#n勢い余って羽まで#n付けちゃいました",
-   "en": "",
+   "en": "The dress at its very#nstrongest. We got carried#naway and gave it wings.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:55:0",
    "jp": "イエロースーツ",
-   "en": "",
+   "en": "Yellow Suit",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:55:32",
    "jp": "カレーが好きになりそうな#nスーツです#nでもそんなことはない",
-   "en": "",
+   "en": "A suit that might make you#nlove curry. Except that it won't.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:56:0",
    "jp": "ブルースーツ",
-   "en": "",
+   "en": "Blue Suit",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:56:32",
    "jp": "ヒーローっぽくなってきた#nステキスーツ#nスキの無い能力がステキ",
-   "en": "",
+   "en": "A lovely suit that's starting#nto look heroic. Its flawless#nstats are lovely, too.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:57:0",
    "jp": "レッドスーツ",
-   "en": "",
+   "en": "Red Suit",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:57:32",
    "jp": "気分は主人公！#n色んな必殺技が使えそうで#n使えません",
-   "en": "",
+   "en": "You feel like the main character!#nIt seems you could use all kinds#nof special moves, but you can't.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:58:0",
    "jp": "モンスター",
-   "en": "",
+   "en": "Monster",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:58:32",
    "jp": "もふもふと着込む事で#n防御力アップ！#n着心地も抜群らしいです",
-   "en": "",
+   "en": "Bundle up in fluff for more#ndefense! They say it's#nwonderfully comfortable, too.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:59:0",
    "jp": "強力モンスター",
-   "en": "",
+   "en": "Mighty Monster",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:59:32",
    "jp": "綿を入れ直しパワーアップ#n色が変わっただけでは#nないんです！",
-   "en": "",
+   "en": "Restuffed and powered up! It's not#njust a different color, we swear!",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:60:0",
    "jp": "怪獣王",
-   "en": "",
+   "en": "Monster King",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:60:32",
    "jp": "王の名を冠する非常に強力な#n着ぐるみ#n強いですよ",
-   "en": "",
+   "en": "An extremely powerful#ncostume that bears the name#nof king. It's strong, all right.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:61:0",
    "jp": "ソードマスター",
-   "en": "",
+   "en": "Sword Master",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:61:32",
    "jp": "まさかの進化を遂げた#nマヤ専用服#nクレットは鼻高々！？",
-   "en": "",
+   "en": "Maya's own outfit, evolved#nbeyond all expectations. Is#nCrett bursting with pride!?",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:62:0",
    "jp": "ユニコーン",
-   "en": "",
+   "en": "Unicorn",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:62:32",
    "jp": "誰もが予想しなかった#nビックリ進化#nレイア専用服です",
-   "en": "",
+   "en": "The surprise evolution that no one#nsaw coming. Made for Leia alone.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:63:0",
    "jp": "スピードスター",
-   "en": "",
+   "en": "Speedster",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:63:32",
    "jp": "驚きの強化具合の#nピヨ専用服#n羽が付いてスピード最強！",
-   "en": "",
+   "en": "Piyo's own outfit, amazingly#nstrengthened. Winged,#nand the fastest there is!",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:64:0",
    "jp": "アマテラス",
-   "en": "",
+   "en": "Amaterasu",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:64:32",
    "jp": "なんとも神々しくなった#nセレナ専用服#n神の如き魔力をゲット！",
-   "en": "",
+   "en": "Serena's own outfit, now truly#ndivine. Gain magic like a goddess!",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:65:0",
    "jp": "霞姫",
-   "en": "",
+   "en": "Mist Princess",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:65:32",
    "jp": "ステキ盾が付いた#n安心の寝巻き#n諸事情によりムラサキ専用服",
-   "en": "",
+   "en": "Safe and sound sleepwear with#na lovely shield. For various#nreasons, made for Murasaki alone.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:66:0",
    "jp": "ハイウィッチ",
-   "en": "",
+   "en": "High Witch",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:66:32",
    "jp": "ウィッチと名前につくけど#n物理攻撃が得意な#nルール専用服",
-   "en": "",
+   "en": "Made for Ruru alone.#nIt says \"witch,\" but it's#nbest at physical attacks.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:67:0",
    "jp": "敵ステ－補正服",
-   "en": "",
+   "en": "Enemy Stat Suit",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:67:32",
    "jp": "服脱げると敵が強くなる",
-   "en": "",
+   "en": "Enemies get stronger when#ntheir costumes come off.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:68:0",
    "jp": "ザコ服１",
-   "en": "",
+   "en": "Grunt Costume 1",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:68:32",
    "jp": "ホワイトテールザコ１服",
-   "en": "",
+   "en": "White Tail grunt 1 costume",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:69:0",
    "jp": "ザコ服２",
-   "en": "",
+   "en": "Grunt Costume 2",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:69:32",
    "jp": "ホワイトテールザコ２服",
-   "en": "",
+   "en": "White Tail grunt 2 costume",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:70:0",
    "jp": "ザコ服５",
-   "en": "",
+   "en": "Grunt Costume 5",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:70:32",
    "jp": "ブルーセイルザコ１服",
-   "en": "",
+   "en": "Blue Sail grunt 1 costume",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:71:0",
    "jp": "ザコ服６",
-   "en": "",
+   "en": "Grunt Costume 6",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:71:32",
    "jp": "ブルーセイルザコ２服",
-   "en": "",
+   "en": "Blue Sail grunt 2 costume",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:72:0",
    "jp": "ザコ服３",
-   "en": "",
+   "en": "Grunt Costume 3",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:72:32",
    "jp": "グリーンシーズザコ１服",
-   "en": "",
+   "en": "Green Seeds grunt 1 costume",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:73:0",
    "jp": "ザコ服４",
-   "en": "",
+   "en": "Grunt Costume 4",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:73:32",
    "jp": "グリーンシーズザコ２服",
-   "en": "",
+   "en": "Green Seeds grunt 2 costume",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:74:0",
    "jp": "ザコ服７",
-   "en": "",
+   "en": "Grunt Costume 7",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:74:32",
    "jp": "オレンジネイルザコ１服",
-   "en": "",
+   "en": "Orange Nail grunt 1 costume",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:75:0",
    "jp": "ザコ服８",
-   "en": "",
+   "en": "Grunt Costume 8",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:75:32",
    "jp": "オレンジネイルザコ２服",
-   "en": "",
+   "en": "Orange Nail grunt 2 costume",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:76:0",
    "jp": "ザコ服１１",
-   "en": "",
+   "en": "Grunt Costume 11",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:76:32",
    "jp": "パープルメイスザコ１服",
-   "en": "",
+   "en": "Purple Mace grunt 1 costume",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:77:0",
    "jp": "ザコ服１２",
-   "en": "",
+   "en": "Grunt Costume 12",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:77:32",
    "jp": "パープルメイスザコ２服",
-   "en": "",
+   "en": "Purple Mace grunt 2 costume",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:78:0",
    "jp": "ザンビ兵１",
-   "en": "",
+   "en": "Zanbi Soldier 1",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:78:32",
    "jp": "ザンビ兵１",
-   "en": "",
+   "en": "Zanbi Soldier 1",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:79:0",
    "jp": "ザンビ兵２",
-   "en": "",
+   "en": "Zanbi Soldier 2",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:79:32",
    "jp": "ザンビ兵２",
-   "en": "",
+   "en": "Zanbi Soldier 2",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:80:0",
    "jp": "予備３",
-   "en": "",
+   "en": "Spare 3",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:80:32",
    "jp": "予備３",
-   "en": "",
+   "en": "Spare 3",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:81:0",
    "jp": "予備４",
-   "en": "",
+   "en": "Spare 4",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:81:32",
    "jp": "予備４",
-   "en": "",
+   "en": "Spare 4",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:82:0",
    "jp": "予備５",
-   "en": "",
+   "en": "Spare 5",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:82:32",
    "jp": "予備５",
-   "en": "",
+   "en": "Spare 5",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:83:0",
    "jp": "ステ調整服１",
-   "en": "",
+   "en": "Stat Costume 1",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:83:32",
    "jp": "チュートリアルクレット用",
-   "en": "",
+   "en": "For Crett in the tutorial",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:84:0",
    "jp": "ステ調整服２",
-   "en": "",
+   "en": "Stat Costume 2",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:85:0",
    "jp": "ステ調整服３",
-   "en": "",
+   "en": "Stat Costume 3",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:85:32",
    "jp": "中立区ランクE",
-   "en": "",
+   "en": "Neutral ward, rank E",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:86:0",
    "jp": "ステ調整服４",
-   "en": "",
+   "en": "Stat Costume 4",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:87:0",
    "jp": "ステ調整服５",
-   "en": "",
+   "en": "Stat Costume 5",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:87:32",
    "jp": "中立区ランクD",
-   "en": "",
+   "en": "Neutral ward, rank D",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:88:0",
    "jp": "ステ調整服６",
-   "en": "",
+   "en": "Stat Costume 6",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:89:0",
    "jp": "ステ調整服７",
-   "en": "",
+   "en": "Stat Costume 7",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:89:32",
    "jp": "中立区ランクC",
-   "en": "",
+   "en": "Neutral ward, rank C",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:90:0",
    "jp": "ステ調整服８",
-   "en": "",
+   "en": "Stat Costume 8",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:91:0",
    "jp": "ステ調整服９",
-   "en": "",
+   "en": "Stat Costume 9",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:91:32",
    "jp": "中立区ランクB",
-   "en": "",
+   "en": "Neutral ward, rank B",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:92:0",
    "jp": "ステ調整服１０",
-   "en": "",
+   "en": "Stat Costume 10",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:93:0",
    "jp": "ステ調整服１１",
-   "en": "",
+   "en": "Stat Costume 11",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:93:32",
    "jp": "中立区ランクA",
-   "en": "",
+   "en": "Neutral ward, rank A",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:94:0",
    "jp": "ステ調整服１２",
-   "en": "",
+   "en": "Stat Costume 12",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:95:0",
    "jp": "ステ調整服１３",
-   "en": "",
+   "en": "Stat Costume 13",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:95:32",
    "jp": "中立区ランクS",
-   "en": "",
+   "en": "Neutral ward, rank S",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:96:0",
    "jp": "ステ調整服１４",
-   "en": "",
+   "en": "Stat Costume 14",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:97:0",
    "jp": "突撃ひよこ",
-   "en": "",
+   "en": "Chick Grunt",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:97:32",
    "jp": "ダンジョン１の敵ミナト",
-   "en": "",
+   "en": "Dungeon 1 enemy, Minato",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:98:0",
    "jp": "逆三角さん",
-   "en": "",
+   "en": "Mr. V-Shape",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:99:0",
    "jp": "プリティ",
-   "en": "",
+   "en": "Pretty",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:99:32",
    "jp": "ダンジョン２の敵シブヤ",
-   "en": "",
+   "en": "Dungeon 2 enemy, Shibuya",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:100:0",
    "jp": "水女",
-   "en": "",
+   "en": "Water Lady",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:101:0",
    "jp": "水の妖精",
-   "en": "",
+   "en": "Water Fairy",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:102:0",
    "jp": "みいら",
-   "en": "",
+   "en": "Mummy",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:103:0",
    "jp": "ふてぶて犬",
-   "en": "",
+   "en": "Sassy Dog",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:104:0",
    "jp": "突貫ひよこ",
-   "en": "",
+   "en": "Chick Raider",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:104:32",
    "jp": "ダンジョン３の敵オオタ",
-   "en": "",
+   "en": "Dungeon 3 enemy, Ota",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:105:0",
    "jp": "ホーセン",
-   "en": "",
+   "en": "Hosen",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:106:0",
    "jp": "闇追い人",
-   "en": "",
+   "en": "Dark Chaser",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:107:0",
    "jp": "ウンディネ",
-   "en": "",
+   "en": "Undine",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:108:0",
    "jp": "ザ・ハンド",
-   "en": "",
+   "en": "The Hand",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:109:0",
    "jp": "棒ナス",
-   "en": "",
+   "en": "Aubonus",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:110:0",
    "jp": "Ｃフクロウ",
-   "en": "",
+   "en": "C-Owl",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:110:32",
    "jp": "ダンジョン４の敵トシマ",
-   "en": "",
+   "en": "Dungeon 4 enemy, Toshima",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:111:0",
    "jp": "ダーティ",
-   "en": "",
+   "en": "Dirty",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:112:0",
    "jp": "火女",
-   "en": "",
+   "en": "Fire Lady",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:113:0",
    "jp": "マッチ魔女",
-   "en": "",
+   "en": "Match Witch",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:114:0",
    "jp": "サラマンダ",
-   "en": "",
+   "en": "Salamander",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:115:0",
    "jp": "ねむパンダ",
-   "en": "",
+   "en": "Sleepy Panda",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:115:32",
    "jp": "ダンジョン５の敵チヨダ",
-   "en": "",
+   "en": "Dungeon 5 enemy, Chiyoda",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:116:0",
    "jp": "オリヅル号",
-   "en": "",
+   "en": "Paper Crane",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:117:0",
    "jp": "火の妖精",
-   "en": "",
+   "en": "Fire Fairy",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:118:0",
    "jp": "雷女",
-   "en": "",
+   "en": "Bolt Lady",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:119:0",
    "jp": "雷の妖精",
-   "en": "",
+   "en": "Bolt Fairy",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:120:0",
    "jp": "かんおけ",
-   "en": "",
+   "en": "Coffin",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:121:0",
    "jp": "隊長ひよこ",
-   "en": "",
+   "en": "Chick Chief",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:121:32",
    "jp": "ダンジョン６の敵シンジュク",
-   "en": "",
+   "en": "Dungeon 6 enemy, Shinjuku",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:122:0",
    "jp": "鉛筆ロケト",
-   "en": "",
+   "en": "Pencilrocket",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:123:0",
    "jp": "お椀ガッパ",
-   "en": "",
+   "en": "Bowl Kappa",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:124:0",
    "jp": "らいじゅー",
-   "en": "",
+   "en": "Raiju",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:125:0",
    "jp": "ワン入道",
-   "en": "",
+   "en": "Dog Monk",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:126:0",
    "jp": "棺オケ",
-   "en": "",
+   "en": "Casket",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:127:0",
    "jp": "雪女",
-   "en": "",
+   "en": "Snow Lady",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:127:32",
    "jp": "ダンジョン７の敵チュウオウ",
-   "en": "",
+   "en": "Dungeon 7 enemy, Chuo",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:128:0",
    "jp": "イベント用服",
-   "en": "",
+   "en": "Event Costume",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:128:32",
    "jp": "イベント用の服",
-   "en": "",
+   "en": "Costume for events",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:129:0",
    "jp": "桃三郎",
-   "en": "",
+   "en": "Momosaburo",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:130:0",
    "jp": "インドラ",
-   "en": "",
+   "en": "Indra",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:131:0",
    "jp": "ポセイどん",
-   "en": "",
+   "en": "Don Posei",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:132:0",
    "jp": "ひよこ総統",
-   "en": "",
+   "en": "Chick Boss",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:132:32",
    "jp": "ダンジョン８の敵カツシカ",
-   "en": "",
+   "en": "Dungeon 8 enemy, Katsushika",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:133:0",
    "jp": "草ダン号",
-   "en": "",
+   "en": "Grassball",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:134:0",
    "jp": "妖精タン",
-   "en": "",
+   "en": "Fairy-tan",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:135:0",
    "jp": "雷わっぱ",
-   "en": "",
+   "en": "Bolt Brat",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:136:0",
    "jp": "ちぇんそー",
-   "en": "",
+   "en": "Chainsaw",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:137:0",
    "jp": "封印柱",
-   "en": "",
+   "en": "Seal Pillar",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:138:0",
    "jp": "番兵ひよこ",
-   "en": "",
+   "en": "Chick Guard",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:138:32",
    "jp": "番兵",
-   "en": "",
+   "en": "Guard",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:139:0",
    "jp": "キュー公",
-   "en": "",
+   "en": "Kyuko",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:140:0",
    "jp": "ＢＩＧ",
-   "en": "",
+   "en": "BIG",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:141:0",
    "jp": "ブクロウ",
-   "en": "",
+   "en": "Bag Owl",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:142:0",
    "jp": "パリピリ",
-   "en": "",
+   "en": "Paripiri",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:144:0",
    "jp": "ナンバβ",
-   "en": "",
+   "en": "No. Beta",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:145:0",
    "jp": "ナンバγ",
-   "en": "",
+   "en": "No. Gamma",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:146:0",
    "jp": "クレットケープ",
-   "en": "",
+   "en": "Crett's Cape",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:146:32",
    "jp": "人型クレット専用",
-   "en": "",
+   "en": "For Crett in human form only.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:150:0",
    "jp": "紅蓮",
-   "en": "",
+   "en": "Crimson Lotus",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:150:32",
    "jp": "クレット専用",
-   "en": "",
+   "en": "For Crett only.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:151:0",
    "jp": "青焔",
-   "en": "",
+   "en": "Azure Blaze",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:153:0",
    "jp": "妖艶スーツ[壊]",
-   "en": "",
+   "en": "#Width[0.85]Bewitching Suit (Torn)#Width[1.0]",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:154:0",
    "jp": "八千代札",
-   "en": "",
+   "en": "Yachiyo Talisman",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:154:32",
    "jp": "チヨダマスター専用",
-   "en": "",
+   "en": "For the Master of Chiyoda only.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:155:0",
    "jp": "花飾り：蒼",
-   "en": "",
+   "en": "Flower Wreath: Blue",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:156:0",
    "jp": "花飾り：翠",
-   "en": "",
+   "en": "#Width[0.9]Flower Wreath: Green#Width[1.0]",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:157:0",
    "jp": "花飾り：紅",
-   "en": "",
+   "en": "Flower Wreath: Red",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:158:0",
    "jp": "花飾り：雪",
-   "en": "",
+   "en": "#Width[0.9]Flower Wreath: Snow#Width[1.0]",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:159:0",
    "jp": "ＧＯＴＨ",
-   "en": "",
+   "en": "GOTH",
    "box": "OriginCostume.0",
    "max": 31
   }

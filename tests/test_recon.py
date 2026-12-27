@@ -3,6 +3,7 @@ import struct
 import sys
 from pathlib import Path
 
+import numpy as np
 import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -45,6 +46,13 @@ def test_art2_decodes():
     image = art2.decode(struct.pack("<4sIII16s", b"ART2", 8, 2, 2, b"t") + pixels + palette)
     assert image.getpixel((0, 0)) == (255, 0, 0, 255)
     assert image.getpixel((1, 0)) == (0, 0, 0, 0)
+
+
+def test_art2_palette_is_in_ps2_order():
+    stored = np.arange(256, dtype=np.uint8)[:, None].repeat(4, 1)
+    texture = struct.pack("<4sIII16s", b"ART2", 8, 4, 1, b"t") + bytes([7, 8, 16, 40]) + stored.tobytes()
+    assert [art2.decode(texture).getpixel((x, 0))[0] for x in range(4)] == [7, 16, 8, 48]
+    assert (art2.ordered(art2.ordered(stored)) == stored).all()
 
 
 def test_graphics_survey_is_recorded():

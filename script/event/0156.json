@@ -3,14 +3,14 @@
   {
    "id": "ev156:79",
    "jp": "#Kn[0,0]わっ！？　#nびっくりしたー#Kn[0,9999]",
-   "en": "",
+   "en": "#Kn[0,0]Whoa!? That scared Piyooo!#Kn[0,9999]",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev156:82",
    "jp": "トラップにより疲労度が#n増加えました。",
-   "en": "",
+   "en": "A trap raised your fatigue.",
    "box": "dialogue",
    "speaker": ""
   }

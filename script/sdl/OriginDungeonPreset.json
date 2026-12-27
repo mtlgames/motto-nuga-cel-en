@@ -3,63 +3,63 @@
   {
    "id": "OriginDungeonPreset:0:0",
    "jp": "ダミー",
-   "en": "",
+   "en": "Dummy",
    "box": "OriginDungeonPreset.0",
    "max": 31
   },
   {
    "id": "OriginDungeonPreset:1:0",
    "jp": "ミナトタワー物置",
-   "en": "",
+   "en": "Minato Tower Depot",
    "box": "OriginDungeonPreset.0",
    "max": 31
   },
   {
    "id": "OriginDungeonPreset:2:0",
    "jp": "セントラル街",
-   "en": "",
+   "en": "Central Street",
    "box": "OriginDungeonPreset.0",
    "max": 31
   },
   {
    "id": "OriginDungeonPreset:3:0",
    "jp": "太陽ビル地下街",
-   "en": "",
+   "en": "Sun Building Mall",
    "box": "OriginDungeonPreset.0",
    "max": 31
   },
   {
    "id": "OriginDungeonPreset:4:0",
    "jp": "大風車地下壕",
-   "en": "",
+   "en": "Windmill Bunker",
    "box": "OriginDungeonPreset.0",
    "max": 31
   },
   {
    "id": "OriginDungeonPreset:5:0",
    "jp": "王族用シェルター",
-   "en": "",
+   "en": "Royal Shelter",
    "box": "OriginDungeonPreset.0",
    "max": 31
   },
   {
    "id": "OriginDungeonPreset:6:0",
    "jp": "大いなる金座",
-   "en": "",
+   "en": "Great Gold Mint",
    "box": "OriginDungeonPreset.0",
    "max": 31
   },
   {
    "id": "OriginDungeonPreset:7:0",
    "jp": "シンジュク駅",
-   "en": "",
+   "en": "Shinjuku Station",
    "box": "OriginDungeonPreset.0",
    "max": 31
   },
   {
    "id": "OriginDungeonPreset:8:0",
    "jp": "太古の迷宮",
-   "en": "",
+   "en": "Ancient Labyrinth",
    "box": "OriginDungeonPreset.0",
    "max": 31
   }

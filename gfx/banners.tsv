@@ -1,0 +1,87 @@
+# Faction banners (07_Fuzzy): transparent ground, dark letters on a thick light plate that runs into an underline bar.
+# The lettering is cleared, the bar (rows 54-79, shadow included) is rebuilt from a clean column of it (col:X) and
+# gets a plain left end; the crest stays. Rows without text carry align=c only to keep the six columns.
+f50792ff3c	0,0,172,54	clear	Zanbi Army	banner	at=6,6,166,60 valign=b size=38 minx=0.6 fill=#ffffff>#90e080 stroke=#24401f:4.5,#177018:1.5 shadow=2,3,#00000060
+f50792ff3c	8,54,164,26	col:160			align=c
+f50792ff3c	0,54,8,26	clear			align=c
+f50792ff3c	8,58,2,10	fill:#297a2e			align=c
+d19766ba44	0,0,172,54	clear	Zanbi Army	banner	at=6,6,166,60 valign=b size=38 minx=0.6 fill=#ffffff>#e0a0f0 stroke=#3c2040:4.5,#701878:1.5 shadow=2,3,#00000060
+d19766ba44	8,54,164,26	col:160			align=c
+d19766ba44	0,54,8,26	clear			align=c
+d19766ba44	8,58,2,10	fill:#7a2777			align=c
+e9c1e99b95	0,0,178,54	clear	White Tail	banner	at=6,6,172,60 valign=b size=38 minx=0.6 fill=#021418 stroke=#f0f0f0:4.5,#101418:1.5 shadow=2,3,#00000060
+e9c1e99b95	8,54,174,26	col:180			align=c
+e9c1e99b95	0,54,8,26	clear			align=c
+e9c1e99b95	178,36,5,18	clear			align=c
+e9c1e99b95	8,58,2,10	fill:#868787			align=c
+06f7edb5ea	0,0,179,54	clear	Green Seeds	banner	at=6,6,173,60 valign=b size=38 minx=0.6 fill=#022820 stroke=#e4f0dc:4.5,#1c3c28:1.5 shadow=2,3,#00000060
+06f7edb5ea	8,54,171,26	col:181			align=c
+06f7edb5ea	0,54,8,26	clear			align=c
+06f7edb5ea	8,58,2,10	fill:#294d37			align=c
+2ac91f3f71	0,0,178,54	clear	Blue Sail	banner	at=6,6,172,60 valign=b size=38 minx=0.6 fill=#000830 stroke=#d0e8fa:4.5,#0c1438:1.5 shadow=2,3,#00000060
+2ac91f3f71	8,54,170,26	col:175			align=c
+2ac91f3f71	0,54,8,26	clear			align=c
+2ac91f3f71	8,58,2,10	fill:#253251			align=c
+7ec1ae1449	0,0,180,54	clear	Orange Nail	banner	at=6,6,174,60 valign=b size=38 minx=0.6 fill=#481800 stroke=#fce4c0:4.5,#3c2008:1.5 shadow=2,3,#00000060
+7ec1ae1449	8,54,172,26	col:185			align=c
+7ec1ae1449	0,54,8,26	clear			align=c
+7ec1ae1449	8,58,2,10	fill:#5c3f28			align=c
+19fd10369b,6c1ea312ea	0,0,184,54	clear	Black Rock	banner	at=6,6,178,60 valign=b size=38 minx=0.6 fill=#000000 stroke=#e4e4e4:4.5,#101010:1.5 shadow=2,3,#00000060
+19fd10369b,6c1ea312ea	8,54,176,26	col:188			align=c
+19fd10369b,6c1ea312ea	0,54,8,26	clear			align=c
+19fd10369b,6c1ea312ea	8,58,2,10	fill:#0a0a0a			align=c
+4fb0f9aad9	0,0,170,54	clear	Purple Mace	banner	at=6,6,164,60 valign=b size=38 minx=0.6 fill=#200034 stroke=#e8dcf6:4.5,#602078:1.5 shadow=2,3,#00000060
+4fb0f9aad9	8,54,170,26	col:181			align=c
+4fb0f9aad9	0,54,8,26	clear			align=c
+4fb0f9aad9	168,34,12,20	clear			align=c
+4fb0f9aad9	8,58,2,10	fill:#723588			align=c
+9f42b8784e	0,0,176,54	clear	Yellow Frau	banner	at=6,6,170,60 valign=b size=38 minx=0.6 fill=#101060 stroke=#d4e4fc:4.5,#14148c:1.5 shadow=2,3,#00000060
+9f42b8784e	8,54,168,26	col:179			align=c
+9f42b8784e	0,54,8,26	clear			align=c
+9f42b8784e	176,34,9,20	clear			align=c
+9f42b8784e	8,58,2,10	fill:#0c0c3f			align=c
+346326acf1	0,0,176,54	clear	Yellow Frau	banner	at=6,6,170,60 valign=b size=38 minx=0.6 fill=#103800 stroke=#e8ffd0:4.5,#1c6008:1.5 shadow=2,3,#00000060
+346326acf1	8,54,168,26	col:179			align=c
+346326acf1	0,54,8,26	clear			align=c
+346326acf1	176,34,9,20	clear			align=c
+346326acf1	8,58,2,10	fill:#1d3f0c			align=c
+c0422b7ec5	0,0,176,54	clear	Yellow Frau	banner	at=6,6,170,60 valign=b size=38 minx=0.6 fill=#480018 stroke=#ffd0e0:4.5,#70002c:1.5 shadow=2,3,#00000060
+c0422b7ec5	8,54,168,26	col:179			align=c
+c0422b7ec5	0,54,8,26	clear			align=c
+c0422b7ec5	176,34,9,20	clear			align=c
+c0422b7ec5	8,58,2,10	fill:#4b0013			align=c
+4cbc879737	0,0,176,54	clear	Yellow Frau	banner	at=6,6,170,60 valign=b size=38 minx=0.6 fill=#380c1c stroke=#f8ecf0:4.5,#501428:1.5 shadow=2,3,#00000060
+4cbc879737	8,54,168,26	col:179			align=c
+4cbc879737	0,54,8,26	clear			align=c
+4cbc879737	176,34,9,20	clear			align=c
+4cbc879737	8,58,2,10	fill:#1e1718			align=c
+
+# Ward army banners: lettering only, black on a thick white plate, transparent ground
+f526b07d1c	0,0,256,128	clear	Setagaya Army	banner	at=8,6,240,80 size=36 fill=#050505 stroke=#e8e8e8:5,#181818:1.5 shadow=0,3,#00000070
+9c625e8620	0,0,256,128	clear	Meguro Army	banner	at=8,6,240,80 size=36 fill=#050505 stroke=#e8e8e8:5,#181818:1.5 shadow=0,3,#00000070
+b6ea5fb95c	0,0,256,128	clear	Shinagawa Army	banner	at=8,6,240,80 size=36 fill=#050505 stroke=#e8e8e8:5,#181818:1.5 shadow=0,3,#00000070
+57241dc1d1	0,0,256,128	clear	Nerima Army	banner	at=8,6,240,80 size=36 fill=#050505 stroke=#e8e8e8:5,#181818:1.5 shadow=0,3,#00000070
+9263e51885	0,0,256,128	clear	Nakano Army	banner	at=8,6,240,80 size=36 fill=#050505 stroke=#e8e8e8:5,#181818:1.5 shadow=0,3,#00000070
+68b371c2c8	0,0,256,128	clear	Itabashi Army	banner	at=8,6,240,80 size=36 fill=#050505 stroke=#e8e8e8:5,#181818:1.5 shadow=0,3,#00000070
+fab87e4785	0,0,256,128	clear	Adachi Army	banner	at=8,6,240,80 size=36 fill=#050505 stroke=#e8e8e8:5,#181818:1.5 shadow=0,3,#00000070
+1ca181e15b	0,0,256,128	clear	Katsushika Army	banner	at=8,6,240,80 size=36 fill=#050505 stroke=#e8e8e8:5,#181818:1.5 shadow=0,3,#00000070
+e2d40383af	0,0,256,128	clear	Edogawa Army	banner	at=8,6,240,80 size=36 fill=#050505 stroke=#e8e8e8:5,#181818:1.5 shadow=0,3,#00000070
+b3d2e5b14f	0,0,256,128	clear	Koto Army	banner	at=8,6,240,80 size=36 fill=#050505 stroke=#e8e8e8:5,#181818:1.5 shadow=0,3,#00000070
+605380a665	0,0,256,128	clear	Sumida Army	banner	at=8,6,240,80 size=36 fill=#050505 stroke=#e8e8e8:5,#181818:1.5 shadow=0,3,#00000070
+d5d087175d	0,0,256,128	clear	Bunkyo Army	banner	at=8,6,240,80 size=36 fill=#050505 stroke=#e8e8e8:5,#181818:1.5 shadow=0,3,#00000070
+
+# Battle results (06_Taka, 128x256): the lettering block is filled in from around and the English covers it
+2c3d4dbf8a	31,96,71,71	inpaint	Total\nVictory	result	at=4,80,120,108 size=33 gap=34 minx=0.5 fill=#e8a808>#b84000 stroke=#fff4b0:4,#4a2400:2.5
+00cbcc6422	31,96,70,71	inpaint	Victory	result	at=4,80,120,108 size=72 dy=-10 minx=0.35 fill=#f86018>#a81400 stroke=#ffc0c8:6,#481800:2.5
+00cbcc6422	36,96,56,16	copy:36,76			align=c
+a0c0ddc794	10,99,115,66	inpaint	Draw	result	at=4,80,120,108 size=76 dy=-3 minx=0.35 fill=#08e038>#189868 stroke=#e0ffc8:6,#382800:2.5
+a0c0ddc794	8,91,120,23	clear			align=c
+a0c0ddc794	42,91,22,21	copy:34,71			align=c
+a0c0ddc794	64,91,18,21	copy:72,71			align=c
+f06605e0a4	32,108,70,66	inpaint	Defeat	result	at=4,80,120,108 size=72 dy=-4 minx=0.35 fill=#3a2418>#0848a8 stroke=#b0d8ff:6,#3c2414:2.5
+f06605e0a4	28,101,76,15	clear			align=c
+f06605e0a4	44,101,11,8	copy:44,91			align=c
+f06605e0a4	32,101,11,8	copy:29,93			align=c
+f06605e0a4	89,101,11,8	copy:91,93			align=c
+f06605e0a4	62,95,26,8	clear			align=c
+d0c2c17efd	32,98,70,72	inpaint	Crushing\nDefeat	result	at=4,80,120,108 size=33 gap=34 minx=0.5 fill=#4a2020>#a018b0 stroke=#f098c8:4,#3c1c10:2.5

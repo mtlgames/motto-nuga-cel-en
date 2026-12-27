@@ -3,1542 +3,1542 @@
   {
    "id": "ev14:76",
    "jp": "#Kn[0,4]セレナさんの言う通り、#nあっさりと侵入できたわ！",
-   "en": "",
+   "en": "#Kn[0,4]It's just like Serena-san said.#nWe got in without any trouble!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev14:78",
    "jp": "#Kn[0,9999]このまま一気に！",
-   "en": "",
+   "en": "#Kn[0,9999]Now let's go all the way in one push!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev14:82",
    "jp": "！？",
-   "en": "",
+   "en": "!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev14:84",
    "jp": "待ってみんな！",
-   "en": "",
+   "en": "Wait, everyone!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev14:98",
    "jp": "#Kn[1,0]ひゃああ！　#n周りかこまれたよぉ！",
-   "en": "",
+   "en": "#Kn[1,0]Eeeek! We're surrounded!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev14:100",
    "jp": "#Kn[1,9999]これって…セレナさん！？",
-   "en": "",
+   "en": "#Kn[1,9999]This is... Serena-san!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev14:106",
    "jp": "いない！？",
-   "en": "",
+   "en": "She's gone!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev14:109",
    "jp": "まさか！？",
-   "en": "",
+   "en": "It can't be!?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev14:113",
    "jp": "アハハハハハ！　#n笑っちゃうネェ",
-   "en": "",
+   "en": "Ah ha ha ha ha! Oh, that's a laugh!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:115",
    "jp": "ラミュウ・ベリアス！！　",
-   "en": "",
+   "en": "Lamyu Belias!!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev14:116",
    "jp": "こうも簡単に引っかかって#nくれるとは…",
-   "en": "",
+   "en": "To think you'd walk#ninto it as easy as this...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:120",
    "jp": "ひょっとして…#n裏をかかれたのは私達？",
-   "en": "",
+   "en": "Um, does this mean... we're#nthe ones who got outfoxed?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev14:122",
    "jp": "そのようね…",
-   "en": "",
+   "en": "Looks that way...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev14:126",
    "jp": "もう少し賢い連中かと思ったら#n…単細胞の集まりだったようだ。#nそう思うだろ？　セレナ",
-   "en": "",
+   "en": "Thought you'd be a bit brighter, but...#nyou're just a bunch of simpletons.#nWouldn't you say so, Serena?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:129",
    "jp": "お姉様のおっしゃる通りですわ#nレッドランス軍…投降しなさい",
-   "en": "",
+   "en": "It is just as you say, dear sister.#nRed Lance army... surrender.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev14:133",
    "jp": "#Kn[1,0]にゃにゃ！　#nセレナ！　あなた！！",
-   "en": "",
+   "en": "#Kn[1,0]Mrow!? Serena! You!!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev14:135",
    "jp": "#Kn[1,9999]セレナさん！！",
-   "en": "",
+   "en": "#Kn[1,9999]Serena-san!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev14:139",
    "jp": "#Kn[1,0]私達を裏切ったのっ！？",
-   "en": "",
+   "en": "#Kn[1,0]You betrayed us!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev14:141",
    "jp": "#Kn[1,9999]そんなぁ…セレナちゃんが…",
-   "en": "",
+   "en": "#Kn[1,9999]No way... Serena-chan...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev14:144",
    "jp": "無駄な抵抗は止めなさい…#nこの状況であなた達に勝ち目が#nないこと位…解るでしょう？",
-   "en": "",
+   "en": "Cease this useless resistance...#nSurely you can see that you have no#nchance of winning as things stand?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev14:146",
    "jp": "くっ！？",
-   "en": "",
+   "en": "Ngh!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev14:149",
    "jp": "レイア、落ち着いて…。#nここは素直に従いましょう",
-   "en": "",
+   "en": "Leia, calm down... Let's#njust do as they say for now.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev14:150",
    "jp": "賢明な判断ですね…。#nこの者達を牢獄に連れて#n行きなさい…",
-   "en": "",
+   "en": "A wise decision... Take these#npeople away to the dungeon...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev14:153",
    "jp": "はっ！！",
-   "en": "",
+   "en": "Yes, ma'am!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "兵士"
   },
   {
    "id": "ev14:156",
    "jp": "セレナさん！！",
-   "en": "",
+   "en": "Serena-san!!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev14:169",
    "jp": "あはははは、愉快愉快。#nやっぱり戦いはココ…頭だね",
-   "en": "",
+   "en": "Ah ha ha ha! What a treat! Battles#nare won up here... with brains.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:172",
    "jp": "どうしたんだいセレナ？　#n浮かない顔してさ…",
-   "en": "",
+   "en": "What's the matter, Serena?#nWhy the long face...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:173",
    "jp": "いえ…なんでも",
-   "en": "",
+   "en": "No... It is nothing.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev14:174",
    "jp": "フフン、あまりいい気分では#nないだろうけど、コレは戦い#n仕方がないことなんだよ…",
-   "en": "",
+   "en": "Hmhm, I don't suppose it#nfeels too good, but this is#nwar. It can't be helped...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:175",
    "jp": "お姉様…",
-   "en": "",
+   "en": "Dear sister...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev14:176",
    "jp": "セレナ…",
-   "en": "",
+   "en": "Serena...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:177",
    "jp": "アタシはね…うれしいのさ#nあんたが自分からココに#n来てくれるなんて…",
-   "en": "",
+   "en": "Me, I'm... happy, see.#nThat you'd come here to#nme of your own accord...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:179",
    "jp": "セレナ、ずっとココにいて#nおくれ、二人で世界を統一#nしようじゃないか",
-   "en": "",
+   "en": "Serena, stay here with me#nfor good. Let's unite the#nworld, just the two of us.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:180",
    "jp": "チカラのある者が頂点を目指す#nのは義務なんだよ、フフフ…",
-   "en": "",
+   "en": "If you've got power, it's your duty#nto aim for the top. Heh heh heh...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:191",
    "jp": "んきゅー！　#n開かない開かない！",
-   "en": "",
+   "en": "Nnngyuuu! It won't#nopen, it won't open!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev14:193",
    "jp": "静かにしなさい！　そんなこと#nしても開かないわよ！",
-   "en": "",
+   "en": "Be quiet! It's not going to open#njust because you do that!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev14:195",
    "jp": "むきゅう…",
-   "en": "",
+   "en": "Mukyuu...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev14:199",
    "jp": "どうしましょうか…",
-   "en": "",
+   "en": "What should we do...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev14:201",
    "jp": "とりあえずは大人しくしてる#nしかないわね…",
-   "en": "",
+   "en": "For now, all we can do#nis behave ourselves...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev14:202",
    "jp": "ジタバタするにも…今は…",
-   "en": "",
+   "en": "Even if we're going to put#nup a struggle... right now...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev14:205",
    "jp": "#Kn[1,14]しかし、セレナの奴、まさか#n私達を裏切るなんて！",
-   "en": "",
+   "en": "#Kn[1,14]But that Serena! I never#nthought she'd go and betray us!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev14:206",
    "jp": "#Kn[1,9999]今まで一緒に戦ってきたのは#nなんなのよ！　もう！",
-   "en": "",
+   "en": "#Kn[1,9999]What was all that fighting side#nby side for, then!? Oh, honestly!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev14:209",
    "jp": "ダディャーナザァンオンドゥル#nルラギッタンディスカー！！　#nってやつだね！",
-   "en": "",
+   "en": "\"TACHIBANA-SAAAN! HAFF YOU#nREARRY BETWAYED USH!?\" Like that!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev14:211",
    "jp": "ネタが古すぎるわよ、あなた…",
-   "en": "",
+   "en": "Oh, please... That#nreference is ancient.",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev14:215",
    "jp": "そのことなんですが…本当に#n私達を裏切ったのでしょうか？",
-   "en": "",
+   "en": "About that... Did she#nreally betray us, I wonder?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev14:217",
    "jp": "信じるって言いたいの？",
-   "en": "",
+   "en": "Are you saying you#nwant to believe in her?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev14:218",
    "jp": "はい…",
-   "en": "",
+   "en": "Yes...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev14:221",
    "jp": "何か思い当たることでも…？",
-   "en": "",
+   "en": "Is there something that#nmakes you think so...?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev14:222",
    "jp": "ええ、それは…",
-   "en": "",
+   "en": "Yes, it's...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev14:226",
    "jp": "皆さん！　#n助けにきましたよ！",
-   "en": "",
+   "en": "Everyone! I have come to rescue you!",
    "box": "dialogue",
    "speaker": "ルール"
   },
   {
    "id": "ev14:229",
    "jp": "にゃ！　誰ですか！？",
-   "en": "",
+   "en": "Mrow! Who's there!?",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev14:238",
    "jp": "#Kn[2,4]じゃ～ん！　#n魔法少女！　#nミューテル・ルール参上！",
-   "en": "",
+   "en": "#Kn[2,4]Ta-daaah! The magical girl#nMutel Ruru has arrived!",
    "box": "dialogue",
    "speaker": "ルール"
   },
   {
    "id": "ev14:239",
    "jp": "#Kn[2,9999]さぁ！　私が来たからには#nもうご安心ください！　#nあなた達をお助けします！",
-   "en": "",
+   "en": "#Kn[2,9999]Now! With me here, you may all rest#neasy! I shall save every one of you!",
    "box": "dialogue",
    "speaker": "ルール"
   },
   {
    "id": "ev14:252",
    "jp": "#Kn[0,10]な、どうしたんですか！？　#nそんなに静まり返って！",
-   "en": "",
+   "en": "#Kn[0,10]Wh-What is the matter!? Why#nhave you all gone so quiet!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev14:254",
    "jp": "#Kn[0,9999]何してるのルゥちゃん…",
-   "en": "",
+   "en": "#Kn[0,9999]What are you doing, Ruu-chan...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev14:256",
    "jp": "#Kn[0,0]へっ！？　な、なななななな#n何を言ってるんですかピヨ！",
-   "en": "",
+   "en": "#Kn[0,0]Huh!? Wh-Wh-Wh-Wh-Whatever#nare you talking about, Piyo!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev14:257",
    "jp": "#Kn[0,9999]なんでピヨの名前知ってるの…",
-   "en": "",
+   "en": "#Kn[0,9999]How come you know Piyo's name...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev14:258",
    "jp": "#Kn[0,0]そ、それは！？",
-   "en": "",
+   "en": "#Kn[0,0]Th-That is...!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev14:259",
    "jp": "#Kn[0,9999]怪しい…",
-   "en": "",
+   "en": "#Kn[0,9999]Suspicious...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev14:260",
    "jp": "と、とにかく！　#n今鍵をあけますね！",
-   "en": "",
+   "en": "I-In any case! I shall#nopen the lock at once!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev14:263",
    "jp": "どうやってあけるの？",
-   "en": "",
+   "en": "How are you going to open it?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev14:265",
    "jp": "#Kn[0,4]おまかせください！",
-   "en": "",
+   "en": "#Kn[0,4]Leave it to me!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev14:266",
    "jp": "#Kn[0,9999]#Kn[0,4]パネールポエレール♪#nフルレットォ！",
-   "en": "",
+   "en": "#Kn[0,9999]#Kn[0,4]Panelle Poerelle ♪ Fulletto!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev14:267",
    "jp": "#Kn[0,9999]…なにそれ？",
-   "en": "",
+   "en": "#Kn[0,9999]...What's that?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev14:269",
    "jp": "何って、魔法の呪文ですが？",
-   "en": "",
+   "en": "What, you ask? A magic#nincantation, of course.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev14:272",
    "jp": "も一回言ってみてよ",
-   "en": "",
+   "en": "Say it one more time!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev14:274",
    "jp": "#Kn[0,10]パエールポレール……あれ？",
-   "en": "",
+   "en": "#Kn[0,10]Paerelle Porelle...... Huh?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev14:275",
    "jp": "#Kn[0,9999]さっきと違うよ～？",
-   "en": "",
+   "en": "#Kn[0,9999]That's not what you said befooore?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev14:278",
    "jp": "#Kn[0,6]じゅ、呪文なんて飾りですわ！　#n偉い人には解らないのですわ！",
-   "en": "",
+   "en": "#Kn[0,6]I-Incantations are only for#nshow! The higher-ups simply#ndo not understand that!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev14:279",
    "jp": "#Kn[0,9999]パレールモレール#nフルラットー！　#nマジックハンマー！",
-   "en": "",
+   "en": "#Kn[0,9999]Parelle Morelle Fullatto!#nMagic Hammer!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev14:280",
    "jp": "えい！",
-   "en": "",
+   "en": "Hah!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev14:282",
    "jp": "えい！　えい！　えい！",
-   "en": "",
+   "en": "Hah! Hah! Hah!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev14:285",
    "jp": "はやく開けてよルゥちゃん…",
-   "en": "",
+   "en": "Hurry up and open it, Ruu-chan...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev14:286",
    "jp": "私はルゥではありませんわ！　#nちょっとまちなさい！",
-   "en": "",
+   "en": "I am not Ruu, I tell you!#nDo wait a moment!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev14:289",
    "jp": "なかなか頑丈ねぇ…ハァハァ#nこうなったら！　#nうぉおおおおおりゃああ！",
-   "en": "",
+   "en": "Quite the sturdy one... *pant, pant*#nIn that case! Uoooooh... RAAAGH!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev14:292",
    "jp": "ひゃあ！#n手がしびれた～～～！",
-   "en": "",
+   "en": "Eeek! My hands have#ngone all nuuumb!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev14:295",
    "jp": "何を騒いで…きさま何者だ！？",
-   "en": "",
+   "en": "What's all this racket...#nYou there, who are you!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "兵士"
   },
   {
    "id": "ev14:297",
    "jp": "ひゃあ！　見つかった！　#n逃げなきゃ！　あっ！？",
-   "en": "",
+   "en": "Eeek! I have been#nspotted! I must run! Ah!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev14:301",
    "jp": "いったぁ～い！",
-   "en": "",
+   "en": "Owwwie!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ルール"
   },
   {
    "id": "ev14:303",
    "jp": "あー！　私の水着！！",
-   "en": "",
+   "en": "Aaah! My swimsuit!!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev14:307",
    "jp": "みんな、なぜ下着ではなく#n水着を着けているのかは#nツッコンじゃだめよ！",
-   "en": "",
+   "en": "Now, nobody ask why she's#nwearing a swimsuit under#nthere and not underwear!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev14:308",
    "jp": "大人の事情だから！",
-   "en": "",
+   "en": "It's for grown-up reasons!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev14:310",
    "jp": "大人の事情？",
-   "en": "",
+   "en": "Grown-up reasons?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev14:312",
    "jp": "そ！　色々と大変なのよ！",
-   "en": "",
+   "en": "That's right! It's a tough#nbusiness, in all sorts of ways!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev14:315",
    "jp": "ははは…",
-   "en": "",
+   "en": "Ha ha ha...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev14:319",
    "jp": "まてー！　怪しいやつー！",
-   "en": "",
+   "en": "You there! Halt!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "兵士"
   },
   {
    "id": "ev14:321",
    "jp": "うっひゃあー",
-   "en": "",
+   "en": "Eeeeeek!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ルール"
   },
   {
    "id": "ev14:326",
    "jp": "結局…何しに来たのあのコ…#n魔法少女って名乗って魔法#n使わなかったし…",
-   "en": "",
+   "en": "So... what did she even come#nhere for... Calls herself a magical#ngirl and never uses magic...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev14:328",
    "jp": "ん？　開きました…",
-   "en": "",
+   "en": "Hm? It's open...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev14:331",
    "jp": "鍵が壊れてる！",
-   "en": "",
+   "en": "The lock's broken!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev14:334",
    "jp": "牢屋番もいないことだし#n今のうちにココから出るわ！",
-   "en": "",
+   "en": "There's no jailer around, either.#nLet's get out of here while we can!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev14:335",
    "jp": "はい！",
-   "en": "",
+   "en": "Right!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev14:346",
    "jp": "ラミュウ様！　レッドランスの#n連中が牢獄から逃げ出し#nました！",
-   "en": "",
+   "en": "Lamyu-sama! The Red#nLance prisoners have#nescaped from the dungeon!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "兵士"
   },
   {
    "id": "ev14:348",
    "jp": "なんだって！？　#nいったいどうやって！",
-   "en": "",
+   "en": "What was that!? How in#nblazes did they manage it!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:353",
    "jp": "癪だねぇ…#nこうなったら私の手で#n引導を渡してやるよ！",
-   "en": "",
+   "en": "Now that's just irritating...#nFine, then I'll finish 'em off#nwith my own two hands!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:361",
    "jp": "#Kn[0,0]にゃ！　あの部屋！",
-   "en": "",
+   "en": "#Kn[0,0]Mrow! That room!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev14:363",
    "jp": "#Kn[0,9999]私達の装備品だわ！",
-   "en": "",
+   "en": "#Kn[0,9999]It's our equipment!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev14:366",
    "jp": "#Kn[0,4]よかった！　これで！",
-   "en": "",
+   "en": "#Kn[0,4]Thank goodness! Now we can...!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev14:367",
    "jp": "#Kn[0,9999]装備完了！",
-   "en": "",
+   "en": "#Kn[0,9999]All geared up!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev14:371",
    "jp": "そこまでだよあんた達！",
-   "en": "",
+   "en": "That's as far as you go, you lot!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:373",
    "jp": "#Kn[1,0]ラミュウ・ベリアス！",
-   "en": "",
+   "en": "#Kn[1,0]Lamyu Belias!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev14:374",
    "jp": "#Kn[1,9999]私自ら始末してやるよ！　#n表に出な！",
-   "en": "",
+   "en": "#Kn[1,9999]I'll take care of you#nmyself! Step outside!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:424",
    "jp": "な、なかなかやるじゃないか！　#nしかし、残念ながらあんた達の#n負けだね…",
-   "en": "",
+   "en": "N-Not half bad, are you! But sorry#nto say, you lot have already lost...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:426",
    "jp": "負け惜しみを！",
-   "en": "",
+   "en": "You're just a sore loser!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev14:428",
    "jp": "クククク…アハハハハハハ！！",
-   "en": "",
+   "en": "Heh heh heh heh...#nAh ha ha ha ha ha!!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:429",
    "jp": "あんた達が牢屋でおネンネ#nしてる間に、ミナト区に大量の#n爆発物を仕掛けておいたのさ！",
-   "en": "",
+   "en": "While you lot were beddy-bye#nin your cell, I had Minato#nstuffed with explosives!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:430",
    "jp": "ついでにあんた達が持ってる#n『#Color[3]欠落たる異聞書#Color[0]』…",
-   "en": "",
+   "en": "And while they were at it, that#n'#Color[3]Lost Apocrypha#Color[0]' of yours...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:431",
    "jp": "今頃はアタシの部下が#n手に入れている頃かねぇ？　#nフフフ",
-   "en": "",
+   "en": "My people should be getting#ntheir hands on it right about#nnow, eh? Heh heh heh.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:434",
    "jp": "ええ！？",
-   "en": "",
+   "en": "Whaaat!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev14:437",
    "jp": "#Kn[1,14]なんてセコイまねをっ！",
-   "en": "",
+   "en": "#Kn[1,14]What a cheap, dirty trick!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev14:438",
    "jp": "#Kn[1,9999]はっはっは！　#n戦いは腕力じゃない#n…頭なんだよ、ふふ",
-   "en": "",
+   "en": "#Kn[1,9999]Ha ha ha! Battles ain't#nabout muscle... They're#nabout brains, heh heh.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:441",
    "jp": "ぐぐぐ…",
-   "en": "",
+   "en": "Grrr...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev14:442",
    "jp": "少しでもおかしなマネを#nしてごらん？　このスイッチを#n押しちまうよ？",
-   "en": "",
+   "en": "Just you try anything funny. I might#ngo and push this little switch, see?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:443",
    "jp": "外に出たから、景気よく#n吹っ飛ぶミナトタワーが#nよく見えるだろうねぇ",
-   "en": "",
+   "en": "Now that we're outside, we'll#nhave a lovely view of Minato#nTower going up with a bang.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:444",
    "jp": "さぁ、さっさと投降しな！",
-   "en": "",
+   "en": "Come on, hurry up and surrender!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:448",
    "jp": "その通りです…",
-   "en": "",
+   "en": "That is quite right...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev14:450",
    "jp": "#Kn[1,0]セレナさん！",
-   "en": "",
+   "en": "#Kn[1,0]Serena-san!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev14:451",
    "jp": "#Kn[1,9999]戦いというのは…#n頭で戦うものなのです…#nお姉様…",
-   "en": "",
+   "en": "#Kn[1,9999]Battles are won with#nbrains... dear sister...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev14:457",
    "jp": "！？　セレナ！　#nこの剣はどういうッ！？",
-   "en": "",
+   "en": "!? Serena! What's the#nmeaning of this swo--!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:458",
    "jp": "まさか…#nあたしを裏切るつもりかい！？",
-   "en": "",
+   "en": "Don't tell me... you#nmean to betray me!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:459",
    "jp": "裏切るも何も…最初から私は#nレッドランスの人間です",
-   "en": "",
+   "en": "There is no question of betrayal...#nFrom the very beginning, I#nhave belonged to Red Lance.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev14:463",
    "jp": "セレナさん！",
-   "en": "",
+   "en": "Serena-san!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev14:465",
    "jp": "ふぅ…そんなことだと思ったわ",
-   "en": "",
+   "en": "Phew... I figured it was#nsomething like that.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev14:468",
    "jp": "爆発物設置は全て失敗に#n終わってます。#n仕掛けにむかった兵士は…",
-   "en": "",
+   "en": "Every attempt to plant the explosives#nhas ended in failure. As for the#nsoldiers who went to set them...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev14:471",
    "jp": "私が倒したわ…",
-   "en": "",
+   "en": "I took them down...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "アン"
   },
   {
    "id": "ev14:474",
    "jp": "#Kn[0,0]あなたは…アングレット！",
-   "en": "",
+   "en": "#Kn[0,0]You're... Annglet!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev14:476",
    "jp": "#Kn[0,9999]誰？",
-   "en": "",
+   "en": "#Kn[0,9999]Who?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev14:478",
    "jp": "アンは…元々レッドランスに#nいた戦士です…",
-   "en": "",
+   "en": "Ann is... a warrior who used#nto be with Red Lance...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev14:482",
    "jp": "初耳だわ…",
-   "en": "",
+   "en": "That's news to me...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev14:484",
    "jp": "初…ミ…モガっ！",
-   "en": "",
+   "en": "News to Mi...ku Hatsu-- mmph!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev14:487",
    "jp": "ちょっとピヨ！　#n著作権に引っかかる様な事#n言っちゃダメよ！",
-   "en": "",
+   "en": "Hey, Piyo! You can't go saying things#nthat'll get us in trouble over copyright!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev14:491",
    "jp": "ラミュウ…#nコレはいただいていくわね",
-   "en": "",
+   "en": "Lamyu... I'll be taking this.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "アン"
   },
   {
    "id": "ev14:498",
    "jp": "宝石？",
-   "en": "",
+   "en": "A gem?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev14:501",
    "jp": "きれー",
-   "en": "",
+   "en": "Pretty...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev14:504",
    "jp": "きさま！？　#n私の『#Color[3]欠落たる異聞書#Color[0]』を#n返せ！！",
-   "en": "",
+   "en": "Why, you!? Give me back#nmy '#Color[3]Lost Apocrypha#Color[0]'!!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:507",
    "jp": "#Kn[0,0]『#Color[3]欠落たる異聞書#Color[0]』！？　#nその宝石が！？",
-   "en": "",
+   "en": "#Kn[0,0]The '#Color[3]Lost Apocrypha#Color[0]'!? That gem is!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev14:508",
    "jp": "#Kn[0,9999]『#Color[3]欠落たる異聞書#Color[0]』とはすべて#nが本というわけではないのよ…",
-   "en": "",
+   "en": "#Kn[0,9999]Not every part of the '#Color[3]Lost#nApocrypha#Color[0]' is a book...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "アン"
   },
   {
    "id": "ev14:511",
    "jp": "そうだったの…私達はてっきり#n３冊の本のことを意味している#nものだと思ってた…",
-   "en": "",
+   "en": "So that's how it was... We just#nassumed that it meant three books...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev14:512",
    "jp": "なかなか見つからない#nハズだわ…",
-   "en": "",
+   "en": "No wonder we've had such#ntrouble finding them...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev14:514",
    "jp": "うまくいったわね、セレナ…",
-   "en": "",
+   "en": "That went well, Serena...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "アン"
   },
   {
    "id": "ev14:516",
    "jp": "これで私達は#n『#Color[3]欠落たる異聞書#Color[0]』の２つを#n手に入れた事になる",
-   "en": "",
+   "en": "With this, two parts of the '#Color[3]Lost#nApocrypha#Color[0]' are now in our hands.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev14:519",
    "jp": "うぐぐ！　セレナ！！　#nあんたが私を騙すとは！",
-   "en": "",
+   "en": "Grrrgh! Serena!! To#nthink you'd trick me!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:520",
    "jp": "アンとか言ったか！　#n…あんたがセレナを#nそそのかしたって訳かい！",
-   "en": "",
+   "en": "And you, Ann, or whatever#nyour name is! ...So you're the#none who put Serena up to this!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:521",
    "jp": "そそのかした？　#nフフ、協力してもらっただけよ",
-   "en": "",
+   "en": "Put her up to it? Heh, I#njust asked for her help.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "アン"
   },
   {
    "id": "ev14:525",
    "jp": "アンがセレナさんに協力？",
-   "en": "",
+   "en": "Ann and Serena-san,#nworking together?",
    "box": "dialogue",
-   "speaker": "一同"
+   "speaker": "マヤ"
   },
   {
    "id": "ev14:533",
    "jp": "さすがですねセレナ様",
-   "en": "",
+   "en": "Impressive as always, Serena-sama.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "兵士"
   },
   {
    "id": "ev14:535",
    "jp": "何者です？",
-   "en": "",
+   "en": "Who are you?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev14:536",
    "jp": "とある方から実はご相談が#nありまして…",
-   "en": "",
+   "en": "The truth is, a certain person has#na matter to discuss with you...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "兵士"
   },
   {
    "id": "ev14:537",
    "jp": "…相談？",
-   "en": "",
+   "en": "...A matter to discuss?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev14:538",
    "jp": "はい",
-   "en": "",
+   "en": "Yes...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "兵士"
   },
   {
    "id": "ev14:539",
    "jp": "…聞きましょう",
-   "en": "",
+   "en": "...Let us hear it.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev14:540",
    "jp": "私はアングレット様に仕える者#nです",
-   "en": "",
+   "en": "I am in the service of Annglet-sama.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "兵士"
   },
   {
    "id": "ev14:541",
    "jp": "『#Color[3]欠落たる異聞書#Color[0]』のことは#nご存知ですね？",
-   "en": "",
+   "en": "You know of the '#Color[3]Lost#nApocrypha#Color[0]', I take it?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "兵士"
   },
   {
    "id": "ev14:542",
    "jp": "うわさレベルでしか聞き及んで#nおりませんが…",
-   "en": "",
+   "en": "I have heard of it only as a rumor...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev14:543",
    "jp": "『#Color[3]欠落たる異聞書#Color[0]』のひとつは#nあなたの姉上であるトシマ区の#nグリーンシーズ軍…",
-   "en": "",
+   "en": "One part of the '#Color[3]Lost Apocrypha#Color[0]'#nis with the Green Seeds#narmy of Toshima Ward...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "兵士"
   },
   {
    "id": "ev14:544",
    "jp": "ラミュウ・ベリアスが持って#nいます",
-   "en": "",
+   "en": "It is held by your elder#nsister, Lamyu Belias.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "兵士"
   },
   {
    "id": "ev14:546",
    "jp": "！！",
-   "en": "",
+   "en": "!!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev14:547",
    "jp": "ご存知の通りトシマ区の#nグリーンシーズ軍はそう簡単に#n落とせるエリアではありません",
-   "en": "",
+   "en": "As you know, Toshima Ward,#nwith its Green Seeds army, is#nnot an area that falls easily.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "兵士"
   },
   {
    "id": "ev14:548",
    "jp": "ですが、姉妹であるあなたが、#nグリーンシーズに戻りレッド#nランスを陥れる形なら…",
-   "en": "",
+   "en": "However, if you, her sister,#nwere to return to Green Seeds#nas if to ensnare Red Lance...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "兵士"
   },
   {
    "id": "ev14:550",
    "jp": "裏切る振りをして進入しろ#nということですね…",
-   "en": "",
+   "en": "You are telling me to get inside#nby pretending to turn traitor...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev14:551",
    "jp": "はい。#n信じる信じないはあなたの#n判断に任せます",
-   "en": "",
+   "en": "Yes. Whether you believe me or#nnot, I leave to your own judgment.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "兵士"
   },
   {
    "id": "ev14:552",
    "jp": "『#Color[3]欠落たる異聞書#Color[0]』か…",
-   "en": "",
+   "en": "The '#Color[3]Lost Apocrypha#Color[0]'...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev14:553",
    "jp": "ご決心されたなら、こちらに#nご連絡下さい。#nそれでは・・・",
-   "en": "",
+   "en": "Once you have made up your mind,#nplease contact us here. Until then...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "兵士"
   },
   {
    "id": "ev14:561",
    "jp": "ルゥさん…#nでは協力お願いします",
-   "en": "",
+   "en": "Ruu-san... I ask for#nyour cooperation, then.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev14:563",
    "jp": "わかりましたわ！　#n私も協力いたしますわ！",
-   "en": "",
+   "en": "Very well! I too shall lend you my aid!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ルゥ"
   },
   {
    "id": "ev14:564",
    "jp": "作戦では皆が牢獄に#n入れられます",
-   "en": "",
+   "en": "According to the plan, everyone#nwill be put in the dungeon.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev14:565",
    "jp": "私の誘導で簡単に牢獄へ#n入れるよう手配しますので#n彼女らの救助を頼みましたよ",
-   "en": "",
+   "en": "I shall guide you into the#ndungeon without difficulty.#nPlease see to their rescue.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev14:566",
    "jp": "まかせてくださいまし！　#n変装もバッチリですわ！",
-   "en": "",
+   "en": "Do leave it to me! My disguise#nis absolutely perfect, too!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ルゥ"
   },
   {
    "id": "ev14:576",
    "jp": "まさか…そんな…",
-   "en": "",
+   "en": "It can't be... No...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:578",
    "jp": "お姉様…チカラによる支配は#n何も生み出しません…",
-   "en": "",
+   "en": "Dear sister... Ruling by#nforce achieves nothing...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev14:580",
    "jp": "く…",
-   "en": "",
+   "en": "Ngh...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:581",
    "jp": "私達レッドランスはチカラに#nよる統一ではなく、希望と#n理想のために戦っています",
-   "en": "",
+   "en": "We of Red Lance fight not#nto unite the world by power,#nbut for hope and for an ideal.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev14:582",
    "jp": "今まで戦ってきて、確信を#n得ました。今世界に必要なのは#nチカラではなく…",
-   "en": "",
+   "en": "Through all our battles, I have#nbecome certain of it. What the#nworld needs now is not power...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev14:583",
    "jp": "心なのです",
-   "en": "",
+   "en": "It is heart.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev14:584",
    "jp": "セレナ…",
-   "en": "",
+   "en": "Serena...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:585",
    "jp": "お姉様、解って頂けましたか？",
-   "en": "",
+   "en": "Dear sister, do you understand now?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev14:586",
    "jp": "…ああ……よくわかったよ",
-   "en": "",
+   "en": "...Yeah...... I understand, all right.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:588",
    "jp": "だが！　あたしはそれを#n認めるわけにはいかない！",
-   "en": "",
+   "en": "But! That's something#nI just can't accept!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:589",
    "jp": "それを認めたら…あたしは#nあたしではなくなってしまう！",
-   "en": "",
+   "en": "If I accepted that... I#nwouldn't be me anymore!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:590",
    "jp": "自分の人生を否定しなきゃ#n得られない安息なんて#nゴメンだね！",
-   "en": "",
+   "en": "If I've got to deny my whole life to get#na bit of peace, then you can keep it!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:595",
    "jp": "逃げる気！",
-   "en": "",
+   "en": "You're running away!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev14:598",
    "jp": "敗北は認めるよ！　#nこのエリアはお前達の#n好きにするがいい！",
-   "en": "",
+   "en": "I'll admit I lost! Do whatever#nyou like with this area!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:599",
    "jp": "だがこれで終わらないよ！#nさらばだ！",
-   "en": "",
+   "en": "But this ain't over! Farewell!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ラミュウ"
   },
   {
    "id": "ev14:601",
    "jp": "さらばって！？",
-   "en": "",
+   "en": "What do you mean, farewell!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "レイア"
   },
   {
    "id": "ev14:605",
    "jp": "わわ！　逃げちゃった！",
-   "en": "",
+   "en": "Wawah! She got away!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev14:609",
    "jp": "お姉様…",
-   "en": "",
+   "en": "Dear sister...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev14:611",
    "jp": "セレナさん…",
-   "en": "",
+   "en": "Serena-san...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev14:612",
    "jp": "みなさんすみませんでした…",
-   "en": "",
+   "en": "Everyone, I am truly sorry...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev14:615",
    "jp": "そんなことないですよ#nセレナさん！",
-   "en": "",
+   "en": "Please, don't be, Serena-san!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev14:618",
    "jp": "私…なんとなくわかってました#nこれはお芝居だってこと…",
-   "en": "",
+   "en": "I... sort of had a feeling.#nThat this was all an act...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev14:621",
    "jp": "ホントに～？　ムラサキちゃん#nいいとこ見せようと思ってるん#nじゃないの～？",
-   "en": "",
+   "en": "Reeeally? You're not just trying to#nlook good, are you, Murasaki-chan~?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev14:622",
    "jp": "セレナさんが前に言ってた",
-   "en": "",
+   "en": "It's what Serena-san told us before...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev14:623",
    "jp": "『戦いで欺くというのは策の#n　一つですから…皆さんもよく#n　覚えておいてください』は、",
-   "en": "",
+   "en": "'In battle, deception is one more#nstrategy, after all... Please#nremember that well, everyone.'",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev14:624",
    "jp": "私たちへのメッセージ#nだったんですね…",
-   "en": "",
+   "en": "That was a message to us, wasn't it...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev14:627",
    "jp": "遠回しな言い方をしてしまって#nごめんなさいね",
-   "en": "",
+   "en": "I am sorry for putting it in#nsuch a roundabout way.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "セレナ"
   },
   {
    "id": "ev14:630",
    "jp": "欺くというのは策の一つ…か。#nフフフ、たしかにその通りね！",
-   "en": "",
+   "en": "Deception is one more#nstrategy... huh. Heh heh heh,#nyou've certainly got that right!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev14:634",
    "jp": "『#Color[3]欠落たる異聞書#Color[0]』はこれで#n二つ",
-   "en": "",
+   "en": "That makes two parts#nof the '#Color[3]Lost Apocrypha#Color[0]'.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "アン"
   },
   {
    "id": "ev14:635",
    "jp": "あと一つの所在…それは私にも#nわからないが…何か分かったら#n情報を提供しよう…",
-   "en": "",
+   "en": "Where the last one lies...#neven I don't know. But if I#nlearn anything, I'll pass it on...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "アン"
   },
   {
    "id": "ev14:637",
    "jp": "アン…なぜあなたは私たちに#n協力してくれるの？",
-   "en": "",
+   "en": "Ann... Why are you#ncooperating with us?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev14:639",
    "jp": "協力をしてくれるのなら私達と#n一緒に…",
-   "en": "",
+   "en": "If you're going to cooperate,#nthen why not join us and...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev14:641",
    "jp": "勘違いをしないで。　私は別に#nレッドランスの味方じゃない…",
-   "en": "",
+   "en": "Don't misunderstand. I'm#nno ally of Red Lance...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "アン"
   },
   {
    "id": "ev14:642",
    "jp": "私の目的は『#Color[3]欠落たる異聞書#Color[0]』#nの真実…それだけよ…",
-   "en": "",
+   "en": "What I want is the truth of the#n'#Color[3]Lost Apocrypha#Color[0]'... Nothing more...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "アン"
   },
   {
    "id": "ev14:646",
    "jp": "#Kn[0,0]消えた！？",
-   "en": "",
+   "en": "#Kn[0,0]She vanished!?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "ピヨ"
   },
   {
    "id": "ev14:647",
    "jp": "#Kn[0,9999]アン…あなたは何を考えて#nいるの？",
-   "en": "",
+   "en": "#Kn[0,9999]Ann... What are you thinking?",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "マヤ"
   },
   {
    "id": "ev14:651",
    "jp": "さて、これからが大変よ皆！　#n頑張って残りエリアも制圧して、",
-   "en": "",
+   "en": "Now then, this is where it gets#ntough, everyone! Let's work hard#nand take the remaining areas, too...",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev14:652",
    "jp": "そして私たちも#n『#Color[3]欠落たる異聞書#Color[0]』の謎を#nときましょう！",
-   "en": "",
+   "en": "And then let's solve the riddle of#nthe '#Color[3]Lost Apocrypha#Color[0]' ourselves!",
    "box": "dialogue",
    "speaker": "クレット"
   },
   {
    "id": "ev14:654",
    "jp": "はい！",
-   "en": "",
+   "en": "Yeah!",
    "box": "dialogue",
    "speaker": "一同"
   },
   {
    "id": "ev14:664",
    "jp": "ありゃりゃ…レッドランス軍も#nなかなかやるわねぇ",
-   "en": "",
+   "en": "Oh dearie me... That Red Lance army#nis doing rather well for itself, isn't it~",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "パレット"
   },
   {
    "id": "ev14:666",
    "jp": "パレットよ",
-   "en": "",
+   "en": "Palette.",
    "box": "dialogue",
    "speaker": "ザンビ"
   },
   {
    "id": "ev14:668",
    "jp": "#Kn[1,0]きゃっ！？　ざ、ザンビ様！　#n失礼致しました！",
-   "en": "",
+   "en": "#Kn[1,0]Eek!? L-Lord Zanbi! Do#nforgive my rudeness!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "パレット"
   },
   {
    "id": "ev14:669",
    "jp": "#Kn[1,9999]世界は動き出したようだな",
-   "en": "",
+   "en": "#Kn[1,9999]The world, it seems,#nhas begun to move.",
    "box": "dialogue",
    "speaker": "ザンビ"
   },
   {
    "id": "ev14:671",
    "jp": "はい",
-   "en": "",
+   "en": "Yes.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "パレット"
   },
   {
    "id": "ev14:672",
    "jp": "我が望み…わかっているな",
-   "en": "",
+   "en": "What I desire... You know it well.",
    "box": "dialogue",
    "speaker": "ザンビ"
   },
   {
    "id": "ev14:673",
    "jp": "心得ております",
-   "en": "",
+   "en": "I do indeed, my lord.",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "パレット"
   },
   {
    "id": "ev14:674",
    "jp": "カオスカルチャー、#n新時代の創造…#nそれこそが我が望み…",
-   "en": "",
+   "en": "Chaos Culture. The creation of a#nnew age... That is what I desire...",
    "box": "dialogue",
    "speaker": "ザンビ"
   },
   {
    "id": "ev14:675",
    "jp": "ザンビ様の望む世界、#n必ずやこのパレットが実現#nさせてみせます！！",
-   "en": "",
+   "en": "The world you wish for, Lord#nZanbi... I, Palette, shall make#nit come true without fail!!",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "パレット"
   },
   {
    "id": "ev14:676",
    "jp": "世界に混沌を…#nパレット…#n邪魔なものは…",
-   "en": "",
+   "en": "Chaos unto the world... Palette...#nThose who stand in my way...",
    "box": "dialogue",
    "speaker": "ザンビ"
   },
   {
    "id": "ev14:677",
    "jp": "はい…",
-   "en": "",
+   "en": "Yes...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "パレット"
   },
   {
    "id": "ev14:678",
    "jp": "そろそろ舞台からおろせ…",
-   "en": "",
+   "en": "It is time they were#ntaken off the stage...",
    "box": "dialogue",
    "speaker": "ザンビ"
   },
   {
    "id": "ev14:679",
    "jp": "はっ…",
-   "en": "",
+   "en": "Yes, my lord...",
    "box": "dialogue",
-   "speaker": "クレット"
+   "speaker": "パレット"
   }
  ]
 }

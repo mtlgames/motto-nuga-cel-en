@@ -20,6 +20,10 @@ SKIP = (
 )
 # slots the game copies into the save file's own title and details, which the PSP menu shows: no engine tokens there
 FIRMWARE = ((0x371AFC, 0x371E34), (0x373470, 0x373488), (0x392720, 0x392788))
+# firmware strings whose English needs more than the slot: offset -> the lui and addiu that build its address in $a1.
+# engine.install() points them at a copy, at most MOVED_ROOM bytes long.
+MOVED = {0x392768: (0x882792C, 0x8827934)}
+MOVED_ROOM = 63
 # kana, kanji, full-width letters and ？ (the unknown-speaker name); a lone space, digit or symbol is no text
 JAPANESE = re.compile("[぀-ヿ一-鿿Ａ-Ｚａ-ｚ？]")
 NOT_TEXT = re.compile("[\x00-\x08\x0b\x0c\x0e-\x1f\x7f｡-ﾟ\ue000-\uf8ff]")

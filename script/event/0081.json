@@ -3,401 +3,401 @@
   {
    "id": "ev81:75",
    "jp": "ふっふふんふ～ん♪",
-   "en": "",
+   "en": "Hum hum-hum hummm ♪",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:83",
    "jp": "あれ？　#nレイアちゃん、そのお饅頭#nどうしたの？",
-   "en": "",
+   "en": "Huh? Leia-chan,#nwhat's with the buns?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:84",
    "jp": "ちょっと貰いすぎちゃって…#n食べる？",
-   "en": "",
+   "en": "Someone gave me too#nmany... Want some?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev81:86",
    "jp": "#Kn[1,4]え？　いいの！？　#n食べる食べる～うまうま…",
-   "en": "",
+   "en": "#Kn[1,4]Huh? Can I!? Yes,#nyes, yes! Nom nom...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:87",
    "jp": "#Kn[1,9999]美味しそう…",
-   "en": "",
+   "en": "#Kn[1,9999]Looks delicious...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev81:88",
    "jp": "#Kn[1,4]ん？　レイアちゃんやっぱり#n食べたいの？",
-   "en": "",
+   "en": "#Kn[1,4]Hm? So you do want#nsome, Leia-chan?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:89",
    "jp": "#Kn[1,9999]私はいいわ、#nもう少ししてからで…",
-   "en": "",
+   "en": "#Kn[1,9999]I'm fine. I'll wait a little bit longer...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev81:90",
    "jp": "？　そうなの？　#nん、ごちそうさま～",
-   "en": "",
+   "en": "? Really? Mmm, all#ngone! That was yummy~",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:94",
    "jp": "ピヨちゃん…",
-   "en": "",
+   "en": "Piyo-chan...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev81:96",
    "jp": "どうしたのムラサキちゃん？",
-   "en": "",
+   "en": "What is it, Murasaki-chan?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:97",
    "jp": "このお饅頭…#nピヨちゃん食べる？",
-   "en": "",
+   "en": "This bun... Would you#nlike to eat it, Piyo-chan?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev81:99",
    "jp": "わーーーい！　#nありがと～んん！　#n今日は良い日だ～",
-   "en": "",
+   "en": "Yaaay! Thank y-- mmmf!#nToday's such a good day~",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:108",
    "jp": "ピヨちゃん、よく食べてるね…",
-   "en": "",
+   "en": "You're eating really well, Piyo-chan...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev81:110",
    "jp": "#Kn[1,4]うん！　レイアちゃんと#nムラサキちゃんが沢山お饅頭#nくれたから～",
-   "en": "",
+   "en": "#Kn[1,4]Yup! Leia-chan and Murasaki-chan#ngave me lots and lots of buns~",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:111",
    "jp": "#Kn[1,9999]まだ食べれる？　#nこれもあげようか？",
-   "en": "",
+   "en": "#Kn[1,9999]Do you still have room? Shall#nI give you this one, too?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev81:113",
    "jp": "え？　うん、いただきま～す。#nむぐむぐ…",
-   "en": "",
+   "en": "Huh? Okay, thank#nyouuu! Munch munch...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:114",
    "jp": "そろそろかな…",
-   "en": "",
+   "en": "It should be about time...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev81:115",
    "jp": "ん？　なにが？",
-   "en": "",
+   "en": "Hm? Time for what?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:119",
    "jp": "ああ、躓いてしまいました",
-   "en": "",
+   "en": "Oh dear, I seem to have tripped.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev81:121",
    "jp": "#Kn[1,0]うわッ！？　#nなにこれベトベトする…#nソース？",
-   "en": "",
+   "en": "#Kn[1,0]Uwah!? What is this?#nIt's all sticky... Sauce?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:122",
    "jp": "#Kn[1,9999]美味しそうになったわね…",
-   "en": "",
+   "en": "#Kn[1,9999]Now you look delicious...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev81:125",
    "jp": "ピヨ…ここに寝て？",
-   "en": "",
+   "en": "Piyo... Lie down here, okay?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "レイア"
   },
   {
    "id": "ev81:127",
    "jp": "な、なんで？　いつもは机に#n登ると怒るくせに…",
-   "en": "",
+   "en": "Wh-Why? You always get mad#nwhen I climb on the table...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:130",
    "jp": "だって…立ったままだと#n食べにくいでしょ？",
-   "en": "",
+   "en": "Well... if you're standing up,#nyou'll be hard to eat, won't you?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "マヤ"
   },
   {
    "id": "ev81:134",
    "jp": "え、ええっ！？",
-   "en": "",
+   "en": "Wh-Whaaat!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:137",
    "jp": "面倒だわ、#n縛ってしまいましょう…",
-   "en": "",
+   "en": "This is tiresome. Let#nus just tie her up...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "セレナ"
   },
   {
    "id": "ev81:140",
    "jp": "はい…",
-   "en": "",
+   "en": "Yes, ma'am...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ムラサキ"
   },
   {
    "id": "ev81:142",
    "jp": "う、うわわわッ！　#n助けてーーーーー！！",
-   "en": "",
+   "en": "W-Waaaaah! Somebody heeeeelp!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:155",
    "jp": "ガクガク…",
-   "en": "",
+   "en": "*Tremble, tremble*...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:158",
    "jp": "ピヨ？　いるー？",
-   "en": "",
+   "en": "Piyo? Are you theeere?",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev81:161",
    "jp": "#Kn[0,0]！？",
-   "en": "",
+   "en": "#Kn[0,0]!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:163",
    "jp": "#Kn[0,9999]…返事がないわね。#nピヨの匂いはするのに…",
-   "en": "",
+   "en": "#Kn[0,9999]...No answer. And#nyet I can smell Piyo...",
    "box": "dialogue",
    "speaker": "レイア"
   },
   {
    "id": "ev81:166",
    "jp": "おなか…空きました",
-   "en": "",
+   "en": "I'm so... hungry...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
   {
    "id": "ev81:167",
    "jp": "ガクガクガクガク…！",
-   "en": "",
+   "en": "*Tremble, tremble, tremble*...!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:170",
    "jp": "居ないようですね…#n別の場所を探しましょうか",
-   "en": "",
+   "en": "She does not seem to be here...#nShall we search somewhere else?",
    "box": "dialogue",
    "speaker": "セレナ"
   },
   {
    "id": "ev81:173",
    "jp": "はい…",
-   "en": "",
+   "en": "Yes, let's...",
    "box": "dialogue",
    "speaker": "マヤ"
   },
   {
    "id": "ev81:179",
    "jp": "…ふう",
-   "en": "",
+   "en": "...Phew.",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:182",
    "jp": "#Kn[0,0]ひぃッ！！",
-   "en": "",
+   "en": "#Kn[0,0]Eeek!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:184",
    "jp": "#Kn[0,9999]ピヨ？　いますの～？",
-   "en": "",
+   "en": "#Kn[0,9999]Piyo? Are you in there~?",
    "box": "dialogue",
    "speaker": "ルゥ"
   },
   {
    "id": "ev81:186",
    "jp": "ルゥちゃん！？　#n今開けるね！",
-   "en": "",
+   "en": "Ruu-chan!? I'll open up right now!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:189",
    "jp": "どうしましたの？　#n珍しくカギなんか…",
-   "en": "",
+   "en": "Whatever is the matter? It is#nnot like you to lock your door...",
    "box": "dialogue",
    "speaker": "ルゥ"
   },
   {
    "id": "ev81:191",
    "jp": "ルゥちゃーーーん！　#nみんながピヨを食べようと#nするんだよーーー！",
-   "en": "",
+   "en": "Ruu-chaaaan! Everybody's#ntrying to eat Piyoooo!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:192",
    "jp": "あらあら、そんなに泣いたら#n折角のソースが流れてしまい#nますわ",
-   "en": "",
+   "en": "Oh my, if you cry that much, all of#nthat lovely sauce will wash right off.",
    "box": "dialogue",
    "speaker": "ルゥ"
   },
   {
    "id": "ev81:194",
    "jp": "え？",
-   "en": "",
+   "en": "Huh?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:202",
    "jp": "あーーーん",
-   "en": "",
+   "en": "Aaaaah...",
    "box": "dialogue",
    "speaker": "ルゥ"
   },
   {
    "id": "ev81:209",
    "jp": "#Kn[0,0]キャーーーーーー！！！",
-   "en": "",
+   "en": "#Kn[0,0]KYAAAAAAAH!!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:211",
    "jp": "#Kn[0,9999]はあはあはぁ…ゆ、夢？",
-   "en": "",
+   "en": "#Kn[0,9999]*Pant, pant*... A-A dream?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:214",
    "jp": "そ、そうだよね…#nみんながそんな…",
-   "en": "",
+   "en": "Y-Yeah, of course...#nThey'd never do that...",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:216",
    "jp": "ピヨ～？",
-   "en": "",
+   "en": "Piyooo?",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "レイア"
   },
   {
    "id": "ev81:218",
    "jp": "#Kn[0,0]わわッ！　レイアちゃん！？",
-   "en": "",
+   "en": "#Kn[0,0]Wawah! Leia-chan!?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:220",
    "jp": "#Kn[0,9999]どうしたのよ？　#nお昼寝でもしてたの？　#n食べてすぐ寝ると太るわよ？",
-   "en": "",
+   "en": "#Kn[0,9999]What's the matter? Were you#nhaving a nap? You'll get fat if you#nsleep right after eating, you know.",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "レイア"
   },
   {
    "id": "ev81:222",
    "jp": "#Kn[0,6]う、うん！　気をつける！",
-   "en": "",
+   "en": "#Kn[0,6]Y-Yeah! I'll be careful!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:223",
    "jp": "#Kn[0,9999]？　えらく返事がいいわね…#nあ、ところでさ",
-   "en": "",
+   "en": "#Kn[0,9999]? You're awfully agreeable#ntoday... Oh, by the way...",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "レイア"
   },
   {
    "id": "ev81:225",
    "jp": "なに？",
-   "en": "",
+   "en": "What?",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:227",
    "jp": "ピヨコ饅頭貰ったんだけど、#n良かったら食べない？",
-   "en": "",
+   "en": "Somebody gave me some#nPiyoko Buns. How about a bite?",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "レイア"
   },
   {
    "id": "ev81:231",
    "jp": "いやぁぁぁぁぁぁぁぁ！！！",
-   "en": "",
+   "en": "NOOOOOOOOOO!!!",
    "box": "dialogue",
-   "speaker": ""
+   "speaker": "ピヨ"
   },
   {
    "id": "ev81:235",
    "jp": "な、なんなの…？",
-   "en": "",
+   "en": "Wh-What was that about...?",
    "box": "dialogue",
-   "speaker": "ルゥ"
+   "speaker": "レイア"
   }
  ]
 }
