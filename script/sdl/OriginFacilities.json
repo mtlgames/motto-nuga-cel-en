@@ -276,7 +276,7 @@
   {
    "id": "OriginFacilities:19:32",
    "jp": "効果：施設収入ＵＰ#n定番デートスポット。",
-   "en": "Effect: raises income#nA classic date spot.",
+   "en": "Effect: building income up#nA classic date spot.",
    "box": "OriginFacilities.32",
    "max": 63
   },
@@ -290,7 +290,7 @@
   {
    "id": "OriginFacilities:20:32",
    "jp": "効果：施設収入ＵＰ#nおいしい水が飲める。",
-   "en": "Effect: raises income#nThe water is delicious.",
+   "en": "Effect: building income up#nThe water is delicious.",
    "box": "OriginFacilities.32",
    "max": 63
   },
@@ -304,7 +304,7 @@
   {
    "id": "OriginFacilities:21:32",
    "jp": "効果：施設収入ＵＰ#n星を見ながら寝れる。",
-   "en": "Effect: raises income#nFall asleep stargazing.",
+   "en": "Effect: building income up#nFall asleep stargazing.",
    "box": "OriginFacilities.32",
    "max": 63
   },
@@ -318,7 +318,7 @@
   {
    "id": "OriginFacilities:22:32",
    "jp": "効果：施設収入ＵＰ#n雷の神様が住んでる？",
-   "en": "Effect: raises income#nHome of the thunder god?",
+   "en": "Effect: building income up#nHome of the thunder god?",
    "box": "OriginFacilities.32",
    "max": 63
   },
@@ -332,7 +332,7 @@
   {
    "id": "OriginFacilities:23:32",
    "jp": "効果：施設収入ＵＰ#n子供と行くと親が困る#n親泣かせな施設。",
-   "en": "Effect: raises income#nBring the kids and make#na grown parent weep.",
+   "en": "Effect: building income up#nBring the kids, and watch#nthe parents weep.",
    "box": "OriginFacilities.32",
    "max": 63
   },
@@ -346,7 +346,7 @@
   {
    "id": "OriginFacilities:24:32",
    "jp": "効果：施設収入ＵＰ#n温泉やレストランなど#n色々なお店の集まり。",
-   "en": "Effect: raises income#nHot springs, restaurants#nand all sorts of shops.",
+   "en": "Effect: building income up#nHot springs, restaurants#nand all sorts of shops.",
    "box": "OriginFacilities.32",
    "max": 63
   },
@@ -360,7 +360,7 @@
   {
    "id": "OriginFacilities:25:32",
    "jp": "効果：施設収入ＵＰ#n頑固一徹の店主が営む#nケーキショップ。",
-   "en": "Effect: raises income#nA cake shop run by#na stubborn old owner.",
+   "en": "Effect: building income up#nA cake shop run by#na stubborn old owner.",
    "box": "OriginFacilities.32",
    "max": 63
   },
@@ -374,7 +374,7 @@
   {
    "id": "OriginFacilities:26:32",
    "jp": "効果：施設収入ＵＰ#nおいしい蕎麦屋。#n昼間は超行列に！",
-   "en": "Effect: raises income#nA great soba restaurant.#nHuge lines at lunch!",
+   "en": "Effect: building income up#nA great soba restaurant.#nHuge lines at lunch!",
    "box": "OriginFacilities.32",
    "max": 63
   },
@@ -388,7 +388,7 @@
   {
    "id": "OriginFacilities:27:32",
    "jp": "効果：施設収入ＵＰ#n乙女の聖地？#n特定商品だけが売れる#n場所。",
-   "en": "Effect: raises income#nA holy land for maidens?#nOnly one kind of product#nsells here.",
+   "en": "Effect: building income up#nA holy land for maidens?#nOnly one kind of product#nsells here.",
    "box": "OriginFacilities.32",
    "max": 63
   },
@@ -402,7 +402,7 @@
   {
    "id": "OriginFacilities:28:32",
    "jp": "効果：施設収入ＵＰ#n超人気エステサロン。#n完全予約制。",
-   "en": "Effect: raises income#nA hugely popular beauty#nsalon. By#nappointment only.",
+   "en": "Effect: building income up#nA hugely popular beauty#nsalon. By#nappointment only.",
    "box": "OriginFacilities.32",
    "max": 63
   },
@@ -416,7 +416,7 @@
   {
    "id": "OriginFacilities:29:32",
    "jp": "効果：施設収入ＵＰ#n偽りの夢を売る国。#nネズミがマスコット。",
-   "en": "Effect: raises income#nThe land that sells false#ndreams. Mascot: a mouse.",
+   "en": "Effect: building income up#nThe land that sells false#ndreams. Mascot: a mouse.",
    "box": "OriginFacilities.32",
    "max": 63
   },
@@ -430,7 +430,7 @@
   {
    "id": "OriginFacilities:30:32",
    "jp": "効果：施設収入ＵＰ#n完全会員制のカジノ。#n一見さんお断り。",
-   "en": "Effect: raises income#nA members-only casino.#nNo first-time guests.",
+   "en": "Effect: building income up#nA members-only casino.#nNo first-time guests.",
    "box": "OriginFacilities.32",
    "max": 63
   },

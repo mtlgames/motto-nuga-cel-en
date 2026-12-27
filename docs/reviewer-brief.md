@@ -22,6 +22,15 @@ lines: judge translation quality. Return the report as your final message; the c
   Any suggested English must be about as short as what it replaces. `#n` line breaks and `#Kn[..]` codes are placed by a
   tool: don't report them.
 
+- Menus and tables (ids `elf:`, `Origin...:`, `name...`, `sfo:`, `ev213:`): the lines around a target are other rows, not
+  a conversation. Judge that a player learns the right thing: which stat, element, row, side and target an effect names,
+  up or down, how long it lasts, what a message asks. The same Japanese word has the same English in every row;
+  `%d` and `%s` stand for the right thing in the English order. Names are short because their fields are: hero names
+  (`OriginHeroRandName`) hold 6 letters each (D13), soldiers and characters (`OriginRandName`, `OriginChara`) 31. The
+  Japanese of `OriginHeroRandName:N:0` is the family name and of `N:8` the given name, but the English has the given name
+  first (D17): compare the English of `N:0` with the Japanese of `N:8`, and the other way round. Many are puns or borrowed
+  from real people. A name clipped to fit is not a fault; a wrong reading is, if the right one fits in 6 letters.
+
 ## Report
 ### Issues
 #### Critical (meaning reversed, broken placeholder grammar, wrong speaker)

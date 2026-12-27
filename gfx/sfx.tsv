@@ -18,6 +18,10 @@ e8ac6de978,927633698e	0,0,128,128	clear	\n BANG \n	sfx	gap=0 size=58 xscale=0.72
 # red kana
 df6b4ff5cf,141affbbc1	0,0,64,64	clear	\n BAM \n	sfx	gap=0 size=50 xscale=0.7 minx=0.4 rotate=-10 fill=#a80420>#481448 stroke=#ffffff:2,#201018:1 mirror=1
 7594f50290	0,0,64,64	clear	\n CLANG \n	sfx	gap=0 size=40 xscale=0.6 minx=0.4 rotate=-10 dx=0 dy=-1 fill=#980828>#501448 stroke=#f8f0f4:1.8,#201018:1 mirror=1
+# the miss effect, ス and カ side by side: both lie on their left side in the texture, and the game widens them and
+# lets カ cover the right end of ス, so MI stands low (left in the game) and SS high (right)
+4688c6c532	0,0,64,32	clear	\n MI \n	sfx	gap=0 at=10,4,46,27 rotate=-90 size=44 xscale=0.6 minx=0.25 tracking=1 fill=#ffffff stroke=#202020:1.4
+e8cf07a5b5	0,0,64,32	clear	\n SS \n	sfx	gap=0 at=10,0,46,24 rotate=-90 size=44 xscale=0.6 minx=0.25 tracking=1 fill=#dcdcdc stroke=#202020:1.4
 # thin handwriting
 85627a3056	0,0,64,64	clear	smack	hand	size=21 xscale=1.0 rotate=8 at=3,0,58,64 fill=#200828>#481038 stroke=#ffffff:1.8 mirror=1
 7b2344255b	0,0,64,64	clear	whap	hand	size=21 xscale=1.0 rotate=8 at=3,0,58,64 fill=#a80828>#600c38 stroke=#ffffff:1.8 mirror=1

@@ -311,7 +311,7 @@
   {
    "id": "OriginItem:22:16",
    "jp": "服ランクＵＰ素材。#n巫女服＆新スク水用。",
-   "en": "Raises a costume's rank.#nFor Shrine Maiden and#nNew Swimsuit.",
+   "en": "Raises a costume's rank.#nFor Shrine Maiden and#nSchool Swimsuit.",
    "box": "OriginItem.16",
    "max": 63
   },
@@ -353,7 +353,7 @@
   {
    "id": "OriginItem:25:16",
    "jp": "服ランクＵＰ素材。#nセーラー夏＆一等兵#n＆ストＹシャツ用。",
-   "en": "Raises a costume's rank.#nFor Summer Sailor, Private#nand Striped Shirt.",
+   "en": "Raises a costume's rank. For#nSummer Sailor, Private First#nClass and Striped Dress Shirt.",
    "box": "OriginItem.16",
    "max": 63
   },
@@ -787,7 +787,7 @@
   {
    "id": "OriginItem:48:0",
    "jp": "ピコハンマー",
-   "en": "Toy Hammer",
+   "en": "Squeaky Hammer",
    "box": "OriginItem.0",
    "max": 15
   },
@@ -1249,7 +1249,7 @@
   {
    "id": "OriginItem:82:16",
    "jp": "手軽に作れて丈夫です。#n合成素材。",
-   "en": "Easy to work with and tough.#nCrafting material.",
+   "en": "Easy to make and tough.#nCrafting material.",
    "box": "OriginItem.16",
    "max": 63
   },
@@ -1263,7 +1263,7 @@
   {
    "id": "OriginItem:83:16",
    "jp": "意外と攻撃力高いかも？#n合成素材。",
-   "en": "Could hurt more than you'd think?#nCrafting material.",
+   "en": "Surprisingly high Attack, maybe?#nCrafting material.",
    "box": "OriginItem.16",
    "max": 63
   },
@@ -1375,7 +1375,7 @@
   {
    "id": "OriginItem:91:16",
    "jp": "鈍器。#n下手な武器より強い。#n合成素材。",
-   "en": "A blunt object.#nStronger than a poor weapon.#nCrafting material.",
+   "en": "A blunt object.#nHits harder than some weapons.#nCrafting material.",
    "box": "OriginItem.16",
    "max": 63
   },
@@ -1445,7 +1445,7 @@
   {
    "id": "OriginItem:96:16",
    "jp": "ちょっと高級な布。#n合成素材。",
-   "en": "Slightly high-class cloth.#nCrafting material.",
+   "en": "A rather fancy cloth.#nCrafting material.",
    "box": "OriginItem.16",
    "max": 63
   },

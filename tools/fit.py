@@ -137,7 +137,7 @@ def too_big(string, box):
     """What is wrong with `string` in `box`, or None."""
     width, most, *how = box
     widths, count = lines(string, *how)
-    if max(widths) > width:
+    if round(max(widths)) > width:      # boxes were read off the shots in whole pixels
         return f"{max(widths):.0f} px, the box has {width:.0f}"
     if count > most:
         return f"{count} lines, the box has {most}"

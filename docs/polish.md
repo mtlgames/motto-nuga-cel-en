@@ -35,4 +35,5 @@ Engine and layout work to finish before phase 8 reviews final text. Tick a line 
 - [ ] Dates: 年 and 月 became `/` and 日 was cleared in the calendar textures. Check the date line in the ward map, the
       summary panel and the save screen.
 - [ ] Stat labels `3534f269a9`, `40b9d4c2bc`: long words may be cut by the game's own rectangle ("Defense", "Strength").
+      "Experience" was, and is fixed (scene `battle_result`).
 - [ ] Stat-up lettering `444d0cd86c`: が is cleared, so it should read "ATK UP 5".

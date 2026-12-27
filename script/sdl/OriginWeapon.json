@@ -73,14 +73,14 @@
   {
    "id": "OriginWeapon:10:0",
    "jp": "爪（クレットモンスター１用）",
-   "en": "Claws",
+   "en": "Claws (Monster 1)",
    "box": "OriginWeapon.0",
    "max": 31
   },
   {
    "id": "OriginWeapon:11:0",
    "jp": "爪（クレットモンスター２用）",
-   "en": "Claws",
+   "en": "Claws (Monster 2)",
    "box": "OriginWeapon.0",
    "max": 31
   },
@@ -101,7 +101,7 @@
   {
    "id": "OriginWeapon:14:0",
    "jp": "鉤爪（ザンビ）",
-   "en": "Claws (Zanbi)",
+   "en": "Hook Claws (Zanbi)",
    "box": "OriginWeapon.0",
    "max": 31
   },

@@ -437,19 +437,19 @@
   {
    "id": "ev213:227",
    "jp": "武者LV1",
-   "en": "Armor LV1",
+   "en": "Samurai LV1",
    "box": "choice"
   },
   {
    "id": "ev213:228",
    "jp": "武者LV2",
-   "en": "Armor LV2",
+   "en": "Samurai LV2",
    "box": "choice"
   },
   {
    "id": "ev213:229",
    "jp": "武者LV3",
-   "en": "Armor LV3",
+   "en": "Samurai LV3",
    "box": "choice"
   },
   {
@@ -1139,19 +1139,19 @@
   {
    "id": "ev213:461",
    "jp": "スク水LV1",
-   "en": "Old Swimsuit LV1",
+   "en": "School Swimsuit LV1",
    "box": "choice"
   },
   {
    "id": "ev213:462",
    "jp": "スク水LV2",
-   "en": "Old Swimsuit LV2",
+   "en": "School Swimsuit LV2",
    "box": "choice"
   },
   {
    "id": "ev213:463",
    "jp": "スク水LV3",
-   "en": "Old Swimsuit LV3",
+   "en": "School Swimsuit LV3",
    "box": "choice"
   },
   {

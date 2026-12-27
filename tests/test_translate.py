@@ -1,4 +1,5 @@
 """The translation tools: wrap.py's stored form, the rules of batches.py, the redraws of gfx.py."""
+import re
 import sys
 from pathlib import Path
 
@@ -30,6 +31,29 @@ def test_lines_are_broken_to_the_box_and_stay_put():
 def test_every_stored_line_is_in_its_final_form():
     moved = [e["id"] for e in fit.entries() if e.get("en") and wrap.finish(e, e["en"]) != e["en"]]
     assert not moved, moved[:10]
+
+
+def test_hero_names_fit_the_owner_line_together():
+    names, (_, owner) = batches.index(), wrap.box_of(entry("", "OriginArmy.0"))
+    pairs = [(e["en"], names[f"{key[:-2]}:8"]["en"]) for key, e in names.items() if re.fullmatch(r"OriginHeroRandName:\d+:0", key)]
+    # the pen's last step ends a pixel after the letter
+    wide = [pair for pair in pairs if wrap.pixels(" ".join(pair), owner) > owner[0] + 1]
+    assert len(pairs) > 100 and not wide, wide
+
+
+def test_every_line_was_in_a_line_review_or_repeats_one(monkeypatch):
+    book = {"ev1:1": entry("おはようございます", en="Good morning"), "ev1:2": entry("………", en="..."),
+            "ev2:1": entry("おはようございます", en="Good morning"), "ev2:2": entry("おはようございます", en="Morning"),
+            "elf:1": entry("戻る", en="Back"), "elf:2": entry("戻る", en="Back")}
+    monkeypatch.setattr(batches, "index", lambda: book)
+    monkeypatch.setattr(batches, "reviewed_ids", lambda: {"ev1:1"})
+    assert batches.unreviewed() == (["ev2:2", "elf:1"], {"ev2:1": "ev1:1", "elf:2": "elf:1"})
+
+
+def test_quad_clears_only_inside_its_corners():
+    image = np.full((8, 8, 4), 200, np.uint8)
+    out = gfx.clean(image, image, (0, 0, 8, 8), "quad:#102030/2,2/6,2/6,6/2,6")
+    assert (out[2:6, 2:6] == (16, 32, 48, 255)).all() and (out[:2] == 200).all() and (out[:, 6:] == 200).all()
 
 
 def test_glossary_rules_catch_wrong_names_and_lost_codes():

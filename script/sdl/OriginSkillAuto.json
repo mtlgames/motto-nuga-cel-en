@@ -59,7 +59,7 @@
   {
    "id": "OriginSkillAuto:4:0",
    "jp": "看護魂",
-   "en": "Nurse Soul",
+   "en": "Born Nurse",
    "box": "OriginSkillAuto.0",
    "max": 15
   },
@@ -269,7 +269,7 @@
   {
    "id": "OriginSkillAuto:19:0",
    "jp": "委員長系",
-   "en": "Class Prez",
+   "en": "Class Chair",
    "box": "OriginSkillAuto.0",
    "max": 15
   },
@@ -346,7 +346,7 @@
   {
    "id": "OriginSkillAuto:24:16",
    "jp": "頭の中まで筋肉が詰まって#nそうな暑苦しい人達。#n防御力ＵＰ",
-   "en": "Sweltering types who seem to#nhave muscle for brains.#nRaises Defense.",
+   "en": "Overbearing types who seem to#nhave muscle for brains.#nRaises Defense.",
    "box": "OriginSkillAuto.16",
    "max": 127
   },
@@ -605,7 +605,7 @@
   {
    "id": "OriginSkillAuto:43:0",
    "jp": "露出狂",
-   "en": "Stripper",
+   "en": "Flasher",
    "box": "OriginSkillAuto.0",
    "max": 15
   },
@@ -703,7 +703,7 @@
   {
    "id": "OriginSkillAuto:51:0",
    "jp": "金の亡者",
-   "en": "Gold Digger",
+   "en": "Money Mad",
    "box": "OriginSkillAuto.0",
    "max": 15
   },
@@ -787,7 +787,7 @@
   {
    "id": "OriginSkillAuto:57:0",
    "jp": "修繕",
-   "en": "Mending",
+   "en": "Fix-Up",
    "box": "OriginSkillAuto.0",
    "max": 15
   },
@@ -801,7 +801,7 @@
   {
    "id": "OriginSkillAuto:58:0",
    "jp": "超☆修繕",
-   "en": "Mend☆EX",
+   "en": "Super☆Fix",
    "box": "OriginSkillAuto.0",
    "max": 15
   },

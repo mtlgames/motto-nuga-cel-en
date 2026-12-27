@@ -248,7 +248,7 @@
   {
    "id": "OriginHeroRandName:17:8",
    "jp": "光輝",
-   "en": "Kohon",
+   "en": "Komoto",
    "box": "OriginHeroRandName.8",
    "max": 6
   },
@@ -311,7 +311,7 @@
   {
    "id": "OriginHeroRandName:22:0",
    "jp": "後藤",
-   "en": "Hotpot",
+   "en": "PotCop",
    "box": "OriginHeroRandName.0",
    "max": 6
   },
@@ -402,7 +402,7 @@
   {
    "id": "OriginHeroRandName:28:8",
    "jp": "汁粉",
-   "en": "Oki",
+   "en": "Oshiro",
    "box": "OriginHeroRandName.8",
    "max": 6
   },
@@ -577,7 +577,7 @@
   {
    "id": "OriginHeroRandName:41:0",
    "jp": "櫛灘",
-   "en": "Teacup",
+   "en": "Tea",
    "box": "OriginHeroRandName.0",
    "max": 6
   },
@@ -633,7 +633,7 @@
   {
    "id": "OriginHeroRandName:45:0",
    "jp": "桂木",
-   "en": "Beetle",
+   "en": "Tagame",
    "box": "OriginHeroRandName.0",
    "max": 6
   },
@@ -717,7 +717,7 @@
   {
    "id": "OriginHeroRandName:51:0",
    "jp": "喜多村",
-   "en": "Chika",
+   "en": "Chigu",
    "box": "OriginHeroRandName.0",
    "max": 6
   },
@@ -815,7 +815,7 @@
   {
    "id": "OriginHeroRandName:58:0",
    "jp": "藤堂",
-   "en": "Silly",
+   "en": "Faker",
    "box": "OriginHeroRandName.0",
    "max": 6
   },
@@ -871,7 +871,7 @@
   {
    "id": "OriginHeroRandName:62:0",
    "jp": "紫生",
-   "en": "Daiki",
+   "en": "Dai",
    "box": "OriginHeroRandName.0",
    "max": 6
   },
@@ -885,7 +885,7 @@
   {
    "id": "OriginHeroRandName:63:0",
    "jp": "縞村",
-   "en": "Toku",
+   "en": "Tokuma",
    "box": "OriginHeroRandName.0",
    "max": 6
   },
@@ -1039,7 +1039,7 @@
   {
    "id": "OriginHeroRandName:74:0",
    "jp": "神谷",
-   "en": "Hiroji",
+   "en": "Hiro",
    "box": "OriginHeroRandName.0",
    "max": 6
   },
@@ -1053,7 +1053,7 @@
   {
    "id": "OriginHeroRandName:75:0",
    "jp": "瀬戸",
-   "en": "Tadao",
+   "en": "Masa",
    "box": "OriginHeroRandName.0",
    "max": 6
   },
@@ -1214,7 +1214,7 @@
   {
    "id": "OriginHeroRandName:86:8",
    "jp": "パンチ",
-   "en": "Nagu",
+   "en": "Nagumo",
    "box": "OriginHeroRandName.8",
    "max": 6
   },
@@ -1305,7 +1305,7 @@
   {
    "id": "OriginHeroRandName:93:0",
    "jp": "雪舟",
-   "en": "Final",
+   "en": "Meet",
    "box": "OriginHeroRandName.0",
    "max": 6
   },
@@ -1319,7 +1319,7 @@
   {
    "id": "OriginHeroRandName:94:0",
    "jp": "大継",
-   "en": "Tuna",
+   "en": "Hama",
    "box": "OriginHeroRandName.0",
    "max": 6
   },
@@ -1333,7 +1333,7 @@
   {
    "id": "OriginHeroRandName:95:0",
    "jp": "松木",
-   "en": "Single",
+   "en": "Split",
    "box": "OriginHeroRandName.0",
    "max": 6
   },
@@ -1389,7 +1389,7 @@
   {
    "id": "OriginHeroRandName:99:0",
    "jp": "玄人",
-   "en": "Tile",
+   "en": "Rhomb",
    "box": "OriginHeroRandName.0",
    "max": 6
   },
@@ -1466,7 +1466,7 @@
   {
    "id": "OriginHeroRandName:105:0",
    "jp": "沼咲",
-   "en": "Kazuo",
+   "en": "Kazu",
    "box": "OriginHeroRandName.0",
    "max": 6
   },
@@ -1501,7 +1501,7 @@
   {
    "id": "OriginHeroRandName:107:8",
    "jp": "蛍",
-   "en": "Nureba",
+   "en": "Nuga",
    "box": "OriginHeroRandName.8",
    "max": 6
   },
@@ -1683,21 +1683,21 @@
   {
    "id": "OriginHeroRandName:121:0",
    "jp": "真鍋",
-   "en": "Organ",
+   "en": "Cecum",
    "box": "OriginHeroRandName.0",
    "max": 6
   },
   {
    "id": "OriginHeroRandName:121:8",
    "jp": "盲腸",
-   "en": "Mana",
+   "en": "Manabe",
    "box": "OriginHeroRandName.8",
    "max": 6
   },
   {
    "id": "OriginHeroRandName:122:0",
    "jp": "前田",
-   "en": "Hunky",
+   "en": "Hunter",
    "box": "OriginHeroRandName.0",
    "max": 6
   },
@@ -1753,7 +1753,7 @@
   {
    "id": "OriginHeroRandName:126:0",
    "jp": "矢来",
-   "en": "Kacho",
+   "en": "Chief",
    "box": "OriginHeroRandName.0",
    "max": 6
   },

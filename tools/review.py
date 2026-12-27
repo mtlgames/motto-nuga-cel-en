@@ -2,6 +2,7 @@
 
     python -X utf8 tools/review.py batch NAME b001,b002 [NAME b003,b004 ...]   per-batch review of merged batches:
                                               work/review/NAME.txt (pairs) -> work/review/NAME.md (report)
+    python -X utf8 tools/review.py pairs NAME...   the same for pairs files that are there already (`batches.py rest`)
     python -X utf8 tools/review.py story FILE...   story pass of chapter files -> work/qa/story/reports/<chapter>.md,
                                               the reviewed text's hash in <chapter>.sha1, and the verdict. Run
                                               `batches.py chapters` first; never write a verdict by hand
@@ -66,6 +67,8 @@ def main(argv):
             subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools/batches.py"), "pairs", *batches.split(","),
                             "--out", str(source)], check=True, cwd=ROOT)
             todo.append(("docs/reviewer-brief.md", source, REVIEW / f"{name}.md", agent))
+    elif kind == "pairs" and args:
+        todo = [("docs/reviewer-brief.md", REVIEW / f"{name}.txt", REVIEW / f"{name}.md", agent) for name in args]
     elif kind == "story" and args:
         todo = [("docs/story-reviewer-brief.md", Path(a).resolve(), REPORTS / f"{Path(a).stem}.md", agent) for a in args]
     else:

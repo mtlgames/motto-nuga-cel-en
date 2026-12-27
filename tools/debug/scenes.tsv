@@ -40,6 +40,8 @@ battle_detail	battle	-	6 square;100 -	btl_unit
 battle_change	battle	-	(6 down,20 -)*3;6 circle;100 -;6 circle;100 -	btl_unit
 battle_order	battle	-	$U;$U;6 circle;100 -;6 circle;100 -	btl_unit
 battle_lost	battle	-	$U;6 circle;100 -;6 circle;200 -	-
+battle_miss	battle	-	(6 circle,50 -)*51	btl_unit
+battle_result	battle	-	(6 circle,50 -)*101	-
 dungeon_formation	menu_main	-	$U;$U;$L;$C;6 circle;90 -;6 down;30 -;6 circle;100 -;6 up;30 -;6 circle;200 -	menu_state_window
 dungeon_start	dungeon_formation	-	6 start;60 -;6 left;30 -;6 circle;600 -	-
 dungeon	dungeon_start	-	6 circle;300 -	-

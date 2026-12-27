@@ -5,8 +5,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase:** 7. Insert, fit, check is next (phases 0-6 done 2026-12-27). Last build: all text and all graphics in
   English; the movies still show Japanese.
 - **Done (phase 6):** all 9,024 strings are in English, reviewed by codex batch by batch and then twice chapter by
-  chapter (18 chapters, reports and verdicts in `work/qa/story/`, this machine only). 342 of the 424 textures of the
-  survey are redrawn from `gfx/*.tsv`; 82 keep their Japanese with a reason (`gfx/kept.tsv`, D15). `PIC1.PNG` is redrawn
+  chapter (18 chapters, reports and verdicts in `work/qa/story/`, this machine only). 344 of the 424 textures of the
+  survey are redrawn from `gfx/*.tsv`; 80 keep their Japanese with a reason (`gfx/kept.tsv`, D15). `PIC1.PNG` is redrawn
   by `tools/pic1.py`. The movies' text is translated with its times in `movies/`. `tools/check_phase6.py` proves all of
   this; `tools/check.py` now also runs the text lint, the width gate and the graphics check. A tour of the build found
   two faults that before/after sheets hid, both fixed: the EBOOT holds its own copy of 129 members, which the build now
@@ -17,6 +17,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   says "Information"; the range icons are C, M, L, SP. `check_phase6.py` now also checks the batches, that every line
   was in a line review, that each story report judged today's text, and leftover strokes (`gfx.py edges`, which found
   and led to fixing two). Minor notes: `docs/notes/review-minors.md` (open ones are on the polish list).
+- **Done (phase 6, second review, 2026-12-27):** its Important findings are fixed. (1) 2,386 entries translated outside
+  the numbered batches got their line reviews (`batches.py rest`, `review.py pairs`); 654 are recorded repeats of a
+  reviewed line; the gate and a test now count from the script. Chapters 13 and 18 were reviewed again. (2) The station
+  boards and block flags are whole redrawn sign faces (`quad:` in `gfx.py`); a look at the waived edges also found and
+  fixed strokes at "Victory", "Result" and a few tabs, and スカ (the miss effect), which had been listed as unreadable.
+  (3) Experience, Shinjuku Station, Headquarters are full words; "Experience" was seen whole on the result cards (new
+  scenes `battle_miss`, `battle_result`). Rulings D20-D22.
 - **Done (phase 5):** `tools/engine.py` puts a proportional Latin font into the game's own font, expands long EBOOT
   strings from tokens and writes card names sideways (`docs/re/engine.md`, D10-D13). Marker and ruler builds toured:
   every box shows its id. Strings nothing draws are out of `script/` (D14). Every group of strings has a measured box
@@ -24,7 +31,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   and sign was seen in the game's boxes (`viewer.py --tsv tools/debug/torture.tsv`). Smoke passes.
 - **Done (earlier):** `tools/text.py` extracts every string to `script/` (9,024 entries, 180k characters) and writes it
   back byte-exact; `build.py` inserts any `en` in `script/` (`docs/re/text.md`). Repo and emulator wired; recon in `docs/re/`; debug tool (`docs/re/debug.md`):
-  `tools/debug/regen.py` reaches 295 scenes from a cold boot (all 239 events, menus, battle, dungeon, save and load,
+  `tools/debug/regen.py` reaches 297 scenes from a cold boot (all 239 events, menus, battle, dungeon, save and load,
   staff roll, gallery) and leaves a state and shot for each (`work/states/`, `work/qa/scenes/`); about 15 minutes.
   `tools/debug/warp.py 5 N` warps to one event; `tools/debug/viewer.py` shows any string in the game's box.
   Identity build: `tools/build.py` takes every archive apart (`containers.py`: gzip, CLC2, CL3L; `stcm2l.py`),

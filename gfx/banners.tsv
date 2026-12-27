@@ -71,9 +71,16 @@ b3d2e5b14f	0,0,256,128	clear	Koto Army	banner	at=8,6,240,80 size=36 fill=#050505
 d5d087175d	0,0,256,128	clear	Bunkyo Army	banner	at=8,6,240,80 size=36 fill=#050505 stroke=#e8e8e8:5,#181818:1.5 shadow=0,3,#00000070
 
 # Battle results (06_Taka, 128x256): the lettering block is filled in from around and the English covers it
-2c3d4dbf8a	31,96,71,71	inpaint	Total\nVictory	result	at=4,80,120,108 size=33 gap=34 minx=0.5 fill=#e8a808>#b84000 stroke=#fff4b0:4,#4a2400:2.5
-00cbcc6422	31,96,70,71	inpaint	Victory	result	at=4,80,120,108 size=72 dy=-10 minx=0.35 fill=#f86018>#a81400 stroke=#ffc0c8:6,#481800:2.5
-00cbcc6422	36,96,56,16	copy:36,76			align=c
+2c3d4dbf8a	31,93,71,74	inpaint	Total\nVictory	result	at=4,80,120,108 size=33 gap=34 dy=-3 minx=0.5 fill=#e8a808>#b84000 stroke=#fff4b0:4,#4a2400:2.5
+# the stars and the feathers go on under the word, up to its outline
+2c3d4dbf8a	34,93,34,16	quad:#fffa9c/36,93/68,93/68,109/40,109
+2c3d4dbf8a	66,93,30,16	quad:#dcecf8/68,93/93,93/86,109/68,109
+00cbcc6422	31,93,70,74	inpaint	Victory	result	at=4,80,120,108 size=72 dy=-10 minx=0.35 fill=#f86018>#a81400 stroke=#ffc0c8:6,#481800:2.5
+00cbcc6422	30,93,62,19	quad:#fb8f40/30,93/92,93/92,112/33,112
+00cbcc6422	90,93,16,16	quad:#f9a468/90,93/101,93/103,109/90,109
+00cbcc6422	44,146,46,21	quad:#4a2400/45,146/89,146/82,167/52,167
+00cbcc6422	44,146,46,21	quad:#ff2a00/47,146/87,146/80,167/54,167
+00cbcc6422	44,146,46,21	quad:#fa8c46/50,146/84,146/77.5,167/56.5,167
 a0c0ddc794	10,99,115,66	inpaint	Draw	result	at=4,80,120,108 size=76 dy=-3 minx=0.35 fill=#08e038>#189868 stroke=#e0ffc8:6,#382800:2.5
 a0c0ddc794	8,91,120,23	clear			align=c
 a0c0ddc794	42,91,22,21	copy:34,71			align=c

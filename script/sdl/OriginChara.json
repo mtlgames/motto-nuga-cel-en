@@ -297,21 +297,21 @@
   {
    "id": "OriginChara:61:0",
    "jp": "規子",
-   "en": "Kiko",
+   "en": "Noriko A",
    "box": "OriginChara.0",
    "max": 31
   },
   {
    "id": "OriginChara:62:0",
    "jp": "典子",
-   "en": "Noriko",
+   "en": "Noriko B",
    "box": "OriginChara.0",
    "max": 31
   },
   {
    "id": "OriginChara:63:0",
    "jp": "法子",
-   "en": "Hoko",
+   "en": "Noriko C",
    "box": "OriginChara.0",
    "max": 31
   },
@@ -325,14 +325,14 @@
   {
    "id": "OriginChara:65:0",
    "jp": "則子",
-   "en": "Soko",
+   "en": "Noriko D",
    "box": "OriginChara.0",
    "max": 31
   },
   {
    "id": "OriginChara:66:0",
    "jp": "範子",
-   "en": "Hanko",
+   "en": "Noriko E",
    "box": "OriginChara.0",
    "max": 31
   },
@@ -703,7 +703,7 @@
   {
    "id": "OriginChara:119:0",
    "jp": "緑淵",
-   "en": "Midori",
+   "en": "Midoribuchi",
    "box": "OriginChara.0",
    "max": 31
   },
@@ -1046,7 +1046,7 @@
   {
    "id": "OriginChara:168:0",
    "jp": "スイセン",
-   "en": "Narcissa",
+   "en": "Narcissus",
    "box": "OriginChara.0",
    "max": 31
   },
@@ -1235,7 +1235,7 @@
   {
    "id": "OriginChara:200:0",
    "jp": "突撃ひよこ",
-   "en": "Chick Grunt",
+   "en": "Chick Rusher",
    "box": "OriginChara.0",
    "max": 31
   },
@@ -1382,14 +1382,14 @@
   {
    "id": "OriginChara:221:0",
    "jp": "雷女",
-   "en": "Bolt Lady",
+   "en": "Thunder Lady",
    "box": "OriginChara.0",
    "max": 31
   },
   {
    "id": "OriginChara:222:0",
    "jp": "雷の妖精",
-   "en": "Bolt Fairy",
+   "en": "Thunder Fairy",
    "box": "OriginChara.0",
    "max": 31
   },
@@ -1410,7 +1410,7 @@
   {
    "id": "OriginChara:225:0",
    "jp": "鉛筆ロケト",
-   "en": "Pencilrocket",
+   "en": "Pencil Rocket",
    "box": "OriginChara.0",
    "max": 31
   },
@@ -1431,7 +1431,7 @@
   {
    "id": "OriginChara:228:0",
    "jp": "ワン入道",
-   "en": "Dog Monk",
+   "en": "Woof Monk",
    "box": "OriginChara.0",
    "max": 31
   },
@@ -1480,7 +1480,7 @@
   {
    "id": "OriginChara:235:0",
    "jp": "草ダン号",
-   "en": "Grassball",
+   "en": "Grass Dan-Go",
    "box": "OriginChara.0",
    "max": 31
   },
@@ -1494,7 +1494,7 @@
   {
    "id": "OriginChara:237:0",
    "jp": "雷わっぱ",
-   "en": "Bolt Brat",
+   "en": "Thunder Brat",
    "box": "OriginChara.0",
    "max": 31
   },
@@ -1529,7 +1529,7 @@
   {
    "id": "OriginChara:242:0",
    "jp": "風車王",
-   "en": "Mill King",
+   "en": "Windmill Rex",
    "box": "OriginChara.0",
    "max": 31
   },
@@ -1557,14 +1557,14 @@
   {
    "id": "OriginChara:246:0",
    "jp": "ナンバβ",
-   "en": "No. Beta",
+   "en": "Unit Beta",
    "box": "OriginChara.0",
    "max": 31
   },
   {
    "id": "OriginChara:247:0",
    "jp": "ナンバγ",
-   "en": "No. Gamma",
+   "en": "Unit Gamma",
    "box": "OriginChara.0",
    "max": 31
   }

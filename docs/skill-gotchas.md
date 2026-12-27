@@ -54,3 +54,15 @@
   one mask and look only for ink that goes on past it (`tools/gfx.py edges`, with a list of the inspected ones).
 - `references/pipeline.md` §Checks: a harness on Windows can start a check with an invalid stdin handle; then
   `subprocess.run` with captured output dies with `WinError 6`. Pass `stdin=subprocess.DEVNULL` in every check script.
+- `assets/batches.py`: count line-review coverage from the script, not from the batches: tables translated outside
+  numbered batches passed the gate unread (2,501 entries). `tools/batches.py rest NAME` writes the missing pairs files.
+- `SKILL.md` §Ground rules: Edit also drops a tab at the end of an edit string in a TSV, which joins two columns. End
+  every edit inside a column and count the columns after it.
+- `references/graphics.md`: PIL `polygon` paints past its corners; sample points yourself for a tilted sign face
+  (`quad:` in `tools/gfx.py`).
+- `references/graphics.md`: read the reasons in the kept list against the game. "No readable letters" was スカ, the miss
+  effect, lying on its side in two textures; the texture names in the archive (`su_moji`, `ka_moji`) said so.
+- `references/graphics.md`: an accepted-edges list can hide real leftovers. Look at the waived crops zoomed, original
+  beside redraw, before a phase ends.
+- `references/translation.md` §Review: `qa_gate.py init` drops the verdict of a changed chapter, so run it before
+  `review.py story`, or a fresh verdict is thrown away.

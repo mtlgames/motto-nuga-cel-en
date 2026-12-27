@@ -148,7 +148,11 @@ ac45984fdd	124,28,99,1	fill:#075c13		sign
 ac45984fdd	123,29,99,1	fill:#075c13		sign	
 ac45984fdd	122,30,100,1	fill:#075c13		sign	
 ac45984fdd	120,31,102,1	fill:#075c13		sign	
-ac45984fdd	144,8,82,11	none	General HQ	sign	size=11 fill=#10040c stroke=#10040c:0.2
+ac45984fdd	203,32,1,1	fill:#04500d
+ac45984fdd	204,32,1,1	fill:#04500d
+ac45984fdd	211,32,3,1	fill:#04500d
+ac45984fdd	210,33,4,1	fill:#2b7432
+ac45984fdd	144,8,82,11	none	Headquarters	sign	size=10 fill=#10040c stroke=#10040c:0.2
 ac45984fdd	128,20,92,11	none	Red Lance Tower	sign	size=11 fill=#10040c stroke=#10040c:0.2
 907c314748	490,88,2,3	fill:#094cb9		sign	
 907c314748	492,87,2,6	fill:#094cb9		sign	

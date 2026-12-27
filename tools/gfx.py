@@ -28,6 +28,7 @@ clear    what takes the place of the Japanese:
                            from the original of texture ID
            ink:#rrggbb/T[/G] only pixels within T (0-442) of that colour go, grown by G (default 2), filled from around
            inpaint[:G]     everything in the box is filled in from its border
+           quad:#rrggbb/x,y/x,y/x,y/x,y  one colour, only inside the shape with these corners (a tilted sign face)
            none            nothing (a second label in a box already cleaned)
 text     `\\n` breaks the line; empty = only clear
 style    a name in gfx/styles.json: font, size, fill, strokes, and any option below as a default
@@ -203,6 +204,25 @@ def fill_in(image, mask):
     return cur.round().clip(0, 255).astype(np.uint8)
 
 
+def shape(size, box, how):
+    """How much of each pixel a row clears (0-1): its box, or for `quad` the part of the box inside the corners."""
+    (high, wide), (x, y, w, h) = size, box
+    part = np.zeros(size)
+    if not how.startswith("quad:"):
+        part[y:y + h, x:x + w] = 1
+        return part
+    corners = [tuple(float(v) for v in c.split(",")) for c in how.split("/")[1:]]
+    if len(corners) < 3 or any(len(c) != 2 for c in corners):
+        raise ValueError(f"clear {how!r}: write quad:#rrggbb/x,y/x,y/x,y/x,y")
+    down, across = (np.mgrid[:h * 8, :w * 8] + 0.5) / 8         # 8x8 points in each pixel, inside or outside
+    down, across, inside = down + y, across + x, np.zeros((h * 8, w * 8), bool)
+    for (ax, ay), (bx, by) in zip(corners, corners[1:] + corners[:1]):
+        if ay != by:
+            inside ^= ((ay > down) != (by > down)) & (across < ax + (bx - ax) * (down - ay) / (by - ay))
+    part[y:y + h, x:x + w] = inside.reshape(h, 8, w, 8).mean(axis=(1, 3))
+    return part
+
+
 def clean(image, original, box, how):
     x, y, w, h = box
     area = (slice(y, y + h), slice(x, x + w))
@@ -214,6 +234,10 @@ def clean(image, original, box, how):
         out[area] = 0
     elif kind == "fill":
         out[area] = rgba(arg)
+    elif kind == "quad":
+        colour = np.array(rgba(arg.split("/")[0]), float)
+        # blended by how much of each pixel the shape covers, so its slanted sides are smooth
+        out = (image + (colour - image) * shape(image.shape[:2], box, how)[..., None]).round().astype(np.uint8)
     elif kind == "col":
         out[area] = original[y:y + h, int(arg)][:, None, :]
     elif kind == "row":

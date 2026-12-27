@@ -1,7 +1,9 @@
 """Is the translation complete? python -X utf8 tools/check_phase6.py (exit 1 with the reasons if not)
 
 - every string has checked English (`batches.py lint`) that fits its box (`fit.py`);
-- every batch's output passes `batches.py check`, and every line of every batch was in a line review (work/tl, work/review);
+- every batch's output passes `batches.py check` (work/tl), and every line of the script was in a line review
+  (work/review). Two kinds of line need none: those without a word, and repeats of a reviewed line with the same
+  speaker, Japanese and English (`batches.py rest` lists each with the line it repeats);
 - every chapter of the story pass was reviewed as it reads now, with nothing Critical or Important (work/qa/story);
 - every texture of the graphics survey is redrawn or kept with a reason (`gfx.py check`), and no box leaves a stroke
   nobody looked at (`gfx.py edges`);
@@ -13,6 +15,8 @@ import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+
+import batches
 
 ROOT = Path(__file__).resolve().parents[1]
 STORY = "work/qa/story"
@@ -41,16 +45,11 @@ def chain(steps):
     return True, said
 
 
-def ids(path):
-    return {line.split("\t")[0] for line in path.read_text(encoding="utf-8").splitlines() if line.strip()}
-
-
 def line_reviews():
-    """Lines of a batch that no pairs file with a report covers."""
-    pairs = [p for p in (ROOT / "work/review").glob("*.txt.hashes") if Path(str(p)[:-len(".txt.hashes")] + ".md").exists()]
-    seen = set().union(*map(ids, pairs))
-    bad = [f"{p.stem}: {len(left)} lines in no line review: {sorted(left)[:5]}" for p in BATCHES if (left := ids(p) - seen)]
-    return bool(BATCHES) and not bad, "\n".join(bad) or "no batches in work/tl"
+    """Counted from the script, not from the batches: tables and scenes were also translated outside them."""
+    left, repeats = batches.unreviewed()
+    said = f"{len(left)} lines in no line review, {len(repeats)} repeat a reviewed line: {left[:5]} (batches.py rest NAME)"
+    return bool(BATCHES) and not left, said
 
 
 def story_reviews():

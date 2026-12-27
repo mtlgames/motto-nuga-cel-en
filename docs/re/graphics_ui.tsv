@@ -192,8 +192,8 @@
 11_Effect_gz	add53bbc1a	水	large kanji effect
 11_Effect_gz	1323326790	火	large kanji effect
 11_Effect_gz	c7ca12c74b	脱	large kanji effect
-11_Effect_gz	4688c6c532	unidentified kana (uncertain)	small white glyph
-11_Effect_gz	e8cf07a5b5	unidentified kana (uncertain)	small white glyph
+11_Effect_gz	4688c6c532	ス	miss effect スカ, first half, lying on its left side
+11_Effect_gz	e8cf07a5b5	カ	miss effect スカ, second half, lying on its left side
 11_Effect_gz	858e9de908	ドス (uncertain)	stylised sound effect
 11_Effect_gz	53ae7e131f	ザク (uncertain)	stylised sound effect
 11_Effect_gz	b8b0ff17ad	ザシュ (uncertain)	stylised sound effect

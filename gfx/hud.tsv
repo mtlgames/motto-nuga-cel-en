@@ -78,8 +78,13 @@ a051c3dd5c	211,42,21,20	clear
 79eb6e0140	258,22,60,36	none	Passed	tag	size=22 fill=#b4f9cd stroke=#15422a:3
 79eb6e0140	283,60,23,24	fill:#326246
 79eb6e0140	284,146,22,25	copy:253,146
-79eb6e0140	84,99,80,29	copy:177,99	Ace	tag	at=90,99,80,30 size=24 align=l fill=#101010 stroke=#ffffff:3
+79eb6e0140	84,99,80,29	copy:177,99	Ace	tag	at=86,99,80,30 size=26 align=l fill=#101010 stroke=#ffffff:3
+# the road and the emblem's tail go on under the word
+79eb6e0140	84,99,41,19	quad:#34525f/84,99/125,99/84,117
+79eb6e0140	84,99,11,16	quad:#ffffff/84,99/95,99/94.5,115/85.5,115
+79eb6e0140	84,99,10,15	quad:#16184a/84,99/93.5,99/93,113.5/87,113.5
 79eb6e0140	65,137,95,32	copy:189,137
+79eb6e0140	65,137,7,32	quad:#314d5b/65,137/71,137/68.5,169/65,169
 79eb6e0140	160,137,33,32	copy:253,137
 79eb6e0140	65,137,128,32	none	Wards Taken	tag	at=68,137,134,32 size=23 align=l fill=#101010 stroke=#ffffff:3
 79eb6e0140	98,181,53,31	copy:191,181	Income	tag	at=100,181,90,31 size=24 align=l fill=#101010 stroke=#ffffff:3

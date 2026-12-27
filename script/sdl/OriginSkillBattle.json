@@ -395,7 +395,7 @@
   {
    "id": "OriginSkillBattle:23:16",
    "jp": "雷を纏わせ、敵を攻撃。#n雷属性。#n前２列内の敵一体。",
-   "en": "Attacks clad in lightning.#nThunder element.#nOne enemy in the front 2 rows.",
+   "en": "Strikes with lightning-clad fists.#nThunder element.#nOne enemy in the front 2 rows.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
@@ -472,7 +472,7 @@
   {
    "id": "OriginSkillBattle:28:16",
    "jp": "炎の塊で敵を焼き尽くす。#n炎属性。３マス前を中心に#n斜め十字内の敵全体。",
-   "en": "Burns with a mass of flame.#nFire element. All enemies in an#nX centered 3 squares ahead.",
+   "en": "Burns foes up with a fireball.#nFire element. All enemies in an#nX centered 3 squares ahead.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
@@ -528,7 +528,7 @@
   {
    "id": "OriginSkillBattle:31:16",
    "jp": "味方一人の攻撃力をＵＰ。#n味方単体。",
-   "en": "Raises one ally's Attack.#nOne ally.",
+   "en": "Raises one ally's Attack.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
@@ -549,7 +549,7 @@
   {
    "id": "OriginSkillBattle:32:16",
    "jp": "味方一人の速さをＵＰ。#n味方単体。",
-   "en": "Raises one ally's Speed.#nOne ally.",
+   "en": "Raises one ally's Speed.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
@@ -570,7 +570,7 @@
   {
    "id": "OriginSkillBattle:33:16",
    "jp": "味方一人の防御力をＵＰ。#n味方単体。",
-   "en": "Raises one ally's Defense.#nOne ally.",
+   "en": "Raises one ally's Defense.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
@@ -591,7 +591,7 @@
   {
    "id": "OriginSkillBattle:34:16",
    "jp": "味方一人の魔攻をＵＰ。#n味方単体。",
-   "en": "Raises one ally's Magic.#nOne ally.",
+   "en": "Raises one ally's Magic.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
@@ -612,7 +612,7 @@
   {
    "id": "OriginSkillBattle:35:16",
    "jp": "味方一人の魔防をＵＰ。#n味方単体。",
-   "en": "Raises one ally's Resist.#nOne ally.",
+   "en": "Raises one ally's Resist.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
@@ -633,7 +633,7 @@
   {
    "id": "OriginSkillBattle:36:16",
    "jp": "味方一人の全能力をＵＰ。#n味方単体。",
-   "en": "Raises one ally's every stat.#nOne ally.",
+   "en": "Raises all stats of one ally.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },
@@ -717,7 +717,7 @@
   {
    "id": "OriginSkillBattle:42:16",
    "jp": "敵全員に脱衣効果",
-   "en": "Strips the costumes#nof all enemies.",
+   "en": "Strips all enemies#nof their costumes.",
    "box": "OriginSkillBattle.16",
    "max": 135
   },

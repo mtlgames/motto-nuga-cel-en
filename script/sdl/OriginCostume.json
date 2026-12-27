@@ -66,7 +66,7 @@
   {
    "id": "OriginCostume:4:32",
    "jp": "重厚な割りに能力は並な#nセレナ専用服#nん？オーラが…気のせい？",
-   "en": "Made for Serena alone. It looks#nimposing, but its power is average.#nHm? That aura... Imagination?",
+   "en": "Made for Serena alone. It looks#nimposing, but its power is average.#nHm? That aura... My imagination?",
    "box": "OriginCostume.32",
    "max": 63
   },
@@ -388,14 +388,14 @@
   {
    "id": "OriginCostume:27:32",
    "jp": "限界まで強化しました#n色々ギリギリです#nもうこれ以上は無理",
-   "en": "Strengthened to the limit, and#nin every sense borderline.#nThis is as far as it goes.",
+   "en": "Strengthened to the limit, and#npushing it in more ways than#none. This is as far as it goes.",
    "box": "OriginCostume.32",
    "max": 63
   },
   {
    "id": "OriginCostume:28:0",
    "jp": "新スク水",
-   "en": "New Swimsuit",
+   "en": "School Swimsuit",
    "box": "OriginCostume.0",
    "max": 31
   },
@@ -409,7 +409,7 @@
   {
    "id": "OriginCostume:29:0",
    "jp": "旧スク水",
-   "en": "Old Swimsuit",
+   "en": "Old School Swimsuit",
    "box": "OriginCostume.0",
    "max": 31
   },
@@ -423,7 +423,7 @@
   {
    "id": "OriginCostume:30:0",
    "jp": "旧スク水名札付",
-   "en": "Name Tag Swimsuit",
+   "en": "Old Swimsuit + Tag",
    "box": "OriginCostume.0",
    "max": 31
   },
@@ -437,7 +437,7 @@
   {
    "id": "OriginCostume:31:0",
    "jp": "ストＹシャツ",
-   "en": "Striped Shirt",
+   "en": "Striped Dress Shirt",
    "box": "OriginCostume.0",
    "max": 31
   },
@@ -605,7 +605,7 @@
   {
    "id": "OriginCostume:43:0",
    "jp": "一等兵",
-   "en": "Private",
+   "en": "Private First Class",
    "box": "OriginCostume.0",
    "max": 31
   },
@@ -626,7 +626,7 @@
   {
    "id": "OriginCostume:44:32",
    "jp": "鬼と付けたくなるかも#nしれないですが、あれは軍曹#nですからね？",
-   "en": "You may want to add \"drill\"#nto the name, but that's the#nplain sergeant, all right?",
+   "en": "Tempted to add \"drill\" to#nthe name? No, no. That's#na plain sergeant!",
    "box": "OriginCostume.32",
    "max": 63
   },
@@ -703,7 +703,7 @@
   {
    "id": "OriginCostume:50:0",
    "jp": "ハットカウボーイ",
-   "en": "Hat Cowboy",
+   "en": "Cowboy with Hat",
    "box": "OriginCostume.0",
    "max": 31
   },
@@ -717,7 +717,7 @@
   {
    "id": "OriginCostume:51:0",
    "jp": "マントカウボーイ",
-   "en": "Cloak Cowboy",
+   "en": "Cloaked Cowboy",
    "box": "OriginCostume.0",
    "max": 31
   },
@@ -1312,7 +1312,7 @@
   {
    "id": "OriginCostume:97:0",
    "jp": "突撃ひよこ",
-   "en": "Chick Grunt",
+   "en": "Chick Rusher",
    "box": "OriginCostume.0",
    "max": 31
   },
@@ -1494,14 +1494,14 @@
   {
    "id": "OriginCostume:118:0",
    "jp": "雷女",
-   "en": "Bolt Lady",
+   "en": "Thunder Lady",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:119:0",
    "jp": "雷の妖精",
-   "en": "Bolt Fairy",
+   "en": "Thunder Fairy",
    "box": "OriginCostume.0",
    "max": 31
   },
@@ -1529,7 +1529,7 @@
   {
    "id": "OriginCostume:122:0",
    "jp": "鉛筆ロケト",
-   "en": "Pencilrocket",
+   "en": "Pencil Rocket",
    "box": "OriginCostume.0",
    "max": 31
   },
@@ -1550,7 +1550,7 @@
   {
    "id": "OriginCostume:125:0",
    "jp": "ワン入道",
-   "en": "Dog Monk",
+   "en": "Woof Monk",
    "box": "OriginCostume.0",
    "max": 31
   },
@@ -1627,7 +1627,7 @@
   {
    "id": "OriginCostume:133:0",
    "jp": "草ダン号",
-   "en": "Grassball",
+   "en": "Grass Dan-Go",
    "box": "OriginCostume.0",
    "max": 31
   },
@@ -1641,7 +1641,7 @@
   {
    "id": "OriginCostume:135:0",
    "jp": "雷わっぱ",
-   "en": "Bolt Brat",
+   "en": "Thunder Brat",
    "box": "OriginCostume.0",
    "max": 31
   },
@@ -1704,14 +1704,14 @@
   {
    "id": "OriginCostume:144:0",
    "jp": "ナンバβ",
-   "en": "No. Beta",
+   "en": "Unit Beta",
    "box": "OriginCostume.0",
    "max": 31
   },
   {
    "id": "OriginCostume:145:0",
    "jp": "ナンバγ",
-   "en": "No. Gamma",
+   "en": "Unit Gamma",
    "box": "OriginCostume.0",
    "max": 31
   },

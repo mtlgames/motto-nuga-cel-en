@@ -87,14 +87,14 @@
   {
    "id": "elf:371e6c",
    "jp": "#Speed[0]#Color[10]#Scale[0.8]新規データを作成します。",
-   "en": "#Speed[0]#Color[10]#Scale[0.8]Create new data.",
+   "en": "#Speed[0]#Color[10]#Scale[0.8]New data will be created.",
    "box": "system",
    "max": 55
   },
   {
    "id": "elf:371ea4",
    "jp": "#Speed[0]#Color[10]#Scale[0.8]新規データを作成します。#n#Color[1]メモリースティック#Scale[0.5]TM#Scale[0.8]の空き容量がたりません。",
-   "en": "#Speed[0]#Color[10]#Scale[0.8]Create new data.#n#Color[1]The Memory Stick#Scale[0.5]TM#Scale[0.8] is short of free space.",
+   "en": "#Speed[0]#Color[10]#Scale[0.8]New data requires more space.#n#Color[1]The Memory Stick#Scale[0.5]TM#Scale[0.8] is short of free space.",
    "box": "system",
    "max": 131
   },
@@ -213,7 +213,7 @@
   {
    "id": "elf:37246c",
    "jp": "破損データです。削除しますか？",
-   "en": "This data is damaged. Delete it?",
+   "en": "This data is corrupted. Delete it?",
    "box": "system",
    "max": 31
   },
@@ -416,7 +416,7 @@
   {
    "id": "elf:373488",
    "jp": "#Speed[0]#Color[0]#Scale[0.8]%s%s#n#nゲーム内時間 %s%s%s",
-   "en": "#Speed[0]#Color[0]#Scale[0.8]%s%s#n#nGame time: %s%s%s",
+   "en": "#Speed[0]#Color[0]#Scale[0.8]%s %s#n#nGame time: %s%s%s",
    "box": "system",
    "max": 59
   },
@@ -437,7 +437,7 @@
   {
    "id": "elf:392768",
    "jp": "%s%s[lf]%d人、%d着、%dＧ",
-   "en": "%s%s[lf]%d people, %d costumes, %d G",
+   "en": "%s %s[lf]Party: %d, Costumes: %d, %d G",
    "box": "system",
    "max": 63
   },
@@ -577,7 +577,7 @@
   {
    "id": "elf:393320",
    "jp": "１文字消去",
-   "en": "Delete",
+   "en": "Delete 1",
    "box": "system",
    "max": 11
   },
@@ -640,7 +640,7 @@
   {
    "id": "elf:393440",
    "jp": "この区の支配力を回復する",
-   "en": "Restore this ward's control",
+   "en": "Restore control of this ward",
    "box": "system",
    "max": 27
   },
@@ -815,7 +815,7 @@
   {
    "id": "elf:393ff4",
    "jp": "アイテム",
-   "en": "Items",
+   "en": "Item",
    "box": "system",
    "max": 11
   },
@@ -1123,14 +1123,14 @@
   {
    "id": "elf:39544c",
    "jp": "コスチュームの耐久値がかなり回復しました！",
-   "en": "Costume durability was restored a lot!",
+   "en": "Costumes regained a lot of durability!",
    "box": "system",
    "max": 43
   },
   {
    "id": "elf:395478",
    "jp": "コスチュームの耐久値が少し回復しました。",
-   "en": "Costume durability was restored a little.",
+   "en": "Costumes regained a little durability.",
    "box": "system",
    "max": 43
   },
@@ -1277,14 +1277,14 @@
   {
    "id": "elf:396718",
    "jp": "戦闘中止",
-   "en": "Stop battle",
+   "en": "Cancel battle",
    "box": "system",
    "max": 11
   },
   {
    "id": "elf:396754",
    "jp": "#Speed[0]この編成で出撃しますか？",
-   "en": "#Speed[0]Go out with this party?",
+   "en": "#Speed[0]Set out with this party?",
    "box": "system",
    "max": 35
   },
@@ -1585,7 +1585,7 @@
   {
    "id": "elf:397ae4",
    "jp": "#Color[9]#Scale[0.8]#Width[0.9]#Style[1]%s と %s を %s に#Scale[1.0]#Width[1.0]#I[17]#Width[0.9]#Scale[0.8]合成して使用します。",
-   "en": "#Color[9]#Scale[0.8]#Width[0.9]#Style[1]Craft %s + %s into %s#Scale[1.0]#Width[1.0]#I[17]#Width[0.9]#Scale[0.8]to use.",
+   "en": "#Color[9]#Scale[0.8]#Width[0.9]#Style[1]%s + %s: craft %s#Scale[1.0]#Width[1.0]#I[17]#Width[0.9]#Scale[0.8]and use it.",
    "box": "system",
    "max": 127
   },
@@ -1627,7 +1627,7 @@
   {
    "id": "elf:4793ac",
    "jp": "#Speed[0]#Color[7]キャラ詳細",
-   "en": "#Speed[0]#Color[7]Character",
+   "en": "#Speed[0]#Color[7]Character details",
    "box": "system",
    "max": 31
   },

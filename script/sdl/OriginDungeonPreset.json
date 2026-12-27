@@ -24,14 +24,14 @@
   {
    "id": "OriginDungeonPreset:3:0",
    "jp": "太陽ビル地下街",
-   "en": "Sun Building Mall",
+   "en": "Sun Building Depths",
    "box": "OriginDungeonPreset.0",
    "max": 31
   },
   {
    "id": "OriginDungeonPreset:4:0",
    "jp": "大風車地下壕",
-   "en": "Windmill Bunker",
+   "en": "Great Windmill Vault",
    "box": "OriginDungeonPreset.0",
    "max": 31
   },

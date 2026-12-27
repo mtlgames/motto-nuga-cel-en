@@ -88,11 +88,18 @@ c28aabe908,cc723d8a29	74,84,148,16	col:68	Craft items	help	at=74,83,146,19 size=
 # --- Item Crafting (d4cfabc94e, 833a89a3de, 7d305d1638, 16bd5fb5c6, 5b512b7dde): title and tabs ---
 d4cfabc94e,833a89a3de,7d305d1638,16bd5fb5c6,5b512b7dde	212,21,93,13	inpaint:0	Item Crafting	window_title	at=190,17,136,22 size=15 stroke=#240c38:2
 d4cfabc94e,833a89a3de	41,60,80,16	col:122	Recipe	tag	at=36,57,92,23 size=15 fill=#fffce8 stroke=#402818:2
+# the slanted top edge of the orange tab: yellow below it, ground above it, then the edge itself
+d4cfabc94e,833a89a3de	41,59,80,7	quad:#fee060/41,59/62,59/121,64/121,66/41,66
+d4cfabc94e,833a89a3de	47,56,74,8	quad:#e5e3e1/47,56/121,56/121,62.8/47,56.9
+d4cfabc94e,833a89a3de	47,56,74,9	quad:#372214/47,56.9/121,62.8/121,64/47,58.1
 d4cfabc94e,833a89a3de	168,61,67,15	col:167	Manual	tag	at=168,58,66,21 size=15 fill=#c8c0c0 stroke=#383028:2
 d4cfabc94e,833a89a3de	277,61,35,15	col:313	Materials	tag	at=269,58,56,21 size=13 fill=#fffce8 stroke=#481838:2
 7d305d1638,16bd5fb5c6,5b512b7dde	43,61,63,15	col:40	Recipe	tag	at=40,58,68,23 size=15 fill=#c8c0c0 stroke=#383028:2
 7d305d1638,16bd5fb5c6,5b512b7dde	171,61,65,15	col:170	Manual	tag	at=170,58,68,21 size=15 fill=#fffce8 stroke=#402818:2
-16bd5fb5c6,5b512b7dde	388,62,66,15	col:386	Result	tag	at=388,59,72,21 size=15 fill=#fffce8 stroke=#481838:2
+16bd5fb5c6,5b512b7dde	387,62,67,15	col:385	Result	tag	at=388,59,72,21 size=15 fill=#fffce8 stroke=#481838:2
+# the slanted top edge of the pink tab, which the kana covered: ground above it, then the edge itself
+16bd5fb5c6,5b512b7dde	387,57,68,10	quad:#e5e2e0/387,57/455,57/455,65.9/387,58.3
+16bd5fb5c6,5b512b7dde	387,58,68,10	quad:#541e37/387,58.3/455,65.9/455,67.1/387,59.5
 # recipe lists and materials
 d4cfabc94e,833a89a3de	32,80,46,14	col:150	Milk	help	at=34,78,150,18 align=l size=14 fill=#807870
 d4cfabc94e,833a89a3de	32,97,46,15	col:150	Bad Bacteria	help	at=34,95,150,19 align=l size=14 fill=#101010
@@ -156,7 +163,9 @@ e0aa25caad,16879b52c7	226,21,88,14	inpaint:0	Costume Crafting	window_title	at=20
 e0aa25caad,16879b52c7	415,23,26,12	inpaint	OK	help	at=415,20,28,18 align=l size=13 fill=#101010
 e0aa25caad,16879b52c7	462,23,28,12	inpaint	Back	help	at=462,20,32,18 align=l size=13 fill=#101010
 e0aa25caad,16879b52c7	189,44,33,14	col:223	Materials	tag	at=182,41,50,20 size=13 fill=#fffce8 stroke=#402818:2
-e0aa25caad,16879b52c7	397,45,66,13	col:395	Result	tag	at=396,39,70,21 size=15 fill=#fffce8 stroke=#481838:2
+e0aa25caad,16879b52c7	396,42,68,16	col:394	Result	tag	at=396,40,70,21 size=14 fill=#fffce8 stroke=#481838:2
+e0aa25caad,16879b52c7	396,37,68,10	quad:#e2dfdc/396,37/464,37/464,46.2/396,38.4
+e0aa25caad,16879b52c7	396,38,68,10	quad:#7c3150/396,38.4/464,46.2/464,47.8/396,40
 e0aa25caad,16879b52c7	199,62,66,13	col:290	Patch Red	help	at=200,60,90,17 align=l size=13 fill=#101010
 e0aa25caad,16879b52c7	393,62,48,14	col:455	ATK+1	help	at=380,60,74,18 size=13 fill=#101010
 e0aa25caad,16879b52c7	18,101,136,23	inpaint	Costume	menu	at=12,94,148,36 size=30 fill=#ffffff stroke=#201810:3

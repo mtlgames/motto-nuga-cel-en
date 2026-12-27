@@ -165,7 +165,7 @@
   {
    "id": "tll:28",
    "jp": "#Scale[1.0]#Speed[5.0]自軍の情報を見…#n#Speed[2.0]ゴホゴホッ",
-   "en": "#Scale[1.0]#Speed[5.0]We look over our army's in...#n#Speed[2.0]*cough cough*!",
+   "en": "#Scale[1.0]#Speed[5.0]We check our army info...#n#Speed[2.0]*cough cough*!",
    "box": "tll"
   },
   {
@@ -243,7 +243,7 @@
   {
    "id": "tll:41",
    "jp": "#Scale[1.0]#Speed[4.0]仲間の体力や#n服を回復できます",
-   "en": "#Scale[1.0]#Speed[4.0]You can restore everyone's#nHP and mend their clothes.",
+   "en": "#Scale[1.0]#Speed[4.0]You can restore everyone's#nHP and mend costumes.",
    "box": "tll"
   },
   {
@@ -621,7 +621,7 @@
   {
    "id": "tll:113",
    "jp": "#Scale[1.0]#Speed[4.0]仲間の体力や#n服を回復します",
-   "en": "#Scale[1.0]#Speed[4.0]We'll restore everyone's#nHP and mend their clothes.",
+   "en": "#Scale[1.0]#Speed[4.0]We'll restore everyone's#nHP and mend their costumes.",
    "box": "tll"
   },
   {
@@ -777,7 +777,7 @@
   {
    "id": "tll:153",
    "jp": "#Scale[1.0]#Speed[4.0]～♪#n縫い止めはタワーの形です",
-   "en": "#Scale[1.0]#Speed[4.0]Hm-hm~ ♪ My last#nstitch is a tower!",
+   "en": "#Scale[1.0]#Speed[4.0]Hm-hm~ ♪ My last stitch#nlooks like the Tower!",
    "box": "tll"
   },
   {
@@ -1047,7 +1047,7 @@
   {
    "id": "tll:198",
    "jp": "#Scale[1.0]#Speed[3.0]この程度、おちゃのこ#n茶飯ですわ！",
-   "en": "#Scale[1.0]#Speed[3.0]A trifle like this is#na piece of pie for me!",
+   "en": "#Scale[1.0]#Speed[3.0]A trifle like this is a piece#nof child's play for me!",
    "box": "tll"
   },
   {
@@ -1467,7 +1467,7 @@
   {
    "id": "tll:274",
    "jp": "#Scale[1.0]#Speed[3.0]服を強化しますわ#nまあ、なんとかなるでしょ",
-   "en": "#Scale[1.0]#Speed[3.0]I shall strengthen the clothes.#nOh, it will work out somehow.",
+   "en": "#Scale[1.0]#Speed[3.0]I shall upgrade our costumes.#nOh, it will work out somehow.",
    "box": "tll"
   },
   {
@@ -1683,7 +1683,7 @@
   {
    "id": "tll:334",
    "jp": "#Scale[1.0]#Speed[3.0]服を強化しますわ#nまあ、なんとかなるでしょう…",
-   "en": "#Scale[1.0]#Speed[3.0]I shall strengthen the clothes.#nWell, it will work out... surely.",
+   "en": "#Scale[1.0]#Speed[3.0]I shall upgrade our costumes.#nWell, it will work out... surely.",
    "box": "tll"
   },
   {
@@ -1827,7 +1827,7 @@
   {
    "id": "tll:359",
    "jp": "#Scale[0.75]#Speed[0]重要文化財が無い区#nでは建物を建てたり壊したり#nできます#n色々有利な効果がありますよ",
-   "en": "#Scale[0.75]#Speed[0]In wards without a cultural#ntreasure, we may raise and#ndemolish buildings. They have#nvarious useful effects.",
+   "en": "#Scale[0.75]#Speed[0]In wards without a cultural#ntreasure, we may build and#ndemolish buildings. They have#nvarious useful effects.",
    "box": "tll"
   },
   {
@@ -1899,7 +1899,7 @@
   {
    "id": "tll:371",
    "jp": "#Scale[0.75]#Speed[0]重要文化財が無い区#nでは建物を建てたり壊したり#nできますわ！#nシブヤには無理ってことね！",
-   "en": "#Scale[0.75]#Speed[0]In wards without a cultural#ntreasure, we can raise and#ndemolish buildings! Which#nrules out Shibuya!",
+   "en": "#Scale[0.75]#Speed[0]In wards without a cultural#ntreasure, we can build and#ndemolish buildings! Which#nrules out Shibuya!",
    "box": "tll"
   },
   {

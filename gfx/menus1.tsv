@@ -819,6 +819,8 @@ b95d4e2948	57,154,60,12	copy:4310752061@121,211	Character	tag	at=54,143,69,25 si
 4310752061	137,192,12,8	fill:#e5e1df		tag
 4310752061	137,200,12,3	fill:#383838		tag
 4310752061	137,203,12,5	fill:#999999		tag
+4310752061	121,202,28,6	quad:#ffd14b/121,209/149,206/149,208/121,210		tag
+4310752061	121,202,28,6	quad:#4c3c1b/121,206.4/149,203.3/149,206.1/121,209.2		tag
 4310752061	44,199,62,24	none	Costume	tag	at=43,198,64,26 size=18 fill=#2c2a28 stroke=#999999:1.6,#2c2a28:1.2
 4310752061	219,197,16,12	copy:171,201		tag
 4310752061	235,197,16,12	copy:187,201		tag
@@ -901,7 +903,8 @@ e2fe33979e	128,96,128,24	clear	Change Equipment	menu	size=18 dy=-2 stroke= fill=
 40b9d4c2bc	0,84,69,28	clear	Income	menu	size=17 fill=#101010 stroke=#ffffff:2.5,#402828:1.8 at=2,84,46,28 minx=0.55
 40b9d4c2bc	69,0,71,28	clear	Building	menu	size=17 fill=#101010 stroke=#ffffff:2.5,#402828:1.8 at=70,0,54,28 size=13 minx=0.55
 40b9d4c2bc	69,28,71,28	clear	Dungeon	menu	size=17 fill=#101010 stroke=#ffffff:2.5,#402828:1.8 at=70,28,54,28 size=13 minx=0.55
-40b9d4c2bc	69,56,71,28	clear	EXP	menu	size=17 fill=#101010 stroke=#ffffff:2.5,#402828:1.8
+# the result cards draw this one only up to x 128 (seen in the game)
+40b9d4c2bc	69,56,71,28	clear	Experience	menu	size=17 fill=#101010 stroke=#ffffff:2.5,#402828:1.8 at=70,56,58,28 minx=0.4
 40b9d4c2bc	69,84,71,28	clear	Bonus	menu	size=17 fill=#101010 stroke=#ffffff:2.5,#402828:1.8
 40b9d4c2bc	140,28,52,28	clear	Strength	menu	size=14 fill=#101010 stroke=#ffffff:2.5,#402828:1.8 minx=0.55
 # Range icons: C(lose) M(iddle) L(ong) SP(ecial), black disc of the icon
@@ -2060,6 +2063,9 @@ d36a04ad08	180,15,104,28	none	Battle Skill	tag	size=19 fill=#2c2a28 stroke=#9999
 507d5a246d	11,125,116,21	none	Special Move	tag	fill=#a84850 stroke= size=17 align=l
 # Costume status panels: bare dots of the same phase (282 px lower) under title and labels
 dd6620364e	55,7,203,23	copy:55,286	Costume Status	window_title	size=20 at=55,5,203,29 fill=#4a2423 stroke=#ffffff:2,#4a2423:2
+# the spool's thread runs on to the title
+dd6620364e,93e12ccde9	55,16,28,9	quad:#55453d/55,22.4/82,16.4/82,18.2/55,24.4
+dd6620364e,93e12ccde9	230,16,28,10	quad:#55453d/230,16.4/258,23.6/258,25.6/230,18.2
 dd6620364e	9,39,44,26	copy:9,225	Attack	tag	at=9,39,50,22 size=14 minx=0.6 fill=#b81008 stroke=#ffffff:2,#584030:0.8
 dd6620364e	18,61,8,2	fill:#9b6c30		tag
 dd6620364e	28,61,8,2	fill:#9b6c30		tag
@@ -2172,6 +2178,10 @@ ece2334e31	228,56,8,2	fill:#e5e1df		tag
 ece2334e31	228,58,8,3	fill:#383838		tag
 ece2334e31	228,61,8,3	fill:#989898		tag
 ece2334e31	236,60,40,3	fill:#989898		tag
+ece2334e31	196,56,40,8	quad:#e5e1df/196,56/236,56/236,56.8/196,61.4		tag
+ece2334e31	196,56,40,8	quad:#989898/196,63.4/236,58.8/236,64/196,64		tag
+ece2334e31	196,56,40,8	quad:#383838/196,61.4/236,56.8/236,58.8/196,63.4		tag
+ece2334e31	280,62,4,23	quad:#383838/281.2,62/282.7,62/285.4,85/283.6,85		tag
 ece2334e31	196,63,88,22	none	Item	tag	at=200,61,76,26 size=18 fill=#2c201c stroke=#909090:1.5,#2c201c:1
 # Item tab in front
 e315bd40f9	98,57,4,1	copy:98,40		tag

@@ -14,6 +14,8 @@
                                                           script/keep_jp.txt line "id reason" (the one-command check)
     python -X utf8 tools/batches.py pairs bNNN ... --out FILE [--lang2 FIELD]   reviewer pairs file, +-2 context lines;
                                                           --lang2 also lists each entry's FIELD (the existing translation)
+    python -X utf8 tools/batches.py rest NAME [--size 260]   pairs files for every line of the script that no reviewed
+                                                          pairs file covers (then `review.py pairs NAME01 ...`)
     python -X utf8 tools/batches.py chapters [--synopsis docs/synopsis.md] [--out work/qa/story/chapters]
                                                           one story-pass file per chapter, in story order
     python -X utf8 tools/batches.py fit "text" [--box GROUP | --id ID]   width per line against that box's limit;
@@ -501,10 +503,55 @@ def reviewed(name):
     return f"work/review/{max(hits, key=len)}.txt" if hits else None
 
 
-def pairs(names, out, lang2=None):
-    """Reviewer pairs file: `>> id | JP` / EN for each batch entry, neighbours within 2 lines as context.
-    EN is the batch output until the script holds something newer: after a merge and fixes the output is old text."""
-    want, new = set(), {}
+def reviewed_ids():
+    """Every line that was a target (`>>`) of a pairs file whose review has a report."""
+    done = [p for p in (ROOT / "work/review").glob("*.txt.hashes") if Path(str(p)[:-len(".txt.hashes")] + ".md").exists()]
+    return {row[0] for p in done for row in read_tsv(p)}
+
+
+def unreviewed():
+    """([ids no line review covers], {id: the line it repeats}), counted from the script itself, not from the batches.
+    Two kinds need no review of their own: a line without a word in it (dots, marks, counting "1! 2! 3!!"), and a repeat
+    of a reviewed line, or of one in the list, with the same speaker, Japanese and English. In a scene, repeats
+    shorter than 7 letters depend on what goes on around them, so they are listed too."""
+    done, entries, first, left, same = reviewed_ids(), index(), {}, [], {}
+    plain = lambda text: TOKEN.sub("", text or "")
+
+    def alike(key):
+        e = entries[key]
+        if key.startswith("ev") and len(plain(e["jp"])) < 7:
+            return key
+        return e.get("speaker"), plain(e["jp"]), re.sub(r"\s+", " ", plain((e.get("en") or "").replace(NEWLINE, " ")))
+    for key in entries:
+        if key in done:
+            first.setdefault(alike(key), key)
+    for key, e in entries.items():
+        if key in done or not re.search("[ぁ-んァ-ヺ一-鿿々A-Za-zＡ-Ｚａ-ｚ]", re.sub("[っッ]", "", plain(e["jp"]))):
+            continue
+        if (twin := first.setdefault(alike(key), key)) == key:
+            left.append(key)
+        else:
+            same[key] = twin
+    return left, same
+
+
+def rest(name, size):
+    """Pairs files work/review/<name>NN.txt for the lines of unreviewed(), at most `size` in each, and <name>_same.tsv,
+    which records the line each repeat stands for."""
+    left, same = unreviewed()
+    review = ROOT / "work/review"
+    review.mkdir(parents=True, exist_ok=True)
+    for n in range(0, len(left), size):
+        pairs([], review / f"{name}{n // size + 1:02d}.txt", want=set(left[n:n + size]))
+    (review / f"{name}_same.tsv").write_text("".join(f"{k}\t{v}\n" for k, v in same.items()), encoding="utf-8", newline="\n")
+    print(f"{len(left)} lines to review, {len(same)} repeats in {name}_same.tsv")
+    return 0
+
+
+def pairs(names, out, lang2=None, want=()):
+    """Reviewer pairs file: `>> id | JP` / EN for each batch entry (and the ids of `want`), neighbours within 2 lines as
+    context. EN is the batch output until the script holds something newer: after a merge and fixes the output is old."""
+    want, new = set(want), {}
     for b in names:
         want |= {r[0] for r in read_tsv(TL / f"{b}.tsv")}
         made = max((f.stat().st_mtime for f in TL.glob(f"{b}.out.*")), default=0)
@@ -622,6 +669,11 @@ def main(argv):
         return fit(" ".join(args), box, key)
     if cmd == "chapters":
         return chapters(ROOT / opt(args, "--synopsis", "docs/synopsis.md"), ROOT / opt(args, "--out", "work/qa/story/chapters"))
+    if cmd == "rest":
+        size = int(opt(args, "--size", "260"))
+        if len(args) != 1:
+            sys.exit(__doc__)
+        return rest(args[0], size)
     if cmd == "pairs":
         out, lang2 = opt(args, "--out"), opt(args, "--lang2")
         if not out or not args:
