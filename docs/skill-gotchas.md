@@ -70,3 +70,5 @@
   answered No left every gallery scene on "no save data"). Look at the shots.
 - `references/translation.md` §Review: `qa_gate.py init` drops the verdict of a changed chapter, so run it before
   `review.py story`, or a fresh verdict is thrown away.
+- `references/graphics.md` §Voiced FMV: text behind a see-through speech bubble shows faintly through it: paint it out
+  inside the bubble too, and check every frame of each slide-in and fade, not one frame per line.

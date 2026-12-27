@@ -16,6 +16,7 @@ from pathlib import Path
 import keystone
 from PIL import Image
 
+import eboot
 import eboot_text
 import name_entry
 
@@ -33,6 +34,10 @@ SPINE_SCALE = 0.68               # the cards draw names at 0.62 or 0.7, and a li
 SPINE_ROOM, SPINE_SMALL = 80, 0.70 # line heights that fit above the card's gauge; longer names shrink by this
 
 TOKEN, DIGIT, DIGITS = 1, ord("0"), 75
+FIT = 3                          # in a format: the rest of the string is narrowed to FIT_UNITS
+# The ward panel's ruler, a hero's two names at scale 0.9: its box is 103 px = 137 units. 145 units of advance are 130
+# at that scale, and rounding each of 13 letters adds at most 6.
+FIT_UNITS = 145
 EXPANDED = 0x1000                # bytes of the expansion buffer; a string must fit in it
 
 
@@ -60,13 +65,14 @@ def hi_lo(addr):
 # TextSet calls this in place of 0x88A41EC(a0): a1 is the string, s0 must be too when it returns. Byte 2 + a letter
 # (made by SPINE) becomes that letter's sideways glyph, its height as the line height, and a line break. The heights
 # (the two digits of each #LineH) are summed first: over {limit}, #Scale goes before the first letter and the small
-# table is used.
+# table is used. Byte 3 (FIT) becomes #Width[f]: 1.00, or less when the letters after it are over {fit} units wide
+# (a two-byte character counts 26). It is always written, so that no width is left over from the string before.
 EXPAND = """
     move $t0, $a1
 scan:
     lbu $t1, 0($t0)
     beqz $t1, plain
-    sltiu $at, $t1, 3
+    sltiu $at, $t1, 4
     beqz $at, scan
     addiu $t0, $t0, 1
     addiu $t2, $zero, 1
@@ -122,10 +128,81 @@ copy:
     beq $t1, $t2, token
     addiu $t4, $zero, 2
     beq $t1, $t4, sideways
+    addiu $t4, $zero, 3
+    beq $t1, $t4, fit
     nop
     sb $t1, 0($t3)
     b copy
     addiu $t3, $t3, 1
+fit:
+    move $t4, $t0
+    move $t5, $zero
+    lui $t6, {advance_hi}
+    addiu $t6, $t6, {advance_lo}
+width:
+    lbu $t1, 0($t4)
+    beqz $t1, sum
+    sltiu $at, $t1, 0x81
+    bnez $at, narrow
+    sltiu $at, $t1, 0xa0
+    bnez $at, wide
+    sltiu $at, $t1, 0xe0
+    bnez $at, narrow
+    nop
+wide:
+    addiu $t5, $t5, 26
+    b width
+    addiu $t4, $t4, 2
+narrow:
+    addu $t8, $t6, $t1
+    lbu $t8, 0($t8)
+    addu $t5, $t5, $t8
+    b width
+    addiu $t4, $t4, 1
+sum:
+    addiu $t1, $zero, 0x23
+    sb $t1, 0($t3)
+    addiu $t1, $zero, 0x57
+    sb $t1, 1($t3)
+    addiu $t1, $zero, 0x69
+    sb $t1, 2($t3)
+    addiu $t1, $zero, 0x64
+    sb $t1, 3($t3)
+    addiu $t1, $zero, 0x74
+    sb $t1, 4($t3)
+    addiu $t1, $zero, 0x68
+    sb $t1, 5($t3)
+    addiu $t1, $zero, 0x5b
+    sb $t1, 6($t3)
+    addiu $t1, $zero, 0x2e
+    sb $t1, 8($t3)
+    addiu $t1, $zero, 0x5d
+    sb $t1, 11($t3)
+    slti $at, $t5, {over}
+    beqz $at, squeeze
+    addiu $t1, $zero, 0x31
+    sb $t1, 7($t3)
+    addiu $t1, $zero, 0x30
+    sb $t1, 9($t3)
+    sb $t1, 10($t3)
+    b copy
+    addiu $t3, $t3, 12
+squeeze:
+    addiu $t1, $zero, 0x30
+    sb $t1, 7($t3)
+    addiu $t6, $zero, {numerator}
+    divu $zero, $t6, $t5
+    mflo $t8
+    addiu $t6, $zero, 10
+    divu $zero, $t8, $t6
+    mflo $t4
+    mfhi $t8
+    addiu $t4, $t4, 0x30
+    sb $t4, 9($t3)
+    addiu $t8, $t8, 0x30
+    sb $t8, 10($t3)
+    b copy
+    addiu $t3, $t3, 12
 sideways:
     beqz $t9, letter
     nop
@@ -262,13 +339,15 @@ one:
 class Image1:
     """The ELF being patched. put() takes the bytes it expects to replace."""
 
-    def __init__(self, elf):
+    def __init__(self, elf, log=None):
         self.data = bytearray(elf)
+        self.log = log or eboot.Log()
 
     def put(self, at, expected, new):
         if bytes(self.data[at:at + len(expected)]) != expected or len(expected) != len(new):
             raise ValueError(f"the ELF does not hold the expected bytes at {at:x}")
         self.data[at:at + len(new)] = new
+        self.log.add(at, len(new), "engine-patch")
 
     def code(self, addr, original, new):
         self.put(offset(addr), struct.pack(f"<{len(original)}I", *original), new)
@@ -316,6 +395,15 @@ def advances():
             (line.split("\t")[:3] for line in (FONTS / "latin.tsv").read_text(encoding="utf-8").splitlines())}
 
 
+def fitted(text, scale):
+    """(width factor in hundredths, pen steps in units) of `text` after a FIT byte, as EXPAND and the pen do it."""
+    table = advances()
+    steps = [26 if len(c.encode("cp932")) == 2 else table[ord(c)] for c in text]
+    total = sum(steps)
+    width = 100 if total <= FIT_UNITS else 100 * FIT_UNITS // total
+    return width, sum(int(s * scale * width / 100 + 0.5) for s in steps)
+
+
 def glyph_index(data, code):
     for i in range(struct.unpack_from("<H", data, FONT + 4)[0]):
         lo, hi, first = struct.unpack_from("<HHI", data, FONT + 0x20 + 8 * i)
@@ -326,6 +414,7 @@ def glyph_index(data, code):
 
 def install_font(image, pool):
     data = image.data
+    image.log.add(RECORDS + 8 * FREED_GLYPH, 8 * (GLYPHS - FREED_GLYPH), "freed-kanji-records")
     geta = bytes(data[RECORDS + 8 * glyph_index(data, GETA):][:8])
     for i in range(FREED_GLYPH, GLYPHS):
         data[RECORDS + 8 * i:RECORDS + 8 * i + 8] = geta
@@ -336,7 +425,9 @@ def install_font(image, pool):
         at = pool.add(bitmap)
         if code > 0xFF:
             width = advance + 4      # the game moves the pen by width - 4 after a two-byte character
-        struct.pack_into("<BBHI", data, RECORDS + 8 * glyph_index(data, code), width, 30, len(bitmap), at - BITMAPS)
+        record = RECORDS + 8 * glyph_index(data, code)
+        struct.pack_into("<BBHI", data, record, width, 30, len(bitmap), at - BITMAPS)
+        image.log.add(record, 8, "letter-record")
 
 
 def install_spine(image, pool):
@@ -359,13 +450,14 @@ def token(index):
     return bytes((TOKEN, DIGIT + index // DIGITS, DIGIT + index % DIGITS))
 
 
-def install(elf, strings=(), moved=None):
+def install(elf, strings=(), moved=None, log=None):
     """(patched ELF, pool bytes left). token(i) in any string the game draws then reads as strings[i] (raw bytes).
     `moved` {file offset in eboot_text.MOVED: raw}: strings the code reads from a longer copy instead."""
     if len(elf) != 0x47A7C4:
         raise ValueError("not the decrypted EBOOT of this game")
-    image = Image1(elf)
+    image = Image1(elf, log)
     pool = Pool(image.data)
+    image.log.add(pool.at, pool.end - pool.at, "pool")
     if glyph_index(image.data, FREED_CODE) != FREED_GLYPH:
         raise ValueError("the font is not laid out as expected")
     install_font(image, pool)
@@ -381,7 +473,9 @@ def install(elf, strings=(), moved=None):
     at["buffer"] = pool.add(bytes(EXPANDED + 16), 64)
     addresses = [pool.add(raw + b"\0") + BASE for raw in strings]
     at["table"] = pool.add(struct.pack(f"<{len(addresses)}I", *addresses), 16)
-    names = {"room": EXPANDED - 1, "limit": SPINE_ROOM + 1}
+    image.log.tokens = at["table"]
+    names = {"room": EXPANDED - 1, "limit": SPINE_ROOM + 1, "fit": FIT_UNITS, "over": FIT_UNITS + 1,
+             "numerator": 100 * FIT_UNITS}
     for name, off in at.items():
         names[name + "_hi"], names[name + "_lo"] = hi_lo(off + BASE)
 

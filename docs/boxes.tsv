@@ -15,7 +15,7 @@ area_value	px	143	work/qa/shots/boxes/area.png	lines=1 scale=0.9 building and du
 area_menu	px	179	work/qa/shots/boxes/area.png	lines=1 scale=0.75 command rows of the area panel; a dungeon's name and elf:3933fc share one
 area_help	px	212	work/qa/shots/boxes/area_money.png	lines=2 scale=0.8 yellow field of the area commands
 area_money	px	138	work/qa/shots/boxes/area_money.png	lines=2 scale=0.9 rows with a price behind them; the two answers have 90 px each
-hero_name	px	56	work/qa/shots/boxes/area.png	lines=1 scale=0.9 one of the two names on the owner line; a pair must fit area_owner (tests/test_translate.py)
+hero_name	px	56	work/qa/shots/boxes/area.png	lines=1 scale=0.9 one of the two names on the owner line; a random pair must fit area_owner, a typed pair is narrowed into it (engine.FIT, tests/test_translate.py)
 character	px	77	work/qa/shots/boxes/equip.png	lines=1 scale=0.75 name between the two arrows; sideways on a card 8-9 letters fit (docs/polish.md)
 equipment	px	106	work/qa/shots/boxes/battle_change.png	lines=1 scale=0.7 outfit list in battle, the tightest; status page 110 px at 0.68
 board	px	215	work/qa/shots/boxes/shop_items.png	lines=3 scale=0.8 green board: costumes, items, skills

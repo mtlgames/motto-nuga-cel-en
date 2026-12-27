@@ -25,7 +25,7 @@ SFO = "/PSP_GAME/PARAM.SFO"
 PIC1 = "/PSP_GAME/PIC1.PNG"
 
 
-def replacements(edit=None, patch_elf=None, patch_sfo=None, patch_pic=None):
+def replacements(edit=None, patch_elf=None, patch_sfo=None, patch_pic=None, log=None):
     """{path on disc: new bytes} for every archive and the EBOOT, each one rebuilt from its parts.
 
     edit(archive name, path, leaf) returns new bytes for a leaf or None (path: member id, then CLC2 ids and
@@ -62,18 +62,28 @@ def replacements(edit=None, patch_elf=None, patch_sfo=None, patch_pic=None):
         if patch_pic:
             out[PIC1] = patch_pic(read(PIC1))
     for name, (old, new) in layouts.items():
-        elf = eboot.set_layout(elf, name, old, new)
-    elf = eboot.set_copies(elf, was, now)
-    out[EBOOT] = eboot.pack(original, patch_elf(elf) if patch_elf else elf)
+        elf = eboot.set_layout(elf, name, old, new, log)
+    elf = eboot.set_copies(elf, was, now, log)
+    elf = patch_elf(elf) if patch_elf else elf
+    out[EBOOT] = eboot.pack(original, elf)
+    if log:
+        log.built = log.text(eboot.decrypt(original), elf)
     return out
 
 
-def build(out=OUT, edit=None, patch_elf=None, patch_sfo=None, patch_pic=None, files=None):
+def writes_of(iso):
+    """Where build() leaves the ELF writes of the image `iso`."""
+    return Path(f"{iso}.writes")
+
+
+def build(out=OUT, edit=None, patch_elf=None, patch_sfo=None, patch_pic=None, files=None, log=None):
     """`files` {path on disc: bytes}: whole files that change beside the archives (the movies)."""
     check_rom.check()
     out = Path(out)
     out.parent.mkdir(parents=True, exist_ok=True)
-    iso9660.patch(str(ROM), str(out), replacements(edit, patch_elf, patch_sfo, patch_pic) | (files or {}))
+    iso9660.patch(str(ROM), str(out), replacements(edit, patch_elf, patch_sfo, patch_pic, log) | (files or {}))
+    if log:
+        writes_of(out).write_text(log.built, encoding="utf-8", newline="\n")
     return out
 
 
@@ -110,9 +120,10 @@ if __name__ == "__main__":
     import gfx
     import movies
     import pic1
-    edit,patch_elf, patch_sfo = text.apply(english, english=True)
+    log = eboot.Log()
+    edit, patch_elf, patch_sfo = text.apply(english, english=True, log=log)
     draw, todo, done = gfx.editor()
-    path = build(args.out or OUT, both(edit, draw), patch_elf, patch_sfo, pic1.redraw, movies.patches())
+    path = build(args.out or OUT, both(edit, draw), patch_elf, patch_sfo, pic1.redraw, movies.patches(), log)
     if left := sorted(set(todo) - set(done)):
         sys.exit(f"graphics in gfx/ that are in no archive: {left}")
     print(f"built {path} ({path.stat().st_size} bytes, {len(english)} strings and {len(done)} textures in English)")

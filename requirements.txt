@@ -1,4 +1,6 @@
 # pip install -r requirements.txt
+# Not from pip: FFmpeg with libx264 as `ffmpeg` on PATH (tools/movies.py, the build).
+opencv-python-headless   # tools/movies.py (build)
 pyeboot==0.3.0    # decrypt and re-sign EBOOT.BIN (build)
 keystone-engine   # tools/engine.py assembles its code patches (build)
 numpy             # tools/art2.py

@@ -3,7 +3,8 @@
     python -X utf8 tools/movies.py build [NAME ...]      work/movies/<hash>.pmf (cached; build.py takes them from here)
     python -X utf8 tools/movies.py sheet NAME OUT.png T [T ...]   frames at T seconds, original left, English right
     python -X utf8 tools/movies.py strip OUT.png          the staff roll in Japanese beside English, as one long picture
-    python -X utf8 tools/movies.py check                  every movie keeps its size, packs and audio, and decodes
+    python -X utf8 tools/movies.py check [ISO]            every movie (those in ISO, else the built ones) keeps its
+                                                          size, packs and audio, and its pictures are the English ones
 
 A movie is a 0x800 byte PSMF header and MPEG-PS packs of 2048 bytes: H.264 Main@2.1, 480x272, 29.97 fps, in groups of
 pictures that open with an index packet (0xBF), and ATRAC3plus audio. Only the groups with a changed frame are encoded
@@ -292,12 +293,192 @@ def core(frame, rect, kind):
 GROW = {"outline": 9,"white": 9, "dark": 3, "card": 5}
 
 
+BEIGE, PINK = (213, 202, 166), (236, 190, 181)      # the fills of 0003's speech bubbles and burst bubble
+
+
+def bubble(frame, colour, size=None):
+    """(mask, right edge, top, (width, height)) of the bubble of fill `colour`, holes filled, or None. `size`: the
+    bubble's own, so that only a whole one, or one coming in from the left, counts."""
+    near = (np.abs(frame.astype(np.int16) - colour).max(2) < 28).astype(np.uint8)
+    near = cv2.morphologyEx(near, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
+    count, labels, stats, _ = cv2.connectedComponentsWithStats(near)
+    for i in sorted(range(1, count), key=lambda i: -stats[i, cv2.CC_STAT_AREA]):
+        x, y, w, h, area = (int(v) for v in stats[i])
+        if area < 1500:
+            break
+        if size and not (h >= 0.75 * size[1] and (w >= 0.9 * size[0] or x <= 2)):
+            continue
+        outline, _ = cv2.findContours((labels == i).astype(np.uint8), cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+        mask = np.zeros((H, W), np.uint8)
+        cv2.drawContours(mask, outline, -1, 1, cv2.FILLED)
+        return mask, x + w, y, (w, h)
+
+
+class Fixed:
+    """Text of 0003: the frames it is in, first and last, are set by hand, so that no two lines at one place share a
+    frame and no frame of a fade keeps the Japanese. The Japanese is painted out in every one of them; only how
+    strong the English is comes from measuring the frame."""
+
+    def __init__(self, frames, ref, rect, draw, behind=(), glitch=()):
+        self.first, self.last = frames
+        self.ref, self.rect, self.draw = ref, rect, draw
+        self.behind, self.glitch = behind, glitch       # bubbles [(first, last, colour)] in front of this text
+
+    def cover(self, frame, i):
+        """The bubbles that lie over this text in frame i."""
+        out = np.zeros((H, W), np.uint8)
+        for first, last, colour in self.behind:
+            if first <= i <= last and (found := bubble(frame, colour)):
+                out |= found[0]
+        return cv2.dilate(out, np.ones((5, 5), np.uint8)) > 0
+
+
+class Caption(Fixed):
+    """A white caption with a black edge at the foot of the picture."""
+
+    def japanese(self, frames):
+        """(frame number, the letters' pixels, the area to paint out around them) of every frame the line is in."""
+        letters = core(frames[self.ref], self.rect, "outline")
+        mask = cv2.dilate(letters, np.ones((GROW["outline"],) * 2, np.uint8))
+        for i in range(self.first, self.last + 1):
+            if i not in self.glitch:
+                yield i, (letters > 0) & ~self.cover(frames[i], i), mask
+
+    def apply(self, frames, new, changed):
+        letters = core(frames[self.ref], self.rect, "outline")
+        mask = cv2.dilate(letters, np.ones((GROW["outline"],) * 2, np.uint8))
+        if not letters.sum():
+            raise ValueError(f"no letters at frame {self.ref} in {self.rect}")
+        key = letters > 0
+        layer = np.zeros((H, W, 4), np.float32)
+        self.draw(layer)
+
+        def detail(frame):
+            return frame.astype(np.float32) - cv2.inpaint(frame, mask, 3, cv2.INPAINT_TELEA)
+
+        want = detail(frames[self.ref])
+        alpha = 0.0
+        for i in range(self.first, self.last + 1):
+            covered = self.cover(frames[i], i)
+            seen = key & ~covered
+            if seen.sum() > 100 and i not in self.glitch:     # else: as strong as the frame before
+                share = float((detail(frames[i])[seen] * want[seen]).sum() / (want[seen] ** 2).sum())
+                alpha = min(max(share, 0.0), 1.0)
+            erase = mask
+            if i in self.glitch:        # the picture tears and the letters jump: the whole line goes
+                x0, y0, x1, y1 = self.rect
+                erase = mask.copy()
+                erase[y0:y1, x0:x1] = 1
+            clean = cv2.inpaint(new[i].copy(), erase | covered.astype(np.uint8), 3, cv2.INPAINT_TELEA)
+            drawn = over(clean, layer, alpha)
+            if covered.any():
+                # the bubbles are a little see-through: inside one, paint out the Japanese from the bubble's own
+                # colour (nothing from outside it) and let the English show through as faintly
+                inner = cv2.erode(covered.astype(np.uint8), np.ones((7, 7), np.uint8))
+                flat = np.where(covered[..., None], new[i], np.median(frames[i][covered], axis=0).astype(np.uint8))
+                under = over(cv2.inpaint(flat, erase & inner, 3, cv2.INPAINT_TELEA), layer, alpha * 0.2)
+                drawn = np.where(inner[..., None] > 0, under, np.where(covered[..., None], new[i], drawn))
+            new[i] = drawn
+            changed[i] = True
+
+
+class Bubble(Fixed):
+    """Dark text on a bubble that comes in from the left, stands and fades: it moves as the bubble's edge does."""
+
+    def __init__(self, frames, ref, rect, draw, colour):
+        super().__init__(frames, ref, rect, draw)
+        self.colour = colour
+
+    def places(self, frames):
+        """{frame: (dx, dy)} from where the bubble's edge is (it comes in level). A faded bubble is not found: the
+        text stays where it was last; before the first one found it moves on as between the first two."""
+        home = bubble(frames[self.ref], self.colour)
+        found = {}
+        for i in range(self.first, self.last + 1):
+            if at := bubble(frames[i], self.colour, home[3]):
+                found[i] = at[1] - home[1], 0
+        first, second = sorted(found)[:2]
+        step = found[second][0] - found[first][0]
+        seen = {i: at for i, near in found.items() if (at := self.lettering(frames, i, near))}
+        out, last = {}, None
+        for i in range(self.first, self.last + 1):
+            if i in found:
+                out[i] = last = seen.get(i, found[i])
+            elif i < first:
+                out[i] = found[first][0] - step * (first - i), 0
+            else:
+                out[i] = last
+        for i in range(min(seen) - 1, self.first - 1, -1):     # coming in, mostly off the picture: as high as next
+            out[i] = out[i][0], out[i + 1][1]
+        return out
+
+    def lettering(self, frames, i, near):
+        """Where the letters themselves are, within 40 pixels of where the bubble puts them (the burst bubble's edge
+        shakes while its text does not), or None."""
+        x0, y0, x1, y1 = self.rect
+        tpl = core(frames[self.ref], self.rect, "dark")[y0:y1, x0:x1].astype(np.float32)
+        ys, xs = np.nonzero(tpl)
+        tpl = tpl[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
+        x0, y0 = x0 + int(xs.min()), y0 + int(ys.min())
+        pad, reach = W, 40
+        dark = np.pad(core(frames[i], (0, 0, W, H), "dark").astype(np.float32), ((0, 0), (pad, pad)))
+        left, top = x0 + near[0] - reach + pad, y0 + near[1] - reach
+        if left < 0 or top < 0:
+            return None
+        window = dark[top:top + tpl.shape[0] + 2 * reach, left:left + tpl.shape[1] + 2 * reach]
+        if window.shape[0] < tpl.shape[0] or window.shape[1] < tpl.shape[1]:
+            return None
+        _, score, _, (x, y) = cv2.minMaxLoc(np.nan_to_num(cv2.matchTemplate(window, tpl, cv2.TM_CCOEFF_NORMED),
+                                                          posinf=0, neginf=0))
+        return (near[0] + x - reach, near[1] + y - reach) if score > 0.5 else None
+
+    def japanese(self, frames):
+        letters = core(frames[self.ref], self.rect, "dark")
+        mask = cv2.dilate(letters, np.ones((GROW["dark"],) * 2, np.uint8))
+        for i, (dx, dy) in self.places(frames).items():
+            move = np.float32([[1, 0, dx], [0, 1, dy]])
+            key, m = (cv2.warpAffine(a, move, (W, H), flags=cv2.INTER_NEAREST) for a in (letters, mask))
+            yield i, key > 0, m
+
+    def apply(self, frames, new, changed):
+        letters = core(frames[self.ref], self.rect, "dark")
+        x0, y0, x1, y1 = self.rect
+        faint = np.zeros((H, W), np.uint8)      # the soft edges of the letters too
+        faint[y0:y1, x0:x1] = frames[self.ref][y0:y1, x0:x1].max(2) < 185
+        mask = cv2.dilate(faint, np.ones((5, 5), np.uint8))
+        if not letters.sum():
+            raise ValueError(f"no letters at frame {self.ref} in {self.rect}")
+        ring = cv2.dilate(letters, np.ones((9, 9), np.uint8)) & ~cv2.dilate(letters, np.ones((3, 3), np.uint8)) & 1
+        layer = np.zeros((H, W, 4), np.float32)
+        self.draw(layer)
+
+        def contrast(i, dx, dy):
+            move = np.float32([[1, 0, dx], [0, 1, dy]])
+            ink, around = (cv2.warpAffine(m, move, (W, H), flags=cv2.INTER_NEAREST) > 0 for m in (letters, ring))
+            if ink.sum() < 8:
+                return None
+            grey = cv2.cvtColor(frames[i], cv2.COLOR_RGB2GRAY)
+            return float(np.median(grey[around])) - float(grey[ink].mean())
+
+        full = contrast(self.ref, 0, 0)
+        for i, (dx, dy) in self.places(frames).items():
+            move = np.float32([[1, 0, dx], [0, 1, dy]])
+            m = cv2.warpAffine(mask, move, (W, H), flags=cv2.INTER_NEAREST)
+            if not m.any():
+                continue
+            now = contrast(i, dx, dy)
+            alpha = 1.0 if now is None else min(max(now / full, 0.0), 1.0)
+            clean = cv2.inpaint(new[i].copy(), m, 3, cv2.INPAINT_TELEA)
+            new[i] = over(clean, layer, alpha, (dx, dy))
+            changed[i] = True
+
+
 class Text:
     """One stretch of text: where the Japanese is in frame `ref` and what replaces it."""
 
-    def __init__(self, t0, t1, ref, rect, kind, draw, slides=False, window=None):
+    def __init__(self, t0, t1, ref, rect, kind, draw, slides=False):
         self.t0, self.t1, self.ref, self.rect, self.kind = t0, t1, ref, rect, kind
-        self.draw, self.slides, self.window = draw, slides, window
+        self.draw, self.slides = draw, slides
 
     def apply(self, frames, new, changed):
         ref = round(self.ref * RATE)
@@ -310,8 +491,6 @@ class Text:
         places = self.track(frames, ref) if self.slides else {
             i: (0, 0) for i in range(max(round((self.t0 - 0.7) * RATE), 0),
                                      min(round((self.t1 + 0.7) * RATE), len(frames)))}
-        if self.window:
-            places = {i: p for i, p in places.items() if self.window[0] * RATE <= i <= self.window[1] * RATE}
         key = letters > 0
 
         def detail(frame, m):
@@ -432,20 +611,24 @@ def texts(name):
         out.append(Text(49.4, 53.6, 52.0, (140, 140, 242, 180), "card",
                         card([(english[2], 144, 146, 10), (english[3], 144, 159, 10), (english[4], 144, 173, 10)])))
     if name == "0003":
-        for t0, t1, place, japanese, english in table:
-            t0, t1 = float(t0), float(t1)
-            ref = (t0 + t1) / 2
-            if place == "caption":
-                ref = {"惨": 44.0, "う": 50.0}.get(japanese[0], ref)
-                out.append(Text(t0, t1, ref, (40, 238, 442, 268), "outline", caption(english)))
-            elif japanese.startswith("おい、"):
-                out.append(Text(t0, t1, 37.0, (170, 208, 326, 232), "dark", spoken(english, 247, 219)))
-            elif japanese.startswith("おい"):
-                out.append(Text(t0, t1, 41.5, (214, 208, 280, 232), "dark", spoken(english, 246, 219)))
-            else:
-                out.append(Text(t0, t1, 47.2, (134, 196, 322, 224), "dark", spoken(english, 227, 210, 18, 170),
-                                slides=True, window=(45.8, 49.0)))
+        captions = [r[4] for r in table if r[2] == "caption"]
+        spoken_by = [r[4] for r in table if r[2] != "caption"]
+        if (len(captions), len(spoken_by)) != (len(SHOWN), 3):
+            raise ValueError("movies/0003.tsv does not have the lines the frame ranges are for")
+        bubbles = [(1072, 1154, BEIGE), (1219, 1264, BEIGE), (1402, 1455, PINK)]
+        for english, (frames, ref) in zip(captions, SHOWN):
+            out.append(Caption(frames, ref, (40, 238, 442, 268), caption(english), bubbles,
+                               glitch=range(1402, 1408)))
+        for english, (first, last, colour), ref, rect, draw in zip(
+                spoken_by, bubbles, (1109, 1244, 1415), ((156, 208, 340, 232), (204, 208, 290, 232), (130, 197, 334, 225)),
+                (lambda e: spoken(e, 247, 219), lambda e: spoken(e, 246, 219), lambda e: spoken(e, 227, 210, 18, 170))):
+            out.append(Bubble((first, last), ref, rect, draw(english), colour))
     return out
+
+
+# the captions of 0003 in order: (first and last frame they show in, a frame where the Japanese shows whole)
+SHOWN = [((99, 232), 150), ((253, 379), 307), ((409, 609), 502), ((649, 824), 727), ((835, 947), 884),
+         ((956, 1094), 1019), ((1159, 1244), 1195), ((1270, 1407), 1319), ((1461, 1554), 1499)]
 
 
 # ---- the staff roll
@@ -716,9 +899,58 @@ def patches():
     return {ON_DISC.format(name): build(name) for name in NAMES}
 
 
-def problems(name):
-    """What differs from the original's layout."""
-    old, new = original(name), build(name)
+def on_iso(iso, name):
+    """The movie as the image `iso` holds it."""
+    import iso9660
+    with open(iso, "rb") as f:
+        lba, size = next((lba, size) for p, lba, size, _ in iso9660.listing(f) if p == ON_DISC.format(name))
+        f.seek(lba * 2048)
+        return f.read(size)
+
+
+def runs(numbers):
+    """"3, 7-9" for [3, 7, 8, 9]."""
+    out = []
+    for i in numbers:
+        if out and i == out[-1][1] + 1:
+            out[-1][1] = i
+        else:
+            out.append([i, i])
+    return ", ".join(str(a) if a == b else f"{a}-{b}" for a, b in out)
+
+
+def shows_original(old, new, seen):
+    """Frames of `seen` (decoded) that are nearer the Japanese than the English render, where the two differ."""
+    bad = []
+    for i, (was, want, got) in enumerate(zip(old, new, seen)):
+        differ = np.abs(want.astype(np.int16) - was).max(2) > 60
+        if differ.sum() > 40:
+            got = got[differ].astype(np.int16)
+            if np.abs(got - want[differ]).mean() >= np.abs(got - was[differ]).mean():
+                bad.append(i)
+    return bad
+
+
+def japanese_left(lines, old, seen):
+    """Frames of `seen` in which a line's Japanese letters still stand: what stands out from their surroundings in the
+    original frame stands out the same way. Measured on the frame itself, so a faded line counts too."""
+    bad = set()
+    for line in lines:
+        for i, key, mask in line.japanese(old):
+            if key.sum() < 60:
+                continue
+            was, got = (f.astype(np.float32) - cv2.inpaint(f, mask, 3, cv2.INPAINT_TELEA) for f in (old[i], seen[i]))
+            was, got = was[key], got[key]
+            power = float((was * was).sum())
+            if power / was.size > 12 ** 2 and float((got * was).sum()) / power > 0.6:
+                bad.add(i)
+    return sorted(bad)
+
+
+def problems(name, candidate=None):
+    """What is wrong with `candidate` (the built movie when None): its layout against the original's, and its
+    decoded pictures against the English render and the Japanese."""
+    old, new = original(name), build(name) if candidate is None else candidate
     a, bad = packs(old), []
     if len(old) != len(new) or old[:HDR] != new[:HDR]:
         return ["size or header differ"]
@@ -727,8 +959,14 @@ def problems(name):
         bad.append("GOPs differ")
     if any(x[:14] != y[:14] or (any(s == 0xBD for s, *_ in i) and x != y) for (x, i), (y, _) in zip(a, b)):
         bad.append("a clock or an audio pack changed")
-    if len(decode(new)) != sum(n for *_, n in gops(a)):
-        bad.append("frames are missing")
+    seen = decode(new)
+    if len(seen) != sum(n for *_, n in gops(a)):
+        return bad + ["frames are missing"]
+    frames, english, _ = render(name, old)
+    if wrong := shows_original(frames, english, seen):
+        bad.append(f"{len(wrong)} frames show the original where the English belongs: {runs(wrong)}")
+    if name == "0003" and (wrong := japanese_left(texts(name), frames, seen)):
+        bad.append(f"Japanese letters still show in frames {runs(wrong)}")
     return bad
 
 
@@ -739,7 +977,7 @@ def main(argv):
             print(name, len(build(name)), "bytes")
         return 0
     if cmd == "check":
-        bad = [f"{name}: {p}" for name in NAMES for p in problems(name)]
+        bad = [f"{name}: {p}" for name in NAMES for p in problems(name, on_iso(args[0], name) if args else None)]
         print("\n".join(bad + [f"movies: {len(NAMES)}, {len(bad)} problems"]))
         return bool(bad)
     if cmd == "sheet":

@@ -1,0 +1,16 @@
+# Japanese-looking bytes tools/verify.py may find in the built ELF, each with why it is there.
+# first	last (file offsets of the decrypted ELF, inclusive)	reason
+287794	3689FF	names of the sound effects' source files, in UTF-8: a developer's list the game never draws
+D957B	D957B	compressed pixels of the ELF's copies of menu textures that happen to decode
+100233	100233	compressed pixels of the ELF's copies of menu textures that happen to decode
+10B39B	10B39B	compressed pixels of the ELF's copies of menu textures that happen to decode
+130042	130042	compressed pixels of the ELF's copies of menu textures that happen to decode
+158156	158156	compressed pixels of the ELF's copies of menu textures that happen to decode
+16755F	16755F	compressed pixels of the ELF's copies of menu textures that happen to decode
+229231	229231	binary data that happens to decode
+23B22A	23B22A	binary data that happens to decode
+263E52	263E52	binary data that happens to decode
+36B555	36E11C	binary tables between the sound list and the font that happen to decode
+398180	398180	a table of floating-point numbers
+478D0A	478DD4	a table of floating-point numbers
+479848	479848	floating-point numbers beside the battle bar's names

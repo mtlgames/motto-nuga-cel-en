@@ -4,6 +4,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 8. QA in the emulator is next (phases 0-7 done 2026-12-27). Last build: all text, graphics and movie text
   in English.
+- **Done (phase 7 review, 2026-12-27):** the five Important findings are fixed. (1) Typed names are narrowed into the
+  ward panel's ruler line (`engine.FIT`). (2) The prologue's captions and bubbles have hand-set frame ranges and follow
+  the bubbles (`movies.py`, `SHOWN`); `movies.py check ISO` decodes the image's movies and fails on Japanese or the
+  original. (3, 4) `tools/verify.py` reads the image back: write log, every leaf, every string at its place, Japanese
+  scan with reasons (`tools/jp_known.tsv`); `check_phase7.py` runs it. (5) OpenCV is in `requirements.txt`, FFmpeg is
+  documented, a fresh venv builds the same ISO. The review's one Minor note (long narration lines are small) is open:
+  `docs/notes/review-minors.md`.
 - **Done (phase 7):** `docs/polish.md` is ticked. Name entry types Latin letters, two to a cell (`tools/name_entry.py`);
   long names on battle cards are drawn smaller; `tools/movies.py` re-encodes movies 0002-0005 with the English of
   `movies/`; the wording notes are applied; square brackets are linted. `tools/check_phase7.py` runs `check.py`, the

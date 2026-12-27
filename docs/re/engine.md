@@ -70,7 +70,8 @@ Six two-byte cells at 0x99A3E90, three per name, cursor halfword at 0x99A3E88, p
 kanji, 2 Latin, 3 digits), joined name at 0x99A3EA0. Writer 0x882D3AC, inline delete 0x882D548, joiner 0x882E14C(first
 cell, last cell). The patch puts one-byte letters into half cells (6 letters a name), deletes one letter at a time,
 opens and stays on the Latin page. `#Swap[0]` is cells 0-2, which now hold the given name (D17). The ward panel's ruler
-format is at file offset 0x393DD0. A character's experience is at work + 0x154 + 0x124 x n (work = `*0x999EF3C`).
+format is at file offset 0x393DD0; byte 3 before its two names (`engine.FIT`) becomes `#Width[f]`, 1.00 or less, so
+that any typed pair fits the 103 px line (verified: `@@@@@@ MMMMMM` and six Ws twice). A character's experience is at work + 0x154 + 0x124 x n (work = `*0x999EF3C`).
 
 A sideways name whose line heights pass `SPINE_ROOM` gets `#Scale` and the small `#LineH` table (`EXPAND`).
 

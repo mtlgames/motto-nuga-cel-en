@@ -43,6 +43,28 @@ def _convert(data, call):
         return dst.read_bytes()
 
 
+class Log:
+    """Where the build writes in the decrypted ELF: every writer says so at the site, and tools/verify.py fails on a
+    changed byte no writer declared. `tokens`: file offset of the engine's string table."""
+
+    def __init__(self):
+        self.spans, self.tokens = [], None
+
+    def add(self, at, size, by):
+        self.spans.append((at, at + size, by))
+
+    def text(self, original, built):
+        """The log as romdiff.py --writes reads it: OFFSET ORIG_HEX NEW_HEX writer, overlapping spans as one."""
+        merged = []
+        for lo, hi, by in sorted(self.spans):
+            if merged and lo < merged[-1][1]:
+                merged[-1][1] = max(merged[-1][1], hi)
+            else:
+                merged.append([lo, hi, by])
+        lines = [f"{lo:X} {original[lo:hi].hex()} {built[lo:hi].hex()} {by}" for lo, hi, by in merged if hi > lo]
+        return "".join(line + "\n" for line in ([f"# tokens {self.tokens:X}"] if self.tokens else []) + lines)
+
+
 def decrypt(data):
     return _convert(data, pyeboot.decrypt)
 
@@ -51,7 +73,7 @@ def sign(elf):
     return _convert(elf, lambda src, dst: pyeboot.sign(src, dst, "1"))
 
 
-def set_layout(elf, name, old, new):
+def set_layout(elf, name, old, new, log=None):
     """`elf` with archive `name`'s member rows moved from the header table `old` [(id, sectors)] to `new`."""
     at = elf.index(name.encode() + b"\0", DIRECTORY)
     count, _, first = struct.unpack_from("<III", elf, at + 0x40)
@@ -64,6 +86,8 @@ def set_layout(elf, name, old, new):
         if struct.unpack_from("<II", elf, row) != (was, sectors):
             raise ValueError(f"{name}: the EBOOT row of member {ident} does not match the archive header")
         struct.pack_into("<II", out, row, start, grown)
+        if log:
+            log.add(row, 8, f"row-{name}")
         was, start = was + sectors, start + grown
     return bytes(out)
 
@@ -78,7 +102,7 @@ def embedded(elf):
     return out
 
 
-def set_copies(elf, old, new):
+def set_copies(elf, old, new, log=None):
     """`elf` with its own copies of archive members following the archives. `old` and `new` are {(archive number,
     member id): gzip stream}; the copies are packed again into the block they had, and their pointers moved."""
     rows = embedded(elf)
@@ -98,6 +122,10 @@ def set_copies(elf, old, new):
     out[COPIES:COPIES_END] = block + bytes(COPIES_END - COPIES - len(block))
     for row, _, _, at in rows:
         struct.pack_into("<I", out, row + 4, COPIES + moved[at] + BASE)
+        if log:
+            log.add(row + 4, 4, "copy-pointer")
+    if log:
+        log.add(COPIES, COPIES_END - COPIES, "copies")
     return bytes(out)
 
 

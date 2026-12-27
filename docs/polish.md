@@ -16,6 +16,9 @@ Engine and layout work to finish before phase 8 reviews final text. Tick a line 
       roll seen in the game.
 - [x] Movie 0003 (voiced): speakers are in the header of `movies/0003.tsv`; every line has 1 s or more and at most 12
       letters a second.
+- [x] Movie 0003, the burst bubble over the last two captions: no Japanese in the slide-ins or fades, no two captions
+      at once, captions stay behind the see-through bubbles. Frames 1407-1456 decoded and the change seen in the game.
+- [x] Ward panel: the widest names that can be typed are narrowed into the ruler line (`engine.FIT`); seen in the game.
 - [x] Wording: the open notes of `docs/notes/review-minors.md` applied, their chapters story-reviewed again.
 - [x] Formation screen: dungeon name and "Explore!" stay apart. Status screen: "Costume Skill" ran under the skill's
       name; narrowed.

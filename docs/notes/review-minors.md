@@ -60,3 +60,8 @@ gone), 435, 467, 525, 607, story102:27, 43, 134, 195-197, 228, 238, 254, 273, 27
 | OriginChara: Chick Rusher, Windmill Rex, Unit Beta, Unit Gamma, Grass Dan-Go | the full forms pass the 77 px of the list |
 | tll:202 | the Japanese names costumes only, although the page also crafts items |
 | ev2:429, ev6:199, ev7:86, ev8:126, ev12:258, ev14:239, ev14:583, ev16:386-388, ev20:264, ev21:85, ev21:96, ev22:211, ev24:113, ev32:205, ev37:257, ev54:77, ev59:77, ev55:143, ev60:143, ev57:238, ev83:154, ev86:82, ev87:84, ev95:171, ev111:76, ev197:87, ev211:80, ev218:109, ev234:199 | taste: the line is right, in voice and clear; the chapter was passed with it |
+
+## Open: movie text (phase 7 review)
+
+- `movies/0003.tsv`: the two longest narration lines are drawn at 15 px and squeezed to the width; they could be two
+  larger lines, broken at a phrase (`movies.py`, `caption`).

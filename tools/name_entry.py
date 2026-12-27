@@ -187,8 +187,9 @@ def install(image, stub, offset):
         at = PAGE_KANA + kana.index(old.encode("cp932"))
         image.put(at, old.encode("cp932"), new.encode("cp932"))
     # the ruler of a ward the hero holds: the two names, which the Japanese joins with nothing between
+    # Byte 3 (engine.FIT) before them narrows the pair to the panel when it is wider.
     old = b"#Speed[0]#Scale[0.9]#Style[1]%s%s"
-    image.put(RULER, old + b"\0\0", old.replace(b"%s%s", b"%s %s") + b"\0")
+    image.put(RULER, old + b"\0\0\0", old.replace(b"%s%s", b"\x03%s %s") + b"\0")
     record = lambda i: offset(KEYS + 32 * i)
     image.put(record(LEVEL2), bytes(image.data[record(LEVEL2):record(LEVEL2) + 32]),
               bytes(image.data[record(TO_LATIN):record(TO_LATIN) + 32]))

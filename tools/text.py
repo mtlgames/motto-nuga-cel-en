@@ -338,7 +338,7 @@ def encode(text):
     return enc(text.replace("—", "―"))
 
 
-def apply(texts, cat=None, english=False):
+def apply(texts, cat=None, english=False, log=None):
     """(edit, patch_elf, patch_sfo) writing {entry id: text} into every place each entry came from. `english` also
     installs the English text engine, which lets a string outgrow its field."""
     cat = cat or catalog()
@@ -375,7 +375,9 @@ def apply(texts, cat=None, english=False):
                 raise ValueError(f"elf:{off:x}: {len(raw)} bytes, the slot holds {size - 1}: needs relocating")
             end = off + max(len(raw), len(old)) + 1
             out[off:end] = raw.ljust(end - off, b"\0")
-        return engine.install(bytes(out), list(tokens.index), moved)[0] if english else bytes(out)
+            if log:
+                log.add(off, end - off, "text")
+        return engine.install(bytes(out), list(tokens.index), moved, log)[0] if english else bytes(out)
 
     def patch_sfo(data):
         for key, text in places.get(("sfo", ()), {}).items():

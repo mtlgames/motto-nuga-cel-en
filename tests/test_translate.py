@@ -10,8 +10,10 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import batches
 import build
+import engine
 import fit
 import gfx
+import movies
 import wrap
 
 
@@ -39,6 +41,22 @@ def test_hero_names_fit_the_owner_line_together():
     # the pen's last step ends a pixel after the letter
     wide = [pair for pair in pairs if wrap.pixels(" ".join(pair), owner) > owner[0] + 1]
     assert len(pairs) > 100 and not wide, wide
+
+
+def test_the_widest_names_that_can_be_typed_fit_the_ruler_line():
+    _, (owner, *_) = wrap.box_of(entry("", "OriginArmy.0"))
+    typed = [chr(c) for c in range(0x21, 0x7F) if chr(c).isalnum() or chr(c) in ".'@"]
+    table = engine.advances()
+    widest = max(typed, key=lambda c: table[ord(c)])
+    for name in (widest * 6, "W" * 6, "あ" * 3):
+        width, units = engine.fitted(f"{name} {name}", 0.9)
+        assert units * 0.75 <= owner, (name, width, units)
+    assert engine.fitted("Leia Sato", 0.9)[0] == 100      # ordinary names keep their width
+
+
+def test_no_two_captions_of_the_prologue_share_a_frame():
+    for (a, ref_a), (b, _) in zip(movies.SHOWN, movies.SHOWN[1:]):
+        assert a[0] <= ref_a <= a[1] < b[0], (a, b)
 
 
 def test_every_line_was_in_a_line_review_or_repeats_one(monkeypatch):

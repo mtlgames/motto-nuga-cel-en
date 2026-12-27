@@ -3,7 +3,7 @@
 Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: SKILL.md in the folder `python tools/skill.py` prints; `python tools/skill.py <script.py> ...` runs one of its scripts). Read it before ROM, text or QA work.
 
 ## Commands (run from repo root)
-- Fresh clone: `git config core.hooksPath tools/hooks`, `pip install -r requirements.txt`, then `python tools/skill.py fetch_emu.py <ppsspp|ppsspp-headless|xdelta3>`
+- Fresh clone: `git config core.hooksPath tools/hooks`, `pip install -r requirements.txt`, FFmpeg with libx264 on PATH (the build re-encodes movies), then `python tools/skill.py fetch_emu.py <ppsspp|ppsspp-headless|xdelta3>`
 - Build:    `python -X utf8 tools/build.py`        -> build/nugacel_en.iso (checks the dump against `rom.sha1` first); `--identity` proves a no-edit build equals the dump
 - Check:    `python -X utf8 tools/check.py`  (tests, text lint, width gate, graphics; the pre-commit hook runs this)
 - Text:     change lines with `python -X utf8 tools/batches.py fix FILE.tsv --since none` (id, new English; breaks lines and checks them), then `lint`; compare a reviewer's suggestion with the whole old line first
