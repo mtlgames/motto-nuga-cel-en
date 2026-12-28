@@ -2,15 +2,21 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release complete (2026-12-28). Version 1.0 built and verified locally. Unpublished.
+- **Phase:** 9. Version 1.0 published (2026-12-28, D34): repo public,
+  https://github.com/mtlgames/motto-nuga-cel-en/releases/tag/v1.0. The public download matches the verified zip
+  (SHA-1 `14cad5091d525a1f909dc3b94d3ca1339857dbda`).
+- **Cleaned (2026-12-28):** 15.5 GB of rebuildable files deleted, `build/`, `tools/xdelta3/` and most of `work/` among
+  them. Before more work: `python tools/skill.py fetch_emu.py xdelta3`, unpack the disc again (AGENTS.md, Paths), then
+  `tools/build.py`. Until that build exists `qa_gate.py check` calls all 850 sheets stale; the story, line review,
+  coverage and width gates still pass. `work/re/EBOOT.ELF` is the output of `tools/eboot.py` `decrypt`.
+  `tools/ppsspp/` stays: its `memstick/PSP/NAND` is a firmware dump that can't be downloaded again.
 - **Done (phase 9):** seven agent playtesters on the release candidate, every report fixed or ruled in `docs/bugs.md`;
   a last graphics sweep (three more textures redrawn) and nine chapters reviewed again (`check_phase6.py` passed).
   Repeated the phase 8 runs (`work/qa/p9runs/`). All 850 sheets passed, including the blackboard. No scenes pending.
   `python -X utf8 tools/release.py --version 1.0 --force` passed and wrote `release/Motto_Nuga-Cel_EN_v1.0.zip`
   (gitignored). Its .pyz patch draws English captions on the player's own movies (D33). The clean-dump test reproduced
   `build/nugacel_en.iso` byte for byte (SHA-1 `07aba134f341ce1a0be069520152b636847246b3`). PPSSPP cold boot passed.
-- **Next:** publishing is the owner's step. No `gh release create`
-  and no change of the repo's visibility without them.
+- **Next:** player reports (GitHub issues). A new release is again the owner's call.
 - **Done (phase 8, 2026-12-28):** `tools/check_phase8.py` proves it: every event played line by line with each choice
   both ways (`tour.py`), every string of the tables shown in the game's own windows (`swap.py`; `cover.py` counts), both
   side stories read page by page, every redrawn label drawn by the game (`pictures.py --report`), choices and boxes
@@ -33,7 +39,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   editor yet (D9). Flow 551 (dungeon without a map) shows black and is not a scene.
 - **Not verified:** keyboard input in the PPSSPP window (an unattended session could not give it focus; default key map
   in `tools/emu-config/ppsspp-controls.ini`), and the re-signed EBOOT on a PSP or Vita.
-- **Waiting on the user:** (non-blocking) press a key in the PPSSPP window once:
+- **Waiting on the user:** (non-blocking) press a key in the PPSSPP window once (build the ISO first):
   `tools/ppsspp/PPSSPPWindows64.exe build/nugacel_en.iso`; Start is Space by default.
   (non-blocking) The name tags on the swimsuit sprites stay Japanese (D15): a few pixels, part of the drawing. Say so if
   they should be English. (non-blocking) Staff names in `movies/0004.tsv` are guessed readings of the kanji (D18);

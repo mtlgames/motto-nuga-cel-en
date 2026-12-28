@@ -15,7 +15,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - QA:       `python -X utf8 tools/check_phase8.py` (gate: smoke, every line, string and label seen in the game, centring, verdicts); how to redo the runs behind it: `docs/re/debug.md`, "Phase 8 runs"
 - Scenes:   `python -X utf8 tools/debug/regen.py [--only REGEX]` (debug tool; `warp.py`, `viewer.py` and `textlog.py`, which logs a scene's strings, beside it)
 - Release:  `python -X utf8 tools/release.py --version 1.0 --force` (rebuild and verify the local zip, D33. Never publish without the user)
-- Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
+- Clean:    `python tools/skill.py clean.py .` (lists rebuildable/downloadable files; `--yes` deletes; not `tools/clean.py`, which also deletes records the gates read)
 
 ## Paths
 - Original ISO: `rom/Motto Nuga Cel.iso` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Unpacked disc: `work/disc/` (`python -X utf8 tools/iso9660.py x "rom/Motto Nuga Cel.iso" work/disc`).

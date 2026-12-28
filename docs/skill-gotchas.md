@@ -99,3 +99,4 @@
 - `assets/release.py` (STEPS): a harness that re-runs the phase check needs `--force`, or the second run fails because the release files exist.
 - `references/pipeline.md` (Release): even changing only GOPs with captions put about 28 MiB of re-encoded footage into xdelta. Keep the original movies in the xdelta target and run the renderer in the patch on the player's own ISO. Test the packaged patch from an empty directory.
 - `references/platform-psp.md` (Movies): buffering both credits rolls as RGB in memory can exhaust a busy Windows machine. Decode into temporary files, memory-map the frames and limit concurrent encoders. All four movies here stayed byte-identical.
+- `scripts/clean.py` (`is_emulator`): a firmware dump inside PPSSPP (`memstick/PSP/NAND`) isn't seen, only a `bios` or `firmware` name at the folder's top; worked around with a marker folder `tools/ppsspp/firmware/`.
