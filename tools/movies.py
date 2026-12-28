@@ -166,9 +166,13 @@ def original(name):
 
 
 def decode(pmf):
-    r = subprocess.run(["ffmpeg", "-v", "error", "-f", "mpeg", "-i", "-", "-an", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
-                       input=pmf[HDR:], capture_output=True, check=True)
-    return np.frombuffer(r.stdout, np.uint8).reshape(-1, H, W, 3)
+    # One roll is 1.1 GiB of RGB. The credits renderer needs both rolls at once.
+    # Keep the backing files alive through their mappings instead of buffering
+    # ffmpeg's entire output (and a second copy of it on Windows) in memory.
+    with tempfile.TemporaryFile() as raw:
+        subprocess.run(["ffmpeg", "-v", "error", "-f", "mpeg", "-i", "-", "-an", "-f", "rawvideo",
+                        "-pix_fmt", "rgb24", "-"], input=pmf[HDR:], stdout=raw, check=True)
+        return np.asarray(np.memmap(raw, dtype=np.uint8, mode="r")).reshape(-1, H, W, 3)
 
 
 def drop_version(unit):
@@ -210,7 +214,7 @@ def convert(pmf, new, changed):
             jobs.append((a, b, pk[a:b], new[at:at + n]))
         at += n
     out = bytearray(pmf)
-    with ThreadPoolExecutor(8) as pool:
+    with ThreadPoolExecutor(3) as pool:
         for (a, b, *_), (data, _) in zip(jobs, pool.map(fit_gop, [(j[2], j[3]) for j in jobs])):
             out[HDR + a * PACK:HDR + b * PACK] = data
     return bytes(out)
@@ -876,7 +880,10 @@ def end_card(name, frames, new, changed):
 def render(name, pmf=None):
     """(original frames, English frames, which changed)."""
     frames = decode(pmf or original(name))
-    new, changed = frames.copy(), np.zeros(len(frames), bool)
+    with tempfile.TemporaryFile() as raw:
+        new = np.asarray(np.memmap(raw, dtype=np.uint8, mode="w+", shape=frames.shape))
+        new[:] = frames
+    changed = np.zeros(len(frames), bool)
     if name in ("0002", "0003"):
         for text in texts(name):
             text.apply(frames, new, changed)

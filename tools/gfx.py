@@ -27,6 +27,7 @@ clear    what takes the place of the Japanese:
            copy:X,Y        the same-sized rectangle at X,Y (before any change to the texture); copy:ID@X,Y takes it
                            from the original of texture ID
            ink:#rrggbb/T[/G] only pixels within T (0-442) of that colour go, grown by G (default 2), filled from around
+           ramp:#rrggbb/T[/G]|x,#c|x,#c..  like ink (G default 1), filled with the colour that runs through these columns
            inpaint[:G]     everything in the box is filled in from its border
            quad:#rrggbb/x,y/x,y/x,y/x,y  one colour, only inside the shape with these corners (a tilted sign face)
            none            nothing (a second label in a box already cleaned)
@@ -256,6 +257,19 @@ def clean(image, original, box, how):
         if piece.shape[:2] != (h, w):
             raise ValueError(f"copy:{arg} runs past the texture")
         out[area] = piece
+    elif kind == "ramp":   # ink pixels of a face whose colour runs sideways, where a fill from around would smear
+        keys, *stops = arg.split("|")
+        colour, reach, *more = keys.split("/")
+        off = np.sqrt(((image[area][..., :3].astype(float) - rgba(colour)[:3]) ** 2).sum(axis=2))
+        near = np.zeros(image.shape[:2], bool)
+        near[area] = off <= float(reach)
+        mask = grow(near, int(more[0]) if more else 1)
+        inside = np.zeros_like(mask)
+        inside[area] = True
+        mask &= inside & (near | (image[..., :3].mean(axis=2) > 120))   # growing stops at dark line art
+        at, colours = zip(*((int(s.split(",")[0]), rgba(s.split(",")[1])) for s in stops))
+        columns = np.stack([np.interp(np.arange(image.shape[1]), at, [c[i] for c in colours]) for i in range(4)], axis=1)
+        out[mask] = np.broadcast_to(columns, image.shape).round().astype(np.uint8)[mask]
     elif kind in ("ink", "inpaint"):
         mask = np.zeros(image.shape[:2], bool)
         if kind == "inpaint":

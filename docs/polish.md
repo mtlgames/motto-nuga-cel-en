@@ -49,3 +49,12 @@ Engine and layout work to finish before phase 8 reviews final text. Tick a line 
 - [x] "Fatigue" clear of its gauge, gallery headings centred, "Battle Skill" inside its tab, army names without remains.
 - [x] Design sheets: five titles (Nurse, Military, Bondage, Dress Shirt, Animal Suit) were a blur in their tiny frames;
       they stand larger without them now, and the "Wait" sign is bolder (`label/small_*` sheets show every small sign at 8x).
+
+## Phase 9
+
+- [x] Playtest reports resolved in `docs/bugs.md`. The nine affected chapters passed independent review again.
+- [x] Clinic banner, shop sign and office blackboard redrawn. The first version of “Master” was too small to read
+      vertically. The final version runs horizontally under the chalk umbrella.
+- [x] Two labels on `label/small_02` looked unclear on the contact sheet. An independent reviewer read “Cap detail”
+      and “Cowboy” from the original frames and 12x crops without being given the words (frames 040 and 044 of
+      `work/qa/pictures/sheet/`, verdict `work/qa/verdicts/final9_details.tsv`).

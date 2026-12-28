@@ -43,6 +43,10 @@ Survey corrections found while redrawing: `89f25ebba7` is ミューテル, `5809
 Several sound effects are drawn mirrored (`mirror=1` in `gfx/sfx.tsv`): flipped, `df6b4ff5cf` reads ド, `7594f50290` ガ,
 `85627a3056` ぱし, `1d966141ce` ズバ. `a407ca31f5` and `a9576ca743` are loose strokes of ズ, cleared: check in battle.
 
+The first survey missed lettering inside backgrounds. A last sweep in phase 9 viewed every texture it had not listed
+(5,506, clustered to look-alike families) and added five: three redrawn, two kept. A banner over a sky gradient is
+cleared with `ramp:` (docstring of `tools/gfx.py`).
+
 ## Outside ART2
 
 | Item | Japanese | Plan |

@@ -2,15 +2,19 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release is next (phases 0-8 done, phase 8 on 2026-12-28).
-- **Next (phase 9):** `tools/release.py` from the skill's `assets/release.py` (patch, re-applied and compared; README with
-  the base ROM hashes; 4 page images in `docs/screenshots/`), agent playtesters on the release candidate, every report
-  fixed or ruled in `docs/bugs.md`. The run ends at a built and verified zip: no `gh release create`, no change of the
-  repo's visibility. The README must say that the re-signed EBOOT is proven in PPSSPP only.
+- **Phase:** 9. Release complete (2026-12-28). Version 1.0 built and verified locally. Unpublished.
+- **Done (phase 9):** seven agent playtesters on the release candidate, every report fixed or ruled in `docs/bugs.md`;
+  a last graphics sweep (three more textures redrawn) and nine chapters reviewed again (`check_phase6.py` passed).
+  Repeated the phase 8 runs (`work/qa/p9runs/`). All 850 sheets passed, including the blackboard. No scenes pending.
+  `python -X utf8 tools/release.py --version 1.0 --force` passed and wrote `release/Motto_Nuga-Cel_EN_v1.0.zip`
+  (gitignored). Its .pyz patch draws English captions on the player's own movies (D33). The clean-dump test reproduced
+  `build/nugacel_en.iso` byte for byte (SHA-1 `07aba134f341ce1a0be069520152b636847246b3`). PPSSPP cold boot passed.
+- **Next:** publishing is the owner's step. No `gh release create`
+  and no change of the repo's visibility without them.
 - **Done (phase 8, 2026-12-28):** `tools/check_phase8.py` proves it: every event played line by line with each choice
   both ways (`tour.py`), every string of the tables shown in the game's own windows (`swap.py`; `cover.py` counts), both
   side stories read page by page, every redrawn label drawn by the game (`pictures.py --report`), choices and boxes
-  centred (`centred.py`), 849 contact sheets each with a codex verdict on this image, cold boot smoke. What it found and
+  centred (`centred.py`), 850 contact sheets each with a codex verdict, cold boot smoke. What it found and
   what was fixed: `docs/polish.md`, "Phase 8". How to redo the runs: `docs/re/debug.md`, "Phase 8 runs".
 - **Trust in the gates:** two of them passed wrongly until the last day, both fixed. `tour.py` did not see the pictures
   that the lessons load, so changed ones never asked for a new tour (it logs at the lower loader now; all 239 events
@@ -19,12 +23,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `review.py story`, which writes the verdict itself), or `check_phase6.py` fails; pictures or engine: the runs of
   "Phase 8 runs" again, in that order. The sheets, verdicts, reviews and tours are in `work/` on this machine only.
 - **Done (earlier):** all 9,024 strings in English, each in a line review, all 18 chapters story-reviewed as they read
-  now (`check_phase6.py`); 344 of 424 textures redrawn, 80 kept with a reason (`gfx/kept.tsv`); movies 0002-0005 with
+  now (`check_phase6.py`); 347 of 429 textures redrawn, 82 kept with a reason (`gfx/kept.tsv`); movies 0002-0005 with
   English captions; the image is read back after each build (`verify.py`, `check_phase7.py`). How things work:
   `docs/re/README.md`; decisions: `docs/decisions.md`.
 - **Open bugs:** none known.
-- **Machine:** decoding a movie (`movies.py check --fresh`) takes 2 minutes and about 3 GB of memory; a MemoryError there
-  says nothing about the movie: run again. Emulator slots are shared with other projects, so a run can wait for one.
+- **Machine:** movie frames are backed by temporary files. Allow 6 GB of free space when applying the patch.
+  Emulator slots are shared with other projects, so a run can wait for one.
 - **Debug tool limits:** scenes with no heap name in `scenes.tsv` are proven by a non-blank shot only; no save
   editor yet (D9). Flow 551 (dungeon without a map) shows black and is not a scene.
 - **Not verified:** keyboard input in the PPSSPP window (an unattended session could not give it focus; default key map

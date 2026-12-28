@@ -240,7 +240,7 @@
   {
    "id": "ev47:164",
    "jp": "っ！？　マスター！？　#n脈はある…お目覚め下さい！",
-   "en": "!? Master!? There is a pulse...#nPlease, open your eyes!",
+   "en": "Wh-What!? Master!? There is a#npulse... Please, open your eyes!",
    "box": "dialogue",
    "speaker": "セレナ"
   },
@@ -275,7 +275,7 @@
   {
    "id": "ev47:175",
    "jp": "ある",
-   "en": "I have",
+   "en": "Yes, I'm hurt",
    "box": "choice"
   },
   {
@@ -287,7 +287,7 @@
   {
    "id": "ev47:180",
    "jp": "！　お怪我をさせてしまい#n申し訳ありません…",
-   "en": "! I am so sorry for#nletting you be hurt...",
+   "en": "Oh! I am so sorry for#nletting you be hurt...",
    "box": "dialogue",
    "speaker": "セレナ"
   },

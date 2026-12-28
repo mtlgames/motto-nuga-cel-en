@@ -2164,7 +2164,7 @@ ece2334e31	90,73,16,12	copy:154,73		tag
 ece2334e31	106,73,16,12	copy:154,73		tag
 ece2334e31	122,73,16,12	copy:154,73		tag
 ece2334e31	138,73,16,12	copy:154,73		tag
-ece2334e31	42,59,112,26	none	Costume	tag	at=36,60,124,27 size=20 fill=#2c1c10 stroke=#fff8e0:2,#2c1c10:1.6
+ece2334e31	42,59,112,26	none	Costumes	tag	at=36,60,124,27 size=20 fill=#2c1c10 stroke=#fff8e0:2,#2c1c10:1.6
 ece2334e31	196,63,88,22	fill:#989898		tag
 ece2334e31	196,56,8,5	fill:#e5e1df		tag
 ece2334e31	196,61,8,3	fill:#383838		tag
@@ -2185,7 +2185,7 @@ ece2334e31	196,56,40,8	quad:#e5e1df/196,56/236,56/236,56.8/196,61.4		tag
 ece2334e31	196,56,40,8	quad:#989898/196,63.4/236,58.8/236,64/196,64		tag
 ece2334e31	196,56,40,8	quad:#383838/196,61.4/236,56.8/236,58.8/196,63.4		tag
 ece2334e31	280,62,4,23	quad:#383838/281.2,62/282.7,62/285.4,85/283.6,85		tag
-ece2334e31	196,63,88,22	none	Item	tag	at=200,61,76,26 size=18 fill=#2c201c stroke=#909090:1.5,#2c201c:1
+ece2334e31	196,63,88,22	none	Items	tag	at=200,61,76,26 size=18 fill=#2c201c stroke=#909090:1.5,#2c201c:1
 # Item tab in front
 e315bd40f9	98,57,4,1	copy:98,40		tag
 e315bd40f9	98,58,4,3	fill:#383838		tag
@@ -2227,7 +2227,7 @@ e315bd40f9	146,57,4,6	copy:146,40		tag
 e315bd40f9	146,63,4,3	fill:#383838		tag
 e315bd40f9	146,66,4,3	fill:#a09791		tag
 e315bd40f9	40,59,58,26	fill:#a09791		tag
-e315bd40f9	40,60,77,25	none	Costume	tag	at=42,60,73,26 size=18 fill=#2c201c stroke=#a09791:1.5,#2c201c:1
+e315bd40f9	40,60,77,25	none	Costumes	tag	at=42,60,73,26 size=18 fill=#2c201c stroke=#a09791:1.5,#2c201c:1 minx=0.7
 e315bd40f9	197,60,16,13	copy:149,64		tag
 e315bd40f9	197,73,16,13	copy:149,73		tag
 e315bd40f9	213,60,16,13	copy:149,66		tag
@@ -2238,7 +2238,7 @@ e315bd40f9	245,60,16,13	copy:149,69		tag
 e315bd40f9	245,73,16,13	copy:149,73		tag
 e315bd40f9	261,60,15,13	copy:149,70		tag
 e315bd40f9	261,73,15,13	copy:149,73		tag
-e315bd40f9	197,60,79,26	none	Item	tag	at=196,61,84,26 size=20 fill=#2c1c10 stroke=#fff8e0:2,#2c1c10:1.6
+e315bd40f9	197,60,79,26	none	Items	tag	at=196,61,84,26 size=20 fill=#2c1c10 stroke=#fff8e0:2,#2c1c10:1.6
 # Tabs: checker tiled from the clean right end, sheared along the sloped top
 f05cb2ac10	17,11,8,14	copy:65,21		tag
 f05cb2ac10	17,25,8,13	copy:65,25		tag

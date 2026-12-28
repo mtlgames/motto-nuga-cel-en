@@ -96,7 +96,7 @@
   {
    "id": "ev84:94",
    "jp": "ああ、そうだったんですね。#n広げて使うものな…",
-   "en": "Oh, so that's what it was. It's#nsomething you spread out to...",
+   "en": "Oh, so that's it. It's something#nyou use spread out...",
    "box": "dialogue",
    "speaker": "ムラサキ"
   },
@@ -193,7 +193,7 @@
   {
    "id": "ev84:118",
    "jp": "羽織る",
-   "en": "Drape it over you",
+   "en": "Drape it over your shoulders",
    "box": "choice"
   },
   {
