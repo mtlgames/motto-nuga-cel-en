@@ -7,9 +7,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `5b80d98b0aa02565ba20e144aabea0840eece48c`). Version 1.0 (2026-12-28, D34) stays up beside it.
   The phase 9 check in `docs/status.json` still says 1.0 (its rules forbid editing a passed check): it would now write
   an xdelta zip under the v1.0 name, so run `release.py` with the new version instead.
-- **Cleaned (2026-12-28):** most of `work/` is gone; `work/re/EBOOT.ELF` is the output of `tools/eboot.py` `decrypt`.
-  If `build/`, `work/disc/` or `tools/xdelta3/` is missing: `python tools/skill.py fetch_emu.py xdelta3`, unpack the
-  disc (AGENTS.md, Paths), then `tools/build.py`. Without a build `qa_gate.py check` calls all 850 sheets stale.
+- **Cleaned (2026-12-31, after v1.1):** `build/`, `work/disc/`, `tools/xdelta3/` and most of `work/` are gone. Before
+  more work: `python tools/skill.py fetch_emu.py xdelta3`, unpack the disc (AGENTS.md, Paths), then `tools/build.py`
+  (about 10 minutes, the movies are drawn again). `work/re/EBOOT.ELF` is the output of `tools/eboot.py` `decrypt`.
+  The release zips stay in `release/`; QA records, reviews and hand-ins stay in `work/`. Without a build `qa_gate.py check` calls all 850 sheets stale.
   `tools/ppsspp/` stays: its `memstick/PSP/NAND` is a firmware dump that can't be downloaded again.
 - **Done (phase 9):** seven agent playtesters on the release candidate, every report fixed or ruled in `docs/bugs.md`;
   a last graphics sweep (three more textures redrawn) and nine chapters reviewed again (`check_phase6.py` passed).
