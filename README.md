@@ -3,8 +3,8 @@
 Unofficial English fan translation of **Motto Nuga-Cel! Nurture Garment Celebration** (PSP, Idea Factory, 2010,
 ULJM05654): the source text and tools that build the patch.
 
-**Just want to play?** Get the patch from [Releases](../../releases) and follow its README. The Python patch uses
-xdelta3 for the game and FFmpeg to draw English captions on the movies from your own Japanese disc image.
+**Just want to play?** Get the patch from [Releases](../../releases) and apply the `.xdelta` to your own Japanese
+disc image with an xdelta patcher such as [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases).
 Start from a cold boot in PPSSPP. Savestates made with a different build can bring back old text and graphics.
 
 Use a dump of the Japanese PSP disc ULJM05654 (`Motto Nuga Cel.iso`, 467,271,680 bytes).

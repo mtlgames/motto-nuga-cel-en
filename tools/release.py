@@ -4,25 +4,25 @@
 
 Stops at the first failure: build, tests, smoke, jp_left, qa_gate on every work/qa/**/manifest.tsv, 4 page
 screenshots committed in docs/screenshots/, textcover, boxes, docs/polish.md and docs/bugs.md all ticked,
-README.md filled in, debug off, xdelta audit, .pyz patch applied to the clean original and compared, zip (patch + README).
-Adapted from the skill's assets/release.py. D33 explains why the movies are rendered during patching.
+README.md filled in, debug off, patch, re-apply to the clean original, patchaudit, zip (patch + README).
+Adapted from the skill's assets/release.py. The patch carries the captioned, re-encoded movies (D35).
 """
-import argparse, filecmp, glob, hashlib, json, os, re, shutil, subprocess, sys, tempfile, zipfile, zlib
+import argparse, filecmp, glob, hashlib, os, re, shutil, subprocess, sys, tempfile, zipfile, zlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PY = [sys.executable, "-X", "utf8"]
 
 # ---- CONFIG: this game's files and commands (paths from the repo root) ----
-GAME = "Motto_Nuga-Cel_EN"    # release/Motto_Nuga-Cel_EN_v1.0.pyz and .zip
+GAME = "Motto_Nuga-Cel_EN"    # release/Motto_Nuga-Cel_EN_v1.1.xdelta and .zip
 ORIGINAL = "rom/Motto Nuga Cel.iso"   # the clean dump; rom.sha1 pins it
 BUILT = "build/nugacel_en.iso"        # the playable patched image; stays in build/ for the user
 ZIP_README = "docs/release/README.md"  # the zip's README; {VERSION}, {BASE}, {PATCHED} become the version and the
                                        # original's and the build's size, CRC32, SHA-1
 XDELTA = "xdelta3"            # for discs, NDS and images over 16 MiB: path from the repo root, or on PATH;
                               # "xdelta3" also finds fetch_emu.py's tools/xdelta3/xdelta3-<version>.exe
-MAX_CARRY_MB = 16             # what a patch may carry of its own (patchaudit.py); raise it only for content the
-                              # translation made, with the owner's ruling in docs/decisions.md
+MAX_CARRY_MB = 40             # what a patch may carry of its own (patchaudit.py): 38.8 MB, 28.2 of it the captioned,
+                              # re-encoded movies (owner's ruling D35); the rest is the EBOOT, text and pictures
 # Command lists run from the repo root; "{scripts}" becomes the skill's scripts/ folder. None = not filled in yet
 # (fails); [] = this game has no such step (skipped, and said so).
 STEPS = {
@@ -129,12 +129,6 @@ def readme(scripts):
             return f"{name} still has template placeholders: {' '.join(f'<{x}>' for x in left[:8])}"
 
 
-def patch_kind(orig, built):
-    orig, built = ROOT / orig, ROOT / built  # an expanded build (e.g. a GBA grown past 16 MiB) needs xdelta too
-    big = max(orig.stat().st_size, built.stat().st_size) > 16 << 20
-    return "xdelta" if orig.suffix.lower() in (".iso", ".bin", ".img", ".cso", ".nds") or big else "bps"
-
-
 def xdelta():  # Windows resolves a relative exe against the caller's cwd, not ROOT
     local = [ROOT / XDELTA] + sorted((ROOT / "tools/xdelta3").glob("xdelta3*"))
     exe = next((str(p) for p in local if p.is_file()), None) or shutil.which(XDELTA)
@@ -143,21 +137,19 @@ def xdelta():  # Windows resolves a relative exe against the caller's cwd, not R
     return exe
 
 
-def make_patch(scripts, orig, built, out):
+def make_patch(orig, built, out):
     pins = (ROOT / "rom.sha1").read_text(encoding="utf-8").splitlines() if (ROOT / "rom.sha1").exists() else []
     want = {l.split()[0].lower() for l in pins if l.strip() and not l.startswith("#")}  # one line per disc
     if want and sums(orig)[2] not in want:
         return f"{orig} is not a dump rom.sha1 pins"
-    kind, orig, built = patch_kind(orig, built), ROOT / orig, ROOT / built
-    if kind == "bps":
-        cmd = PY + [f"{scripts}/bps.py", "make", str(orig), str(built), str(out)]
-    else:  # -B: by default xdelta only matches within 64 MB, and a disc patch came out 994 MB instead of 8 MB
-        # -W, -I: one big target window and no cap on matches, or blocks the original holds elsewhere go in the patch and
-        # patchaudit.py refuses it. -C (coarser index) halves the memory of a disc: 2.6 GB instead of 5.6 GB for 547 MB.
-        # -A=: no header, which otherwise names both files with their full local path, user name included
-        size = max(orig.stat().st_size, 1 << 20)
-        cmd = [xdelta(), "-f", "-e", "-9", "-A=", "-B", str(size), "-W", str(min(size, 1 << 26)), "-I", "0",
-               *(["-C", "16,8,4,128,16,64,128"] if size > 400 << 20 else []), "-s", str(orig), str(built), str(out)]
+    orig, built = ROOT / orig, ROOT / built
+    # -B: by default xdelta only matches within 64 MB, and a disc patch came out 994 MB instead of 8 MB
+    # -W, -I: one big target window and no cap on matches, or blocks the original holds elsewhere go in the patch and
+    # patchaudit.py refuses it. -C (coarser index) halves the memory of a disc: 2.6 GB instead of 5.6 GB for 547 MB.
+    # -A=: no header, which otherwise names both files with their full local path, user name included
+    size = max(orig.stat().st_size, 1 << 20)
+    cmd = [xdelta(), "-f", "-e", "-9", "-A=", "-B", str(size), "-W", str(min(size, 1 << 26)), "-I", "0",
+           *(["-C", "16,8,4,128,16,64,128"] if size > 400 << 20 else []), "-s", str(orig), str(built), str(out)]
     return subprocess.run(cmd, cwd=ROOT).returncode and "patch tool failed"
 
 
@@ -165,7 +157,7 @@ def reapply(orig, built, patch):
     with tempfile.TemporaryDirectory() as tmp:
         clean, out = Path(tmp, "clean" + Path(orig).suffix), Path(tmp, "out")
         shutil.copy(ROOT / orig, clean)
-        cmd = PY + [str(patch), str(clean), str(out), "--xdelta", xdelta()]
+        cmd = [xdelta(), "-f", "-d", "-s", str(clean), str(patch), str(out)]
         if code := subprocess.run(cmd, cwd=tmp).returncode:
             return f"applying the patch failed (exit {code})"
         if not filecmp.cmp(out, ROOT / built, shallow=False):
@@ -175,43 +167,8 @@ def reapply(orig, built, patch):
 def audit(scripts, orig, built, patch):
     """patchaudit.py: no original data in the patch, verbatim or moved and re-encrypted; no plain PSP EBOOT."""
     cmd = PY + [f"{scripts}/patchaudit.py", str(ROOT / orig), str(patch), "--built", str(ROOT / built),
-                "--max-carry", str(MAX_CARRY_MB)] + (["--xdelta", xdelta()] if patch.suffix == ".xdelta" else [])
+                "--max-carry", str(MAX_CARRY_MB), "--xdelta", xdelta()]
     return subprocess.run(cmd, cwd=ROOT).returncode and "the patch carries original data (patchaudit.py above)"
-
-
-def package(scripts, orig, built, patch):
-    """Keep the source footage out of xdelta. Include only the captions and the tools to draw them."""
-    import iso9660
-    import movies
-    with tempfile.TemporaryDirectory() as tmp:
-        game, delta = Path(tmp, "game.iso"), Path(tmp, "game.xdelta")
-        shutil.copyfile(ROOT / built, game)
-        ids = {"base": sums(orig)[2], "patched": sums(built)[2]}
-        with game.open("r+b") as disc:
-            files = {p: (lba, size) for p, lba, size, _ in iso9660.listing(disc)}
-            for name in movies.NAMES:
-                lba, size = files[movies.ON_DISC.format(name)]
-                raw = movies.on_iso(ROOT / orig, name)
-                if len(raw) != size:
-                    return f"movie {name} changed size"
-                disc.seek(lba * 2048)
-                ids[name] = hashlib.sha1(disc.read(size)).hexdigest()
-                disc.seek(lba * 2048)
-                disc.write(raw)
-        ids["game"] = sums(game)[2]
-        if err := make_patch(scripts, orig, game, delta):
-            return err
-        print("== audit game.xdelta", flush=True)
-        if err := audit(scripts, orig, game, delta):
-            return err
-        with zipfile.ZipFile(patch, "w", zipfile.ZIP_DEFLATED) as z:
-            z.write(delta, "game.xdelta", compress_type=zipfile.ZIP_STORED)
-            z.write(ROOT / "tools/apply_release.py", "__main__.py")
-            z.writestr("hashes.json", json.dumps(ids))
-            for path in ("LICENSE", "tools/iso9660.py", "tools/movies.py", "fonts/MPLUSRounded1c-OFL.txt",
-                         "fonts/MPLUSRounded1c-Bold.ttf", "fonts/MPLUSRounded1c-ExtraBold.ttf",
-                         "movies/0002.tsv", "movies/0003.tsv", "movies/0004.tsv"):
-                z.write(ROOT / path, path)
 
 
 def make_zip(patches, zpath, version):
@@ -244,7 +201,7 @@ def main(argv=None):
     a = ap.parse_args(argv)
     out_dir = ROOT / "release"
     stem = f"{GAME}_v{a.version}"
-    existing = [p for x in ("pyz", "xdelta", "zip") for p in out_dir.glob(f"{stem}*.{x}")]
+    existing = [p for x in ("xdelta", "zip") for p in out_dir.glob(f"{stem}*.{x}")]
     if existing and not a.force:
         sys.exit(f"{', '.join(p.name for p in existing)} already exist: pick a new --version, or --force to overwrite")
     sys.path.insert(0, str(ROOT / "tools"))
@@ -265,9 +222,10 @@ def main(argv=None):
     out_dir.mkdir(exist_ok=True)
     pairs, patches = images(), []
     for n, (orig, built) in enumerate(pairs, 1):
-        patch = out_dir / f"{stem}{f'_Disc{n}' if len(pairs) > 1 else ''}.pyz"
-        for name, step in [("patch", lambda: package(scripts, orig, built, patch)),
-                           ("re-apply", lambda: reapply(orig, built, patch))]:
+        patch = out_dir / f"{stem}{f'_Disc{n}' if len(pairs) > 1 else ''}.xdelta"
+        for name, step in [("patch", lambda: make_patch(orig, built, patch)),
+                           ("re-apply", lambda: reapply(orig, built, patch)),
+                           ("audit", lambda: audit(scripts, orig, built, patch))]:
             print(f"== {name} {built}", flush=True)
             err = step()
             if err:

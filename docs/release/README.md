@@ -16,29 +16,21 @@ Any other dump makes the patch fail. Check yours first (Windows: `certutil -hash
 
 ## Apply the patch
 
-The .pyz file is a Python patch. It applies the game changes with xdelta3, then draws the English captions
-on the four movies from your disc image. Allow 6 GB of free space for temporary files and the output ISO.
-Allow several minutes for the movies.
-
-1. Install Python 3.12 or later, xdelta3 and FFmpeg with libx264. Make sure `python`, `xdelta3` and `ffmpeg`
-   work in a terminal. On Windows you can also give the full path to xdelta3 by adding
-   `--xdelta "C:\Tools\xdelta3.exe"` to the second command.
-2. Extract the zip into a folder with your ISO. Open a terminal in that folder and run the following commands.
-   Adjust the original ISO filename if needed. Choose an output name that doesn't already exist.
+Apply `Motto_Nuga-Cel_EN_v{VERSION}.xdelta` to the original ISO with an xdelta patcher, for example
+[Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases), or with
+[xdelta3](https://github.com/jmacd/xdelta-gpl/releases) on the command line:
 
 ```
-python -m pip install numpy pillow opencv-python-headless
-python -X utf8 Motto_Nuga-Cel_EN_v{VERSION}.pyz "Motto Nuga Cel.iso" "Motto Nuga Cel (English).iso"
+xdelta3 -d -B 467271680 -s "Motto Nuga Cel.iso" Motto_Nuga-Cel_EN_v{VERSION}.xdelta "Motto Nuga Cel (English).iso"
 ```
 
-The reference build has these checksums.
+The result should be:
 
 ```
 {PATCHED}
 ```
 
-Other versions of the video encoder or font library may produce different movie bytes. If that happens,
-the patch checks the decoded movie frames, timing and audio and reports which movies differ.
+If you already patched with v1.0 and your ISO has this SHA-1, you don't need to patch again.
 
 ## Play
 
@@ -70,6 +62,4 @@ Translation and hacking by minhnhattonthat, with extensive AI assistance (Claude
 Codex). Corrections are welcome: https://github.com/mtlgames/motto-nuga-cel-en/issues
 
 Fonts include Roboto Condensed, M PLUS Rounded 1c, Bangers and Patrick Hand under the SIL Open Font License 1.1.
-The .pyz is a zip archive containing the M PLUS Rounded 1c subsets and their licence in `fonts/`.
-
 Motto Nuga-Cel! is (c) 2010 IDEA FACTORY / Saki Hasemi / KEI. This project is not affiliated with them.
